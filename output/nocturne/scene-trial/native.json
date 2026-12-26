@@ -1,0 +1,673 @@
+{
+  "records": {
+    "render.py": "8b25cb51f1fa7e332e391ab56e7b6d54c8f547de43083c3e446221a48792e77a",
+    "window.py": "e5c9d6f8a9258a7e93575619abf292ac826665caedb50e69f41eadb74636d781",
+    "railway.py": "67cad168b37b72a74b1d18f3fe911b44de1635a25f71f9e17d0a5647eb8dd655",
+    "portable.py": "0af23834b82457df563758dfbd396b009aa1f9d800deec9d6b28517145b5601a"
+  },
+  "reports": {
+    "native-window": {
+      "blender": "5.2.6 LTS",
+      "seed": 23,
+      "setting": "window",
+      "summary": "Oak instrument bench by a gridded window with a brass driver, loose wheel and inspection lens.",
+      "environment": "parlour",
+      "lightingPower": 1.15,
+      "reading": 65,
+      "lens": "amber",
+      "lampPower": 0.75,
+      "sourceSHA256": "51b3464adcc492d5bb566ea92adf1f941d4d9d3201108c0ca5edd4aa454a7514",
+      "panel": {
+        "meshDigest": "fc50efede3768ace568d2fb7e809cf6cc30c3f8961da65d5e3e50f35019d1a6d",
+        "pieces": 222,
+        "vertices": 453224
+      },
+      "contacts": [
+        {
+          "pointMm": [
+            -40,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        },
+        {
+          "pointMm": [
+            40,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0.000022
+        }
+      ],
+      "supports": [
+        "Window · Oak bench"
+      ],
+      "mountsMm": {
+        "gauge": [
+          -24,
+          3,
+          0
+        ],
+        "lamp": [
+          39,
+          3,
+          0
+        ]
+      },
+      "mountsPx": {
+        "gauge": [
+          639.105,
+          495.888
+        ],
+        "lamp": [
+          977.455,
+          495.888
+        ]
+      },
+      "assemblyCamera": {
+        "view": "full",
+        "yawDeg": 0,
+        "tiltDeg": 0,
+        "projection": "orthographic",
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "spanMm": 170,
+        "rollDeg": 0
+      },
+      "contextCamera": {
+        "spanAtMountMm": 286,
+        "projection": "perspective",
+        "originMm": [
+          0,
+          0,
+          500
+        ],
+        "targetMm": [
+          0,
+          0,
+          0
+        ],
+        "focusDistanceMm": 495,
+        "focalLengthMm": 174.8252
+      },
+      "width": 1536,
+      "height": 1024,
+      "samples": 48,
+      "objectsAdded": 282,
+      "blendReopened": true,
+      "blendSHA256": "770b11d94362540a456bc6925ad1e0679efb21b75574081d4b919cf7a8ba5579",
+      "imageSHA256": "76f32cea31a3525817ea94f7498198b3128fc708c58d6b636889840acea9868f",
+      "rgbSHA256": "656cae2d6139aebd056984cd27a34b0e45da90559a85b5b7ac3612515dfddde7",
+      "packed": [
+        "Cinzel Regular",
+        "leatherwork.png",
+        "rub-data.png",
+        "timber-maps.png",
+        "timber.png"
+      ]
+    },
+    "native-window-platform": {
+      "blender": "5.2.6 LTS",
+      "seed": 23,
+      "setting": "window",
+      "summary": "Oak instrument bench by a gridded window with a brass driver, loose wheel and inspection lens.",
+      "environment": "platform",
+      "lightingPower": 1.85,
+      "reading": 65,
+      "lens": "amber",
+      "lampPower": 0.75,
+      "sourceSHA256": "41ab093c07488c5155e57ccf51051cc75b2a18d3bf808aac0b10eb0f2165bc22",
+      "panel": {
+        "meshDigest": "fc50efede3768ace568d2fb7e809cf6cc30c3f8961da65d5e3e50f35019d1a6d",
+        "pieces": 222,
+        "vertices": 453224
+      },
+      "contacts": [
+        {
+          "pointMm": [
+            -40,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        },
+        {
+          "pointMm": [
+            40,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0.000022
+        }
+      ],
+      "supports": [
+        "Window · Oak bench"
+      ],
+      "mountsMm": {
+        "gauge": [
+          -24,
+          3,
+          0
+        ],
+        "lamp": [
+          39,
+          3,
+          0
+        ]
+      },
+      "mountsPx": {
+        "gauge": [
+          639.105,
+          495.888
+        ],
+        "lamp": [
+          977.455,
+          495.888
+        ]
+      },
+      "assemblyCamera": {
+        "view": "full",
+        "yawDeg": 0,
+        "tiltDeg": 0,
+        "projection": "orthographic",
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "spanMm": 170,
+        "rollDeg": 0
+      },
+      "contextCamera": {
+        "spanAtMountMm": 286,
+        "projection": "perspective",
+        "originMm": [
+          0,
+          0,
+          500
+        ],
+        "targetMm": [
+          0,
+          0,
+          0
+        ],
+        "focusDistanceMm": 495,
+        "focalLengthMm": 174.8252
+      },
+      "width": 1536,
+      "height": 1024,
+      "samples": 48,
+      "objectsAdded": 282,
+      "imageSHA256": "a9535274b37b8597a549c10935b5f676ce761b1ab6b3270833241a65115a5b0d",
+      "rgbSHA256": "91a1e2ad9e2b11fd8e2e7d234928433e5fc3ea6942b1c251737cb8e4f8474172"
+    },
+    "native-platform": {
+      "blender": "5.2.6 LTS",
+      "seed": 23,
+      "setting": "platform",
+      "summary": "Two cast bronze-studded clamps on a weathered iron rail beneath a glazed train shed.",
+      "environment": "platform",
+      "lightingPower": 1.85,
+      "reading": 65,
+      "lens": "amber",
+      "lampPower": 0.75,
+      "sourceSHA256": "41ab093c07488c5155e57ccf51051cc75b2a18d3bf808aac0b10eb0f2165bc22",
+      "panel": {
+        "meshDigest": "fc50efede3768ace568d2fb7e809cf6cc30c3f8961da65d5e3e50f35019d1a6d",
+        "pieces": 222,
+        "vertices": 453224
+      },
+      "contacts": [
+        {
+          "pointMm": [
+            -48,
+            -25,
+            -10
+          ],
+          "panelDistanceMm": 0.000008,
+          "seatDistanceMm": 0.000004
+        },
+        {
+          "pointMm": [
+            -48,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        },
+        {
+          "pointMm": [
+            48,
+            -25,
+            -10
+          ],
+          "panelDistanceMm": 0.000008,
+          "seatDistanceMm": 0.000004
+        },
+        {
+          "pointMm": [
+            48,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        }
+      ],
+      "supports": [
+        "Platform · West back strap",
+        "Platform · West bearing shelf",
+        "Platform · East back strap",
+        "Platform · East bearing shelf"
+      ],
+      "mountsMm": {
+        "gauge": [
+          -24,
+          3,
+          0
+        ],
+        "lamp": [
+          39,
+          3,
+          0
+        ]
+      },
+      "mountsPx": {
+        "gauge": [
+          639.105,
+          495.888
+        ],
+        "lamp": [
+          977.455,
+          495.888
+        ]
+      },
+      "assemblyCamera": {
+        "view": "full",
+        "yawDeg": 0,
+        "tiltDeg": 0,
+        "projection": "orthographic",
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "spanMm": 170,
+        "rollDeg": 0
+      },
+      "contextCamera": {
+        "spanAtMountMm": 286,
+        "projection": "perspective",
+        "originMm": [
+          0,
+          0,
+          500
+        ],
+        "targetMm": [
+          0,
+          0,
+          0
+        ],
+        "focusDistanceMm": 495,
+        "focalLengthMm": 174.8252
+      },
+      "width": 1536,
+      "height": 1024,
+      "samples": 48,
+      "objectsAdded": 93,
+      "blendReopened": true,
+      "blendSHA256": "f7934502e63dee371b20c7875c7c0774bae0af9bcc725c6ce6ecf01a659b7f0f",
+      "imageSHA256": "9de2802c679a18340728aacc795d9ad349f950d55807c4a631af3e7a9253a622",
+      "rgbSHA256": "05dd2edd13e9146bf71e387385654ae6596e42a5fbe4030f73c35a37b38f0c57",
+      "packed": [
+        "Cinzel Regular",
+        "leatherwork.png",
+        "rub-data.png",
+        "timber-maps.png",
+        "timber.png"
+      ]
+    },
+    "native-platform-window": {
+      "blender": "5.2.6 LTS",
+      "seed": 23,
+      "setting": "platform",
+      "summary": "Two cast bronze-studded clamps on a weathered iron rail beneath a glazed train shed.",
+      "environment": "parlour",
+      "lightingPower": 1.15,
+      "reading": 65,
+      "lens": "amber",
+      "lampPower": 0.75,
+      "sourceSHA256": "51b3464adcc492d5bb566ea92adf1f941d4d9d3201108c0ca5edd4aa454a7514",
+      "panel": {
+        "meshDigest": "fc50efede3768ace568d2fb7e809cf6cc30c3f8961da65d5e3e50f35019d1a6d",
+        "pieces": 222,
+        "vertices": 453224
+      },
+      "contacts": [
+        {
+          "pointMm": [
+            -48,
+            -25,
+            -10
+          ],
+          "panelDistanceMm": 0.000008,
+          "seatDistanceMm": 0.000004
+        },
+        {
+          "pointMm": [
+            -48,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        },
+        {
+          "pointMm": [
+            48,
+            -25,
+            -10
+          ],
+          "panelDistanceMm": 0.000008,
+          "seatDistanceMm": 0.000004
+        },
+        {
+          "pointMm": [
+            48,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        }
+      ],
+      "supports": [
+        "Platform · West back strap",
+        "Platform · West bearing shelf",
+        "Platform · East back strap",
+        "Platform · East bearing shelf"
+      ],
+      "mountsMm": {
+        "gauge": [
+          -24,
+          3,
+          0
+        ],
+        "lamp": [
+          39,
+          3,
+          0
+        ]
+      },
+      "mountsPx": {
+        "gauge": [
+          639.105,
+          495.888
+        ],
+        "lamp": [
+          977.455,
+          495.888
+        ]
+      },
+      "assemblyCamera": {
+        "view": "full",
+        "yawDeg": 0,
+        "tiltDeg": 0,
+        "projection": "orthographic",
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "spanMm": 170,
+        "rollDeg": 0
+      },
+      "contextCamera": {
+        "spanAtMountMm": 286,
+        "projection": "perspective",
+        "originMm": [
+          0,
+          0,
+          500
+        ],
+        "targetMm": [
+          0,
+          0,
+          0
+        ],
+        "focusDistanceMm": 495,
+        "focalLengthMm": 174.8252
+      },
+      "width": 1536,
+      "height": 1024,
+      "samples": 48,
+      "objectsAdded": 86,
+      "imageSHA256": "15d7a59c2ca3e19cdb5a38c5caab0a9c8c611f556031c8f31b2669663ceca677",
+      "rgbSHA256": "9a70812ae0fd3ba52445adcfae11364571c196db3b2e78d79001956c57d1b7ca"
+    },
+    "ruby-window": {
+      "blender": "5.2.6 LTS",
+      "seed": 23,
+      "setting": "window",
+      "summary": "Oak instrument bench by a gridded window with a brass driver, loose wheel and inspection lens.",
+      "environment": "parlour",
+      "lightingPower": 1.15,
+      "reading": 38,
+      "lens": "ruby",
+      "lampPower": 0.35,
+      "sourceSHA256": "7e189aec13fb9222691f24c18253030547e92a4ccae70f1fd1a127982cd19257",
+      "panel": {
+        "meshDigest": "feeba49658a72034407e7ad0af4bbd34a383a891278ed30bc0881beda536fe68",
+        "pieces": 222,
+        "vertices": 453224
+      },
+      "contacts": [
+        {
+          "pointMm": [
+            -40,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        },
+        {
+          "pointMm": [
+            40,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0.000022
+        }
+      ],
+      "supports": [
+        "Window · Oak bench"
+      ],
+      "mountsMm": {
+        "gauge": [
+          -24,
+          3,
+          0
+        ],
+        "lamp": [
+          39,
+          3,
+          0
+        ]
+      },
+      "mountsPx": {
+        "gauge": [
+          639.105,
+          495.888
+        ],
+        "lamp": [
+          977.455,
+          495.888
+        ]
+      },
+      "assemblyCamera": {
+        "view": "full",
+        "yawDeg": 0,
+        "tiltDeg": 0,
+        "projection": "orthographic",
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "spanMm": 170,
+        "rollDeg": 0
+      },
+      "contextCamera": {
+        "spanAtMountMm": 286,
+        "projection": "perspective",
+        "originMm": [
+          0,
+          0,
+          500
+        ],
+        "targetMm": [
+          0,
+          0,
+          0
+        ],
+        "focusDistanceMm": 495,
+        "focalLengthMm": 174.8252
+      },
+      "width": 1536,
+      "height": 1024,
+      "samples": 48,
+      "objectsAdded": 282,
+      "imageSHA256": "f77bbf9ca36a4695f2562e2905640f20fe8f55c9e2bfc10a9b0a6d9e618ef71b",
+      "rgbSHA256": "48679e997c79c959942ac9409fe5312ef3fab3c5e4f100c5cff8154ab984e568"
+    },
+    "ruby-platform": {
+      "blender": "5.2.6 LTS",
+      "seed": 23,
+      "setting": "platform",
+      "summary": "Two cast bronze-studded clamps on a weathered iron rail beneath a glazed train shed.",
+      "environment": "platform",
+      "lightingPower": 1.85,
+      "reading": 38,
+      "lens": "ruby",
+      "lampPower": 0.35,
+      "sourceSHA256": "94c4b5953fbb27634bc081bdb30884dfed6558c071d8aa3316c322b6392f5b17",
+      "panel": {
+        "meshDigest": "feeba49658a72034407e7ad0af4bbd34a383a891278ed30bc0881beda536fe68",
+        "pieces": 222,
+        "vertices": 453224
+      },
+      "contacts": [
+        {
+          "pointMm": [
+            -48,
+            -25,
+            -10
+          ],
+          "panelDistanceMm": 0.000008,
+          "seatDistanceMm": 0.000004
+        },
+        {
+          "pointMm": [
+            -48,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        },
+        {
+          "pointMm": [
+            48,
+            -25,
+            -10
+          ],
+          "panelDistanceMm": 0.000008,
+          "seatDistanceMm": 0.000004
+        },
+        {
+          "pointMm": [
+            48,
+            -35,
+            -8
+          ],
+          "panelDistanceMm": 0,
+          "seatDistanceMm": 0
+        }
+      ],
+      "supports": [
+        "Platform · West back strap",
+        "Platform · West bearing shelf",
+        "Platform · East back strap",
+        "Platform · East bearing shelf"
+      ],
+      "mountsMm": {
+        "gauge": [
+          -24,
+          3,
+          0
+        ],
+        "lamp": [
+          39,
+          3,
+          0
+        ]
+      },
+      "mountsPx": {
+        "gauge": [
+          639.105,
+          495.888
+        ],
+        "lamp": [
+          977.455,
+          495.888
+        ]
+      },
+      "assemblyCamera": {
+        "view": "full",
+        "yawDeg": 0,
+        "tiltDeg": 0,
+        "projection": "orthographic",
+        "centerMm": [
+          0,
+          0,
+          0
+        ],
+        "spanMm": 170,
+        "rollDeg": 0
+      },
+      "contextCamera": {
+        "spanAtMountMm": 286,
+        "projection": "perspective",
+        "originMm": [
+          0,
+          0,
+          500
+        ],
+        "targetMm": [
+          0,
+          0,
+          0
+        ],
+        "focusDistanceMm": 495,
+        "focalLengthMm": 174.8252
+      },
+      "width": 1536,
+      "height": 1024,
+      "samples": 48,
+      "objectsAdded": 93,
+      "imageSHA256": "e9eac631aeb92772554a01f4b171ffef52bbc98239ce031b51e7458487d9f5b0",
+      "rgbSHA256": "4a38ea9bf241c502bf5f1bb0c1f98c009533c10bb89e7a115c8f803aad84d820"
+    }
+  }
+}

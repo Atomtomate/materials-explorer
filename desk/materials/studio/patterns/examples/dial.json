@@ -1,0 +1,10 @@
+{
+  "model": "nocturne.volume@1",
+  "values": {
+    "trim.alloy": "brass",
+    "scene.light": "bench",
+    "dial.detail": 5,
+    "view.style": "physical"
+  },
+  "locks": []
+}

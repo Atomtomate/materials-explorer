@@ -1,0 +1,88 @@
+#!/usr/bin/env node
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const C=require('./design.js');
+const {execute,issue,methods,models,shutdown}=require('./operations.cjs');
+const [command='help',...args]=process.argv.slice(2);
+const fail=(code,message)=>{throw new C.InputError(code,'',message);};
+
+function read(input) {
+  if(input==='-') return C.parse(fs.readFileSync(0,'utf8'));
+  return C.parse(/^\s*[\[{]/.test(input)?input:fs.readFileSync(input,'utf8'));
+}
+function parameters(inputs) {
+  if(!inputs.length) return {};
+  const data=read(inputs[0]);
+  if(inputs.length===1) {
+    // Commands consuming one design also accept a bare specification from "new".
+    const acceptsSpec=Object.hasOwn(methods[command].params,'spec');
+    if(acceptsSpec&&data&&Object.hasOwn(data,'values')&&!Object.hasOwn(data,'spec')) return {spec:data};
+    return data;
+  }
+  const second={patch:'changes',lock:'locks',sweep:'axes',diff:'b',render:'options',export:'options'}[command];
+  if(inputs.length!==2||!second) fail('ARGUMENTS','Expected one JSON argument. Run help for usage.');
+  if(inputs.every(arg=>arg==='-')) fail('STDIN_REUSED','Only one argument may use stdin.');
+  return {[command==='diff'?'a':'spec']:data,[second]:read(inputs[1])};
+}
+
+async function serve() {
+  if(args.length&&!(args.length===2&&args[0]==='--port'&&/^\d+$/.test(args[1])&&Number(args[1])<=65535))
+    fail('ARGUMENTS','Use serve [--port 0..65535].');
+  const {listen,entrance}=require('./server.cjs');
+  const server=await listen({port:args.length?Number(args[1]):47321});
+  const stop=()=>{server.close();shutdown();};
+  process.once('SIGINT',stop);
+  process.once('SIGTERM',stop);
+  const {port}=server.address();
+  const url='http://127.0.0.1:'+port+entrance;
+  return {port,url,...(models.length>1?{instrumentUrl:new URL('library/index.html',url).href}:{})};
+}
+
+async function main() {
+  if(command==='help'||command==='--help') {
+    if(args.length) fail('ARGUMENTS','Use help without arguments.');
+    return {usage:'node cli.cjs METHOD [PARAMS] [--job-id] [--out FILE] or node cli.cjs serve [--port N]',
+      inputs:'Use an inline JSON object, a file or - for stdin. True marks a required parameter. Include model for new designs. Saved specifications already identify their model.',
+      models,defaultModel:C.catalog.model,
+      guides:['AGENT-API.md',...(models.length>1?['../library/AGENTS-API.md']:[]),
+        ...(models.includes('nocturne.station@1')?['../library/station/AGENTS-API.md']:[])],methods};
+  }
+  if(command==='serve') return serve();
+  if(!Object.hasOwn(methods,command)) fail('COMMAND','Unknown command. Run help for usage.');
+  const producesFile=command==='render'||command==='export';
+  const reportId=producesFile&&args.includes('--job-id');
+  if(reportId) args.splice(args.indexOf('--job-id'),1);
+  let output;
+  const index=args.indexOf('--out');
+  if(index!==-1) {
+    if(!producesFile||index!==args.length-2||!args[index+1]) fail('ARGUMENTS','Only render and export support a final --out FILE.');
+    output=path.resolve(args[index+1]);
+    args.splice(index);
+    const extension=command==='render'?'.webp':'.zip';
+    if(path.extname(output).toLowerCase()!==extension) fail('OUTPUT_FORMAT','Choose a new '+extension+' file.');
+    if(fs.existsSync(output)) throw Object.assign(new Error('Output already exists.'),{code:'EEXIST',path:output});
+  }
+  if(args.some(arg=>arg.startsWith('--'))) fail('ARGUMENTS','Unknown option. Run help for usage.');
+  const result=await execute(command,parameters(args));
+  if(!producesFile) return result;
+  if(reportId) process.stderr.write(JSON.stringify({id:result.id,status:result.status})+'\n');
+  const jobs=require('./jobs.cjs');
+  const stop=()=>jobs.cancel(result.id);
+  process.once('SIGINT',stop);
+  process.once('SIGTERM',stop);
+  const final=await jobs.wait(result.id);
+  if(final.status!=='complete') {
+    const error=final.error||{code:'CANCELED',message:'Job canceled.'};
+    throw Object.assign(new Error(error.message),error);
+  }
+  if(!output) return final;
+  fs.copyFileSync(final.file,output,fs.constants.COPYFILE_EXCL);
+  return {...final,output};
+}
+main().then(result=>{
+  process.stdout.write(JSON.stringify(result)+'\n');
+}).catch(error=>{
+  process.stderr.write(JSON.stringify({error:issue(error)})+'\n');
+  process.exitCode=error.issue?2:1;
+});

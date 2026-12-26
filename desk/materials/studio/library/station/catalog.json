@@ -1,0 +1,27 @@
+{
+  "model":"nocturne.station@1",
+  "component":{"id":"lamp","parent":"scene","label":"Signal lamp","description":"An independent warning light with a metal housing and a coloured lens."},
+  "axes":{
+    "lamp.alloy":{"like":"gauge.alloy","label":"Lamp alloy","description":"Select the lamp housing metal or inherit the panel alloy.","affects":["lampHousing binding"]},
+    "lamp.roughness":{"like":"gauge.roughness","label":"Lamp roughness","description":"Set the spread of reflections on the lamp or inherit the shared roughness.","affects":["lamp housing roughness"]},
+    "lamp.wear":{"like":"gauge.wear","label":"Lamp wear","description":"Weather the lamp housing independently or inherit the shared wear.","affects":["lamp housing wear"]},
+    "lamp.lens":{
+      "group":"Surface","facet":1,"label":"Lens colour","description":"Select a glass lens while retaining the light level.",
+      "affects":["lampLens binding","transmitted light"],"type":"string","default":"amber",
+      "options":[{"value":"amber","label":"Amber"},{"value":"ruby","label":"Ruby"},{"value":"green","label":"Green"}]
+    },
+    "lamp.power":{
+      "group":"Response","facet":8,"label":"Lamp power","description":"Set the signal light from off to full brightness without changing its lens.",
+      "affects":["lamp core emission"],"type":"number","default":0.75,"min":0,"max":1,"step":0.01
+    }
+  },
+  "recipes":[
+    {"id":"station","name":"Signal panel","changes":{"scene.host":"station"}},
+    {"id":"lamp","name":"Signal close-up","changes":{"scene.view":"lamp","scene.yawDeg":0,"scene.tiltDeg":0}},
+    {"id":"amber","name":"Amber signal","changes":{"lamp.lens":"amber","lamp.power":0.75}},
+    {"id":"ruby","name":"Ruby signal in polished nickel","changes":{"lamp.alloy":"nickel","lamp.roughness":0.135,"lamp.wear":0.08,"lamp.lens":"ruby","lamp.power":0.9}},
+    {"id":"green","name":"Green signal with a copper gauge","changes":{"gauge.alloy":"copper","lamp.lens":"green","lamp.power":0.55}},
+    {"id":"lamp-off","name":"Signal off","changes":{"lamp.power":0}},
+    {"id":"lamp-shared","name":"Inherit the lamp finish","changes":{"lamp.alloy":null,"lamp.roughness":null,"lamp.wear":null}}
+  ]
+}

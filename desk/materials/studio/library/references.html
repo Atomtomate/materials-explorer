@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Recipe comparisons · Nocturne materials studio</title>
+  <link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="comparison.css">
+  <link rel="stylesheet" href="references.css">
+  <script defer src="../patterns/references.js"></script>
+  <script defer src="scenes/data.js"></script>
+  <script defer src="scenes/engine.js"></script>
+  <script defer src="previews.js"></script>
+  <script defer src="runtime.js"></script>
+  <script defer src="station/data.js"></script>
+  <script defer src="station/engine.js"></script>
+  <script defer src="station/previews.js"></script>
+  <script defer src="station/runtime.js"></script>
+  <script defer src="editor.js"></script>
+  <script defer src="references.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="mark" viewBox="0 0 96 76">
+        <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+          <g id="wing">
+            <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+            <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+            <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+            <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+          </g>
+          <use href="#wing" transform="translate(96) scale(-1 1)"/>
+          <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+          <circle cx="48" cy="33" r="4" fill="#151819"/>
+          <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+        </g>
+      </symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+      <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="shell mast">
+      <a class="brand" id="home" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
+      <span class="byline">Materials studio</span>
+      <nav aria-label="Studio">
+        <a href="../index.html">Music cabinet</a>
+        <a id="comparison" href="comparison.html">Compare 20</a>
+        <a id="return" href="index.html">Instrument editor<svg aria-hidden="true"><use href="#right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <div>
+        <h1>Recipe shelf</h1>
+        <p>Compare seven instrument recipes and inspect every change before applying it.</p>
+      </div>
+      <div class="step">
+        <button data-step="-1" aria-label="Previous recipe"><svg aria-hidden="true"><use href="#right"/></svg></button>
+        <span id="counter"></span>
+        <button data-step="1" aria-label="Next recipe"><svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+    </div>
+    <noscript>Enable JavaScript to inspect the seven recipes.</noscript>
+    <div id="shelf" role="group" aria-label="Recipe previews"></div>
+    <section class="pair" aria-label="Before and after">
+      <figure id="source">
+        <figcaption>
+          <div class="caps">Before · <span id="before-kind"></span></div>
+          <h2 id="source-name"></h2>
+        </figcaption>
+        <button class="frame" data-view="source" aria-label="Enlarge starting design" aria-haspopup="dialog">
+          <img id="original" alt="" hidden>
+          <span id="before-missing" hidden>This design has no bundled preview.</span>
+          <svg aria-hidden="true"><use href="#expand"/></svg>
+        </button>
+        <p><span id="scope"></span></p>
+      </figure>
+      <figure id="result">
+        <figcaption>
+          <div class="caps">After · <span id="preview-kind"></span></div>
+          <h2 id="recipe-name" aria-live="polite"></h2>
+        </figcaption>
+        <button class="frame" data-view="instrument" aria-label="Enlarge recipe preview" aria-haspopup="dialog">
+          <img id="preview" alt="" hidden>
+          <span id="missing" hidden>This recipe has no bundled preview yet.</span>
+          <svg aria-hidden="true"><use href="#expand"/></svg>
+        </button>
+        <p><span id="transfer"></span></p>
+      </figure>
+    </section>
+    <section class="decision" aria-labelledby="context">
+      <div>
+        <h2 id="context"></h2>
+        <p id="status" role="status"></p>
+        <p id="issue" role="alert" hidden></p>
+      </div>
+      <div class="choices">
+        <a id="example" target="_blank" rel="noopener" hidden>Open a separate example<svg aria-hidden="true"><use href="#right"/></svg></a>
+        <a class="action editor" id="apply" hidden>Apply in editor<svg aria-hidden="true"><use href="#right"/></svg></a>
+      </div>
+    </section>
+    <section class="inspection" aria-label="Inspect the recipe">
+      <div class="patch">
+        <div class="caps" id="recipe-id"></div>
+        <h2>Recipe settings</h2>
+        <p>These are the exact assignments. <code>null</code> restores inheritance.</p>
+        <pre id="settings"></pre>
+      </div>
+      <div class="resolved">
+        <div id="basis" class="caps"></div>
+        <h2>Resolved changes</h2>
+        <p id="summary"></p>
+        <table>
+          <thead><tr><th>Field</th><th>Before</th><th>After</th><th>Value source</th></tr></thead>
+          <tbody id="changes"></tbody>
+        </table>
+        <details id="raw">
+          <summary>Inspect the complete diff as JSON</summary>
+          <pre id="diff"></pre>
+        </details>
+      </div>
+    </section>
+  </main>
+  <dialog id="viewer" aria-labelledby="caption">
+    <div class="dialog-head">
+      <h2 id="caption"></h2>
+      <button id="close" aria-label="Close enlarged image" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <img id="full" alt="">
+    <div class="dialog-foot">
+      <div class="switch" role="group" aria-label="Enlarged image">
+        <button data-side="source">Before</button>
+        <button data-side="instrument">After</button>
+      </div>
+      <div class="step">
+        <button data-step="-1" aria-label="Previous recipe in viewer"><svg aria-hidden="true"><use href="#right"/></svg></button>
+        <span id="zoom-counter"></span>
+        <button data-step="1" aria-label="Next recipe in viewer"><svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

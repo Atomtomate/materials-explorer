@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Studio guide · Nocturne materials studio</title>
+  <link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../patterns/engine.js"></script>
+  <script src="design.js"></script>
+  <script src="previews.js"></script>
+  <script src="runtime.js"></script>
+</head>
+<body class="guide">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+ <symbol id="mark" viewBox="0 0 96 76">
+ <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+ <g id="wing">
+ <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+ <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+ <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+ <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+ </g>
+ <use href="#wing" transform="translate(96) scale(-1 1)"/>
+ <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+ <circle cx="48" cy="33" r="4" fill="#151819"/>
+ <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+ </g></symbol>
+</defs></svg>
+<header>
+  <div class="shell mast">
+    <a class="brand" href="../index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
+    <span class="byline">Studio guide</span>
+    <a class="outlined" href="../index.html">Open cabinet <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main class="shell">
+  <section class="guide-notes routes" aria-label="Find a tool">
+    <div><h2><a href="../library/browse.html">Design library ↗</a></h2>
+      <p>Find a part, see which designs use it and explore its controls. Try the <a href="../library/browse.html#item=nocturne.lamp@1">signal lamp</a> with a ruby lens.</p></div>
+    <div><h2><a href="../library/index.html">Instrument editor ↗</a></h2>
+      <p>Move a gauge between a control, cuff, cabinet and <a href="../library/index.html?host=station">signal panel</a>. <a href="../library/mechanism/index.html">Turn the hand in 3D</a>, <a href="../library/comparison.html">compare 20 variations</a> or <a href="../library/references.html">start with a reference</a>.</p></div>
+    <div><h2><a href="../index.html?panel=surfaces">Cabinet surfaces ↗</a></h2>
+      <p>Choose any of 19 surface settings, including roughness, wear, leather and wood. Use <b>Edit surfaces</b> beside the inspector to return to the list.</p></div>
+    <div><h2><a href="../../index.html#moving">Light direction &amp; wear ↗</a></h2>
+      <p>Drag on a dial to move the lamp. Compare two finishes or keep one clean. For the unlit colour, height and roughness channels, open <a href="../studies.html#textures">Texture maps</a>.</p></div>
+  </section>
+  <p class="caps">Music cabinet &nbsp; / &nbsp; First edits</p>
+  <h1>One alloy, two handles</h1>
+  <div class="walkthrough">
+    <ol>
+      <li><h2>Choose copper in window light</h2>
+        <p>Start with the <a href="../index.html">original cabinet</a>. Select <b>Lighting</b> in the inspector. Under <b>Also vary</b>, choose <b>Shared hardware · Alloy</b>. The grid shows four lights across three metals. Choose <b>Window</b> in the copper row to update both handles.</p></li>
+      <li><h2>Keep the light fixed</h2>
+        <p>Click the lock beside <b>Lighting</b>. Then choose <b>Pin to compare</b> to keep this view for comparison.</p></li>
+      <li><h2>Change just the left handle</h2>
+        <p>Select the left grip on the image. Enter <b>0.75</b> for <b>Wear</b> and press Enter. The right grip keeps the shared value of 0.5. Both grips still use copper.</p></li>
+      <li><h2>Check the difference</h2>
+        <p>Drag the divider over the left grip to see how its surface changed. Open the change count for exact values. Choose <b>Unpin</b> to keep the edit, or <b>Restore pinned</b> to return to the earlier version.</p></li>
+    </ol>
+    <aside id="example">
+      <h2>Uneven wear</h2>
+      <p>This example takes the comparison further. The left handle is open by 35° and the right handle has lighter wear.</p>
+      <div class="pair" id="samples" hidden>
+        <figure><div><img alt="Raised left copper handle with heavier surface wear"></div><figcaption>Left <span>0.75</span></figcaption></figure>
+        <figure><div><img alt="Closed right copper handle with lighter wear"></div><figcaption>Right <span>0.15</span></figcaption></figure>
+      </div>
+      <div class="actions">
+        <a class="text-button" href="examples/asymmetric-wear.json" download>Save JSON ↓</a>
+        <a id="open-example" class="accent" href="../index.html" hidden>Open example <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+  </div>
+  <section class="guide-notes" aria-label="Rendering and reuse">
+    <div><h2>Bundled previews</h2>
+      <p>Offline previews match exact settings. If a combination needs a render, you can still edit, compare values and save its JSON.</p></div>
+    <div><h2>Local rendering</h2>
+      <p>Run <b>Open Studio.cmd</b> in the studio folder. Use <b>Render locally</b> on an offline page to carry over edits. The local studio renders new views automatically. Request the rest of a grid when needed.</p></div>
+    <div><h2>Share and reuse</h2>
+      <p><b>Export</b> saves a design or a rendered ZIP. <b>Import</b> loads either one. A recipe JSON applies only its listed values and respects locks. Save a recipe with <b>+</b> beside Recipes.</p></div>
+  </section>
+</main>
+<footer class="shell">
+  <a href="../index.html">← Editor</a>
+  <div>
+    <a href="README.md">Studio setup</a>
+    <a href="AGENT-API.md">Agent API</a>
+    <a href="RENDERER.md">Renderer</a>
+    <a href="../patterns/guide.html">Design research</a>
+  </div>
+</footer>
+<script>
+  // Mirror the small example as a patch so this page works directly from disk.
+  const example=Cabinet.create({
+    'materials.hardware.alloy':'copper',
+    'handles.left.wear':.75,
+    'handles.left.angleDeg':35,
+    'handles.right.wear':.15
+  },['scene.lighting']);
+  const openExample=document.getElementById('open-example');
+  openExample.href='../'+Cabinet.link(example);
+  openExample.hidden=false;
+  const url=Studio.preview(example);
+  if(url){
+    for(const image of document.querySelectorAll('#samples img'))image.src='../'+url;
+    document.getElementById('samples').hidden=false;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+IBM Plex Sans
+https://registry.npmjs.org/@fontsource-variable/ibm-plex-sans/-/ibm-plex-sans-6.0.0.tgz
+sha512-XuTi4BvcZcSWqGz2nnmUUPUrX86DooWbYVTQ5118aBZ5EesQe+tzPw0si2eKUcDnzDtATSltPiwnAVYzj/RGXQ==

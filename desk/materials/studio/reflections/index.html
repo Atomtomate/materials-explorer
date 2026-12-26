@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Reflections · Nocturne lighting studies</title>
+<link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+<link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+<link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+<link rel="stylesheet" href="../studio.css">
+<link rel="stylesheet" href="light.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="mark" viewBox="0 0 96 76">
+ <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+ <g id="wing">
+ <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+ <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+ <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+ <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+ </g>
+ <use href="#wing" transform="translate(96) scale(-1 1)"/>
+ <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+ <circle cx="48" cy="33" r="4" fill="#151819"/>
+ <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+ </g></symbol>
+ <symbol id="turn" viewBox="0 0 24 24"><path d="M4 13c-5-7 20-7 18 0-.8 4-9 4.5-15 3m4 4-4-4 5-2.7M12 4v7"/></symbol>
+ <symbol id="loupe" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+ <symbol id="split" viewBox="0 0 24 24"><path d="M12 1v22M9 5H3v14h6m6 0h6V5h-6M5 8v8m2-8v8"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
+</defs>
+</svg>
+<header>
+ <a class="brand" href="../studies.html"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Nocturne</h1><span>Lighting studies</span></a>
+ <nav aria-label="Studies"><a href="contact.html">Contact shadows</a><a href="#size">Desk scale</a><a href="#sources">Lighting recipes</a><a class="back" href="../studies.html#metals">← Materials</a></nav>
+</header>
+<main>
+ <section id="bench" aria-label="Cabinet lighting comparison">
+  <div class="exposure">
+   <div id="viewport" tabindex="0" role="group" aria-label="Rendered cabinet. Click to magnify. Use the arrow keys to pan." aria-describedby="hint">
+    <div id="backplate" class="scene"><img alt="" draggable="false"></div>
+    <div id="frontplate" class="scene"><img src="views/alcove-case.webp" fetchpriority="high" width="2000" height="1200" draggable="false" alt="The music cabinet with worn brass fittings and two enamel moths."></div>
+    <div id="type" class="scene"><span class="artist">Halden Row</span><span class="plaque">Music</span></div>
+    <div id="separator" hidden><span>‹&ensp;›</span></div>
+    <div class="badge" id="a" hidden></div><div class="badge" id="b" hidden></div>
+    <span id="busy" hidden>Loading…</span>
+   </div>
+   <div id="tools">
+    <div class="toolset" aria-label="View" role="group">
+     <button data-view="case" aria-pressed="true">Front</button>
+     <button data-view="angle" aria-pressed="false">Angle</button>
+     <button data-view="handle" aria-pressed="false">Pull</button>
+     <button data-view="lift" aria-pressed="false">Lifted</button>
+    </div>
+    <div class="toolset">
+     <button id="compare" aria-pressed="false"><svg aria-hidden="true"><use href="#split"/></svg>Compare</button>
+     <button id="zoom" aria-pressed="false" title="Magnify" aria-label="Magnify"><svg aria-hidden="true"><use href="#loupe"/></svg></button>
+     <a id="open" target="_blank" rel="noopener" title="Open the unlettered render" aria-label="Open the unlettered render"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+    </div>
+   </div>
+   <div class="pair" hidden>
+    <input type="range" min="0" max="100" value="48" aria-label="Comparison divider" id="splitter">
+    <label>Right side <select id="against"></select></label>
+   </div>
+   <div class="observation" aria-live="polite"><h2 id="name">The alcove</h2><p id="hint"></p></div>
+  </div>
+  <aside>
+   <div class="legend"><span class="rubric">Lighting</span><span>Brass in use</span></div>
+   <div id="rigs" role="group" aria-label="Lighting setup"></div>
+   <label class="type-check"><input type="checkbox" id="letters" checked>Show lettering</label>
+   <a class="source" href="#sources">How the rooms were matched ↓</a>
+   <a class="contact-link" href="contact.html">Inspect the pull’s shadow ↗</a>
+  </aside>
+ </section>
+ <section class="chapter" id="size">
+  <div class="intro"><small>01 &nbsp; / &nbsp; Interface</small><h2>At desk <i>scale</i></h2></div>
+  <div class="scale-layout">
+   <div class="sample">
+    <div class="scene" id="mini"><img width="1120" height="672" loading="lazy" alt="Front of the music cabinet"><span class="artist">Halden Row</span><span class="plaque">Music</span></div>
+    <div class="measure"><span></span><output id="px"></output><span></span></div>
+   </div>
+   <div class="options">
+    <h3>Can you still read the plate?</h3>
+    <p>Watch the dark stroke of the M when the cabinet shrinks. The shadows beneath the pull should keep it separate from the wood.</p>
+    <label>Lighting <select id="small-room"></select></label>
+    <fieldset><legend>Cabinet width</legend><button data-width="560" aria-pressed="true">560 px</button><button data-width="360" aria-pressed="false">360 px</button><button data-width="240" aria-pressed="false">240 px</button></fieldset>
+   </div>
+  </div>
+ </section>
+ <section class="chapter" id="sources">
+  <div class="intro"><small>02 &nbsp; / &nbsp; Light and reflection</small><h2>What the brass <i>sees</i></h2></div>
+  <div class="source-grid">
+   <div>
+    <figure><img id="probe" alt="Mirror, brass and matte grey spheres under the selected lighting" width="760" height="258" loading="lazy"><figcaption><span>Mirror</span><span>Satin brass</span><span>Matte grey</span></figcaption></figure>
+    <label>Lighting <select id="check-room"></select></label>
+   </div>
+   <article><h3 id="setup"></h3><p id="why"></p><p id="meter"></p>
+    <a id="return" href="#bench">See this light on the cabinet ↑</a>
+   </article>
+  </div>
+  <p class="method">Each test uses the same camera, finish and exposure. A flat 18% grey card at the nameplate sets the light level before the cabinet goes in. The spheres above show how that light spreads across curved surfaces. Every view is a separate Cycles render.</p>
+  <div class="panoramas">
+   <figure><a href="rigs/empty_workshop_2k.hdr" download><img loading="lazy" src="views/empty_workshop.webp" width="960" height="480" alt="Download the workshop HDR panorama"></a>
+   <figcaption><a href="https://polyhaven.com/a/empty_workshop">Empty Workshop · Sergej Majboroda ↗</a><a href="rigs/empty_workshop_2k.hdr" download>HDR ↓</a></figcaption></figure>
+   <figure><a href="rigs/pump_house_2k.hdr" download><img loading="lazy" src="views/pump_house.webp" width="960" height="480" alt="Download the pump house HDR panorama"></a>
+   <figcaption><a href="https://polyhaven.com/a/pump_house">Pump House · Greg Zaal ↗</a><a href="rigs/pump_house_2k.hdr" download>HDR ↓</a></figcaption></figure>
+  </div>
+  <div class="texture-links"><a href="README.md">Findings &amp; reproduction ↗</a><a href="measurements.json" download>Lighting recipes &amp; readings ↓</a><a href="../catalog/index.html#service">Brass reference ↗</a><a href="https://polyhaven.com/license">Poly Haven · CC0 ↗</a></div>
+ </section>
+</main>
+<footer><a href="../studies.html">← Cabinet studies</a><svg aria-hidden="true"><use href="#mark"/></svg><a href="#bench">Back to the light ↑</a></footer>
+<script src="measurements.js"></script><script src="light.js"></script>
+</body></html>

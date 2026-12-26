@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Organizing the pattern library · Nocturne</title>
+  <link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .guide{max-width:900px;margin:0 auto;width:90%;padding:24px 0 60px}
+    .guide>nav{padding-bottom:18px;border-bottom:1px solid var(--rule);justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:38px}
+    .guide a{color:var(--honey);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#776042}
+    .guide a:hover{color:var(--paper)}.guide h1{max-width:680px;margin:10px 0 16px}
+    .guide p:not(.eyebrow){font-size:17px;line-height:1.55;color:#cbd2cc;max-width:74ch;margin:0 0 16px}
+    .guide #lead{font:400 25px/1.35 var(--serif);color:var(--paper);max-width:55ch}
+    .guide h2{margin:38px 0 14px;font-size:34px}
+    .guide code{font:14px var(--mono);color:#e6c58e;overflow-wrap:anywhere}
+    .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 14px}
+    .cases img{display:block;width:100%;margin-bottom:9px;border-radius:6px;aspect-ratio:2}
+    .guide dl{margin:20px 0}.guide dl>div{grid-template-columns:180px 1fr;padding:15px 0;font-size:16px}
+    .guide dt{font:400 23px/1.2 var(--serif);color:var(--paper)}
+    .guide dd{line-height:1.6}.guide strong{font-weight:500;color:var(--paper)}
+    .guide h3{margin:28px 0 12px;color:var(--paper);font-size:25px}
+    .guide hr{border:0;border-bottom:1px solid var(--rule);margin:38px 0 15px}
+    @media(max-width:620px){
+      .guide dl>div{grid-template-columns:1fr;gap:6px}.cases{grid-template-columns:1fr;gap:15px}
+      .guide #lead{font-size:22px}.guide p:not(.eyebrow),.guide dl>div{font-size:16px}
+      .guide h2{font-size:30px}
+    }
+  </style>
+</head>
+<body>
+<main class="guide">
+  <nav aria-label="Resources"><a href="index.html">← Volume dial</a><a href="README.md">Agent &amp; CLI guide</a></nav>
+  <p class="eyebrow">Nocturne &nbsp; / &nbsp; Design notes</p>
+  <h1>One specification, two ways to work</h1>
+  <p id="lead">A designer can click a material sample. An agent can set <code>trim.alloy</code> to <code>copper</code>. Both make the same edit.</p>
+  <p>These three links open the same assembly with the trim, detail and rendering style locked. Only the lighting changes. Pick one and use <strong>Lighting rig</strong> to compare the others.</p>
+  <div class="cases" id="cases"></div>
+  <p>The dial stays at 65%. The camera, printed scale, metal recipe and surface pattern remain fixed. A highlight can shift because the lights changed. The material definition stays the same.</p>
+  <h2>Five groups, no prescribed order</h2>
+  <p>The library indexes thirteen dimensions. The selected model declares which values can change. In <strong>Model</strong>, each dimension links to its controlling property when one exists.</p>
+  <dl>
+    <div><dt>Scene</dt><dd><strong>Context, atmosphere and composition.</strong> The music cabinet and camera are fixed. The lighting rig changes illumination across the object.</dd></div>
+    <div><dt>Object</dt><dd><strong>Elements, geometry and detail.</strong> A circular instrument supports five construction levels. Choosing openwork adds two plates and six exposed side wheels.</dd></div>
+    <div><dt>Surface</dt><dd><strong>Materials, craftsmanship and condition.</strong> An alloy binds to the trim. Construction determines the engraving. The surface treatment stays fixed.</dd></div>
+    <div><dt>Presentation</dt><dd><strong>Rendering and lettering.</strong> A shader selection changes the drawing style. The instrument keeps its typeface. The construction level determines which markings fit.</dd></div>
+    <div><dt>Response</dt><dd><strong>Mechanics, sound and touch.</strong> This static study identifies both response dimensions as unsupported. An interactive model could expose travel, detents and feedback events.</dd></div>
+  </dl>
+  <h2>How to compare alternatives</h2>
+  <p>Choose any property to see its complete range. Use <strong>Also vary</strong> to cross two properties. For example, trim and lighting yield nine combinations. Lock the alloy before changing the light if the finish has already been approved.</p>
+  <p><strong>Pin to compare</strong> keeps a baseline. Drag the divider to examine the same position in both designs. <strong>Restore pinned</strong> respects the current locks. Undo and redo retain earlier specifications for this session. Use <strong>JSON</strong> to take a specification into another session.</p>
+  <h2>Where interpretation belongs</h2>
+  <p>The <a href="../library/references.html">seven instrument recipes</a> show how settings affect a rendered design. Each has a stable ID and tags for the dimensions it illustrates. Browsing them leaves this dial untouched. To show its open movement, choose <code>dial.detail</code> level <code>5</code>.</p>
+  <p>The contract rejects unsupported fields and unavailable values. It lists all changes and never picks a nearby option. The JSON file retains the model version, typed values and locks. A caller can reproduce a result using the saved settings alone.</p>
+  <h2>Research behind the design</h2>
+  <h3>Give each edit visible consequences</h3>
+  <p>In a 25-person material matching study, adding visual samples to sliders reduced completion time significantly in two of three tasks. The study involved achromatic reflectance. The researchers also describe confusion when choosing two dimensions at once. That supports a single row by default and an optional grid here. <a href="https://graphics.cs.yale.edu/sites/default/files/paper1006_preprint.pdf#page=8">Shi et al., 2021, pp. 8–11</a>.</p>
+  <p><a href="https://www.eecs.harvard.edu/~shieber/Biblio/Papers/design-galleries.pdf">Design Galleries</a> explores large parameter spaces by displaying perceptually different results. <a href="https://staff.aist.go.jp/m.goto/PAPER/ACMSIGGRAPH2020koyama.pdf">Sequential Gallery</a> explores smaller two-dimensional slices. Here the user explicitly selects the axes and every legal combination appears in catalog order. There is no preference model or hidden ranking.</p>
+  <h3>Separate reusable materials from their placement</h3>
+  <p><a href="https://materialx.org/">MaterialX</a> represents shading relationships and assignments. <a href="https://helpx.adobe.com/substance-3d-community-assets/desktop/the-different-asset-types-on-substance-3d-community-assets/smart-material.html">Substance 3D Smart Materials</a> adapt a texture treatment to geometry. A reusable brass definition can supply shared optical properties while a specific handle supplies the contact area for wear. The dial currently binds an alloy to the trim as a group.</p>
+  <h3>Make scene edits local and reversible</h3>
+  <p><a href="https://openusd.org/release/intro.html">OpenUSD</a> describes compositions, variant sets and layered overrides. <a href="https://proceedings.mlr.press/v235/hu24g.html">SceneCraft</a> uses an explicit graph of spatial relationships before calculating placement. The useful distinction here is between what exists, how it is connected and which inputs control it. This prototype uses a small JSON format and a Blender model.</p>
+  <h3>Keep optional generation outside the contract</h3>
+  <p><a href="https://arxiv.org/abs/2308.11408">MatFuse</a> demonstrates material synthesis from several kinds of input and editing of individual maps. A future caller could propose candidate maps this way. Accepting a result would store the actual maps, their scale, channel definitions, permitted use and file digests. Replay would read those assets directly.</p>
+  <h2>Next model to test</h2>
+  <p>Use a cabinet with two handles made of the same metal. Give the handles stable IDs and share a single versioned alloy definition. A global edit should update both. A local wear override should affect only the selected handle. Changing the room light should leave both material definitions intact.</p>
+  <p>For a larger scene, store parent IDs, transforms in declared units, material bindings and explicit references to versioned assets. A future validator should reject a missing parent or a reference cycle before rendering. Keep these relationships available to agents and expose them to people through the selected object.</p>
+  <hr><p><a href="index.html">Open the study</a> &nbsp;·&nbsp; <a href="catalog.json">Catalog</a> &nbsp;·&nbsp; <a href="schema.json">Schema</a> &nbsp;·&nbsp; <a href="manifest.json">Image manifest</a></p>
+</main>
+<script src="engine.js"></script>
+<script>
+for(const item of Nocturne.catalog.axes['scene.light'].options){
+  const r=Nocturne.resolve(Nocturne.create({'scene.light':item.value,'trim.alloy':'copper','dial.detail':4},['dial.detail','trim.alloy','view.style']));
+  const a=document.createElement('a'),img=document.createElement('img');
+  a.href=r.href;img.src=r.plate;img.alt='';
+  a.append(img,document.createTextNode(item.label+' ↗'));
+  document.getElementById('cases').append(a);
+}
+</script>
+</body></html>

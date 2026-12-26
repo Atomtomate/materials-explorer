@@ -1,0 +1,99 @@
+#bench{display:grid;grid-template-columns:minmax(0,1fr) clamp(249px,23vw,371px);gap:clamp(24px,3vw,60px);padding:clamp(22px,3vh,44px) 0 clamp(44px,5vh,80px);align-items:start}
+.exposure{min-width:0}
+#viewport{aspect-ratio:5/3;position:relative;overflow:hidden;isolation:isolate;outline:1px solid #97704287;box-shadow:0 12px 38px #0007;cursor:zoom-in;touch-action:pan-y;background:#241810;user-select:none}
+#viewport:focus-visible{outline:2px solid var(--warm)}
+#viewport .scene,#viewport .scene img{inset:0;position:absolute;width:100%;height:100%;pointer-events:none}
+#viewport .scene img,#viewport #type{transform-origin:var(--x,50%) var(--y,50%);transform:scale(var(--mag,1))}
+#viewport[data-mode=split]{cursor:ew-resize;touch-action:none}
+#viewport[data-mode=zoom]{cursor:crosshair;touch-action:none}
+#viewport[data-mode=split] #frontplate{clip-path:inset(0 calc(100% - var(--split,48%)) 0 0)}
+#viewport[data-view=angle] .artist{top:52.14%;left:50.24%}
+#viewport[data-view=angle] .plaque{top:86.64%;left:49.88%}
+#viewport[data-view=angle] :is(.plaque,.artist){transform:translate(-50%,-50%) rotate(-.72deg) scale(.988,1.023)}
+#separator{position:absolute;left:var(--split);background:#fbe5b9;width:2px;inset-block:0;box-shadow:0 1px 5px #0008}
+#separator span,.badge{position:absolute;background:#120f0bec;border:1px solid #cea6669e;color:#ffe4ae;pointer-events:none}
+#separator span{left:50%;top:24%;transform:translate(-50%,-50%);font:500 24px/34px var(--serif);border-radius:50%;text-align:center;width:36px}
+.badge{top:12px;font:500 13px 'IBM Plex Sans';padding:5px 10px}
+#a{left:12px}#b{right:12px}
+#tools,.toolset,.pair,.observation,.legend,figcaption,.source-grid label,.options label{display:flex;align-items:center;justify-content:space-between}
+#tools{margin-top:13px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.toolset{gap:4px}
+.toolset>*{border:1px solid transparent;padding:8px clamp(8px,1vw,17px);display:inline-flex;align-items:center;gap:7px;min-height:40px;color:#ddd5c5;font-size:15px}
+.toolset>*:hover{background:#ffffff09;color:#ffdd99}
+.toolset button[aria-pressed=true]{color:#ffe1a3;background:#e4b45315;border-color:#a4865a}
+.toolset svg{stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px}
+.pair{gap:22px;border-bottom:1px solid var(--line);padding:13px 0}
+.pair input{min-width:100px;flex:1}
+.pair label{white-space:nowrap;font-size:14px;color:var(--dim)}
+select{font:400 15px 'IBM Plex Sans';background:#151919;color:var(--paper);border:1px solid #7d6849;padding:7px 10px;margin-left:10px}
+.observation{padding:18px 0;gap:24px;align-items:flex-start;justify-content:flex-start}
+.observation h2{flex:none;color:#f5dcad;font-style:italic;font-size:clamp(27px,2.1vw,38px)}
+.observation p{max-width:65ch;font-size:clamp(15px,1.07vw,18px)}
+.legend{padding:0 0 13px;border-bottom:1px solid var(--line);margin-bottom:13px}
+.legend span+span,.type-check,.source{font-size:14px;color:var(--dim)}
+#rigs{display:grid;gap:6px}
+#rigs button{display:flex;align-items:center;text-align:left;background:#ffffff04;border:1px solid transparent;padding:clamp(5px,.7vw,12px);gap:clamp(10px,1vw,20px)}
+#rigs button:hover{border-color:#83623c}
+#rigs button[aria-pressed=true]{background:linear-gradient(90deg,#d4ad6927,#d4ad690f);border-color:#ae8953;color:#ffdb97}
+#rigs img{width:37%;height:auto;aspect-ratio:760/258;border-radius:1px}
+#rigs span{font:500 clamp(20px,1.46vw,28px)/1.07 var(--serif);letter-spacing:-.02em}
+#rigs em{font:400 clamp(12px,.85vw,14px)/1.25 'IBM Plex Sans';display:block;color:#b9b3a5;margin-top:3px;letter-spacing:0}
+.type-check{display:flex;align-items:center;gap:8px;padding:15px 0;cursor:pointer}
+.type-check input{width:16px;height:16px;accent-color:var(--warm);margin:0}
+.type-check:has(input:disabled){opacity:.42}
+.source{display:block;color:var(--warm);border-top:1px solid var(--line);padding-top:12px}
+.source-grid,.panoramas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4vw;align-items:start}
+figure{margin:0}
+.contact-link{display:block;color:var(--warm);font-size:14px;clear:both;padding-top:10px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;margin:9px 0;color:var(--dim);gap:8px}
+.source-grid figcaption span{flex:1;text-align:center}
+.source-grid label,.options label{width:100%;max-width:360px;margin-top:20px;font-size:15px;color:var(--dim)}
+.source-grid p,.options p{margin:14px 0;max-width:56ch}
+.method{margin:30px 0 20px;max-width:82ch}
+.panoramas{gap:22px;margin-bottom:24px}
+.panoramas a[download]{white-space:nowrap}
+#px{font:500 11px var(--mono);letter-spacing:.11em;color:var(--warm)}
+#sources .texture-links{flex-wrap:wrap}
+@media(min-width:1500px) and (max-height:1150px){
+ #bench{grid-template-columns:minmax(0,1fr) clamp(328px,24vw,390px);max-width:calc((100vh - 244px)*1.6667 + 449px);margin:auto}
+}
+@media(max-width:1110px){
+ #bench{grid-template-columns:minmax(0,1fr) 230px;gap:21px}
+ #rigs button{padding:5px}#rigs span{font-size:18px}
+ .toolset>*{font-size:14px;padding:7px 8px}
+ .observation{display:block}.observation h2{margin-bottom:7px}
+}
+@media(max-width:900px){
+ #bench{display:flex;flex-direction:column;gap:4px}
+ .exposure,aside{width:100%}#rigs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #rigs button{padding:6px}#rigs em{display:none}
+ .legend{margin-bottom:9px;padding-bottom:7px}
+ .type-check,.source{display:inline-flex;border-top:0}
+ .source{float:right;padding-block:15px}
+}
+@media(max-width:850px){
+ header{grid-template-columns:1fr auto}
+ .brand span{display:none}
+}
+@media(max-width:690px){
+ .source-grid,.panoramas{grid-template-columns:1fr;gap:22px}
+ #tools{padding-bottom:6px;margin-top:7px}
+ .toolset{gap:0}.toolset>*{padding:5px;font-size:13px;gap:4px;min-height:36px}
+ .toolset svg{width:17px;height:17px}
+ .pair{gap:8px}.pair label{font-size:12px}.pair select{font-size:13px;padding:7px;margin-left:4px}
+ .pair input{min-width:32px}
+ .badge{top:5px;font-size:11px;padding:4px 6px}#a{left:5px}#b{right:5px}
+ #rigs{grid-template-columns:1fr 1fr;gap:4px}
+ #rigs button{gap:7px;min-height:47px}#rigs span{font-size:17px}
+ .observation{padding-top:13px}
+ .options{margin-top:23px}
+ .options fieldset button{flex:1}
+ #size .sample{min-height:calc((100vw - 28px)*.6 + 60px)}
+ .type-check,.source{font-size:13px}
+}
+@media(max-width:412px){
+ .toolset>*{font-size:12px;padding:4px}#compare svg{display:none}#rigs img{width:31%}#rigs span{font-size:16px}
+ .type-check,.source{font-size:12px}
+ .source{float:none;display:block;padding-top:0}
+}

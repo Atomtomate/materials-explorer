@@ -1,0 +1,1137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nocturne instrument scene",
+  "description": "Complete scene. Use canonical() to verify cross-field relationships, including the saved bindings and camera.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model",
+    "values",
+    "locks",
+    "instances",
+    "materials",
+    "environment",
+    "camera",
+    "output",
+    "seed"
+  ],
+  "properties": {
+    "model": {
+      "const": "nocturne.scene@1"
+    },
+    "values": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene.host",
+        "scene.view",
+        "scene.yawDeg",
+        "scene.tiltDeg",
+        "gauge.reading",
+        "gauge.construction",
+        "gauge.ornament",
+        "gauge.label",
+        "presentation.style",
+        "materials.alloy",
+        "materials.wear",
+        "materials.roughness",
+        "materials.leather",
+        "materials.leatherRoughness",
+        "gauge.alloy",
+        "gauge.wear",
+        "gauge.roughness",
+        "environment.id",
+        "light.azimuthDeg",
+        "light.elevationDeg",
+        "light.power",
+        "light.sizeMm",
+        "light.kelvin",
+        "light.fill",
+        "medium.density"
+      ],
+      "properties": {
+        "scene.host": {
+          "type": "string",
+          "title": "Host",
+          "description": "Move this gauge between a control, curved strap and music cabinet.",
+          "default": "cuff",
+          "enum": [
+            "cuff",
+            "control",
+            "cabinet"
+          ]
+        },
+        "scene.view": {
+          "type": "string",
+          "title": "Framing",
+          "description": "Frame the full host, the instrument face or the right-hand movement.",
+          "default": "full",
+          "enum": [
+            "full",
+            "gauge",
+            "movement"
+          ]
+        },
+        "scene.yawDeg": {
+          "type": "integer",
+          "title": "Camera yaw",
+          "description": "Turn the camera around the selected focus. New cuff scenes start at 10°, the other hosts at 0°.",
+          "default": 10,
+          "minimum": -30,
+          "maximum": 30,
+          "multipleOf": 1
+        },
+        "scene.tiltDeg": {
+          "type": "integer",
+          "title": "Camera tilt",
+          "description": "Raise or lower the camera around the selected focus. New cuff scenes start at −18°, the other hosts at 0°.",
+          "default": -18,
+          "minimum": -30,
+          "maximum": 30,
+          "multipleOf": 1
+        },
+        "gauge.reading": {
+          "type": "integer",
+          "title": "Reading",
+          "description": "Sweep the hand between both stops and pose the meshing wheels.",
+          "default": 65,
+          "minimum": 0,
+          "maximum": 100,
+          "multipleOf": 1
+        },
+        "gauge.construction": {
+          "type": "integer",
+          "title": "Construction",
+          "description": "Choose the parts present on the instrument. The rear mount stays fixed.",
+          "default": 5,
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "gauge.ornament": {
+          "type": "string",
+          "title": "Engraving",
+          "description": "Vary decorative marks on the rim and any fitted plates.",
+          "default": "dense",
+          "enum": [
+            "sparse",
+            "dense"
+          ]
+        },
+        "gauge.label": {
+          "type": "string",
+          "title": "Lettering",
+          "description": "Use up to twelve characters on one line. An empty line hides the lettering.",
+          "default": "VOLUME",
+          "maxLength": 12,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029\\ud800-\\udfff]*$"
+        },
+        "presentation.style": {
+          "type": "string",
+          "title": "Shading",
+          "description": "Use lit surfaces or an illustrated treatment on the same assembly.",
+          "default": "physical",
+          "enum": [
+            "physical",
+            "print"
+          ]
+        },
+        "materials.alloy": {
+          "type": "string",
+          "title": "Shared alloy",
+          "description": "Choose the metal on the host fittings and any inheriting gauge.",
+          "default": "brass",
+          "enum": [
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "materials.wear": {
+          "type": "number",
+          "title": "Shared wear",
+          "description": "Weather the shared metal and the cut and burnished areas of the hide.",
+          "default": 0.5,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "materials.roughness": {
+          "type": "number",
+          "title": "Shared roughness",
+          "description": "Increase the spread of reflections on the metal.",
+          "default": 0.225,
+          "minimum": 0.05,
+          "maximum": 0.95,
+          "multipleOf": 0.005
+        },
+        "materials.leather": {
+          "type": "string",
+          "title": "Leather",
+          "description": "Choose the leather on the wrist strap or cabinet backing.",
+          "default": "saddle",
+          "enum": [
+            "saddle",
+            "forest",
+            "oxblood"
+          ]
+        },
+        "materials.leatherRoughness": {
+          "type": "number",
+          "title": "Leather roughness",
+          "description": "Increase the spread of reflections on the grain.",
+          "default": 0.58,
+          "minimum": 0.1,
+          "maximum": 0.95,
+          "multipleOf": 0.01
+        },
+        "gauge.alloy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "title": "Gauge alloy",
+          "description": "Set a local case metal or inherit the shared alloy.",
+          "default": null,
+          "enum": [
+            null,
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "gauge.wear": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Gauge wear",
+          "description": "Set local wear on the case and oiled movement or inherit shared wear.",
+          "default": null,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "gauge.roughness": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Gauge roughness",
+          "description": "Set the case reflection spread or inherit shared roughness.",
+          "default": null,
+          "minimum": 0.05,
+          "maximum": 0.95,
+          "multipleOf": 0.005
+        },
+        "environment.id": {
+          "type": "string",
+          "title": "Environment",
+          "description": "Change the light rig and atmosphere. Explicit local settings persist.",
+          "default": "bench",
+          "enum": [
+            "bench",
+            "parlour",
+            "platform"
+          ]
+        },
+        "light.azimuthDeg": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "title": "Azimuth",
+          "description": "Set the key direction in the dial plane. Zero points right and 90° points up.",
+          "default": null,
+          "minimum": -180,
+          "maximum": 180,
+          "multipleOf": 1
+        },
+        "light.elevationDeg": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "title": "Elevation",
+          "description": "Zero grazes the surface. Positive angles bring the key forward.",
+          "default": null,
+          "minimum": -80,
+          "maximum": 90,
+          "multipleOf": 1
+        },
+        "light.power": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Power",
+          "description": "Scale the key light output.",
+          "default": null,
+          "minimum": 0.1,
+          "maximum": 3,
+          "multipleOf": 0.05
+        },
+        "light.sizeMm": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "title": "Source size",
+          "description": "Change the width of the key and softness of its shadows.",
+          "default": null,
+          "minimum": 5,
+          "maximum": 300,
+          "multipleOf": 1
+        },
+        "light.kelvin": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "title": "Temperature",
+          "description": "Set the colour temperature of the key light.",
+          "default": null,
+          "minimum": 2000,
+          "maximum": 9000,
+          "multipleOf": 100
+        },
+        "light.fill": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Fill",
+          "description": "Control the strength of the light in the shadows.",
+          "default": null,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "medium.density": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Density",
+          "description": "Set the amount of suspended mist from clear air to dense steam.",
+          "default": null,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        }
+      }
+    },
+    "locks": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "scene.host",
+          "scene.view",
+          "scene.yawDeg",
+          "scene.tiltDeg",
+          "gauge.reading",
+          "gauge.construction",
+          "gauge.ornament",
+          "gauge.label",
+          "presentation.style",
+          "materials.alloy",
+          "materials.wear",
+          "materials.roughness",
+          "materials.leather",
+          "materials.leatherRoughness",
+          "gauge.alloy",
+          "gauge.wear",
+          "gauge.roughness",
+          "environment.id",
+          "light.azimuthDeg",
+          "light.elevationDeg",
+          "light.power",
+          "light.sizeMm",
+          "light.kelvin",
+          "light.fill",
+          "medium.density"
+        ]
+      }
+    },
+    "instances": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/host"
+          },
+          {
+            "$ref": "#/$defs/gauge"
+          }
+        ]
+      },
+      "contains": {
+        "$ref": "#/$defs/gauge"
+      },
+      "minContains": 1,
+      "maxContains": 1
+    },
+    "materials": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alloy",
+        "leather"
+      ],
+      "properties": {
+        "alloy": {
+          "enum": [
+            {
+              "id": "brass",
+              "version": 1
+            },
+            {
+              "id": "copper",
+              "version": 1
+            },
+            {
+              "id": "nickel",
+              "version": 1
+            }
+          ]
+        },
+        "leather": {
+          "enum": [
+            {
+              "id": "saddle",
+              "version": 1
+            },
+            {
+              "id": "forest",
+              "version": 1
+            },
+            {
+              "id": "oxblood",
+              "version": 1
+            }
+          ]
+        }
+      }
+    },
+    "environment": {
+      "enum": [
+        {
+          "id": "bench",
+          "version": 1,
+          "reference": null
+        },
+        {
+          "id": "parlour",
+          "version": 1,
+          "reference": "parlour"
+        },
+        {
+          "id": "platform",
+          "version": 1,
+          "reference": "platform"
+        }
+      ]
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "view",
+        "yawDeg",
+        "tiltDeg",
+        "projection",
+        "centerMm",
+        "spanMm",
+        "rollDeg"
+      ],
+      "properties": {
+        "view": {
+          "type": "string",
+          "title": "Framing",
+          "description": "Frame the full host, the instrument face or the right-hand movement.",
+          "default": "full",
+          "enum": [
+            "full",
+            "gauge",
+            "movement"
+          ]
+        },
+        "yawDeg": {
+          "type": "integer",
+          "title": "Camera yaw",
+          "description": "Turn the camera around the selected focus. New cuff scenes start at 10°, the other hosts at 0°.",
+          "default": 10,
+          "minimum": -30,
+          "maximum": 30,
+          "multipleOf": 1
+        },
+        "tiltDeg": {
+          "type": "integer",
+          "title": "Camera tilt",
+          "description": "Raise or lower the camera around the selected focus. New cuff scenes start at −18°, the other hosts at 0°.",
+          "default": -18,
+          "minimum": -30,
+          "maximum": 30,
+          "multipleOf": 1
+        },
+        "projection": {
+          "const": "orthographic"
+        },
+        "centerMm": {
+          "enum": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              -12,
+              0
+            ],
+            [
+              20,
+              0,
+              8
+            ],
+            [
+              9,
+              0,
+              8
+            ]
+          ]
+        },
+        "spanMm": {
+          "enum": [
+            150,
+            94,
+            250,
+            88,
+            40
+          ]
+        },
+        "rollDeg": {
+          "enum": [
+            -7,
+            0
+          ]
+        }
+      }
+    },
+    "output": {
+      "enum": [
+        {
+          "width": 1200,
+          "height": 600
+        },
+        {
+          "width": 96,
+          "height": 48
+        }
+      ]
+    },
+    "seed": {
+      "const": 23
+    }
+  },
+  "$defs": {
+    "host": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "parent",
+            "component",
+            "socket",
+            "frame",
+            "transform",
+            "bindings",
+            "overrides"
+          ],
+          "properties": {
+            "id": {
+              "const": "host"
+            },
+            "parent": {
+              "const": null
+            },
+            "component": {
+              "const": "nocturne.cuff@1"
+            },
+            "socket": {
+              "const": null
+            },
+            "frame": {
+              "const": null
+            },
+            "transform": {
+              "const": {
+                "translationMm": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotationDeg": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": 1
+              }
+            },
+            "bindings": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "hardware",
+                "leather",
+                "leatherEdge",
+                "thread",
+                "steel",
+                "shadow",
+                "ground"
+              ],
+              "properties": {
+                "hardware": {
+                  "enum": [
+                    {
+                      "id": "brass",
+                      "version": 1
+                    },
+                    {
+                      "id": "copper",
+                      "version": 1
+                    },
+                    {
+                      "id": "nickel",
+                      "version": 1
+                    }
+                  ]
+                },
+                "leather": {
+                  "enum": [
+                    {
+                      "id": "saddle",
+                      "version": 1
+                    },
+                    {
+                      "id": "forest",
+                      "version": 1
+                    },
+                    {
+                      "id": "oxblood",
+                      "version": 1
+                    }
+                  ]
+                },
+                "leatherEdge": {
+                  "enum": [
+                    {
+                      "id": "leatherEdge",
+                      "version": 1
+                    }
+                  ]
+                },
+                "thread": {
+                  "enum": [
+                    {
+                      "id": "thread",
+                      "version": 1
+                    }
+                  ]
+                },
+                "steel": {
+                  "enum": [
+                    {
+                      "id": "steel",
+                      "version": 1
+                    }
+                  ]
+                },
+                "shadow": {
+                  "enum": [
+                    {
+                      "id": "shadow",
+                      "version": 1
+                    }
+                  ]
+                },
+                "ground": {
+                  "enum": [
+                    {
+                      "id": "ground",
+                      "version": 1
+                    }
+                  ]
+                }
+              }
+            },
+            "overrides": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {}
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "parent",
+            "component",
+            "socket",
+            "frame",
+            "transform",
+            "bindings",
+            "overrides"
+          ],
+          "properties": {
+            "id": {
+              "const": "host"
+            },
+            "parent": {
+              "const": null
+            },
+            "component": {
+              "const": "nocturne.control@1"
+            },
+            "socket": {
+              "const": null
+            },
+            "frame": {
+              "const": null
+            },
+            "transform": {
+              "const": {
+                "translationMm": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotationDeg": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": 1
+              }
+            },
+            "bindings": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "ground"
+              ],
+              "properties": {
+                "ground": {
+                  "enum": [
+                    {
+                      "id": "ground",
+                      "version": 1
+                    }
+                  ]
+                }
+              }
+            },
+            "overrides": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {}
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "parent",
+            "component",
+            "socket",
+            "frame",
+            "transform",
+            "bindings",
+            "overrides"
+          ],
+          "properties": {
+            "id": {
+              "const": "host"
+            },
+            "parent": {
+              "const": null
+            },
+            "component": {
+              "const": "nocturne.cabinet-host@1"
+            },
+            "socket": {
+              "const": null
+            },
+            "frame": {
+              "const": null
+            },
+            "transform": {
+              "const": {
+                "translationMm": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotationDeg": [
+                  0,
+                  0,
+                  0
+                ],
+                "scale": 1
+              }
+            },
+            "bindings": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "hardware",
+                "leather",
+                "leatherEdge",
+                "thread",
+                "steel",
+                "shadow",
+                "wood",
+                "ground"
+              ],
+              "properties": {
+                "hardware": {
+                  "enum": [
+                    {
+                      "id": "brass",
+                      "version": 1
+                    },
+                    {
+                      "id": "copper",
+                      "version": 1
+                    },
+                    {
+                      "id": "nickel",
+                      "version": 1
+                    }
+                  ]
+                },
+                "leather": {
+                  "enum": [
+                    {
+                      "id": "saddle",
+                      "version": 1
+                    },
+                    {
+                      "id": "forest",
+                      "version": 1
+                    },
+                    {
+                      "id": "oxblood",
+                      "version": 1
+                    }
+                  ]
+                },
+                "leatherEdge": {
+                  "enum": [
+                    {
+                      "id": "leatherEdge",
+                      "version": 1
+                    }
+                  ]
+                },
+                "thread": {
+                  "enum": [
+                    {
+                      "id": "thread",
+                      "version": 1
+                    }
+                  ]
+                },
+                "steel": {
+                  "enum": [
+                    {
+                      "id": "steel",
+                      "version": 1
+                    }
+                  ]
+                },
+                "shadow": {
+                  "enum": [
+                    {
+                      "id": "shadow",
+                      "version": 1
+                    }
+                  ]
+                },
+                "wood": {
+                  "enum": [
+                    {
+                      "id": "wood",
+                      "version": 1
+                    }
+                  ]
+                },
+                "ground": {
+                  "enum": [
+                    {
+                      "id": "ground",
+                      "version": 1
+                    }
+                  ]
+                }
+              }
+            },
+            "overrides": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [],
+              "properties": {}
+            }
+          }
+        }
+      ]
+    },
+    "gauge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "parent",
+        "component",
+        "socket",
+        "frame",
+        "transform",
+        "bindings",
+        "overrides"
+      ],
+      "properties": {
+        "id": {
+          "const": "gauge"
+        },
+        "parent": {
+          "const": "host"
+        },
+        "component": {
+          "const": "nocturne.gauge@1"
+        },
+        "socket": {
+          "const": "instrument"
+        },
+        "frame": {
+          "const": "mount.back"
+        },
+        "transform": {
+          "const": {
+            "translationMm": [
+              0,
+              0,
+              0
+            ],
+            "rotationDeg": [
+              0,
+              0,
+              0
+            ],
+            "scale": 1
+          }
+        },
+        "bindings": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "housing",
+            "face",
+            "pointer",
+            "cover",
+            "movement",
+            "steel",
+            "shadow",
+            "ivory",
+            "jewel"
+          ],
+          "properties": {
+            "housing": {
+              "enum": [
+                {
+                  "id": "brass",
+                  "version": 1
+                },
+                {
+                  "id": "copper",
+                  "version": 1
+                },
+                {
+                  "id": "nickel",
+                  "version": 1
+                }
+              ]
+            },
+            "face": {
+              "enum": [
+                {
+                  "id": "face",
+                  "version": 1
+                }
+              ]
+            },
+            "pointer": {
+              "enum": [
+                {
+                  "id": "pointer",
+                  "version": 1
+                }
+              ]
+            },
+            "cover": {
+              "enum": [
+                {
+                  "id": "cover",
+                  "version": 1
+                }
+              ]
+            },
+            "movement": {
+              "enum": [
+                {
+                  "id": "movement",
+                  "version": 1
+                }
+              ]
+            },
+            "steel": {
+              "enum": [
+                {
+                  "id": "steel",
+                  "version": 1
+                }
+              ]
+            },
+            "shadow": {
+              "enum": [
+                {
+                  "id": "shadow",
+                  "version": 1
+                }
+              ]
+            },
+            "ivory": {
+              "enum": [
+                {
+                  "id": "ivory",
+                  "version": 1
+                }
+              ]
+            },
+            "jewel": {
+              "enum": [
+                {
+                  "id": "jewel",
+                  "version": 1
+                }
+              ]
+            }
+          }
+        },
+        "overrides": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gauge.reading",
+            "gauge.construction",
+            "gauge.ornament",
+            "gauge.label"
+          ],
+          "properties": {
+            "gauge.reading": {
+              "type": "integer",
+              "title": "Reading",
+              "description": "Sweep the hand between both stops and pose the meshing wheels.",
+              "default": 65,
+              "minimum": 0,
+              "maximum": 100,
+              "multipleOf": 1
+            },
+            "gauge.construction": {
+              "type": "integer",
+              "title": "Construction",
+              "description": "Choose the parts present on the instrument. The rear mount stays fixed.",
+              "default": 5,
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            "gauge.ornament": {
+              "type": "string",
+              "title": "Engraving",
+              "description": "Vary decorative marks on the rim and any fitted plates.",
+              "default": "dense",
+              "enum": [
+                "sparse",
+                "dense"
+              ]
+            },
+            "gauge.label": {
+              "type": "string",
+              "title": "Lettering",
+              "description": "Use up to twelve characters on one line. An empty line hides the lettering.",
+              "default": "VOLUME",
+              "maxLength": 12,
+              "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029\\ud800-\\udfff]*$"
+            },
+            "gauge.alloy": {
+              "type": "string",
+              "title": "Gauge alloy",
+              "description": "Set a local case metal or inherit the shared alloy.",
+              "default": null,
+              "enum": [
+                null,
+                "brass",
+                "copper",
+                "nickel"
+              ]
+            },
+            "gauge.wear": {
+              "type": "number",
+              "title": "Gauge wear",
+              "description": "Set local wear on the case and oiled movement or inherit shared wear.",
+              "default": null,
+              "minimum": 0,
+              "maximum": 1,
+              "multipleOf": 0.01
+            },
+            "gauge.roughness": {
+              "type": "number",
+              "title": "Gauge roughness",
+              "description": "Set the case reflection spread or inherit shared roughness.",
+              "default": null,
+              "minimum": 0.05,
+              "maximum": 0.95,
+              "multipleOf": 0.005
+            }
+          }
+        }
+      }
+    }
+  }
+}

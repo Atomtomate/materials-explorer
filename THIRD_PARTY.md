@@ -1,0 +1,36 @@
+# Third-party materials and credits
+
+These notices document the sources used by Materials Explorer. They grant no licence to the project code or to project-created artwork.
+
+## Fonts
+
+The bundled fonts use the SIL Open Font License 1.1. Keep their copyright and licence notices with redistributed font files.
+
+| Family | Credit | Files and notices |
+|---|---|---|
+| EB Garamond | The EB Garamond Project Authors, 2017 | [Fontsource record](assets/fonts/eb-garamond.source.txt) · [OFL](assets/fonts/eb-garamond.LICENSE.txt) |
+| IBM Plex Sans | IBM Corp., 2017, reserved name Plex | [Fontsource record](assets/fonts/ibm-plex-sans.source.txt) · [OFL](assets/fonts/ibm-plex-sans.LICENSE.txt) |
+| IBM Plex Mono | IBM Corp., 2017, reserved name Plex | [Fontsource record](assets/fonts/ibm-plex-mono.source.txt) · [OFL](assets/fonts/ibm-plex-mono.LICENSE.txt) |
+| Cinzel | The Cinzel Project Authors, 2020 | [Font](assets/games/wow/fonts/Cinzel.ttf) · [OFL](assets/games/wow/fonts/OFL-Cinzel.txt) |
+
+The mechanical gauge uses Cinzel lettering, including triangulated glyphs for WebGL. The older volume-dial build uses a locally installed Georgia font. Georgia is not distributed here.
+
+## Material and lighting sources
+
+The [catalog manifest](desk/materials/studio/catalog/manifest.json) records the source pages, credits, inputs and file hashes. It identifies **27 source records** as [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [reviewed file list](desk/materials/studio/catalog/reviewed.json) covers the maps and comparison images. Catalog thumbnails are local crops and resizes.
+
+| Source | Records and credits |
+|---|---|
+| [Poly Haven](https://polyhaven.com/license) | 8 wood surfaces. Dimitrios Savva and Rico Cilliers made Worn Wood Table, Rob Tuytel made Fine-grained Wood, Jenelle van Heerden made five veneer studies, and Dimitrios Savva, Dario Barresi and Rico Cilliers made Dark Wood. |
+| [ambientCG](https://docs.ambientcg.com/license/) | 5 materials. Metal048C, Metal058B, Wood066, Wood092 and Wood098. |
+| [Cleveland Museum of Art](https://www.clevelandart.org/open-access) | 5 photographic sources. Accession numbers 1986.207, 1964.33, 1939.425, 2000.1001.1 and 1985.22. |
+| [The Metropolitan Museum of Art, New York](https://www.metmuseum.org/hubs/open-access) | 8 photographic sources. Collection IDs 9602, 681546, 681149, 452730, 26429, 26522, 543923 and 310236. |
+| [Yu-Rin-Chi Game Studio](https://3d.freegameui.net/en/license) | 1 AI-generated [polished amber burl wood](https://3d.freegameui.net/en/materials/wood-burl-figured-swirl-grain-polished-amber) material. |
+
+Two additional Poly Haven CC0 panoramas light the [reflection studies](desk/materials/studio/reflections/README.md#sources). Sergej Majboroda photographed [Empty Workshop](https://polyhaven.com/a/empty_workshop) and Greg Zaal photographed [Pump House](https://polyhaven.com/a/pump_house). The [brass calculation](desk/materials/studio/reflectance.md) credits M. R. Querry’s optical constants and CIE illuminant and observer data.
+
+The other catalog entries are ten project recipes and five AI-generated Constellate desk stocks (walnut, oak, grip, hide and steel). The workshop also uses generated joinery and salt studies. The [Station 3A comparison](output/nocturne/scene-trial/README.md) distinguishes AI edits from native renders. The seven private reference pictures are excluded.
+
+## Software
+
+The [package manifest](desk/materials/studio/composer/package.json) and [lockfile](desk/materials/studio/composer/pnpm-lock.yaml) identify the Node dependencies. Direct packages include Sharp, the Model Context Protocol client and server, and Playwright (Apache-2.0), fontkit and Zod (MIT), and JSZip (MIT or GPL-3.0-or-later). The [renderer](desk/materials/studio/composer/RENDERER.md) uses separately installed Python, Blender’s `bpy` and NumPy. Each dependency retains its own licence and notices.

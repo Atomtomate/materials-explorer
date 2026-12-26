@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Music cabinet · Nocturne materials studio</title>
+  <script>
+    // Keep links from the catalog, research notes and previous editions working.
+    function forwardStudy() {
+      if (location.hash && !location.hash.startsWith('#spec=')) {
+        location.replace('studies.html' + location.search + location.hash);
+      }
+    }
+    forwardStudy();
+    addEventListener('hashchange', forwardStudy);
+  </script>
+  <link rel="stylesheet" href="../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="composer/style.css">
+  <script defer src="patterns/engine.js"></script>
+  <script defer src="composer/design.js"></script>
+  <script defer src="catalog/inventory.js"></script>
+  <script defer src="patterns/references.js"></script>
+  <script defer src="composer/previews.js"></script>
+  <script defer src="composer/runtime.js"></script>
+  <script defer src="composer/app.js"></script>
+  <script defer src="workspace.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="mark" viewBox="0 0 96 76">
+ <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+ <g id="wing">
+ <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+ <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+ <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+ <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+ </g>
+ <use href="#wing" transform="translate(96) scale(-1 1)"/>
+ <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+ <circle cx="48" cy="33" r="4" fill="#151819"/>
+ <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+ </g></symbol>
+ <symbol id="undo" viewBox="0 0 24 24"><path d="m9 5-6 6 6 6M4 11h10q6 0 6 7"/></symbol>
+ <symbol id="redo" viewBox="0 0 24 24"><path d="m15 5 6 6-6 6m5-6H10q-6 0-6 7"/></symbol>
+ <symbol id="history" viewBox="0 0 24 24"><path d="M3 5v5h5m-5-1a9 9 0 1 1 1 8m8-10v5l3 2"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="m10 3 11 11m-2-2-6 4-1 4-8-8 4-1 4-6m-4 11-6 6"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></symbol>
+ <symbol id="open" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0M12 14v3"/></symbol>
+ <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-2 7-3 3a5 5 0 0 1-7-7l3-3m5-1 3-3a5 5 0 0 1 7 7l-3 3"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+ <symbol id="library" viewBox="0 0 24 24"><path d="M3 4v16M7 4v16m4-16v16m4-15 5 15M3 15h4"/></symbol>
+ <symbol id="gallery" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
+ <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+ <symbol id="export" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="import" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="assembly-icon" viewBox="0 0 24 24"><path d="M4 3h7v5H4Zm3 5v11h5m-5-6h5m0-3h7v5h-7Zm0 7h7v5h-7Z"/></symbol>
+ <symbol id="layers" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+ <symbol id="control" viewBox="0 0 24 24"><path d="M3 7h6m6 0h6M3 17h3m6 0h9"/><circle cx="12" cy="7" r="3"/><circle cx="9" cy="17" r="3"/></symbol>
+ <symbol id="circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></symbol>
+ <symbol id="code" viewBox="0 0 24 24"><path d="M9 3C3 3 9 12 3 12c6 0 0 9 6 9M15 3c6 0 0 9 6 9-6 0 0 9-6 9"/></symbol>
+ <symbol id="find-icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+ <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 1 1 14h12l1-14m-9 4v6m4-6v6"/></symbol>
+</defs>
+</svg>
+<header>
+  <div class="shell mast">
+    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
+    <div class="workspace-switch" role="navigation" aria-label="Materials editors">
+      <a href="library/browse.html" data-browse title="Find a design, inspect its controls and open a variant">Library</a>
+      <span aria-current="page">Cabinet</span>
+      <a href="library/index.html" data-editor="instrument" title="Move one instrument between a control, wrist cuff and cabinet">Instrument</a>
+      <a class="compact-only" href="studies.html">Studies</a>
+    </div>
+    <nav aria-label="Studio">
+      <button data-action="library" title="Cabinet materials and source studies" aria-label="Cabinet materials"><svg><use href="#library"/></svg><span>Materials</span></button>
+      <button data-action="references" title="Instrument recipe studies" aria-label="Instrument studies"><svg><use href="#gallery"/></svg><span>Studies</span></button>
+      <a class="studies" href="studies.html">Studies<svg><use href="#out"/></svg></a>
+    </nav>
+    <div class="tools">
+      <button class="icon" data-action="undo" aria-label="Undo" title="Undo (Ctrl + Z)" disabled><svg><use href="#undo"/></svg></button>
+      <button class="icon" data-action="redo" aria-label="Redo" title="Redo (Ctrl + Shift + Z)" disabled><svg><use href="#redo"/></svg></button>
+      <button class="icon" data-action="history" aria-label="History" title="History"><svg><use href="#history"/></svg></button>
+      <button class="icon" data-action="import" aria-label="Import" title="Import JSON or package"><svg><use href="#import"/></svg></button>
+      <button class="accent" data-action="export" title="Export design" aria-label="Export"><svg><use href="#export"/></svg><span>Export</span></button>
+    </div>
+  </div>
+</header>
+<noscript>This editor needs JavaScript. <a href="studies.html">Open the cabinet studies</a>.</noscript>
+<main class="shell" id="workspace">
+  <aside id="assembly" aria-label="Assembly">
+    <div class="section-title">
+      <h2 class="caps">Assembly</h2>
+      <button class="icon" data-action="model" title="Explore the model" aria-label="Model details"><svg><use href="#assembly-icon"/></svg></button>
+    </div>
+    <div id="tree"></div>
+    <div class="shelf">
+      <div class="section-title">
+        <h2 class="caps">Recipes</h2>
+        <button class="icon" data-action="save" title="Save a recipe" aria-label="Save a recipe"><svg><use href="#plus"/></svg></button>
+      </div>
+      <div id="recipes"></div>
+      <button class="text-button" data-action="recipes">All recipes<svg><use href="#arrow"/></svg></button>
+    </div>
+  </aside>
+  <section id="canvas" aria-labelledby="heading">
+    <div class="canvas-head">
+      <h1 id="heading">Music cabinet</h1>
+      <div class="tools">
+        <button id="pin-button" class="outlined" data-action="pin" title="Pin to compare" aria-pressed="false"><svg><use href="#pin"/></svg><span>Pin to compare</span></button>
+        <button class="icon" data-action="expand" aria-label="Enlarge preview" title="Enlarge preview"><svg><use href="#expand"/></svg></button>
+      </div>
+    </div>
+    <div id="theatre">
+      <div id="stage" role="group" aria-label="Select a cabinet part to edit it">
+        <div id="current"></div>
+        <div id="targets" aria-hidden="true"></div>
+        <div id="comparison" hidden>
+          <div id="baseline"></div>
+          <span class="tag">Pinned</span><span class="tag">Current</span>
+          <div id="divider"><span>‹&ensp;›</span></div>
+          <input type="range" min="0" max="100" value="50" id="split" aria-label="Position of comparison divider">
+        </div>
+      </div>
+      <div id="difference" class="row" hidden></div>
+      <div class="caption row">
+        <button class="service text-button" data-action="service"><span class="led"></span><span id="status" role="status">Loading preview…</span></button>
+        <button id="render" data-action="render" class="text-button"></button>
+      </div>
+      <div id="progress" hidden><progress aria-label="Render progress" max="100"></progress><span id="elapsed" role="timer" aria-label="Elapsed time"></span><button class="icon" data-action="cancel" aria-label="Cancel rendering" title="Cancel rendering"><svg><use href="#close"/></svg></button></div>
+    </div>
+    <div class="comparisons" role="group" aria-label="Separate comparisons in new tabs">
+      <span class="caps">Compare</span>
+      <a href="../index.html#moving" target="_blank" rel="noopener" title="Move the lamp and compare wear in the workshop (new tab)">Light direction &amp; wear<svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a href="studies.html#textures" target="_blank" rel="noopener" title="Compare colour, height and roughness maps in cabinet studies (new tab)">Texture maps<svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </section>
+  <aside id="inspector" aria-label="Inspector">
+    <div class="section-title">
+      <h2 class="caps">Inspector</h2>
+      <button data-action="surfaces" class="outlined" aria-haspopup="dialog" aria-controls="panel"><svg aria-hidden="true"><use href="#control"/></svg>Edit surfaces</button>
+      <button data-action="reset" title="Reset unlocked properties on this part" class="text-button">Reset</button>
+    </div>
+    <div class="picker">
+      <label class="sr" for="components">Select a part</label>
+      <select id="components"></select>
+      <button class="icon" data-action="save" aria-label="Save a recipe" title="Save a recipe"><svg><use href="#save"/></svg></button>
+    </div>
+    <div id="inspector-body"></div>
+  </aside>
+  <section id="variants" aria-label="Variants">
+    <div class="variant-head">
+      <h2 id="axis-title"></h2>
+      <label for="second">Also vary</label>
+      <select id="second" aria-label="Second property"></select>
+    </div>
+    <div id="choices"></div>
+    <div id="variant-info"></div>
+  </section>
+</main>
+<footer class="shell">
+  <a href="../index.html">← Workshop</a>
+  <div>
+    <button class="text-button" data-action="model">Model</button>
+    <a href="composer/guide.html">Studio guide</a>
+    <a href="patterns/guide.html">Research</a>
+    <a href="patterns/index.html">Volume dial</a>
+    <a href="catalog/index.html">Catalog</a>
+    <a class="alternate" href="studies.html">Cabinet studies</a>
+  </div>
+</footer>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="panel-top">
+    <h2 id="panel-title"></h2>
+    <button class="icon" data-action="close" title="Close" aria-label="Close"><svg><use href="#close"/></svg></button>
+  </div>
+  <div id="panel-content"></div>
+</dialog>
+<dialog id="large" aria-label="Enlarged preview">
+  <button class="icon" data-action="shrink" title="Close" aria-label="Close"><svg><use href="#close"/></svg></button>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
+

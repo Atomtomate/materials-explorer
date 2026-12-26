@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Volume dial · Nocturne pattern study</title>
+  <link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="engine.js"></script>
+  <script defer src="references.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="icons" aria-hidden="true"><defs>
+  <symbol id="seal" viewBox="0 0 64 54">
+    <g id="wing"><path d="M30 22Q20 5 2 13q3 10 14 11Q10 37 25 41q5-6 5-15ZM3 14q15 0 26 10L16 24m2 0 8 13m0-14-6 5"/><path d="M31 22Q29 5 23 5"/></g>
+    <use href="#wing" transform="translate(64 0) scale(-1 1)"/>
+    <path d="m32 4 1 4 4 1-4 1-1 4-1-4-4-1 4-1ZM32 17Q26 26 32 40Q38 26 32 17ZM32 43v6m-3-3h6"/>
+  </symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="m9 5-6 6 6 6M4 11h10q6 0 6 7"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="m15 5 6 6-6 6m5-6H10q-6 0-6 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="m10 3 11 11m-2-2-6 4-1 4-8-8 4-1 4-6m-4 11-6 6"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0M12 14v3"/></symbol>
+  <symbol id="i-surface" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m8 0-2 2m5 6h-3m0 8-2-2m-6 5v-3m-8 0 2-2m-5-6h3M4 4l2 2"/></symbol>
+  <symbol id="i-detail" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M13.5 10.5 17 7M5 12h1m6-7v1m6 6h1m-7 6v1"/></symbol>
+  <symbol id="i-style" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18m0-12 4-4m-4 9 7-7m-7 12 9-9m-4 9 3-3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-gallery" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/><circle cx="15.5" cy="8.5" r="1.5"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M9 3C3 3 9 12 3 12c6 0 0 9 6 9M15 3c6 0 0 9 6 9-6 0 0 9-6 9"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-model" viewBox="0 0 24 24"><path d="M5 3h7v5H5Zm3 5v11h5m-5-6h5m0-3h7v5h-7Zm0 7h7v5h-7Z"/></symbol>
+</defs></svg>
+<header>
+  <div class="shell head">
+    <a class="brand" href="../index.html" title="Return to Materials studio"><svg aria-hidden="true"><use href="#seal"/></svg>Nocturne</a>
+    <span class="subbrand">Pattern study</span>
+    <a class="instrument" href="../library/index.html">Instrument editor<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <nav aria-label="Resources">
+      <button id="shelf"><svg><use href="#i-gallery"/></svg>Recipes</button>
+      <button id="inspect"><svg><use href="#i-model"/></svg>Model</button>
+      <button id="spec" class="accent"><svg><use href="#i-code"/></svg>JSON</button>
+    </nav>
+  </div>
+</header>
+<main class="shell">
+  <div class="titlebar">
+    <div><p class="eyebrow">Steampunk &nbsp;/&nbsp; Music cabinet</p>
+      <h1>Volume dial <span>65%</span></h1>
+    </div>
+    <div class="tools">
+      <button id="undo" class="icon" aria-label="Undo change" title="Undo"><svg><use href="#i-undo"/></svg></button>
+      <button id="redo" class="icon" aria-label="Redo change" title="Redo"><svg><use href="#i-redo"/></svg></button>
+      <button id="pin"><svg><use href="#i-pin"/></svg><span>Pin to compare</span></button>
+    </div>
+  </div>
+  <div class="workbench">
+    <section class="frame" aria-label="Current design">
+      <div class="stage">
+        <img id="image" width="1120" height="560" alt="">
+        <div id="overlay" hidden><img id="baseline" width="1120" height="560" alt=""><b>Pinned</b><b>Current</b><div id="divider"></div>
+          <input type="range" min="0" max="100" value="50" id="split" aria-label="Position of comparison divider">
+        </div>
+        <button id="expand" class="icon" title="Enlarge preview" aria-label="Enlarge preview"><svg><use href="#i-expand"/></svg></button>
+        <p id="missing" role="alert" hidden>Preview unavailable. See the JSON for the exact selection.</p>
+      </div>
+      <div class="compare" id="compare" hidden>
+        <span id="changes"></span>
+        <button id="restore">Restore pinned</button>
+      </div>
+    </section>
+    <aside aria-label="Editable properties">
+      <div class="topline"><h2>Properties</h2><span id="lockcount"></span></div>
+      <div id="axes"></div>
+      <div class="footnote"><span id="hint">Select a property to see its variants. Lock it to keep its value.</span></div>
+    </aside>
+    <section class="options" aria-labelledby="variant-title">
+      <div class="topline">
+        <h2 id="variant-title"></h2>
+        <label id="second-label"><span>Also vary</span> <select id="second" aria-label="Second property"></select></label>
+      </div>
+      <div id="variants"></div>
+      <div id="variant-caption"></div>
+    </section>
+  </div>
+  <p id="status" role="status" aria-live="polite" class="reader"></p>
+</main>
+<footer class="shell">
+  <span>nocturne.volume@1</span>
+  <div><a href="guide.html">Design notes</a><a href="../catalog/index.html">Material catalog ↗</a></div>
+</footer>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="panel-top"><h2 id="panelTitle"></h2><button class="icon" id="dismiss" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+  <div id="body"></div>
+</dialog>
+<noscript>Enable JavaScript to compare the bundled plates.</noscript>
+</body></html>

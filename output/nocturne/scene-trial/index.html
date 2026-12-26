@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station 3A · Nocturne scene study</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="review.css">
+  <script defer src="evidence.js"></script>
+  <script defer src="review.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+<symbol id="mark" viewBox="0 0 96 76">
+ <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+ <g id="wing">
+ <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+ <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+ <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+ <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+ </g>
+ <use href="#wing" transform="translate(96) scale(-1 1)"/>
+ <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+ <circle cx="48" cy="33" r="4" fill="#151819"/>
+ <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+ </g></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+</svg>
+<header>
+  <div class="shell mast">
+    <a class="brand" href="#compare"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
+    <span class="division">Materials Explorer</span>
+    <nav aria-label="On this page">
+      <a href="#detail">Inspect details</a><a href="#files">Study files</a>
+    </nav>
+  </div>
+</header>
+<main class="shell" id="compare">
+  <noscript>Enable JavaScript to compare the images. You can also open the PNGs and JSON files directly.</noscript>
+  <div class="intro">
+    <div><p class="kicker">Scene study <span> / </span> Signal panel</p><h1>Station 3A</h1></div>
+    <p class="deck">Can a 147 × 70 mm signal panel move from a workshop to a railway platform and keep its settings?</p>
+  </div>
+  <div class="controls">
+    <div class="bar" id="modes" role="group" aria-label="Compare">
+      <span class="kicker">Compare</span>
+      <button data-mode="workflow" aria-pressed="true">Workflow</button>
+      <button data-mode="setting" aria-pressed="false">Placement</button>
+      <button data-mode="light" aria-pressed="false">Lighting</button>
+      <button data-mode="design" aria-pressed="false">Design</button>
+    </div>
+    <div class="bar" id="sets" role="group" aria-label="Setting">
+      <span class="kicker">Setting</span>
+      <button data-set="window" aria-pressed="false">Window bench</button>
+      <button data-set="platform" aria-pressed="true">Railway platform</button>
+    </div>
+  </div>
+  <div class="pair">
+    <figure id="a">
+      <button class="full"><img width="1536" height="1024" alt=""><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+      <figcaption><div><h2></h2><p></p></div><a download><svg aria-hidden="true"><use href="#download"/></svg>PNG</a></figcaption>
+    </figure>
+    <figure id="b">
+      <button class="full"><img width="1536" height="1024" alt=""><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+      <figcaption><div><h2></h2><p></p></div><a download><svg aria-hidden="true"><use href="#download"/></svg>PNG</a></figcaption>
+    </figure>
+  </div>
+  <p class="take" aria-live="polite" id="take"></p>
+  <details id="settings">
+    <summary>Compare the exact settings</summary>
+    <table>
+      <caption>Resolved values from the original designs. A diamond marks a change.</caption>
+      <thead><tr><th scope="col">Control</th><th scope="col"></th><th scope="col"></th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </details>
+  <section id="detail">
+    <div class="section-head">
+      <div><p class="kicker">Close inspection</p><h2>Check the instrument</h2></div>
+      <div class="bar" id="regions" role="group" aria-label="Inspect a detail">
+        <button data-detail="dial" aria-pressed="true">Dial</button>
+        <button data-detail="lamp" aria-pressed="false">Lamp</button>
+        <button data-detail="station" aria-pressed="false">Nameplate</button>
+        <button data-detail="screw" aria-pressed="false">Screw</button>
+        <button data-detail="panel" aria-pressed="false">Panel</button>
+      </div>
+    </div>
+    <div class="three" id="crops">
+      <figure><div><img alt=""></div><figcaption></figcaption></figure>
+      <figure><div><img alt=""></div><figcaption></figcaption></figure>
+      <figure><div><img alt=""></div><figcaption></figcaption></figure>
+    </div>
+    <p class="explain" aria-live="polite" id="observation"></p>
+    <details id="method">
+      <summary>How the checks work</summary>
+      <div class="method">
+        <div><h3>Design and mounts</h3><p id="mounts"></p></div>
+        <div><h3>Image measurements</h3><p id="accuracy"></p></div>
+        <div><h3>Framing and light</h3><p>The original 2:1 view uses an orthographic camera. All native settings share a second, wider perspective camera. Local sources such as lanterns stay with the set. The shared light and air controls come from the design.</p></div>
+      </div>
+    </details>
+  </section>
+  <section id="files">
+    <div class="section-head">
+      <div><p class="kicker">Reopen the study</p><h2>Work from the originals</h2></div>
+      <p>Use <strong>Open</strong> in the Instrument editor for a JSON design. To generate the complete Blender scenes locally, follow the study notes.</p>
+    </div>
+    <div class="assets">
+      <article>
+        <a href="window.webp" class="source-image"><img src="window.webp" width="900" height="450" loading="lazy" alt="View the original panel in window light"></a>
+        <div><h3>Window bench</h3><p>Cool daylight</p><div class="links"><a href="window.json" download>Master JSON</a><a href="ruby-window.json" download>Ruby JSON</a></div></div>
+      </article>
+      <article>
+        <a href="platform.webp" class="source-image"><img src="platform.webp" width="900" height="450" loading="lazy" alt="View the original panel in warm steam"></a>
+        <div><h3>Railway platform</h3><p>Warm backlight and steam</p><div class="links"><a href="platform.json" download>Master JSON</a><a href="ruby-platform.json" download>Ruby JSON</a></div></div>
+      </article>
+    </div>
+    <div class="records links"><a href="README.md">Study notes</a><a href="BRIEF.md">Original brief</a><a href="prompts.md">AI prompts</a><a href="fidelity.json">Image measurements</a><a href="native.json">3D checks</a><a href="inputs.json">Source hashes</a></div>
+  </section>
+</main>
+<footer class="shell"><span>NOCTURNE &nbsp; / &nbsp; 3A</span><a href="#compare">Back to comparison ↑</a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="dialog-header"><h2 id="viewer-title"></h2><button id="close" aria-label="Close image">Close <span aria-hidden="true">×</span></button></div>
+  <img alt="" id="enlarged">
+  <div class="dialog-controls"><div role="group" class="bar" aria-label="Choose image"><button id="left"></button><button id="right"></button></div><a id="raw" target="_blank" rel="noopener">Open full PNG ↗</a></div>
+</dialog>
+</body>
+</html>

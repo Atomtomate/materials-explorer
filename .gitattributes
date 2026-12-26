@@ -1,0 +1,9 @@
+# The renderer and exported designs use byte-exact SHA-256 fingerprints.
+# Keep source files byte-identical across checkouts, including on Windows.
+* -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.hdr binary
+*.ttf binary
+*.woff2 binary

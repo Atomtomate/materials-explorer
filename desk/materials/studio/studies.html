@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Cabinet studies · Nocturne materials studio</title>
+<link rel="stylesheet" href="../../../assets/fonts/eb-garamond.css">
+<link rel="stylesheet" href="../../../assets/fonts/ibm-plex-sans.css">
+<link rel="stylesheet" href="../../../assets/fonts/ibm-plex-mono.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="mark" viewBox="0 0 96 76">
+ <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+ <g id="wing">
+ <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+ <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+ <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+ <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+ </g>
+ <use href="#wing" transform="translate(96) scale(-1 1)"/>
+ <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+ <circle cx="48" cy="33" r="4" fill="#151819"/>
+ <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+ </g></symbol>
+ <symbol id="turn" viewBox="0 0 24 24"><path d="M4 13c-5-7 20-7 18 0-.8 4-9 4.5-15 3m4 4-4-4 5-2.7M12 4v7"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+ <symbol id="split" viewBox="0 0 24 24"><path d="M12 1v22M9 5H3v14h6m6 0h6V5h-6M5 8v8m2-8v8"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
+</defs>
+</svg>
+<header>
+ <a class="brand" href="#cabinet"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Nocturne</h1><span>Materials studio</span></a>
+ <nav aria-label="Studio"><a href="#textures">Textures</a><a class="collection" href="catalog/index.html">Catalog</a><a href="#details">Close-ups</a><a href="#scale">Desk scale</a><a href="#notes">Research</a><a class="back" href="index.html">← &nbsp;Editor</a></nav>
+</header>
+<main>
+<section id="cabinet" aria-label="The Nocturne cabinet">
+ <div class="exhibit">
+  <div class="device">
+   <div id="view" tabindex="0" role="group" aria-label="Cabinet viewer" aria-describedby="hint">
+    <div class="scene" id="picture">
+     <img src="plates/touch.webp" id="main-image" width="2320" height="1392" fetchpriority="high" alt="A celestial instrument above a music drawer on worn wood. Two jewelled moths rest between curling gilt leaves." draggable="false">
+     <img id="second" alt="" draggable="false" hidden>
+     <div class="artist">Halden Row</div><div class="plaque">Music</div>
+    </div>
+    <div id="bar" hidden><span>‹&ensp;›</span></div>
+    <div class="side" id="left" hidden></div><div class="side" id="right" hidden>First case</div>
+    <span id="busy" hidden>Loading…</span>
+   </div>
+   <div id="modes" role="group" aria-label="View controls">
+    <button data-tool="turn" aria-pressed="false"><svg><use href="#turn"/></svg>Turn</button>
+    <button data-tool="compare" aria-pressed="false"><svg><use href="#split"/></svg>Compare</button>
+    <button data-tool="zoom" aria-pressed="false"><svg><use href="#zoom"/></svg>Loupe</button>
+    <div class="rail" hidden><output id="reading" for="adjust"></output><input type="range" id="adjust"></div>
+    <button id="enlarge" aria-label="Expand viewer" title="Expand viewer"><svg><use href="#expand"/></svg></button>
+   </div>
+  </div>
+  <div class="caption"><h2 id="subject">Window light</h2><p id="hint" aria-live="polite"></p></div>
+ </div>
+ <aside id="studies">
+  <div class="study-tabs"><button id="fittings" aria-pressed="true">Metal</button><button id="finishes" aria-pressed="false">Wood</button><button id="lighting" aria-pressed="false">Light &amp; form</button></div>
+  <div class="alloys"></div>
+  <div class="timbers" hidden></div>
+  <div class="lights" hidden></div>
+  <div class="surfaces" hidden></div>
+  <a id="follow" href="#metals">Compare the brass ↓</a>
+  <a class="allstocks" href="reflections/index.html">Lighting studies <span>↗</span></a>
+  <a class="allstocks" href="catalog/index.html">Materials catalog <span>↗</span></a>
+ </aside>
+</section>
+<section id="textures" class="chapter">
+ <div class="intro"><small>01 &nbsp; / &nbsp; Material samples</small><h2>Before the <i>light</i></h2></div>
+ <div class="texture-links"><a href="#metals">Inspect the brass ↓</a><a href="#boards">Trace the grain ↓</a><a href="catalog/index.html">All visual assessments ↗</a><a href="index.html?panel=surfaces">Edit surfaces ↗</a><a href="../index.html#moving">Light direction &amp; wear ↗</a><a href="library/index.html">Instrument ↗</a></div>
+ <div class="texture-controls">
+  <fieldset><legend>Channel</legend><button data-map="" aria-pressed="true">Colour</button><button data-map="-height" aria-pressed="false">Height</button><button data-map="-rough" aria-pressed="false">Roughness</button></fieldset>
+  <div class="mix"><label for="mix-amount">Wear mix <output id="percentage">75%</output></label><input id="mix-amount" type="range" min="0" max="4" value="3" step="1"></div>
+ </div>
+ <div class="swatch-pair">
+  <article><a class="crop" href="catalog/index.html#table"><img loading="lazy" id="sample-wood" src="plates/timber3.webp" alt="Worn timber, unlit base colour" width="1536" height="704"></a>
+   <div class="line"><h3>Worn timber</h3><a href="catalog/index.html#table">View maps ↗</a></div>
+   <p>Follow the fibres around the knot. The photographed board stays in place. The second sample adds open pores and scuffs where the finish has worn thin.</p>
+  </article>
+  <article><a class="crop" href="catalog/index.html#patina"><img loading="lazy" id="sample-metal" src="plates/metal3.webp" alt="Antique brass, unlit base colour" width="1536" height="704"></a>
+   <div class="line"><h3>Salt brass</h3><a href="catalog/index.html#patina">Rejected ↗</a></div>
+   <p>Rough gold supplies the pits and copper supplies the green deposits. At high wear the deposits form repeating bars, even across areas that fingers would polish.</p>
+  </article>
+ </div>
+ <p id="method" aria-live="polite"></p>
+ <div class="texture-links"><a href="#blend" id="on-case">See the 75% mix on the cabinet ↑</a><a href="catalog/index.html">Browse the materials catalog ↗</a></div>
+</section>
+<section class="chapter study" id="metals">
+ <div class="intro"><small>01 A &nbsp; / &nbsp; Metal</small><h2>Where hands <i>polish</i></h2></div>
+ <div class="specimens">
+  <a href="catalog/index.html#door"><img src="catalog/library/knocker.png" alt="A bright streak of abrasion over diagonal scratches" loading="lazy">Door plate</a>
+  <a href="catalog/index.html#wine"><img src="catalog/library/cup.png" alt="Tiny clustered pits on a brass cup" loading="lazy">Wine cup</a>
+  <a href="catalog/index.html#vessel"><img src="catalog/library/satin.png" alt="A few dark scoring marks in a quiet wall" loading="lazy">Container</a>
+  <a href="catalog/index.html#jug"><img src="catalog/library/body.png" alt="Irregular reddish and green areas between engraved lines" loading="lazy">Cast jug</a>
+ </div>
+ <p>Four brass objects from the <a href="realbrass.md">Cleveland Museum of Art</a>. Compare the bright strokes on the door plate with the tiny pits on the cup. Open a sample for its source and full resolution.</p>
+ <fieldset><legend>Same pull, plaque and window</legend>
+  <button data-metal="bare" aria-pressed="false">Clean</button>
+  <button data-metal="touch" aria-pressed="true">In use</button>
+  <button data-metal="stored" aria-pressed="false">Stored</button>
+  <button data-metal="rub" aria-pressed="false">Cabinet trial</button>
+ </fieldset>
+ <a class="coupon" href="plates/coupon-touch.webp" target="_blank" rel="noopener"><img src="plates/coupon-touch.webp" alt="Brass handle and nameplate seen from the left" width="1760" height="422" loading="lazy"></a>
+ <p id="metal-caption" aria-live="polite"></p>
+ <div class="texture-links"><a href="reflections/contact.html">Fittings &amp; contact shadows ↗</a><a href="reflections/index.html">Compare six lighting setups ↗</a><a href="metal-reflections.md">Independent metal study ↗</a><a href="reflectance.md">Clean brass calculation ↗</a><a href="catalog/index.html#service">Brass recipe ↗</a></div>
+</section>
+<section class="chapter study" id="boards">
+ <div class="intro"><small>01 B &nbsp; / &nbsp; Wood</small><h2>From board <i>to drawer</i></h2></div>
+ <fieldset><legend>Match the same section at three stages</legend>
+  <button data-board="blend" aria-pressed="true">Worn table</button>
+  <button data-board="joiner" aria-pressed="false">Honey board</button>
+  <button data-board="burl" aria-pressed="false">Amber burl</button>
+ </fieldset>
+ <div class="proof">
+  <a data-strip="raw"><img loading="lazy" width="1920" height="262" alt="Source"><span>Source</span></a>
+  <a data-strip="base"><img loading="lazy" width="1920" height="262" alt="Stained wood"><span>Base colour</span></a>
+  <a data-strip="mounted"><img loading="lazy" width="1920" height="262" alt="Drawer in the cabinet"><span>Mounted</span></a>
+ </div>
+ <p id="board-caption" aria-live="polite"></p>
+ <div class="texture-links"><a id="board-source">Inspect the source ↗</a><a href="catalog/index.html#cut">Why the walnut failed ↗</a><a href="catalog/index.html#chair">Black walnut photographs ↗</a></div>
+</section>
+<section class="chapter" id="details">
+ <div class="intro"><small>02 &nbsp; / &nbsp; Close-ups</small><h2>Behind the <i>ornament</i></h2></div>
+ <div class="articles">
+ <article class="mount">
+  <div class="crop"><img loading="lazy" src="plates/moth.webp" width="1430" height="1595" alt="Angled close-up of the raised left moth against the tooled hide."></div>
+  <div class="line"><h3>The moth</h3><button data-pair="moth,press" data-label="Press flat|Raise wings">Press flat</button></div>
+  <p>Follow the shadow below the lower wing. Press the whole mount into a shallow stamp. The outline stays familiar, but the beads lose their individual glints and the shadow disappears.</p>
+ </article>
+ <article class="glass">
+  <div class="crop"><img loading="lazy" src="plates/rim.webp" width="1430" height="1077" alt="A bronze retaining screw between twisted wires and the graduations of the star glass."></div>
+  <div class="line"><h3>Under glass</h3></div>
+  <p>The ridges, screw slots and braid share a window. Look for its broad reflection in the crystal and the much narrower streaks along the turned brass.</p>
+ </article>
+ <article class="bail">
+  <div class="crop"><img loading="lazy" src="plates/drawer.webp" width="1430" height="623" alt="The left drawer pull at rest, seen from the side."></div>
+  <div class="line"><h3>The hinged pull</h3><button data-pair="drawer,pull" data-label="Lift handle|Lower handle">Lift handle</button></div>
+  <p>The grip swings through 52 degrees. Watch the varnish behind the barrel. The shadow of the fixed star stays put.</p>
+ </article>
+ </div>
+</section>
+<section id="scale" class="chapter">
+ <div class="intro"><small>03 &nbsp; / &nbsp; Desk scale</small><h2>A working <i>instrument</i></h2></div>
+ <div class="scale-layout">
+ <div class="sample">
+  <a id="samplelink" class="scene" href="index.html">
+   <img src="plates/module-touch.webp" width="1120" height="672" loading="lazy" alt="">
+   <span class="artist">Halden Row</span><span class="plaque">Music</span>
+  </a>
+  <div class="measure"><span></span><output id="pixels">560 px</output><span></span></div>
+ </div>
+ <div class="choices">
+  <h3>Try the lettering at scale</h3>
+  <p>Change the entry and resize the case. Select the instrument to open the cabinet editor with that lettering.</p>
+  <fieldset><legend>Brass</legend>
+   <button data-alloy="bare" aria-pressed="false">Clean</button><button data-alloy="touch" aria-pressed="true">In use</button><button data-alloy="stored" aria-pressed="false">Stored</button>
+  </fieldset>
+  <fieldset><legend>Entry</legend>
+   <button data-entry="halden" aria-pressed="true">Halden Row</button><button data-entry="low" aria-pressed="false">Low Water</button>
+  </fieldset>
+  <fieldset><legend>Width</legend>
+   <button data-width="560" aria-pressed="true">560 px</button><button data-width="360" aria-pressed="false">360 px</button><button data-width="240" aria-pressed="false">240 px</button>
+  </fieldset>
+  <a class="desk" href="index.html?panel=surfaces">Edit cabinet surfaces ↗</a>
+ </div>
+ </div>
+</section>
+<section class="chapter" id="notes">
+ <div class="intro"><small>04 &nbsp; / &nbsp; Research</small><h2>What to <i>keep</i></h2></div>
+ <div class="findings">
+ <article><h3>Keep the gaps</h3><p>Open space behind a leaf lets the hide show through. The fixed hardware can share a single rendered plate. A moving grip needs its own shadow at each stop.</p><a href="hardware.md">Handle construction ↗</a></article>
+ <article><h3>Vary the finish</h3><p>Let the high points break into glints. Pit the dark channels. On leather, press the gold into a groove and let some of it rub away. The scar still has a shape.</p><a href="chasing.md">The enamel mounts ↗</a></article>
+ <article><h3>Let the name breathe</h3><p>The crescent leaves a quiet patch of sky. At small sizes, keep one live line there and put the rest of the information outside the case.</p><a href="dial.md">Instrument studies ↗</a></article>
+ </div>
+ <details>
+  <summary>References, rendering &amp; limitations</summary>
+  <div class="sources">
+   <p>The <a href="https://www.getty.edu/publications/rococo/catalogue/8/">Getty double desk</a> pairs stippled and burnished passages on gilt mounts. The <a href="https://bookbindersmuseum.org/hand-tooling-gilding/">American Bookbinders Museum</a> shows how a blind impression guides gold tooling. The <a href="https://emuseum.toledomuseum.org/objects/66863/music-box">Toledo music box</a> brings enamel and engraved metal together around a tiny mechanism.</p>
+   <p>All the views were rendered locally in Blender Cycles from original geometry. The studio combines photographs, procedural maps and earlier generated stocks. The viewer switches between recorded camera and lighting positions. External collection links require a connection.</p>
+   <p><a href="realbrass.md">Brass photographs</a> · <a href="metal-reflections.md">Metal reflections</a> · <a href="other-checks.md">Leather and steel</a> · <a href="copper-gold.md">Copper and gold</a> · <a href="otherwood.md">Veneers</a></p>
+   <p><a href="DESIGN.md">Full findings, asset costs &amp; build instructions ↗</a></p>
+  </div>
+ </details>
+</section>
+</main>
+<footer><a href="../index.html">← Materials workshop</a><svg aria-hidden="true"><use href="#mark"/></svg><a href="#cabinet">Back to cabinet ↑</a></footer>
+<dialog id="large" aria-label="Enlarged cabinet"></dialog>
+<script src="patterns/engine.js"></script>
+<script src="composer/design.js"></script>
+<script src="viewer.js"></script>
+</body></html>
+

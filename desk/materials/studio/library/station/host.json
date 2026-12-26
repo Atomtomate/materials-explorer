@@ -1,0 +1,23 @@
+{
+  "id":"station", "version":1, "name":"Signal panel", "component":"nocturne.station@1",
+  "description":"A railway station panel with two independent sockets in a common mounting plane.",
+  "sockets":[
+    {"id":"instrument","frame":"mount.back","originMm":[-24,3,0],"rotationDeg":[0,0,0]},
+    {"id":"signal","frame":"mount.back","originMm":[39,3,0],"rotationDeg":[0,0,0]}
+  ],
+  "slots":[
+    {"id":"hardware","type":"metal"},
+    {"id":"wood","type":"wood"},
+    {"id":"leather","type":"leather"},
+    {"id":"leatherEdge","type":"leather"},
+    {"id":"steel","type":"metal"},
+    {"id":"shadow","type":"matte"},
+    {"id":"ivory","type":"enamel"},
+    {"id":"ground","type":"matte"},
+    {"id":"petrol","type":"enamel"}
+  ],
+  "full":{"centerMm":[0,0,0],"spanMm":170,"rollDeg":0},
+  "views":{"lamp":{"centerMm":[39,3,9],"spanMm":84,"rollDeg":0}},
+  "defaults":{"scene.yawDeg":0,"scene.tiltDeg":0},
+  "output":{"width":1200,"height":600}
+}

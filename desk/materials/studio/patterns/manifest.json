@@ -1,0 +1,455 @@
+{
+  "model": "nocturne.volume@1",
+  "plates": {
+    "physical-brass-bench-1": {
+      "file": "plates/physical-brass-bench-1.webp",
+      "bytes": 69288,
+      "sha256": "4964a19222673782711053c873b1205932664b2271f551d612b76a38df178fd8"
+    },
+    "print-brass-bench-1": {
+      "file": "plates/print-brass-bench-1.webp",
+      "bytes": 25842,
+      "sha256": "fa77663e2d321f1f0e58b4e9bca5515bec6e54781a60a4a8378d23859a99d4f8"
+    },
+    "physical-brass-bench-2": {
+      "file": "plates/physical-brass-bench-2.webp",
+      "bytes": 69946,
+      "sha256": "3fbb33e259144a72056cc10b3adf48a6c66983f05778a67f17579ca43186015b"
+    },
+    "print-brass-bench-2": {
+      "file": "plates/print-brass-bench-2.webp",
+      "bytes": 26988,
+      "sha256": "dceefeda761a93e0d0f861c65dea916371a0ab84a06b795b8acb3cfd6a31151c"
+    },
+    "physical-brass-bench-3": {
+      "file": "plates/physical-brass-bench-3.webp",
+      "bytes": 94776,
+      "sha256": "8964496c1cdd53f80eebf00a0ad03f1585c7e25f6e39eef669eb3ca6b4672803"
+    },
+    "print-brass-bench-3": {
+      "file": "plates/print-brass-bench-3.webp",
+      "bytes": 52956,
+      "sha256": "8b257e5df143ba5f83a905bf992d864aeda33ce08d6f60790ac910a49c696705"
+    },
+    "physical-brass-bench-4": {
+      "file": "plates/physical-brass-bench-4.webp",
+      "bytes": 126962,
+      "sha256": "028bca848930e78bda030b51739e5400a37c3ea03e49eefe484d985501873866"
+    },
+    "print-brass-bench-4": {
+      "file": "plates/print-brass-bench-4.webp",
+      "bytes": 90742,
+      "sha256": "b4a0fbdd794810d2c39fdb80617f060f9aef49d85c6caf14f389258bd79c60ce"
+    },
+    "physical-brass-bench-5": {
+      "file": "plates/physical-brass-bench-5.webp",
+      "bytes": 148286,
+      "sha256": "c30482519098fc298f9ff1ca56424223477209a96c4069a0b86eeb567d440915"
+    },
+    "print-brass-bench-5": {
+      "file": "plates/print-brass-bench-5.webp",
+      "bytes": 118310,
+      "sha256": "61efd84d782829d33bedf6025e79a7602b86f0fa6ce04003d896ac55afcba305"
+    },
+    "physical-brass-window-1": {
+      "file": "plates/physical-brass-window-1.webp",
+      "bytes": 72540,
+      "sha256": "c19be2957dc371925c948481814ab9f83bd9324412dc823c4a58b3ad8b3eb133"
+    },
+    "print-brass-window-1": {
+      "file": "plates/print-brass-window-1.webp",
+      "bytes": 22562,
+      "sha256": "4f0398c1934c106b62c2bc0a27997127b9386e2448eb7e997d5613fec42eb878"
+    },
+    "physical-brass-window-2": {
+      "file": "plates/physical-brass-window-2.webp",
+      "bytes": 73420,
+      "sha256": "7eb6ac98a0607f0da4aa9a9dd7e8a5e2768f4a187d899adf1cba891db67a5092"
+    },
+    "print-brass-window-2": {
+      "file": "plates/print-brass-window-2.webp",
+      "bytes": 23454,
+      "sha256": "a23b08e3e69a57d4873b61f74c6950789c4267fdf2e9e51f6a587f13e8fbe76f"
+    },
+    "physical-brass-window-3": {
+      "file": "plates/physical-brass-window-3.webp",
+      "bytes": 97098,
+      "sha256": "91a4f6689e02ce572e3a29ee0732797600f9dee2a54f5215ec6613f611b5607e"
+    },
+    "print-brass-window-3": {
+      "file": "plates/print-brass-window-3.webp",
+      "bytes": 48326,
+      "sha256": "b8d89656b7a6ecfd7e4f64086c2772d0ce28b1d44239cf6739c6e1376b5bc126"
+    },
+    "physical-brass-window-4": {
+      "file": "plates/physical-brass-window-4.webp",
+      "bytes": 126528,
+      "sha256": "4c618a178b0f246439f358012840fa3a08f511ea56489f136107e9da6be23de1"
+    },
+    "print-brass-window-4": {
+      "file": "plates/print-brass-window-4.webp",
+      "bytes": 80570,
+      "sha256": "fd13ad0429b11725e638df3936e007a61d447763148fca7111363573d9d6c0a3"
+    },
+    "physical-brass-window-5": {
+      "file": "plates/physical-brass-window-5.webp",
+      "bytes": 148344,
+      "sha256": "9e11ae53cb6fb8e05247c0fcde240a37658fd9bac68d156cd7322a7b6692e6cb"
+    },
+    "print-brass-window-5": {
+      "file": "plates/print-brass-window-5.webp",
+      "bytes": 109248,
+      "sha256": "8edd58a8ba3407e80f2f1d50461e48db9f61de8708d8fd114ed3baa66625441a"
+    },
+    "physical-brass-lamp-1": {
+      "file": "plates/physical-brass-lamp-1.webp",
+      "bytes": 76130,
+      "sha256": "da0ffd09b94d20ed233b5b3a77300dee8ac6b0f8e6a06889cbe4927e142cd8fc"
+    },
+    "print-brass-lamp-1": {
+      "file": "plates/print-brass-lamp-1.webp",
+      "bytes": 24858,
+      "sha256": "b97974fc381d8b920f5ce2aea1be07eb7a7413bdeab991579639a1ec65c5ec96"
+    },
+    "physical-brass-lamp-2": {
+      "file": "plates/physical-brass-lamp-2.webp",
+      "bytes": 77626,
+      "sha256": "0c27502775f255713d460d942470c4714069ff2aad8dc925ff20b65fb20cfea5"
+    },
+    "print-brass-lamp-2": {
+      "file": "plates/print-brass-lamp-2.webp",
+      "bytes": 26186,
+      "sha256": "8173d8a0141f7748a826caa65923bbb95eaf7912e76a782f045f90064e844496"
+    },
+    "physical-brass-lamp-3": {
+      "file": "plates/physical-brass-lamp-3.webp",
+      "bytes": 99448,
+      "sha256": "b10086fbdfb3324593c42523c1cf4fa2e6bf7d05f36c7e849dbc50ac879c52d8"
+    },
+    "print-brass-lamp-3": {
+      "file": "plates/print-brass-lamp-3.webp",
+      "bytes": 52272,
+      "sha256": "3fc1385cadcbe347ba3f48e5ce0acd183e75c50be4defa7016aa5923a16e7ac2"
+    },
+    "physical-brass-lamp-4": {
+      "file": "plates/physical-brass-lamp-4.webp",
+      "bytes": 130498,
+      "sha256": "82eab592ffc52b3ce799d5452b1de8c46840982534f4ec5fa46202c76ddfd049"
+    },
+    "print-brass-lamp-4": {
+      "file": "plates/print-brass-lamp-4.webp",
+      "bytes": 86090,
+      "sha256": "d99f73b9da2757d5a2c5745548bb0ae6b1396e2ff8b7ba02f20ef443329c8798"
+    },
+    "physical-brass-lamp-5": {
+      "file": "plates/physical-brass-lamp-5.webp",
+      "bytes": 146788,
+      "sha256": "6c4d2fe96463cecef3612e7ab2099498e40fd5425b787e61898e977109e66b2e"
+    },
+    "print-brass-lamp-5": {
+      "file": "plates/print-brass-lamp-5.webp",
+      "bytes": 113068,
+      "sha256": "319128d6ac5f60b84166541394dabb5d4b4d0e37c15ad2dfc46cc23641f92241"
+    },
+    "physical-copper-bench-1": {
+      "file": "plates/physical-copper-bench-1.webp",
+      "bytes": 69630,
+      "sha256": "3468e5185f65ea3a3cea3978b2b6cceb51d38c37243440e434331758297a4c9d"
+    },
+    "print-copper-bench-1": {
+      "file": "plates/print-copper-bench-1.webp",
+      "bytes": 25696,
+      "sha256": "2e39a16375f4addf68d3ddd900c662cedab33e1375b99236af2c98b19d27e230"
+    },
+    "physical-copper-bench-2": {
+      "file": "plates/physical-copper-bench-2.webp",
+      "bytes": 70654,
+      "sha256": "7420824846efe0ea4e74d69117e557fcd64572ed9af961585078062d178b7994"
+    },
+    "print-copper-bench-2": {
+      "file": "plates/print-copper-bench-2.webp",
+      "bytes": 27138,
+      "sha256": "4dfd52eb4e92aebbee1c54944b24e20210cf779d075875b46b3002fd052fd627"
+    },
+    "physical-copper-bench-3": {
+      "file": "plates/physical-copper-bench-3.webp",
+      "bytes": 94076,
+      "sha256": "3d48624dcf30647b57be782719a8567b7d09394d85ecf0cb6f3c1ce567bd15f4"
+    },
+    "print-copper-bench-3": {
+      "file": "plates/print-copper-bench-3.webp",
+      "bytes": 52804,
+      "sha256": "125630093ae3b19eb8fb42915707790c02b24a6dd4af529f04723a130ae0d79c"
+    },
+    "physical-copper-bench-4": {
+      "file": "plates/physical-copper-bench-4.webp",
+      "bytes": 127524,
+      "sha256": "0326f2b1af4b84bfe9913f0547faef393ed652ebbd2eec066a604f45b1d4a059"
+    },
+    "print-copper-bench-4": {
+      "file": "plates/print-copper-bench-4.webp",
+      "bytes": 89626,
+      "sha256": "324fb52b42d63e66b42194054f8fae29e0ab8e137ed5ea6881b2cfc3c44ec861"
+    },
+    "physical-copper-bench-5": {
+      "file": "plates/physical-copper-bench-5.webp",
+      "bytes": 148826,
+      "sha256": "39bfaf43e34a5bea4d06288f7ea23943d81289e61d8fbf4bec8fbb8fd254988d"
+    },
+    "print-copper-bench-5": {
+      "file": "plates/print-copper-bench-5.webp",
+      "bytes": 117218,
+      "sha256": "9a8010aaa94df1b5d841ae00ea82041d7ceec2ad841f2a54a4fc9cb886bc775c"
+    },
+    "physical-copper-window-1": {
+      "file": "plates/physical-copper-window-1.webp",
+      "bytes": 73732,
+      "sha256": "a1179ddcb610d394c5bb1f815ec399eae15c8c536edfd7bc1334e1c3e97d2e20"
+    },
+    "print-copper-window-1": {
+      "file": "plates/print-copper-window-1.webp",
+      "bytes": 22660,
+      "sha256": "2099cbe3c2f34cc5af90724ed3455c5b82a5a3a87ad8650bd4fee4bab1748a6a"
+    },
+    "physical-copper-window-2": {
+      "file": "plates/physical-copper-window-2.webp",
+      "bytes": 74548,
+      "sha256": "bfa0769b4403314a7f50aab05fdd7c12899587cad870b8c2a2044395727ccb32"
+    },
+    "print-copper-window-2": {
+      "file": "plates/print-copper-window-2.webp",
+      "bytes": 23754,
+      "sha256": "b8f015e96ab8e5232f27ef2930e4840c9f342d43c354844dad26ab3bc64ab5cc"
+    },
+    "physical-copper-window-3": {
+      "file": "plates/physical-copper-window-3.webp",
+      "bytes": 97332,
+      "sha256": "ed8470b1a3c8d9d065380c0c8183998a6d711b38c8091bad134993f82923e794"
+    },
+    "print-copper-window-3": {
+      "file": "plates/print-copper-window-3.webp",
+      "bytes": 48722,
+      "sha256": "dfdefaf8fd58467bc4127c8e70391169831ed3746d3fc844fa1c9e044a32b967"
+    },
+    "physical-copper-window-4": {
+      "file": "plates/physical-copper-window-4.webp",
+      "bytes": 127072,
+      "sha256": "9d4f8a54fc2acc757f59e089b87bf622506129bf0d7a765486fda240a706e3be"
+    },
+    "print-copper-window-4": {
+      "file": "plates/print-copper-window-4.webp",
+      "bytes": 80636,
+      "sha256": "9d1ec3cc9d4e8370e08288e80c38421dcb1637ee61dc41cdd1b7f45ddbe796a4"
+    },
+    "physical-copper-window-5": {
+      "file": "plates/physical-copper-window-5.webp",
+      "bytes": 147978,
+      "sha256": "2ae7d9a6ff08b95ba1b77c50f713872306cc72a61c40ace6f1909a19aa76bc89"
+    },
+    "print-copper-window-5": {
+      "file": "plates/print-copper-window-5.webp",
+      "bytes": 107640,
+      "sha256": "3d5bafe477887ad2968e9069a351e8507c4bcf624b739ce4e46fed0571ce3c34"
+    },
+    "physical-copper-lamp-1": {
+      "file": "plates/physical-copper-lamp-1.webp",
+      "bytes": 76298,
+      "sha256": "4feebeceb78ca0fd616a087db089836b9cd238a777168cb024ca9b6964d4c675"
+    },
+    "print-copper-lamp-1": {
+      "file": "plates/print-copper-lamp-1.webp",
+      "bytes": 25016,
+      "sha256": "4d3ca6157650a8fc25b40f66f1b125dcce7bf2357c9fc1636f64af756ac53460"
+    },
+    "physical-copper-lamp-2": {
+      "file": "plates/physical-copper-lamp-2.webp",
+      "bytes": 78306,
+      "sha256": "ff997201824f99fa88138898ded7c3435572ccc8e711a79038d1047f09a38f15"
+    },
+    "print-copper-lamp-2": {
+      "file": "plates/print-copper-lamp-2.webp",
+      "bytes": 26470,
+      "sha256": "3488075f949ee493e620bcb88caca010bc9aaa6007ba607205207eb9f0e4aa5f"
+    },
+    "physical-copper-lamp-3": {
+      "file": "plates/physical-copper-lamp-3.webp",
+      "bytes": 95704,
+      "sha256": "9024d96299350ba0a04e671f652d95154cd631452b042d713c68a6c1c6c5747a"
+    },
+    "print-copper-lamp-3": {
+      "file": "plates/print-copper-lamp-3.webp",
+      "bytes": 51804,
+      "sha256": "23b84206ccdeff834bc0551420787102318b684a2e74201d4198895b37b1022b"
+    },
+    "physical-copper-lamp-4": {
+      "file": "plates/physical-copper-lamp-4.webp",
+      "bytes": 127182,
+      "sha256": "5d444d909964cc2dd07d5b9867c47d78fc3f2b34cf44ed1b6d811c4d56be837d"
+    },
+    "print-copper-lamp-4": {
+      "file": "plates/print-copper-lamp-4.webp",
+      "bytes": 84736,
+      "sha256": "307a506d84792a0cf1b6e6a849bc4f5c31b7ef9947952b570053319c3eeb6b35"
+    },
+    "physical-copper-lamp-5": {
+      "file": "plates/physical-copper-lamp-5.webp",
+      "bytes": 144178,
+      "sha256": "ba76ee9f909e60757ffcb3e7d59bfdf498174dcf2edaaf309b3dd53a7d42bc72"
+    },
+    "print-copper-lamp-5": {
+      "file": "plates/print-copper-lamp-5.webp",
+      "bytes": 112338,
+      "sha256": "cced36e231d9e3e1ca882176aaac427643247189fd8c138c1ff6095aca9d5f6e"
+    },
+    "physical-nickel-bench-1": {
+      "file": "plates/physical-nickel-bench-1.webp",
+      "bytes": 65396,
+      "sha256": "dfbabcdbb00df9df7d46163fa4d14e5ea971bafe3e01a54caa5d17a0340418be"
+    },
+    "print-nickel-bench-1": {
+      "file": "plates/print-nickel-bench-1.webp",
+      "bytes": 22846,
+      "sha256": "550077c422348269bb198363fad4356f693ae8f8da8dc8bfee8f136e2a11f6e1"
+    },
+    "physical-nickel-bench-2": {
+      "file": "plates/physical-nickel-bench-2.webp",
+      "bytes": 67154,
+      "sha256": "37bcbbbcf57c89b3fa06cdf6b868b41c247bee9d17ebe50805cddda3bdac5041"
+    },
+    "print-nickel-bench-2": {
+      "file": "plates/print-nickel-bench-2.webp",
+      "bytes": 24114,
+      "sha256": "e7020628a7ee8397f7c9b390558862208d37d4daa7380e823b2b7073e2f9cd2f"
+    },
+    "physical-nickel-bench-3": {
+      "file": "plates/physical-nickel-bench-3.webp",
+      "bytes": 85146,
+      "sha256": "403c58e91791717f23048923abdf15080c9e7be7c1b6f8446ed3af7f33dd7c1b"
+    },
+    "print-nickel-bench-3": {
+      "file": "plates/print-nickel-bench-3.webp",
+      "bytes": 47428,
+      "sha256": "c654f2d36a6acdf3635b322b4ef8c7b9381b5781ebe51a549359f7d6bc340c89"
+    },
+    "physical-nickel-bench-4": {
+      "file": "plates/physical-nickel-bench-4.webp",
+      "bytes": 117908,
+      "sha256": "42d23b890e01eafb75357b51c1968164698a238948f537d35f99bda2997ccafb"
+    },
+    "print-nickel-bench-4": {
+      "file": "plates/print-nickel-bench-4.webp",
+      "bytes": 84002,
+      "sha256": "2f3794dbc8d5f705d50f9bbdf46fbe832b663a4a85b8684be00dd8cdd803923d"
+    },
+    "physical-nickel-bench-5": {
+      "file": "plates/physical-nickel-bench-5.webp",
+      "bytes": 137640,
+      "sha256": "aca7e17c30cdb6f1010e590691b36f52856864a4b9154f7ca3c69cf6b7a3306e"
+    },
+    "print-nickel-bench-5": {
+      "file": "plates/print-nickel-bench-5.webp",
+      "bytes": 109126,
+      "sha256": "ef6e13fcf165b3606cf3e8622000203a852778303e6c9a7da51efc1e23b37143"
+    },
+    "physical-nickel-window-1": {
+      "file": "plates/physical-nickel-window-1.webp",
+      "bytes": 70462,
+      "sha256": "e20842ff6595ae4841dd556e71e1aaeebcb904064e000c1255190117682069e2"
+    },
+    "print-nickel-window-1": {
+      "file": "plates/print-nickel-window-1.webp",
+      "bytes": 21158,
+      "sha256": "21d87bb09cde70f80c57501e3a8cec5c174fc6bb404b013ef8e810b5221c18c5"
+    },
+    "physical-nickel-window-2": {
+      "file": "plates/physical-nickel-window-2.webp",
+      "bytes": 71820,
+      "sha256": "95b803055dd1ca221990be18a8504282a9e140870af344698368a7a5595c23ca"
+    },
+    "print-nickel-window-2": {
+      "file": "plates/print-nickel-window-2.webp",
+      "bytes": 21776,
+      "sha256": "f79ab9add1054ba4994d561b6bbf17b6640e9e2923299753f4449d195026f047"
+    },
+    "physical-nickel-window-3": {
+      "file": "plates/physical-nickel-window-3.webp",
+      "bytes": 92142,
+      "sha256": "35015f8fd5b76a77d1a9f78217eda99a737eae8c210ff437909f9b8e5407e5cd"
+    },
+    "print-nickel-window-3": {
+      "file": "plates/print-nickel-window-3.webp",
+      "bytes": 46464,
+      "sha256": "8ce0c8197745596616332adcba2bc1d47b5530cca851f389417e3cb6f90641c9"
+    },
+    "physical-nickel-window-4": {
+      "file": "plates/physical-nickel-window-4.webp",
+      "bytes": 122138,
+      "sha256": "4b91e748b3d2b4516fa8d93b32833edc8d8f3388e3c30621a4b344393b5cb6d0"
+    },
+    "print-nickel-window-4": {
+      "file": "plates/print-nickel-window-4.webp",
+      "bytes": 79554,
+      "sha256": "80ebb80444bd1d95850afeedf3af10c4958c2dde1c711e55f141d1f7129affbe"
+    },
+    "physical-nickel-window-5": {
+      "file": "plates/physical-nickel-window-5.webp",
+      "bytes": 139712,
+      "sha256": "681cb8f42b5939e560446606f8b7ca23615cf5455b711ab31ffaea19c7c35692"
+    },
+    "print-nickel-window-5": {
+      "file": "plates/print-nickel-window-5.webp",
+      "bytes": 108494,
+      "sha256": "baeeb38fd8d6b840814b5761e9124217d09a9e5168d821916ef21b3eff19f46d"
+    },
+    "physical-nickel-lamp-1": {
+      "file": "plates/physical-nickel-lamp-1.webp",
+      "bytes": 71638,
+      "sha256": "0159986a5015db7dca00746aa892b01203a66c46949752b925091d653117ce5b"
+    },
+    "print-nickel-lamp-1": {
+      "file": "plates/print-nickel-lamp-1.webp",
+      "bytes": 23356,
+      "sha256": "1a0cc96327f31b8bed573a1e888b712405f38ae07307db640f9f8742de732092"
+    },
+    "physical-nickel-lamp-2": {
+      "file": "plates/physical-nickel-lamp-2.webp",
+      "bytes": 74034,
+      "sha256": "251c55e850f095b5ae93ec09c99f2ce5e3cb1c5338055fe23f4eb9ddfa9d1613"
+    },
+    "print-nickel-lamp-2": {
+      "file": "plates/print-nickel-lamp-2.webp",
+      "bytes": 24944,
+      "sha256": "162dcee579728baa15bc06f7df8865cb30f76b609ac06bfb8c45928c47203429"
+    },
+    "physical-nickel-lamp-3": {
+      "file": "plates/physical-nickel-lamp-3.webp",
+      "bytes": 95174,
+      "sha256": "2806213a5d3ee923ec2ce5011e9dbdc2b32e4f48dca756822312130313207376"
+    },
+    "print-nickel-lamp-3": {
+      "file": "plates/print-nickel-lamp-3.webp",
+      "bytes": 49250,
+      "sha256": "ad4e7074cc951b1ce686520c0c09a27afc21d7bb1ccfd21994a48171391b75f8"
+    },
+    "physical-nickel-lamp-4": {
+      "file": "plates/physical-nickel-lamp-4.webp",
+      "bytes": 124534,
+      "sha256": "db9a8cba7380545f5ad2a477fb9f942385e111fd46b8b1e66db04d43e9ece654"
+    },
+    "print-nickel-lamp-4": {
+      "file": "plates/print-nickel-lamp-4.webp",
+      "bytes": 83478,
+      "sha256": "29b062438ac83edea13caa40d11c9c3957fc0463688e1718a8ec94344c2e89bc"
+    },
+    "physical-nickel-lamp-5": {
+      "file": "plates/physical-nickel-lamp-5.webp",
+      "bytes": 141216,
+      "sha256": "e8f680e53e08769d087c7ec4ca3021f78de321d10d3257f41b90cf8ebe12f6a0"
+    },
+    "print-nickel-lamp-5": {
+      "file": "plates/print-nickel-lamp-5.webp",
+      "bytes": 110566,
+      "sha256": "882c333096f93f730a647486fc3b1b5a42294f3197f972e36f10214e0c25f793"
+    }
+  }
+}

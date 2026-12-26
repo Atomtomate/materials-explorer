@@ -1,0 +1,35 @@
+{
+  "model": "nocturne.cabinet@1",
+  "values": {
+    "scene.lighting": "window",
+    "scene.yawDeg": 0,
+    "scene.view": "cabinet",
+    "frame.wood": "table",
+    "backing.hide": "forest",
+    "backing.roughness": 0.58,
+    "materials.hardware.alloy": "copper",
+    "materials.hardware.wear": 0.5,
+    "materials.hardware.roughness": 0.225,
+    "handles.left.alloy": null,
+    "handles.left.wear": 0.75,
+    "handles.left.roughness": null,
+    "handles.left.angleDeg": 35,
+    "handles.right.alloy": null,
+    "handles.right.wear": 0.15,
+    "handles.right.roughness": null,
+    "handles.right.angleDeg": 0,
+    "plaque.alloy": "brass",
+    "plaque.wear": 0.5,
+    "plaque.roughness": 0.31,
+    "plaque.label": "Music",
+    "dial.alloy": "brass",
+    "dial.label": "Halden Row",
+    "ornaments.alloy": "brass",
+    "ornaments.enamel": "teal",
+    "ornaments.jewel": "ruby",
+    "ornaments.relief": "raised"
+  },
+  "locks": [
+    "scene.lighting"
+  ]
+}

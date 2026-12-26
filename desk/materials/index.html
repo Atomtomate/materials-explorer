@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
+<title>Materials Explorer · Light and wear</title><link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="workshop.css">
+</head>
+<body><main>
+<header>
+ <svg class="seal" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="24" stroke-dasharray="1 3"/><ellipse cx="32" cy="32" rx="13" ry="27" transform="rotate(42 32 32)"/><path fill="currentColor" d="M32 10 34 29 50 32 34 34 32 54 30 34 14 32 30 29Z"/><circle cx="21" cy="47" r="3" fill="currentColor"/></svg>
+ <div><small>Materials Explorer</small><h1>Materials <i>workshop</i></h1></div>
+ <nav><a href="#stocks">Surfaces <span>↓</span></a><a href="#findings">Findings <span>↓</span></a><a class="desk" href="studio/library/browse.html" target="_blank" rel="noopener">Library ↗</a></nav>
+</header>
+<div class="studio-routes" role="navigation" aria-label="Materials explorer" data-full-workspace>
+ <a href="studio/library/browse.html">Design library</a>
+ <a href="studio/index.html">Cabinet</a>
+ <a href="studio/library/index.html">Instrument</a>
+ <a href="studio/index.html?panel=surfaces">Edit surfaces</a>
+ <span aria-current="page">Light direction &amp; wear</span>
+ <a href="studio/studies.html#textures">Texture maps</a>
+</div>
+<section class="compare" aria-label="Compare the Music instruments">
+ <div class="toolbar">
+ <div class="pair" id="view"><button value="both" aria-pressed="true" class="both">Both</button><button value="a">A</button><button value="b">B</button></div>
+ <div class="pair" id="zoom"><button value="full" aria-pressed="true">Whole</button><button value="edge">Rim</button><button value="lens">Glass</button><button value="label">Plate</button><button value="wood">Wood</button></div>
+ <button id="reset" title="Return to the first two studies">↺ &nbsp;Reset</button>
+ </div>
+ <div class="bench" id="viewers" data-mode="both"></div>
+ <div class="tools">
+ <div class="lamp">
+  <small>Light</small>
+  <div class="pair" id="angle" aria-label="Lamp position"><button value="0" aria-label="Light from upper left" title="Upper left">↖</button><button value="1" aria-label="Light from upper right" title="Upper right">↗</button><button value="2" aria-label="Light from the front" title="Front">⊙</button><button value="3" aria-label="Light from lower right" title="Lower right">↘</button><button value="4" aria-label="Light from lower left" title="Lower left">↙</button></div>
+  <p>Drag on either dial to move the lamp.</p>
+ </div>
+ <div class="aging">
+ <label for="wear"><small>Wear</small> <output id="age">60%</output></label><input id="wear" type="range" min="0" max="100" step="1" value="60">
+ <label class="lock"><input id="clean" type="checkbox"> Keep A clean</label>
+ </div>
+ </div>
+ <div class="tests">
+ <span>Try a comparison</span>
+ <button data-test="age">Before &amp; after wear</button>
+ <button data-test="build">Plate &amp; cast relief</button>
+ <button data-test="moving">Live &amp; baked light</button>
+ <button data-test="craft">Engraved &amp; cast</button>
+ </div>
+</section>
+<section class="stocks" id="stocks">
+ <small>02 &nbsp; / &nbsp; The cabinet</small>
+ <h2>Wear at <i>arm’s length</i></h2>
+ <p>Drag across a surface to compare the first finish on the left with the new one on the right. Each panel shows the material without the lettering.</p>
+ <div class="samples">
+  <div><h3>Brass</h3><div class="sample lathe" role="img" aria-label="Old and new brass plates"><i></i></div><p>Metal shows through along the chamfer. The screw well traps blue-green deposits.</p></div>
+  <div><h3>Leather</h3><div class="sample hide" role="img" aria-label="Old and new leather"><i></i></div><p>The dye breaks along the folds. A pale cut exposes a different colour under the grain.</p></div>
+  <div><h3>Walnut</h3><div class="sample drawer" role="img" aria-label="Old and new walnut drawer"><i></i></div><p>Scratches cut across the fibres. The shell pull casts a shadow on the rail.</p></div>
+ </div>
+ <div class="split"><button data-reveal="0">Worn</button><input id="reveal" type="range" min="0" max="100" step="1" value="28" aria-label="Share of original finish"><button data-reveal="100">Original</button></div>
+</section>
+<section id="findings">
+ <small>03 &nbsp; / &nbsp; Construction notes</small>
+ <h2>What earns <i>the detail?</i></h2>
+ <div class="notes">
+ <article><h3>Deep joints</h3><p>Cut the case in layers. Set the deepest dark under the lip, then let a fine glint catch the facing edge. These two marks survive when the whole cabinet shrinks to a phone.</p></article>
+ <article><h3>Different reflections</h3><p>Run a narrow highlight along the grooves of the brass. Give the varnish a broader reflection, and let the leather fall away. On glass, keep the brightest reflection off the name.</p></article>
+ <article><h3>Uneven wear</h3><p>Polish the rim where a thumb would turn it. Darken the screw wells, scuff the rail and leave the centre of the plate alone. Preserve the difference between polished metal and a scratch through varnish.</p></article>
+ </div>
+ <div class="details"><p>To change the wood, metal or engraving independently, open the cabinet editor. The lighting study keeps these decisions fixed for comparison.</p>
+ <a href="studio/index.html?panel=surfaces">Edit cabinet surfaces →</a></div>
+</section>
+</main><script src="workshop.js"></script></body></html>

@@ -1,0 +1,56 @@
+{
+  "units": {"length":"mm","angle":"deg","output":"px"},
+  "orientation": "+X right, +Y up, +Z toward the viewer",
+  "rotation": "Right-handed Euler XYZ in degrees. Scale first, then rotate around X, Y, Z in that order, then translate in the parent frame.",
+  "seed": 23,
+  "views": {
+    "gauge": {"centerMm":[0,0,6],"spanMm":88,"rollDeg":0},
+    "movement": {"centerMm":[20,0,8],"spanMm":40,"rollDeg":0,"withoutPlatesMm":[9,0,8]}
+  },
+  "hosts": [
+    {
+      "id":"cuff","version":1,"name":"Wrist cuff","component":"nocturne.cuff@1",
+      "description":"Curved leather with cut edges and seated fittings.",
+      "sockets":[{"id":"instrument","frame":"mount.back","originMm":[0,0,0],"rotationDeg":[0,0,0]}],
+      "slots":[
+        {"id":"hardware","type":"metal"},
+        {"id":"leather","type":"leather"},
+        {"id":"leatherEdge","type":"leather"},
+        {"id":"thread","type":"textile"},
+        {"id":"steel","type":"metal"},
+        {"id":"shadow","type":"matte"},
+        {"id":"ground","type":"matte"}
+      ],
+      "full":{"centerMm":[0,0,0],"spanMm":150,"rollDeg":-7},
+      "defaults":{"scene.yawDeg":10,"scene.tiltDeg":-18},
+      "output":{"width":1200,"height":600}
+    },
+    {
+      "id":"control","version":1,"name":"Control","component":"nocturne.control@1",
+      "description":"A two-to-one interface control shown at 96 by 48 pixels.",
+      "sockets":[{"id":"instrument","frame":"mount.back","originMm":[0,0,0],"rotationDeg":[0,0,0]}],
+      "slots":[{"id":"ground","type":"matte"}],
+      "full":{"centerMm":[0,0,6],"spanMm":94,"rollDeg":0},
+      "defaults":{"scene.yawDeg":0,"scene.tiltDeg":0},
+      "output":{"width":96,"height":48}
+    },
+    {
+      "id":"cabinet","version":1,"name":"Music cabinet","component":"nocturne.cabinet-host@1",
+      "description":"A timber music cabinet with a leather backing and metal fittings.",
+      "sockets":[{"id":"instrument","frame":"mount.back","originMm":[0,0,0],"rotationDeg":[0,0,0]}],
+      "slots":[
+        {"id":"hardware","type":"metal"},
+        {"id":"leather","type":"leather"},
+        {"id":"leatherEdge","type":"leather"},
+        {"id":"thread","type":"textile"},
+        {"id":"steel","type":"metal"},
+        {"id":"shadow","type":"matte"},
+        {"id":"wood","type":"wood"},
+        {"id":"ground","type":"matte"}
+      ],
+      "full":{"centerMm":[0,-12,0],"spanMm":250,"rollDeg":0},
+      "defaults":{"scene.yawDeg":0,"scene.tiltDeg":0},
+      "output":{"width":1200,"height":600}
+    }
+  ]
+}

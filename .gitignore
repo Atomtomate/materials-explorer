@@ -1,0 +1,26 @@
+# Working data, local dependencies and renderer caches
+.work/
+.qa/
+.cache/
+.pnpm-store/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Local research sources and generated review exports
+.reference/
+**/patterns/references/
+*.blend
+*.blend[0-9]
+*.zip
+*.glb
+*.pdf
+/output/nocturne/reference-review.html
+/output/nocturne/*comparison*.png
+/output/nocturne/Surface-lighting.png

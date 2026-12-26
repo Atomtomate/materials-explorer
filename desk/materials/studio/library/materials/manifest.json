@@ -1,0 +1,110 @@
+[
+  {
+    "id": "brass",
+    "version": 1,
+    "type": "metal",
+    "name": "Handled brass",
+    "linearRGB": [0.910, 0.778, 0.423],
+    "oxideRGB": [0.114, 0.048, 0.013],
+    "reflectance": "Cu70Zn30 normal incidence in air, D65 and CIE 1931. See studio/reflectance.md.",
+    "mapping": {
+      "space": "Object",
+      "projection": "Local XY with Z shear on the sides",
+      "scaleMm": [128, 48],
+      "offset": [0.512, 0.473],
+      "shear": [0.39, 0.58]
+    },
+    "maps": [
+      {"id":"worked", "file":"rub-data.png", "space":"Non-Color", "channels":["height", "roughness", "retained metal"]}
+    ],
+    "inputs": [
+      {"id":"service", "license":"Project recipe", "review":"Trial", "use":"Conductor and deposit model. No lit coupon images."},
+      {"id":"worked", "license":"Project recipe", "review":"Trial", "use":"Packed linear data only. Pit depth, roughness and coverage inferred from photographs."},
+      {"id":"wine", "license":"CC0", "review":"Reference", "use":"Cleveland Museum of Art 2000.1001.1, fine spotting."},
+      {"id":"door", "license":"CC0", "review":"Reference", "use":"Cleveland Museum of Art 1964.33, polish strokes."},
+      {"id":"vessel", "license":"CC0", "review":"Reference", "use":"Cleveland Museum of Art 1939.425, fine marks."},
+      {"id":"jug", "license":"CC0", "review":"Reference", "use":"Cleveland Museum of Art 1985.22, colour study in the source recipe only."}
+    ],
+    "limitations": "The clean conductor is calculated. Local relief, alloy history and coating thickness are artistic approximations. Heavy deposits can compete with lettering."
+  },
+  {
+    "id":"copper", "version":1, "type":"metal", "name":"Red copper", "recipe":"brass",
+    "linearRGB":[0.945, 0.432, 0.215], "oxideRGB":[0.078, 0.023, 0.013],
+    "limitations":"Approximate linear colour. The wear field is borrowed from brass."
+  },
+  {
+    "id":"nickel", "version":1, "type":"metal", "name":"White nickel", "recipe":"brass",
+    "linearRGB":[0.663, 0.689, 0.735], "oxideRGB":[0.064, 0.063, 0.058],
+    "limitations":"Approximate linear colour. The wear field is borrowed from brass."
+  },
+  {
+    "id": "saddle",
+    "version": 1,
+    "type": "leather",
+    "name": "Saddle brown",
+    "linearRGB": [0.064, 0.022, 0.010],
+    "napRGB": [0.232, 0.107, 0.045],
+    "mapping": {
+      "space":"Object",
+      "projection":"Local XY with Z shear. One tooling field per insert.",
+      "scaleMm":[182, 77.2],
+      "offset":[0.5, 0.5],
+      "shear":[0.14, 0.21],
+      "grainMm":0.67
+    },
+    "strapMapping": {
+      "space":"Object",
+      "projection":"Interior grain crop for straps. The cabinet alone uses the full tooling field.",
+      "scaleMm":[465, 218],
+      "offset":[0.5, 0.5],
+      "shear":[0.12, 0.21]
+    },
+    "maps":[
+      {"id":"skin", "file":"leatherwork.png", "space":"Non-Color", "channels":["pressed height and cuts", "roughness", "gilding coverage"]}
+    ],
+    "inputs":[
+      {"id":"skin", "license":"Project recipe", "review":"Trial", "use":"Tooling, cuts and local roughness. The dye is rebuilt from the linear palette."},
+      {"id":"hide-hub", "license":"Project asset", "review":"Detail only", "use":"Generated stock. Only the packed relief and roughness estimates contribute. The original highlights are excluded from the colour."}
+    ],
+    "limitations":"Grain and cut fibres are procedural. The tooling mask belongs to a single panel and should not repeat across a continuous hide."
+  },
+  {
+    "id":"forest", "version":1, "type":"leather", "name":"Bottle green", "recipe":"saddle",
+    "linearRGB":[0.015, 0.072, 0.047], "napRGB":[0.186, 0.132, 0.063]
+  },
+  {
+    "id":"oxblood", "version":1, "type":"leather", "name":"Oxblood", "recipe":"saddle",
+    "linearRGB":[0.123, 0.012, 0.013], "napRGB":[0.318, 0.090, 0.043]
+  },
+  {
+    "id":"wood", "version":1, "type":"wood", "name":"Worn tabletop",
+    "mapping":{"space":"Object","projection":"Local XY with Z shear","scaleMm":[338,202.8],"offset":[0.51,0.51],"shear":[0.26,0.47]},
+    "maps":[
+      {"id":"table", "file":"timber.png", "space":"sRGB", "channels":["red", "green", "blue"]},
+      {"id":"table", "file":"timber-maps.png", "space":"Non-Color", "channels":["height", "roughness", "coat weight"]}
+    ],
+    "inputs":[
+      {"id":"table","license":"Project recipe","review":"Candidate","use":"Photographic grain plus sparse procedural damage. Species unspecified."},
+      {"id":"wood_table_worn","license":"CC0","review":"Reference","use":"Poly Haven, Dimitrios Savva and Rico Cilliers. Long grain and pores."},
+      {"id":"fine_grained_wood","license":"CC0","review":"Detail only","use":"Poly Haven, Rob Tuytel. Fine transverse scuffs."},
+      {"id":"walnut-hub","license":"Project asset","review":"Rejected","use":"Only contributes to the abrasion mask in the table recipe."},
+      {"id":"oak-hub","license":"Project asset","review":"Rejected","use":"Only contributes to the abrasion mask in the table recipe."}
+    ],
+    "limitations":"Stained interpretation of a worn table. The species is unknown and the scan has a finite extent."
+  },
+  {"id":"face", "version":1, "type":"enamel", "name":"Midnight enamel", "linearRGB":[0.004,0.014,0.020]},
+  {"id":"pointer", "version":1, "type":"enamel", "name":"Vermilion hand", "linearRGB":[0.92,0.066,0.009]},
+  {"id":"cover", "version":1, "type":"glass", "name":"Clear watch glass", "ior":1.49, "limitations":"Thin optical cover. Reflections are reduced at frontal angles to keep the scale clear."},
+  {"id":"movement", "version":1, "type":"metal", "name":"Oiled bronze", "recipe":"brass", "linearRGB":[0.605,0.300,0.096], "oxideRGB":[0.059,0.022,0.009]},
+  {"id":"steel", "version":1, "type":"metal", "name":"Polished steel", "recipe":"brass", "linearRGB":[0.426,0.506,0.588], "oxideRGB":[0.029,0.034,0.045]},
+  {"id":"shadow", "version":1, "type":"matte", "name":"Carbon black", "linearRGB":[0.004,0.003,0.005]},
+  {"id":"ivory", "version":1, "type":"enamel", "name":"Ivory enamel", "linearRGB":[0.934,0.777,0.456]},
+  {"id":"jewel", "version":1, "type":"gemstone", "name":"Ruby bearing", "linearRGB":[0.355,0.003,0.011]},
+  {"id":"leatherEdge", "version":1, "type":"leather", "name":"Cut hide", "recipe":"saddle", "mapping":{"space":"Object","fibreMm":0.28}},
+  {"id":"thread", "version":1, "type":"textile", "name":"Waxed linen", "linearRGB":[0.562,0.294,0.105]},
+  {
+    "id":"ground", "version":1, "type":"matte", "name":"Charcoal slate",
+    "linearRGB":[0.015,0.021,0.027],
+    "bench":{"host":"cuff","recipe":"wood","wearMm":[2.4,29],"use":"Fine cuts from the table height map supply shallow relief under the cuff."}
+  }
+]

@@ -1,0 +1,161 @@
+{
+  "model": "nocturne.scene@1",
+  "values": {
+    "scene.host": "control",
+    "scene.view": "full",
+    "scene.yawDeg": 0,
+    "scene.tiltDeg": 0,
+    "gauge.reading": 65,
+    "gauge.construction": 1,
+    "gauge.ornament": "sparse",
+    "gauge.label": "VOLUME",
+    "presentation.style": "physical",
+    "materials.alloy": "brass",
+    "materials.wear": 0.5,
+    "materials.roughness": 0.225,
+    "materials.leather": "saddle",
+    "materials.leatherRoughness": 0.58,
+    "gauge.alloy": null,
+    "gauge.wear": null,
+    "gauge.roughness": null,
+    "environment.id": "bench",
+    "light.azimuthDeg": null,
+    "light.elevationDeg": null,
+    "light.power": null,
+    "light.sizeMm": null,
+    "light.kelvin": null,
+    "light.fill": null,
+    "medium.density": null
+  },
+  "locks": [
+    "materials.alloy",
+    "materials.leather",
+    "gauge.alloy"
+  ],
+  "instances": [
+    {
+      "id": "host",
+      "parent": null,
+      "component": "nocturne.control@1",
+      "socket": null,
+      "frame": null,
+      "transform": {
+        "translationMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "bindings": {
+        "ground": {
+          "id": "ground",
+          "version": 1
+        }
+      },
+      "overrides": {}
+    },
+    {
+      "id": "gauge",
+      "parent": "host",
+      "component": "nocturne.gauge@1",
+      "socket": "instrument",
+      "frame": "mount.back",
+      "transform": {
+        "translationMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "bindings": {
+        "housing": {
+          "id": "brass",
+          "version": 1
+        },
+        "face": {
+          "id": "face",
+          "version": 1
+        },
+        "pointer": {
+          "id": "pointer",
+          "version": 1
+        },
+        "cover": {
+          "id": "cover",
+          "version": 1
+        },
+        "movement": {
+          "id": "movement",
+          "version": 1
+        },
+        "steel": {
+          "id": "steel",
+          "version": 1
+        },
+        "shadow": {
+          "id": "shadow",
+          "version": 1
+        },
+        "ivory": {
+          "id": "ivory",
+          "version": 1
+        },
+        "jewel": {
+          "id": "jewel",
+          "version": 1
+        }
+      },
+      "overrides": {
+        "gauge.reading": 65,
+        "gauge.construction": 1,
+        "gauge.ornament": "sparse",
+        "gauge.label": "VOLUME"
+      }
+    }
+  ],
+  "materials": {
+    "alloy": {
+      "id": "brass",
+      "version": 1
+    },
+    "leather": {
+      "id": "saddle",
+      "version": 1
+    }
+  },
+  "environment": {
+    "id": "bench",
+    "version": 1,
+    "reference": null
+  },
+  "camera": {
+    "view": "full",
+    "yawDeg": 0,
+    "tiltDeg": 0,
+    "projection": "orthographic",
+    "centerMm": [
+      0,
+      0,
+      6
+    ],
+    "spanMm": 94,
+    "rollDeg": 0
+  },
+  "output": {
+    "width": 96,
+    "height": 48
+  },
+  "seed": 23
+}

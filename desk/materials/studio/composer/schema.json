@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nocturne music cabinet",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model",
+    "values",
+    "locks"
+  ],
+  "properties": {
+    "model": {
+      "const": "nocturne.cabinet@1"
+    },
+    "values": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene.lighting",
+        "scene.yawDeg",
+        "scene.view",
+        "frame.wood",
+        "backing.hide",
+        "backing.roughness",
+        "materials.hardware.alloy",
+        "materials.hardware.wear",
+        "materials.hardware.roughness",
+        "handles.left.alloy",
+        "handles.left.wear",
+        "handles.left.roughness",
+        "handles.left.angleDeg",
+        "handles.right.alloy",
+        "handles.right.wear",
+        "handles.right.roughness",
+        "handles.right.angleDeg",
+        "plaque.alloy",
+        "plaque.wear",
+        "plaque.roughness",
+        "plaque.label",
+        "dial.alloy",
+        "dial.label",
+        "ornaments.alloy",
+        "ornaments.enamel",
+        "ornaments.jewel",
+        "ornaments.relief"
+      ],
+      "properties": {
+        "scene.lighting": {
+          "type": "string",
+          "title": "Lighting",
+          "description": "Light the whole assembly with a named rig.",
+          "default": "window",
+          "enum": [
+            "window",
+            "lamp",
+            "rake",
+            "flat"
+          ]
+        },
+        "scene.yawDeg": {
+          "type": "integer",
+          "title": "Camera yaw",
+          "description": "Rotate the view around the selected focus.",
+          "default": 0,
+          "minimum": -24,
+          "maximum": 24,
+          "multipleOf": 1
+        },
+        "scene.view": {
+          "type": "string",
+          "title": "View",
+          "description": "Choose a fixed orthographic frame.",
+          "default": "cabinet",
+          "enum": [
+            "cabinet",
+            "dial",
+            "left",
+            "right",
+            "ornament",
+            "plaque"
+          ]
+        },
+        "frame.wood": {
+          "type": "string",
+          "title": "Wood",
+          "description": "Change the timber grain and colour.",
+          "default": "table",
+          "enum": [
+            "table",
+            "plain"
+          ]
+        },
+        "backing.hide": {
+          "type": "string",
+          "title": "Leather",
+          "description": "Colour the leather backing.",
+          "default": "forest",
+          "enum": [
+            "forest",
+            "oxblood"
+          ]
+        },
+        "backing.roughness": {
+          "type": "number",
+          "title": "Leather roughness",
+          "description": "Higher values spread reflections across the hide.",
+          "default": 0.58,
+          "minimum": 0.1,
+          "maximum": 0.95,
+          "multipleOf": 0.01
+        },
+        "materials.hardware.alloy": {
+          "type": "string",
+          "title": "Alloy",
+          "description": "Choose the base metal. Applies to both handles unless overridden.",
+          "default": "brass",
+          "enum": [
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "materials.hardware.wear": {
+          "type": "number",
+          "title": "Wear",
+          "description": "Move from clean metal through daily use to storage wear. Applies to both handles unless overridden.",
+          "default": 0.5,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "materials.hardware.roughness": {
+          "type": "number",
+          "title": "Roughness",
+          "description": "Higher values soften the reflections. Applies to both handles unless overridden.",
+          "default": 0.225,
+          "minimum": 0.05,
+          "maximum": 0.95,
+          "multipleOf": 0.005
+        },
+        "handles.left.alloy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "title": "Alloy",
+          "description": "Choose the base metal. Use null to inherit from shared hardware.",
+          "default": null,
+          "enum": [
+            null,
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "handles.left.wear": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Wear",
+          "description": "Move from clean metal through daily use to storage wear. Use null to inherit from shared hardware.",
+          "default": null,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "handles.left.roughness": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Roughness",
+          "description": "Higher values soften the reflections. Use null to inherit from shared hardware.",
+          "default": null,
+          "minimum": 0.05,
+          "maximum": 0.95,
+          "multipleOf": 0.005
+        },
+        "handles.left.angleDeg": {
+          "type": "integer",
+          "title": "Hinge angle",
+          "description": "Set the handle opening angle.",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 80,
+          "multipleOf": 1
+        },
+        "handles.right.alloy": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "title": "Alloy",
+          "description": "Choose the base metal. Use null to inherit from shared hardware.",
+          "default": null,
+          "enum": [
+            null,
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "handles.right.wear": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Wear",
+          "description": "Move from clean metal through daily use to storage wear. Use null to inherit from shared hardware.",
+          "default": null,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "handles.right.roughness": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "title": "Roughness",
+          "description": "Higher values soften the reflections. Use null to inherit from shared hardware.",
+          "default": null,
+          "minimum": 0.05,
+          "maximum": 0.95,
+          "multipleOf": 0.005
+        },
+        "handles.right.angleDeg": {
+          "type": "integer",
+          "title": "Hinge angle",
+          "description": "Set the handle opening angle.",
+          "default": 0,
+          "minimum": 0,
+          "maximum": 80,
+          "multipleOf": 1
+        },
+        "plaque.alloy": {
+          "type": "string",
+          "title": "Alloy",
+          "description": "Choose the base metal.",
+          "default": "brass",
+          "enum": [
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "plaque.wear": {
+          "type": "number",
+          "title": "Wear",
+          "description": "Move from clean metal through daily use to storage wear.",
+          "default": 0.5,
+          "minimum": 0,
+          "maximum": 1,
+          "multipleOf": 0.01
+        },
+        "plaque.roughness": {
+          "type": "number",
+          "title": "Roughness",
+          "description": "Higher values soften the reflections.",
+          "default": 0.31,
+          "minimum": 0.05,
+          "maximum": 0.95,
+          "multipleOf": 0.005
+        },
+        "plaque.label": {
+          "type": "string",
+          "title": "Lettering",
+          "description": "Set up to 18 characters or leave blank to hide.",
+          "default": "Music",
+          "maxLength": 18,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029\\ud800-\\udfff]*$"
+        },
+        "dial.alloy": {
+          "type": "string",
+          "title": "Bezel alloy",
+          "description": "Choose the metal around the dial.",
+          "default": "brass",
+          "enum": [
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "dial.label": {
+          "type": "string",
+          "title": "Lettering",
+          "description": "Set up to 18 characters or leave blank to hide.",
+          "default": "Halden Row",
+          "maxLength": 18,
+          "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029\\ud800-\\udfff]*$"
+        },
+        "ornaments.alloy": {
+          "type": "string",
+          "title": "Ornament alloy",
+          "description": "Choose the metal of the decorative fittings.",
+          "default": "brass",
+          "enum": [
+            "brass",
+            "copper",
+            "nickel"
+          ]
+        },
+        "ornaments.enamel": {
+          "type": "string",
+          "title": "Enamel",
+          "description": "Colour the enamel on both wings.",
+          "default": "teal",
+          "enum": [
+            "teal",
+            "cobalt",
+            "wine"
+          ]
+        },
+        "ornaments.jewel": {
+          "type": "string",
+          "title": "Jewel",
+          "description": "Set the stone colour.",
+          "default": "ruby",
+          "enum": [
+            "ruby",
+            "sapphire",
+            "amber"
+          ]
+        },
+        "ornaments.relief": {
+          "type": "string",
+          "title": "Relief",
+          "description": "Select the construction of the metalwork.",
+          "default": "raised",
+          "enum": [
+            "raised",
+            "pressed"
+          ]
+        }
+      }
+    },
+    "locks": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "scene.lighting",
+          "scene.yawDeg",
+          "scene.view",
+          "frame.wood",
+          "backing.hide",
+          "backing.roughness",
+          "materials.hardware.alloy",
+          "materials.hardware.wear",
+          "materials.hardware.roughness",
+          "handles.left.alloy",
+          "handles.left.wear",
+          "handles.left.roughness",
+          "handles.left.angleDeg",
+          "handles.right.alloy",
+          "handles.right.wear",
+          "handles.right.roughness",
+          "handles.right.angleDeg",
+          "plaque.alloy",
+          "plaque.wear",
+          "plaque.roughness",
+          "plaque.label",
+          "dial.alloy",
+          "dial.label",
+          "ornaments.alloy",
+          "ornaments.enamel",
+          "ornaments.jewel",
+          "ornaments.relief"
+        ]
+      }
+    }
+  }
+}

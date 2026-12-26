@@ -1,0 +1,244 @@
+{
+  "model": "nocturne.station@1",
+  "values": {
+    "scene.host": "station",
+    "scene.view": "full",
+    "scene.yawDeg": 0,
+    "scene.tiltDeg": 0,
+    "gauge.reading": 65,
+    "gauge.construction": 5,
+    "gauge.ornament": "dense",
+    "gauge.label": "VOLUME",
+    "presentation.style": "physical",
+    "materials.alloy": "brass",
+    "materials.wear": 0.5,
+    "materials.roughness": 0.225,
+    "materials.leather": "saddle",
+    "materials.leatherRoughness": 0.58,
+    "gauge.alloy": "copper",
+    "gauge.wear": null,
+    "gauge.roughness": null,
+    "environment.id": "bench",
+    "light.azimuthDeg": null,
+    "light.elevationDeg": null,
+    "light.power": null,
+    "light.sizeMm": null,
+    "light.kelvin": null,
+    "light.fill": null,
+    "medium.density": null,
+    "lamp.alloy": null,
+    "lamp.roughness": null,
+    "lamp.wear": null,
+    "lamp.lens": "green",
+    "lamp.power": 0.55
+  },
+  "locks": [
+    "gauge.alloy",
+    "lamp.power"
+  ],
+  "instances": [
+    {
+      "id": "host",
+      "parent": null,
+      "component": "nocturne.station@1",
+      "socket": null,
+      "frame": null,
+      "transform": {
+        "translationMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "bindings": {
+        "hardware": {
+          "id": "brass",
+          "version": 1
+        },
+        "wood": {
+          "id": "wood",
+          "version": 1
+        },
+        "leather": {
+          "id": "saddle",
+          "version": 1
+        },
+        "leatherEdge": {
+          "id": "leatherEdge",
+          "version": 1
+        },
+        "steel": {
+          "id": "steel",
+          "version": 1
+        },
+        "shadow": {
+          "id": "shadow",
+          "version": 1
+        },
+        "ivory": {
+          "id": "ivory",
+          "version": 1
+        },
+        "ground": {
+          "id": "ground",
+          "version": 1
+        },
+        "petrol": {
+          "id": "petrol",
+          "version": 1
+        }
+      },
+      "overrides": {}
+    },
+    {
+      "id": "gauge",
+      "parent": "host",
+      "component": "nocturne.gauge@1",
+      "socket": "instrument",
+      "frame": "mount.back",
+      "transform": {
+        "translationMm": [
+          -24,
+          3,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "bindings": {
+        "housing": {
+          "id": "copper",
+          "version": 1
+        },
+        "face": {
+          "id": "face",
+          "version": 1
+        },
+        "pointer": {
+          "id": "pointer",
+          "version": 1
+        },
+        "cover": {
+          "id": "cover",
+          "version": 1
+        },
+        "movement": {
+          "id": "movement",
+          "version": 1
+        },
+        "steel": {
+          "id": "steel",
+          "version": 1
+        },
+        "shadow": {
+          "id": "shadow",
+          "version": 1
+        },
+        "ivory": {
+          "id": "ivory",
+          "version": 1
+        },
+        "jewel": {
+          "id": "jewel",
+          "version": 1
+        }
+      },
+      "overrides": {
+        "gauge.reading": 65,
+        "gauge.construction": 5,
+        "gauge.ornament": "dense",
+        "gauge.label": "VOLUME",
+        "gauge.alloy": "copper"
+      }
+    },
+    {
+      "id": "lamp",
+      "parent": "host",
+      "component": "nocturne.lamp@1",
+      "socket": "signal",
+      "frame": "mount.back",
+      "transform": {
+        "translationMm": [
+          39,
+          3,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1
+      },
+      "bindings": {
+        "lampHousing": {
+          "id": "brass",
+          "version": 1
+        },
+        "lampLens": {
+          "id": "green",
+          "version": 1
+        },
+        "lampCore": {
+          "id": "lampCore",
+          "version": 1
+        },
+        "steel": {
+          "id": "steel",
+          "version": 1
+        },
+        "shadow": {
+          "id": "shadow",
+          "version": 1
+        }
+      },
+      "overrides": {
+        "lamp.lens": "green",
+        "lamp.power": 0.55
+      }
+    }
+  ],
+  "materials": {
+    "alloy": {
+      "id": "brass",
+      "version": 1
+    },
+    "leather": {
+      "id": "saddle",
+      "version": 1
+    }
+  },
+  "environment": {
+    "id": "bench",
+    "version": 1,
+    "reference": null
+  },
+  "camera": {
+    "view": "full",
+    "yawDeg": 0,
+    "tiltDeg": 0,
+    "projection": "orthographic",
+    "centerMm": [
+      0,
+      0,
+      0
+    ],
+    "spanMm": 170,
+    "rollDeg": 0
+  },
+  "output": {
+    "width": 1200,
+    "height": 600
+  },
+  "seed": 23
+}

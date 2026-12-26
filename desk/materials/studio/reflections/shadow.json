@@ -1,0 +1,494 @@
+{
+  "lamp": {
+    "source": "lamp-pull-set{,-up,-open,-open-up,-bare}.png at 1350x810, 0 and 52 degrees",
+    "method": "Mean relative display luminance of decoded sRGB pixels after tone mapping. XY uses cabinet units. Pixel boxes are left, top, right, bottom from the upper left, excluding right and bottom.",
+    "limits": "A local appearance comparison including reflections, bounce and denoising. Bare removes all fittings and retains the cuts. Open hides hardware from camera rays only. Lower core is behind the raised grip. Ratios do not measure scene irradiance or isolate direct light.",
+    "samples": {
+      "betweenPoses": {
+        "xy": [
+          240,
+          72,
+          264,
+          75
+        ],
+        "pixelBox": [
+          705,
+          502,
+          795,
+          514
+        ],
+        "count": 1080,
+        "meanY": {
+          "down": 0.005609,
+          "up": 0.032069,
+          "openDown": 0.005649,
+          "openUp": 0.03206,
+          "bare": 0.032061
+        },
+        "percentVsBare": {
+          "down": -82.5,
+          "up": 0,
+          "openDown": -82.4,
+          "openUp": 0
+        },
+        "upOverDown": {
+          "cameraInvisible": 5.676,
+          "visible": 5.717
+        }
+      },
+      "upperMoulding": {
+        "xy": [
+          288,
+          178,
+          312,
+          181
+        ],
+        "pixelBox": [
+          885,
+          105,
+          975,
+          116
+        ],
+        "count": 990,
+        "meanY": {
+          "down": 0.035031,
+          "up": 0.005731,
+          "openDown": 0.035086,
+          "openUp": 0.005737,
+          "bare": 0.034624
+        },
+        "percentVsBare": {
+          "down": 1.2,
+          "up": -83.4,
+          "openDown": 1.3,
+          "openUp": -83.4
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.164,
+          "visible": 0.164
+        }
+      },
+      "nearTopFilet": {
+        "xy": [
+          288,
+          160,
+          304,
+          164
+        ],
+        "pixelBox": [
+          885,
+          169,
+          945,
+          184
+        ],
+        "count": 900,
+        "meanY": {
+          "down": 0.005561,
+          "up": 0.00379,
+          "openDown": 0.005563,
+          "openUp": 0.003783,
+          "bare": 0.019956
+        },
+        "percentVsBare": {
+          "down": -72.1,
+          "up": -81,
+          "openDown": -72.1,
+          "openUp": -81
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.68,
+          "visible": 0.681
+        }
+      },
+      "clearControl": {
+        "xy": [
+          72,
+          72,
+          96,
+          75
+        ],
+        "pixelBox": [
+          75,
+          502,
+          165,
+          514
+        ],
+        "count": 1080,
+        "meanY": {
+          "down": 0.019444,
+          "up": 0.019566,
+          "openDown": 0.019442,
+          "openUp": 0.019569,
+          "bare": 0.019224
+        },
+        "percentVsBare": {
+          "down": 1.1,
+          "up": 1.8,
+          "openDown": 1.1,
+          "openUp": 1.8
+        },
+        "upOverDown": {
+          "cameraInvisible": 1.007,
+          "visible": 1.006
+        }
+      },
+      "lowerCore": {
+        "xy": [
+          248,
+          82,
+          272,
+          92
+        ],
+        "pixelBox": [
+          735,
+          439,
+          825,
+          476
+        ],
+        "count": 3330,
+        "meanY": {
+          "down": 0.006818,
+          "openDown": 0.006818,
+          "openUp": 0.03885,
+          "bare": 0.03679
+        },
+        "percentVsBare": {
+          "down": -81.5,
+          "openDown": -81.5,
+          "openUp": 5.6
+        },
+        "upOverDown": {
+          "cameraInvisible": 5.699
+        }
+      }
+    }
+  },
+  "alcove": {
+    "source": "alcove-pull{,-up,-open,-open-up,-bare}.png at 1350x810, 0 and 52 degrees",
+    "method": "Mean relative display luminance of decoded sRGB pixels after tone mapping. XY uses cabinet units. Pixel boxes are left, top, right, bottom from the upper left, excluding right and bottom.",
+    "limits": "A local appearance comparison including reflections, bounce and denoising. Bare removes all fittings and retains the cuts. Open hides hardware from camera rays only. Lower core is behind the raised grip. Ratios do not measure scene irradiance or isolate direct light.",
+    "samples": {
+      "betweenPoses": {
+        "xy": [
+          240,
+          72,
+          264,
+          75
+        ],
+        "pixelBox": [
+          705,
+          502,
+          795,
+          514
+        ],
+        "count": 1080,
+        "meanY": {
+          "down": 0.025566,
+          "up": 0.021348,
+          "openDown": 0.025618,
+          "openUp": 0.021369,
+          "bare": 0.025951
+        },
+        "percentVsBare": {
+          "down": -1.5,
+          "up": -17.7,
+          "openDown": -1.3,
+          "openUp": -17.7
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.834,
+          "visible": 0.835
+        }
+      },
+      "upperMoulding": {
+        "xy": [
+          288,
+          178,
+          312,
+          181
+        ],
+        "pixelBox": [
+          885,
+          105,
+          975,
+          116
+        ],
+        "count": 990,
+        "meanY": {
+          "down": 0.026432,
+          "up": 0.026963,
+          "openDown": 0.026498,
+          "openUp": 0.027009,
+          "bare": 0.026099
+        },
+        "percentVsBare": {
+          "down": 1.3,
+          "up": 3.3,
+          "openDown": 1.5,
+          "openUp": 3.5
+        },
+        "upOverDown": {
+          "cameraInvisible": 1.019,
+          "visible": 1.02
+        }
+      },
+      "nearTopFilet": {
+        "xy": [
+          288,
+          160,
+          304,
+          164
+        ],
+        "pixelBox": [
+          885,
+          169,
+          945,
+          184
+        ],
+        "count": 900,
+        "meanY": {
+          "down": 0.018326,
+          "up": 0.018615,
+          "openDown": 0.018354,
+          "openUp": 0.018639,
+          "bare": 0.018457
+        },
+        "percentVsBare": {
+          "down": -0.7,
+          "up": 0.9,
+          "openDown": -0.6,
+          "openUp": 1
+        },
+        "upOverDown": {
+          "cameraInvisible": 1.016,
+          "visible": 1.016
+        }
+      },
+      "clearControl": {
+        "xy": [
+          72,
+          72,
+          96,
+          75
+        ],
+        "pixelBox": [
+          75,
+          502,
+          165,
+          514
+        ],
+        "count": 1080,
+        "meanY": {
+          "down": 0.013856,
+          "up": 0.013806,
+          "openDown": 0.013865,
+          "openUp": 0.013815,
+          "bare": 0.013855
+        },
+        "percentVsBare": {
+          "down": 0,
+          "up": -0.4,
+          "openDown": 0.1,
+          "openUp": -0.3
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.996,
+          "visible": 0.996
+        }
+      },
+      "lowerCore": {
+        "xy": [
+          248,
+          82,
+          272,
+          92
+        ],
+        "pixelBox": [
+          735,
+          439,
+          825,
+          476
+        ],
+        "count": 3330,
+        "meanY": {
+          "down": 0.030296,
+          "openDown": 0.030335,
+          "openUp": 0.026953,
+          "bare": 0.029816
+        },
+        "percentVsBare": {
+          "down": 1.6,
+          "openDown": 1.7,
+          "openUp": -9.6
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.889
+        }
+      }
+    }
+  },
+  "rake": {
+    "source": "rake-pull-set{,-up,-open,-open-up,-bare}.png at 1350x810, 0 and 52 degrees",
+    "method": "Mean relative display luminance of decoded sRGB pixels after tone mapping. XY uses cabinet units. Pixel boxes are left, top, right, bottom from the upper left, excluding right and bottom.",
+    "limits": "A local appearance comparison including reflections, bounce and denoising. Bare removes all fittings and retains the cuts. Open hides hardware from camera rays only. Lower core is behind the raised grip. Ratios do not measure scene irradiance or isolate direct light.",
+    "samples": {
+      "betweenPoses": {
+        "xy": [
+          240,
+          72,
+          264,
+          75
+        ],
+        "pixelBox": [
+          705,
+          502,
+          795,
+          514
+        ],
+        "count": 1080,
+        "meanY": {
+          "down": 0.034568,
+          "up": 0.007869,
+          "openDown": 0.034718,
+          "openUp": 0.007891,
+          "bare": 0.034191
+        },
+        "percentVsBare": {
+          "down": 1.1,
+          "up": -77,
+          "openDown": 1.5,
+          "openUp": -76.9
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.227,
+          "visible": 0.228
+        }
+      },
+      "upperMoulding": {
+        "xy": [
+          288,
+          178,
+          312,
+          181
+        ],
+        "pixelBox": [
+          885,
+          105,
+          975,
+          116
+        ],
+        "count": 990,
+        "meanY": {
+          "down": 0.033649,
+          "up": 0.034109,
+          "openDown": 0.033686,
+          "openUp": 0.034142,
+          "bare": 0.033023
+        },
+        "percentVsBare": {
+          "down": 1.9,
+          "up": 3.3,
+          "openDown": 2,
+          "openUp": 3.4
+        },
+        "upOverDown": {
+          "cameraInvisible": 1.014,
+          "visible": 1.014
+        }
+      },
+      "nearTopFilet": {
+        "xy": [
+          288,
+          160,
+          304,
+          164
+        ],
+        "pixelBox": [
+          885,
+          169,
+          945,
+          184
+        ],
+        "count": 900,
+        "meanY": {
+          "down": 0.022652,
+          "up": 0.022843,
+          "openDown": 0.022624,
+          "openUp": 0.022833,
+          "bare": 0.022749
+        },
+        "percentVsBare": {
+          "down": -0.4,
+          "up": 0.4,
+          "openDown": -0.5,
+          "openUp": 0.4
+        },
+        "upOverDown": {
+          "cameraInvisible": 1.009,
+          "visible": 1.008
+        }
+      },
+      "clearControl": {
+        "xy": [
+          72,
+          72,
+          96,
+          75
+        ],
+        "pixelBox": [
+          75,
+          502,
+          165,
+          514
+        ],
+        "count": 1080,
+        "meanY": {
+          "down": 0.022817,
+          "up": 0.022794,
+          "openDown": 0.02281,
+          "openUp": 0.022785,
+          "bare": 0.022606
+        },
+        "percentVsBare": {
+          "down": 0.9,
+          "up": 0.8,
+          "openDown": 0.9,
+          "openUp": 0.8
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.999,
+          "visible": 0.999
+        }
+      },
+      "lowerCore": {
+        "xy": [
+          248,
+          82,
+          272,
+          92
+        ],
+        "pixelBox": [
+          735,
+          439,
+          825,
+          476
+        ],
+        "count": 3330,
+        "meanY": {
+          "down": 0.04023,
+          "openDown": 0.040239,
+          "openUp": 0.023941,
+          "bare": 0.039184
+        },
+        "percentVsBare": {
+          "down": 2.7,
+          "openDown": 2.7,
+          "openUp": -38.9
+        },
+        "upOverDown": {
+          "cameraInvisible": 0.595
+        }
+      }
+    }
+  }
+}

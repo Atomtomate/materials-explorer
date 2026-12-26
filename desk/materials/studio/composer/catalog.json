@@ -1,0 +1,871 @@
+{
+  "model": "nocturne.cabinet@1",
+  "axes": {
+    "scene.lighting": {
+      "component": "scene",
+      "group": "Scene",
+      "label": "Lighting",
+      "description": "Light the whole assembly with a named rig.",
+      "type": "string",
+      "default": "window",
+      "options": [
+        {
+          "value": "window",
+          "label": "Window"
+        },
+        {
+          "value": "lamp",
+          "label": "Lamplight"
+        },
+        {
+          "value": "rake",
+          "label": "Raking light"
+        },
+        {
+          "value": "flat",
+          "label": "Flat light"
+        }
+      ],
+      "facet": 3
+    },
+    "scene.yawDeg": {
+      "component": "scene",
+      "group": "Scene",
+      "label": "Camera yaw",
+      "description": "Rotate the view around the selected focus.",
+      "type": "integer",
+      "min": -24,
+      "max": 24,
+      "step": 1,
+      "default": 0,
+      "unit": "°",
+      "facet": 12
+    },
+    "scene.view": {
+      "component": "scene",
+      "group": "Scene",
+      "label": "View",
+      "description": "Choose a fixed orthographic frame.",
+      "type": "string",
+      "default": "cabinet",
+      "options": [
+        {
+          "value": "cabinet",
+          "label": "Cabinet"
+        },
+        {
+          "value": "dial",
+          "label": "Dial"
+        },
+        {
+          "value": "left",
+          "label": "Left handle"
+        },
+        {
+          "value": "right",
+          "label": "Right handle"
+        },
+        {
+          "value": "ornament",
+          "label": "Ornament"
+        },
+        {
+          "value": "plaque",
+          "label": "Plaque"
+        }
+      ],
+      "facet": 12
+    },
+    "frame.wood": {
+      "component": "frame",
+      "group": "Surface",
+      "label": "Wood",
+      "description": "Change the timber grain and colour.",
+      "type": "string",
+      "default": "table",
+      "options": [
+        {
+          "value": "table",
+          "label": "Worn tabletop"
+        },
+        {
+          "value": "plain",
+          "label": "Honey board"
+        }
+      ],
+      "facet": 1
+    },
+    "backing.hide": {
+      "component": "backing",
+      "group": "Surface",
+      "label": "Leather",
+      "description": "Colour the leather backing.",
+      "type": "string",
+      "default": "forest",
+      "options": [
+        {
+          "value": "forest",
+          "label": "Forest"
+        },
+        {
+          "value": "oxblood",
+          "label": "Oxblood"
+        }
+      ],
+      "facet": 1
+    },
+    "backing.roughness": {
+      "component": "backing",
+      "group": "Surface",
+      "label": "Leather roughness",
+      "description": "Higher values spread reflections across the hide.",
+      "type": "number",
+      "min": 0.1,
+      "max": 0.95,
+      "step": 0.01,
+      "default": 0.58,
+      "facet": 10
+    },
+    "materials.hardware.alloy": {
+      "component": "materials.hardware",
+      "group": "Surface",
+      "label": "Alloy",
+      "description": "Choose the base metal. Applies to both handles unless overridden.",
+      "type": "string",
+      "default": "brass",
+      "options": [
+        {
+          "value": "brass",
+          "label": "Brass"
+        },
+        {
+          "value": "copper",
+          "label": "Copper"
+        },
+        {
+          "value": "nickel",
+          "label": "Nickel"
+        }
+      ],
+      "facet": 1
+    },
+    "materials.hardware.wear": {
+      "component": "materials.hardware",
+      "group": "Surface",
+      "label": "Wear",
+      "description": "Move from clean metal through daily use to storage wear. Applies to both handles unless overridden.",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.5,
+      "facet": 10
+    },
+    "materials.hardware.roughness": {
+      "component": "materials.hardware",
+      "group": "Surface",
+      "label": "Roughness",
+      "description": "Higher values soften the reflections. Applies to both handles unless overridden.",
+      "type": "number",
+      "min": 0.05,
+      "max": 0.95,
+      "step": 0.005,
+      "default": 0.225,
+      "facet": 10
+    },
+    "handles.left.alloy": {
+      "component": "handles.left",
+      "group": "Surface",
+      "label": "Alloy",
+      "description": "Choose the base metal. Use null to inherit from shared hardware.",
+      "type": "string",
+      "default": null,
+      "options": [
+        {
+          "value": "brass",
+          "label": "Brass"
+        },
+        {
+          "value": "copper",
+          "label": "Copper"
+        },
+        {
+          "value": "nickel",
+          "label": "Nickel"
+        }
+      ],
+      "inherits": "materials.hardware.alloy",
+      "facet": 1
+    },
+    "handles.left.wear": {
+      "component": "handles.left",
+      "group": "Surface",
+      "label": "Wear",
+      "description": "Move from clean metal through daily use to storage wear. Use null to inherit from shared hardware.",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": null,
+      "inherits": "materials.hardware.wear",
+      "facet": 10
+    },
+    "handles.left.roughness": {
+      "component": "handles.left",
+      "group": "Surface",
+      "label": "Roughness",
+      "description": "Higher values soften the reflections. Use null to inherit from shared hardware.",
+      "type": "number",
+      "min": 0.05,
+      "max": 0.95,
+      "step": 0.005,
+      "default": null,
+      "inherits": "materials.hardware.roughness",
+      "facet": 10
+    },
+    "handles.left.angleDeg": {
+      "component": "handles.left",
+      "group": "Response",
+      "label": "Hinge angle",
+      "description": "Set the handle opening angle.",
+      "type": "integer",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "default": 0,
+      "unit": "°",
+      "facet": 8
+    },
+    "handles.right.alloy": {
+      "component": "handles.right",
+      "group": "Surface",
+      "label": "Alloy",
+      "description": "Choose the base metal. Use null to inherit from shared hardware.",
+      "type": "string",
+      "default": null,
+      "options": [
+        {
+          "value": "brass",
+          "label": "Brass"
+        },
+        {
+          "value": "copper",
+          "label": "Copper"
+        },
+        {
+          "value": "nickel",
+          "label": "Nickel"
+        }
+      ],
+      "inherits": "materials.hardware.alloy",
+      "facet": 1
+    },
+    "handles.right.wear": {
+      "component": "handles.right",
+      "group": "Surface",
+      "label": "Wear",
+      "description": "Move from clean metal through daily use to storage wear. Use null to inherit from shared hardware.",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": null,
+      "inherits": "materials.hardware.wear",
+      "facet": 10
+    },
+    "handles.right.roughness": {
+      "component": "handles.right",
+      "group": "Surface",
+      "label": "Roughness",
+      "description": "Higher values soften the reflections. Use null to inherit from shared hardware.",
+      "type": "number",
+      "min": 0.05,
+      "max": 0.95,
+      "step": 0.005,
+      "default": null,
+      "inherits": "materials.hardware.roughness",
+      "facet": 10
+    },
+    "handles.right.angleDeg": {
+      "component": "handles.right",
+      "group": "Response",
+      "label": "Hinge angle",
+      "description": "Set the handle opening angle.",
+      "type": "integer",
+      "min": 0,
+      "max": 80,
+      "step": 1,
+      "default": 0,
+      "unit": "°",
+      "facet": 8
+    },
+    "plaque.alloy": {
+      "component": "plaque",
+      "group": "Surface",
+      "label": "Alloy",
+      "description": "Choose the base metal.",
+      "type": "string",
+      "default": "brass",
+      "options": [
+        {
+          "value": "brass",
+          "label": "Brass"
+        },
+        {
+          "value": "copper",
+          "label": "Copper"
+        },
+        {
+          "value": "nickel",
+          "label": "Nickel"
+        }
+      ],
+      "facet": 1
+    },
+    "plaque.wear": {
+      "component": "plaque",
+      "group": "Surface",
+      "label": "Wear",
+      "description": "Move from clean metal through daily use to storage wear.",
+      "type": "number",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "default": 0.5,
+      "facet": 10
+    },
+    "plaque.roughness": {
+      "component": "plaque",
+      "group": "Surface",
+      "label": "Roughness",
+      "description": "Higher values soften the reflections.",
+      "type": "number",
+      "min": 0.05,
+      "max": 0.95,
+      "step": 0.005,
+      "default": 0.31,
+      "facet": 10
+    },
+    "plaque.label": {
+      "component": "plaque",
+      "group": "Presentation",
+      "label": "Lettering",
+      "description": "Set up to 18 characters or leave blank to hide.",
+      "type": "string",
+      "default": "Music",
+      "maxLength": 18,
+      "facet": 9
+    },
+    "dial.alloy": {
+      "component": "dial",
+      "group": "Surface",
+      "label": "Bezel alloy",
+      "description": "Choose the metal around the dial.",
+      "type": "string",
+      "default": "brass",
+      "options": [
+        {
+          "value": "brass",
+          "label": "Brass"
+        },
+        {
+          "value": "copper",
+          "label": "Copper"
+        },
+        {
+          "value": "nickel",
+          "label": "Nickel"
+        }
+      ],
+      "facet": 1
+    },
+    "dial.label": {
+      "component": "dial",
+      "group": "Presentation",
+      "label": "Lettering",
+      "description": "Set up to 18 characters or leave blank to hide.",
+      "type": "string",
+      "default": "Halden Row",
+      "maxLength": 18,
+      "facet": 9
+    },
+    "ornaments.alloy": {
+      "component": "ornaments",
+      "group": "Surface",
+      "label": "Ornament alloy",
+      "description": "Choose the metal of the decorative fittings.",
+      "type": "string",
+      "default": "brass",
+      "options": [
+        {
+          "value": "brass",
+          "label": "Brass"
+        },
+        {
+          "value": "copper",
+          "label": "Copper"
+        },
+        {
+          "value": "nickel",
+          "label": "Nickel"
+        }
+      ],
+      "facet": 1
+    },
+    "ornaments.enamel": {
+      "component": "ornaments",
+      "group": "Surface",
+      "label": "Enamel",
+      "description": "Colour the enamel on both wings.",
+      "type": "string",
+      "default": "teal",
+      "options": [
+        {
+          "value": "teal",
+          "label": "Teal"
+        },
+        {
+          "value": "cobalt",
+          "label": "Cobalt"
+        },
+        {
+          "value": "wine",
+          "label": "Wine"
+        }
+      ],
+      "facet": 1
+    },
+    "ornaments.jewel": {
+      "component": "ornaments",
+      "group": "Surface",
+      "label": "Jewel",
+      "description": "Set the stone colour.",
+      "type": "string",
+      "default": "ruby",
+      "options": [
+        {
+          "value": "ruby",
+          "label": "Ruby"
+        },
+        {
+          "value": "sapphire",
+          "label": "Sapphire"
+        },
+        {
+          "value": "amber",
+          "label": "Amber"
+        }
+      ],
+      "facet": 1
+    },
+    "ornaments.relief": {
+      "component": "ornaments",
+      "group": "Object",
+      "label": "Relief",
+      "description": "Select the construction of the metalwork.",
+      "type": "string",
+      "default": "raised",
+      "options": [
+        {
+          "value": "raised",
+          "label": "Raised"
+        },
+        {
+          "value": "pressed",
+          "label": "Pressed"
+        }
+      ],
+      "facet": 4
+    }
+  },
+  "components": [
+    {
+      "id": "scene",
+      "label": "Cabinet",
+      "parent": null,
+      "description": "Lighting and framing for the complete music cabinet."
+    },
+    {
+      "id": "frame",
+      "label": "Frame",
+      "parent": "scene",
+      "description": "Timber surround and supports."
+    },
+    {
+      "id": "backing",
+      "label": "Backing",
+      "parent": "frame",
+      "description": "Leather panel behind the instruments."
+    },
+    {
+      "id": "materials.hardware",
+      "label": "Shared hardware",
+      "parent": "scene",
+      "description": "Material defaults for both handles."
+    },
+    {
+      "id": "handles.left",
+      "label": "Left handle",
+      "parent": "backing",
+      "description": "Left fitting, with independent finish and hinge angle."
+    },
+    {
+      "id": "handles.right",
+      "label": "Right handle",
+      "parent": "backing",
+      "description": "Right fitting, with independent finish and hinge angle."
+    },
+    {
+      "id": "plaque",
+      "label": "Plaque",
+      "parent": "backing",
+      "description": "Nameplate and its lettering."
+    },
+    {
+      "id": "dial",
+      "label": "Dial",
+      "parent": "backing",
+      "description": "Central dial bezel and lettering."
+    },
+    {
+      "id": "ornaments",
+      "label": "Ornaments",
+      "parent": "backing",
+      "description": "Decorative metalwork, enamel and stones."
+    }
+  ],
+  "views": {
+    "cabinet": {
+      "center": [
+        600,
+        360,
+        0
+      ],
+      "size": [
+        1200,
+        720
+      ]
+    },
+    "dial": {
+      "center": [
+        600,
+        432,
+        15
+      ],
+      "size": [
+        850,
+        510
+      ]
+    },
+    "left": {
+      "center": [
+        233.5,
+        108,
+        14
+      ],
+      "size": [
+        350,
+        210
+      ]
+    },
+    "right": {
+      "center": [
+        966.5,
+        108,
+        14
+      ],
+      "size": [
+        350,
+        210
+      ]
+    },
+    "ornament": {
+      "center": [
+        350,
+        432,
+        14
+      ],
+      "size": [
+        700,
+        420
+      ]
+    },
+    "plaque": {
+      "center": [
+        600,
+        103,
+        7
+      ],
+      "size": [
+        375,
+        225
+      ]
+    }
+  },
+  "facets": [
+    {
+      "id": 11,
+      "title": "Context",
+      "group": "Scene",
+      "fixed": "Nocturne music cabinet"
+    },
+    {
+      "id": 3,
+      "title": "Atmosphere",
+      "group": "Scene",
+      "paths": [
+        "scene.lighting"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Composition",
+      "group": "Scene",
+      "paths": [
+        "scene.view",
+        "scene.yawDeg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Elements",
+      "group": "Object",
+      "fixed": "Timber frame, leather backing, paired handles, dial, ornaments and plaque"
+    },
+    {
+      "id": 6,
+      "title": "Geometry",
+      "group": "Object",
+      "fixed": "Rectangular cabinet and central circular dial"
+    },
+    {
+      "id": 4,
+      "title": "Detail",
+      "group": "Object",
+      "paths": [
+        "ornaments.relief"
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Materials",
+      "group": "Surface",
+      "paths": [
+        "frame.wood",
+        "backing.hide",
+        "materials.hardware.alloy",
+        "handles.left.alloy",
+        "handles.right.alloy",
+        "plaque.alloy",
+        "dial.alloy",
+        "ornaments.alloy",
+        "ornaments.enamel",
+        "ornaments.jewel"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Craftsmanship",
+      "group": "Surface",
+      "fixed": "Worked metal and fitted leather"
+    },
+    {
+      "id": 10,
+      "title": "Condition",
+      "group": "Surface",
+      "paths": [
+        "backing.roughness",
+        "materials.hardware.wear",
+        "materials.hardware.roughness",
+        "handles.left.wear",
+        "handles.left.roughness",
+        "handles.right.wear",
+        "handles.right.roughness",
+        "plaque.wear",
+        "plaque.roughness"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Rendering",
+      "group": "Presentation",
+      "fixed": "Physical shading and orthographic camera"
+    },
+    {
+      "id": 9,
+      "title": "Lettering",
+      "group": "Presentation",
+      "paths": [
+        "dial.label",
+        "plaque.label"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Mechanics",
+      "group": "Response",
+      "paths": [
+        "handles.left.angleDeg",
+        "handles.right.angleDeg"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Sound and touch",
+      "group": "Response",
+      "unsupported": "No sound or haptic output."
+    }
+  ],
+  "recipes": [
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "clean-brass",
+      "name": "Clean brass",
+      "changes": {
+        "materials.hardware.alloy": "brass",
+        "materials.hardware.wear": 0
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "brass-in-use",
+      "name": "Brass in use",
+      "changes": {
+        "materials.hardware.alloy": "brass",
+        "materials.hardware.wear": 0.5
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "stored-brass",
+      "name": "Stored brass",
+      "changes": {
+        "materials.hardware.alloy": "brass",
+        "materials.hardware.wear": 1
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "window",
+      "name": "Window",
+      "changes": {
+        "scene.lighting": "window"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "lamplight",
+      "name": "Lamplight",
+      "changes": {
+        "scene.lighting": "lamp"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "raking-light",
+      "name": "Raking light",
+      "changes": {
+        "scene.lighting": "rake"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "flat-light",
+      "name": "Flat light",
+      "changes": {
+        "scene.lighting": "flat"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "handles-closed",
+      "name": "Handles closed",
+      "changes": {
+        "handles.left.angleDeg": 0,
+        "handles.right.angleDeg": 0
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "handles-raised",
+      "name": "Handles raised",
+      "changes": {
+        "handles.left.angleDeg": 35,
+        "handles.right.angleDeg": 35
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "handles-open",
+      "name": "Handles open",
+      "changes": {
+        "handles.left.angleDeg": 80,
+        "handles.right.angleDeg": 80
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "worn-tabletop",
+      "name": "Worn tabletop",
+      "changes": {
+        "frame.wood": "table"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "honey-board",
+      "name": "Honey board",
+      "changes": {
+        "frame.wood": "plain"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "copper-lamplight",
+      "name": "Copper lamplight",
+      "changes": {
+        "scene.lighting": "lamp",
+        "backing.hide": "oxblood",
+        "materials.hardware.alloy": "copper",
+        "plaque.alloy": "copper",
+        "dial.alloy": "copper",
+        "ornaments.alloy": "copper",
+        "ornaments.enamel": "wine",
+        "ornaments.jewel": "amber"
+      }
+    },
+    {
+      "model": "nocturne.cabinet@1",
+      "id": "nickel-and-cobalt",
+      "name": "Nickel and cobalt",
+      "changes": {
+        "scene.lighting": "window",
+        "frame.wood": "plain",
+        "materials.hardware.alloy": "nickel",
+        "plaque.alloy": "nickel",
+        "dial.alloy": "nickel",
+        "ornaments.alloy": "nickel",
+        "ornaments.enamel": "cobalt",
+        "ornaments.jewel": "sapphire",
+        "ornaments.relief": "pressed"
+      }
+    }
+  ],
+  "assetChanges": {
+    "table": {
+      "frame.wood": "table"
+    },
+    "plain": {
+      "frame.wood": "plain"
+    },
+    "skin": {
+      "backing.hide": "forest",
+      "backing.roughness": 0.58
+    },
+    "service": {
+      "materials.hardware.alloy": "brass",
+      "materials.hardware.wear": 0.5
+    }
+  },
+  "sweepLimit": 64
+}

@@ -1,0 +1,167 @@
+'use strict';
+// Exercise a real offline tab. No application-private hooks or GPU emulation.
+const {launch,file,settle}=require('../../../../../tools/browser.cjs');
+const I=require('../../library/scenes/engine.js');
+const Station=require('../../library/station/engine.js');
+const GLB=require('../../library/mechanism/glb.js');
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const fs=require('node:fs/promises');
+const {createHash}=require('node:crypto');
+const hash=data=>createHash('sha256').update(data).digest('hex');
+const dir=path.resolve(__dirname,'../../library');
+const out=path.resolve(__dirname,'../.work/qa');
+const route=(filename,doc)=>file(path.join(dir,filename))+(doc?I.link(doc).slice('index.html'.length):'');
+const pose=page=>I.fromHash(new URL(page.url()).hash);
+const base=I.create({},['materials.leather','materials.alloy','gauge.alloy']);
+
+async function exported(page,spec,animation){
+  const [download]=await Promise.all([page.waitForEvent('download'),page.click('#export')]);
+  assert.equal(download.suggestedFilename(),'nocturne-gauge.glb');
+  assert.equal(await download.failure(),null);
+  const bytes=await fs.readFile(await download.path());
+  assert.equal(hash(bytes),hash(GLB.encode(spec,{animation})));
+  assert.equal(bytes.subarray(0,4).toString(),'glTF');
+  await download.delete();
+}
+async function run(){
+  const browser=await launch();
+  const faults=[];
+  try{
+    const context=await browser.newContext({offline:true,viewport:{width:1440,height:990},acceptDownloads:true});
+    context.on('weberror',e=>faults.push(e.error().message));
+    context.on('requestfailed',r=>{if(r.failure().errorText!=='net::ERR_ABORTED')faults.push([r.url(),r.failure()])});
+    context.on('request',r=>{if(/^https?:/.test(r.url()))faults.push(r.url())});
+    const p=await context.newPage();
+    p.setDefaultTimeout(20000);
+    const click=selector=>p.locator(selector).click();
+    const shot=async label=>{await settle(p);await p.screenshot({path:path.join(out,'mechanism-'+label+'.png'),fullPage:true})};
+    const ready=async()=>{
+      await p.waitForSelector('#canvas[data-ready=true]');
+      assert.equal(await p.isVisible('#error'),false);
+      await settle(p);
+    };
+    await p.goto(route('index.html',base));
+    await click('[data-mechanism]');
+    await ready();
+    assert.deepEqual(pose(p),base);
+    const gallery=new URL(await p.locator('#compare').evaluate(a=>a.href));
+    assert.deepEqual(I.canonical(I.parse(new URLSearchParams(gallery.hash.slice(1)).get('returnSpec'))),base);
+    assert.equal(await p.locator('#parts button').count(),17);
+    assert.equal(await p.locator('#canvas').getAttribute('aria-valuenow'),'65');
+    const before=await p.locator('#canvas').screenshot();
+    assert.ok(before.length>50000,'no visible WebGL output');
+    for(const width of [1440,1024,930,768,580,420,390,320]){
+      await p.setViewportSize({width,height:width>600?960:840});
+      await settle(p);
+      const overflow=await p.evaluate(()=>[document.documentElement,...document.querySelectorAll('.camera,.touch,.segments,.bar,#parts,.workbench,aside')].filter(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+1).map(el=>el.id||el.className||el.tagName));
+      assert.deepEqual(overflow,[],'overflow at '+width+' in '+overflow.join(','));
+      if([1440,390,320].includes(width))await shot(width);
+    }
+    await p.setViewportSize({width:1280,height:910});
+    await click('[data-view=gears]');
+    await click('[data-id="movement.driver"]');
+    await shot('wheels');
+    assert.match(await p.textContent('#legend'),/Drive wheel/);
+    await click('[data-explode="100"]');
+    await click('#clear');
+    await shot('exploded');
+    assert.equal(await p.textContent('#distance'),'100%');
+    await click('[data-mode=orbit]');
+    let rect=await p.locator('canvas').boundingBox();
+    await p.mouse.move(rect.x+rect.width/2,rect.y+rect.height/2);
+    await p.mouse.down();
+    await p.mouse.move(rect.x+rect.width/2+64,rect.y+rect.height/2-26,{steps:5});
+    await p.mouse.up();
+    await shot('orbit');
+    await click('#larger');
+    await click('#smaller');
+    assert.deepEqual(pose(p),base,'inspection does not change the design');
+    await exported(p,base,true);
+    await click('[data-explode="0"]');
+    await click('[data-view=front]');
+    await settle(p);
+    await p.locator('canvas').scrollIntoViewIfNeeded();
+    rect=await p.locator('canvas').boundingBox();
+    await p.mouse.click(rect.x+rect.width/2,rect.y+rect.height*.3);
+    await p.waitForFunction(()=>document.querySelector('#reading').value==='50');
+    await p.locator('canvas').press('ArrowRight');
+    await p.waitForFunction(()=>document.querySelector('#reading').value==='51');
+    await click('[data-reading="75"]');
+    await settle(p);
+    await p.fill('#number','63');
+    await p.press('#number','Enter');
+    await p.waitForFunction(()=>document.querySelector('#reading').value==='63');
+    let edited=I.patch(base,{'gauge.reading':63});
+    assert.deepEqual(pose(p),edited);
+    await click('#sweep');
+    await p.waitForFunction(()=>document.querySelector('#status').textContent.startsWith('Sweep')&&Number(document.querySelector('#reading').value)<55);
+    assert.deepEqual(pose(p),edited);
+    await p.waitForFunction(()=>document.querySelector('#sweep span').textContent==='Sweep once'&&document.querySelector('#reading').value==='63');
+    assert.deepEqual(pose(p),edited,'transient animation changed the authored document');
+    await click('[data-level="1"]');
+    await settle(p);
+    assert.ok(await p.isDisabled('[data-view=gears]'));
+    assert.equal(await p.isVisible('#gear-train'),false);
+    assert.equal(await p.locator('#parts [data-id="movement.driver"]').count(),0);
+    edited=I.patch(edited,{'gauge.construction':1});
+    await p.uncheck('#animation');
+    await exported(p,edited,false);
+    await click('.intro .back');
+    await p.waitForURL(u=>u.pathname.endsWith('/library/index.html'));
+    assert.deepEqual(pose(p),edited);
+    const fixed=I.locks(base,['gauge.reading','gauge.construction']);
+    await p.goto(route('mechanism/index.html',fixed));
+    await ready();
+    for(const q of ['#reading','#number','#sweep','#animation','[data-level="1"]','[data-mode=turn]'])assert.ok(await p.isDisabled(q),q);
+    assert.ok(!await p.isChecked('#animation'));
+    await p.locator('canvas').press('End');
+    await click('[data-explode="100"]');
+    await exported(p,fixed,false);
+    assert.deepEqual(pose(p),fixed);
+    const station=Station.create({'scene.view':'lamp','lamp.lens':'ruby','gauge.reading':38,'gauge.alloy':'copper'},
+      ['scene.host','scene.view','lamp.lens','gauge.reading']);
+    const panelRoute=spec=>route('mechanism/index.html')+Station.link(spec).slice('index.html'.length);
+    await p.goto(panelRoute(station));
+    await ready();
+    assert.ok(await p.isDisabled('#animation'));
+    await exported(p,Station.projectGauge(station),false);
+    await click('.intro .back');
+    await p.waitForURL(u=>u.pathname.endsWith('/library/index.html'));
+    assert.deepEqual(Station.fromHash(new URL(p.url()).hash),station);
+    const custom=I.create({'gauge.label':'ÉTÉ','gauge.reading':27});
+    await p.goto(route('mechanism/index.html',custom));
+    await p.waitForSelector('#missing-label');
+    await click('[data-reading="0"]');
+    await click('#reset');
+    assert.deepEqual(pose(p),custom);
+    await p.goto(route('mechanism/index.html')+'#spec=%xx');
+    await p.waitForSelector('#error');
+    assert.ok(await p.isDisabled('#export'));
+    assert.ok(!await p.isVisible('#viewport'));
+    // No GPU must still allow inspecting the exact saved render and exporting.
+    const soft=await context.newPage();
+    await soft.addInitScript(()=>{
+      const previous=HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext=function(name,...args){
+        return name==='webgl2'?null:previous.call(this,name,...args);
+      };
+    });
+    await soft.goto(route('mechanism/index.html',base));
+    await soft.waitForFunction(()=>document.querySelector('#fallback img').naturalWidth===900);
+    assert.ok(await soft.isDisabled('#sweep'));
+    assert.ok(await soft.isEnabled('#export'));
+    await soft.goto(route('mechanism/index.html',custom));
+    await soft.waitForFunction(()=>document.querySelector('#fallback img').hidden);
+    assert.ok(!await soft.locator('#fallback img').getAttribute('src'));
+    assert.deepEqual(pose(soft),custom);
+    const panel=Station.create();
+    await soft.goto(panelRoute(panel));
+    await soft.waitForFunction(()=>document.querySelector('#fallback img').naturalWidth===900);
+    assert.match(await soft.locator('#fallback img').getAttribute('src'),/station\/plates\//);
+    await exported(soft,Station.projectGauge(panel),true);
+    assert.deepEqual(faults,[]);
+    console.log('Passed offline WebGL at eight widths, orbit, layer separation, hand drag, keyboard, sweep, locks, imports, GLB byte parity and GPU fallback.');
+  }finally{await browser.close()}
+}
+run().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Nocturne volume dial",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "model",
+    "values",
+    "locks"
+  ],
+  "properties": {
+    "model": {
+      "const": "nocturne.volume@1"
+    },
+    "values": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trim.alloy",
+        "scene.light",
+        "dial.detail",
+        "view.style"
+      ],
+      "properties": {
+        "trim.alloy": {
+          "type": "string",
+          "enum": [
+            "brass",
+            "copper",
+            "nickel"
+          ],
+          "title": "Trim alloy",
+          "default": "brass"
+        },
+        "scene.light": {
+          "type": "string",
+          "enum": [
+            "bench",
+            "window",
+            "lamp"
+          ],
+          "title": "Lighting rig",
+          "default": "bench"
+        },
+        "dial.detail": {
+          "type": "integer",
+          "enum": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "title": "Construction detail",
+          "default": 5
+        },
+        "view.style": {
+          "type": "string",
+          "enum": [
+            "physical",
+            "print"
+          ],
+          "title": "Rendering style",
+          "default": "physical"
+        }
+      }
+    },
+    "locks": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "trim.alloy",
+          "scene.light",
+          "dial.detail",
+          "view.style"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "id":"petrol", "version":1, "type":"enamel", "name":"Petrol enamel",
+    "linearRGB":[0.007,0.038,0.044], "roughness":0.346, "coat":0.19,
+    "grainMm":0.42, "mottleMm":6.2,
+    "limitations":"An original oil-fired enamel palette with stippled relief. Surface wear is inferred."
+  },
+  {
+    "id":"amber", "version":1, "type":"glass", "name":"Amber glass",
+    "linearRGB":[0.518,0.117,0.009], "transmittedRGB":[1.0,0.352,0.036],
+    "ior":1.52, "roughness":0.093,
+    "limitations":"Artistic filter colour in linear RGB. Transmission and scatter approximate a pressed optic."
+  },
+  {
+    "id":"ruby", "version":1, "type":"glass", "name":"Ruby glass",
+    "linearRGB":[0.333,0.004,0.012], "transmittedRGB":[1.0,0.012,0.021],
+    "ior":1.52, "roughness":0.093,
+    "limitations":"Artistic filter colour in linear RGB. Transmission and scatter approximate a pressed optic."
+  },
+  {
+    "id":"green", "version":1, "type":"glass", "name":"Green glass",
+    "linearRGB":[0.004,0.159,0.058], "transmittedRGB":[0.036,0.855,0.272],
+    "ior":1.52, "roughness":0.093,
+    "limitations":"Artistic filter colour in linear RGB. Transmission and scatter approximate a pressed optic."
+  },
+  {
+    "id":"lampCore", "version":1, "type":"emissive", "name":"Opal burner",
+    "linearRGB":[0.645,0.432,0.225], "emissionRGB":[1.0,0.798,0.519],
+    "roughness":0.235, "radiusMm":4.45, "spillRadiusMm":14.15, "spillHeightMm":14.4,
+    "spillWidthMm":18, "spillWatts":3200,
+    "limitations":"A diffusing luminous button and a secondary light for the reflected spill. Brightness is an art-directed response to the power slider."
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "nocturne-cabinet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nocturne materials editor, CLI and local agent tools",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node cli.cjs serve",
+    "mcp": "node mcp.mjs",
+    "test": "node --test --test-concurrency=2 qa/*.test.cjs ../library/qa/*.test.cjs ../library/mechanism/*.test.cjs ../library/station/*.test.cjs ../reflections/evidence.test.cjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "fontkit": "3.1.1",
+    "jszip": "3.10.1",
+    "sharp": "0.35.6",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.6.0",
+    "playwright": "1.62.1"
+  }
+}

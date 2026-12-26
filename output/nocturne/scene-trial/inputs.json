@@ -1,0 +1,50 @@
+{
+  "handoff": "6fdcd9c5b1fcd2af93c60824e107e475cb562f065396234cd391e8fccce0c515",
+  "rendererInputs": {
+    "studio.py": "0dfce99f0e06688c0cd214de87de8c85107f6f5c1fed7b272c833d4fda05f19e",
+    "cabinet.py": "05fe570f05bc2bbf4a10c63ca05105c3974ae5533818c139fa66a0ee3d966b4a",
+    "chasing.py": "c93d892e68c803681bb8f29c8b70a37de46dd5b8da44532db45892a8ec58abbd",
+    "alloy.py": "38f53ccb419866730cfe07342ea256843183acd2b19d6fee6767062ed2c9a1f6",
+    "hardware.py": "a07b85e1e8dd8503990f5c4c4449e1e1bae199beca4cc426b56b3d3d2a8f592c",
+    "library/components/gauge.json": "e4a1399553a65f8e005b184b04bd094a94fdedfd00ed565ec2f8fd05a448d458",
+    "library/components/gauge.py": "cd3b342ec336667a91967785c70c2874dab6cf6a2a7dcd1d88f31c2d5d4ff0b7",
+    "library/components/movement.py": "a996a0c3fc92cbdecb9b9377c71f953bf381ee64de74cbd8c366f9b0afe76582",
+    "library/components/machining.py": "22a4e5b15433c07639dba0325cf65eed2eabb9f7e49c3a56ea062ac6b38653ba",
+    "library/components/mechanism.py": "1eadbc04676836cd42c1134e717ece15873d047ddc001b0b6af1f27aacef198c",
+    "library/materials/manifest.json": "a89f1b4d35517347b5c3c2c76c8cb3bede7d2ef0f119b30f1dc90acc67c07aa7",
+    "library/materials/stock.py": "bad21d9b5ab947e0494c8cb7faddea50cf9fc402546209aa13adfc5cc17ca184",
+    "library/environments/manifest.json": "88c4bcd9e9af035199e4b4e54762f1642b80ad4c39f5cec1a16b4d2f87f6a236",
+    "library/environments/rig.py": "ba5b585b73295df147ef3ac25d4793256aa45079b3a44f8678494677472b3760",
+    "library/scenes/hosts.json": "dd07af4949026fea4847ddca10ff028038846369fa1023e02d7e4b75dc73f172",
+    "library/scenes/hosts.py": "0d358037512c63080a2cc5cc5bbd835a419c7c41de1657127cf5dbc9b0d0c032",
+    "library/scenes/worker.py": "db34ffca051cde91b303eaf1a677e848b8ec23bfb288b2552849d0da14d26cab",
+    "../../../assets/games/wow/fonts/Cinzel.ttf": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+    ".work/rub-data.png": "b431a29359525d0bd907537874d8ec390ff12eee6b78e853de5833c8945ecc53",
+    ".work/leatherwork.png": "ffd9626054c883eed0746838b70c82d629c786b1decf607faebe5f85bb877949",
+    ".work/timber.png": "50c775780f29c32bfdbaadda2c6f9a48c2d0003eb681febc80f9c4520817722e",
+    ".work/timber-maps.png": "c272a60d2b3c92cb7878446ddfe8e58a67706a33fa8f5640ccff7927f0c6a48e",
+    "library/station/worker.py": "765c52f2d82c07b7c8304f0eeb090e905392929d4501306a1679f8483831234d",
+    "library/station/host.json": "a59899d10504177ec477e0894d4874b8f22680d884a231c6033fa46fa9c446d0",
+    "library/station/panel.py": "fc6fe36b5be95ca0b843c336c6f753a08c43106abd2cbae6b748d0d99ace63e1",
+    "library/station/lamp.json": "205d1374c7ede058b00df561df5836c3d0eee2ca8e1502eaf2c6f6409ca9a458",
+    "library/station/lamp.py": "034d1add9047824ecbec3d56245b7591b5385296e47405d7212ff34e4949accc",
+    "library/station/materials.json": "83f53c4e5c34d471cd9ad07370accfe4cd346bdfe3722c4eb70f5b6c0860cfaf",
+    "library/station/stock.py": "b47fad0d7169c555619aaeb6a75eebcb5abf79842920cb43761228581cf904b7"
+  },
+  "trial": {
+    "render.py": "8b25cb51f1fa7e332e391ab56e7b6d54c8f547de43083c3e446221a48792e77a",
+    "window.py": "e5c9d6f8a9258a7e93575619abf292ac826665caedb50e69f41eadb74636d781",
+    "railway.py": "67cad168b37b72a74b1d18f3fe911b44de1635a25f71f9e17d0a5647eb8dd655",
+    "portable.py": "0af23834b82457df563758dfbd396b009aa1f9d800deec9d6b28517145b5601a"
+  },
+  "runner": "c62ec2fb5ce9a4b487b2d0a787a22f177ed95969b0e570188543f4dad48504ff",
+  "aiImages": {
+    "window": "b3c72556f031884e9051915fd76a0355d693b5dd49d7b5070dcd80d9bb5460aa",
+    "platform": "350738dee174a89e41f843f20e2f3733c6e4126f3200027eb6971e0ac5ace2c2"
+  },
+  "prompts": "ee418f5d1cd29ae8de0012ad7d3c31496a3ad09120ba9dbe75bc94efd00b7ba4",
+  "identitySamples": {
+    "window": 284000,
+    "platform": 284000
+  }
+}

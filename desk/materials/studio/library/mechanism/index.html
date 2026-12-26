@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Live mechanism · Nocturne</title>
+  <link rel="stylesheet" href="../../../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../scenes/data.js"></script>
+  <script defer src="../scenes/engine.js"></script>
+  <script defer src="../previews.js"></script>
+  <script defer src="../runtime.js"></script>
+  <script defer src="../station/data.js"></script>
+  <script defer src="../station/engine.js"></script>
+  <script defer src="../station/previews.js"></script>
+  <script defer src="../station/runtime.js"></script>
+  <script defer src="../editor.js"></script>
+  <script defer src="mesh.js"></script>
+  <script defer src="preview.js"></script>
+  <script defer src="view.js"></script>
+  <script defer src="glb.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="shell mast">
+    <a class="brand back" href="../index.html" aria-label="Nocturne instrument editor">
+      <svg viewBox="0 0 96 76" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55">
+        <g id="wing">
+          <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+          <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+          <circle cx="24" cy="27.5" r="3.3"/>
+          <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+        </g>
+        <use href="#wing" transform="translate(96) scale(-1 1)"/>
+        <path d="M45 32 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+        <circle cx="48" cy="33" r="4" fill="#151819"/>
+        <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+      </svg>Nocturne
+    </a>
+    <a class="back back-text" href="../index.html">← Instrument editor</a>
+    <a class="studies" id="compare" href="../comparison.html">Compare designs</a>
+    <button class="primary" id="export" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+      Save GLB
+    </button>
+  </div>
+</header>
+<main class="shell">
+  <noscript>Enable JavaScript to inspect the gauge. <a href="../index.html">Return to the instrument editor.</a></noscript>
+  <div class="bar intro">
+    <div><h1>Live mechanism</h1>
+      <p>Turn the hand or separate the layers to inspect how the gauge works.</p>
+    </div>
+    <a class="back outlined" href="../index.html">Use in editor <span aria-hidden="true">→</span></a>
+  </div>
+  <p id="error" role="alert" hidden></p>
+  <div class="workbench">
+    <section class="viewer" aria-label="Gauge assembly">
+      <div class="bar camera">
+        <div class="segments" role="group" aria-label="Inspection camera">
+          <button data-view="angle" aria-pressed="true">Angled</button>
+          <button data-view="front">Face</button>
+          <button data-view="gears">Gears</button>
+          <button data-view="back">Back</button>
+        </div>
+        <div class="tools">
+          <button id="smaller" title="Zoom out" aria-label="Zoom out">−</button>
+          <button id="fit" title="Fit the assembly" aria-label="Fit assembly"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+          <button id="larger" title="Zoom in" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+      <div id="viewport">
+        <canvas id="canvas" tabindex="0" role="slider" aria-label="Gauge reading" aria-valuemin="0" aria-valuemax="100" aria-describedby="gesture"></canvas>
+        <div class="top-edge"><span id="mode" class="caps">Preparing model</span><span id="selection" hidden></span></div>
+        <div class="lower-edge">
+          <span id="status">Loading the gauge…</span>
+          <span class="scale" aria-hidden="true"><i></i>10 mm</span>
+        </div>
+        <div id="fallback" hidden>
+          <img alt="The saved design in its authored setting">
+          <p>Live inspection requires WebGL 2. You can still save the assembled gauge or open the design in the editor.</p>
+        </div>
+      </div>
+      <div class="bar touch">
+        <div class="segments" role="group" aria-label="Drag behaviour">
+          <button data-mode="turn" aria-pressed="true">Turn hand</button>
+          <button data-mode="orbit">Orbit</button>
+        </div>
+        <p id="gesture">Drag around the dial. Use the arrow keys to fine-tune.</p>
+      </div>
+      <section class="assembly" aria-labelledby="parts-title">
+        <div class="bar"><h2 id="parts-title">Assembly</h2><button class="quiet" id="clear">Show all</button></div>
+        <div id="parts" aria-label="Highlight a part"></div>
+        <p id="legend"></p>
+      </section>
+    </section>
+    <aside aria-label="Mechanism controls">
+      <section>
+        <div class="bar">
+          <h2>Reading</h2>
+          <button class="quiet" id="sweep" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z"/></svg><span>Sweep once</span></button>
+        </div>
+        <div class="bar drive">
+          <span id="angle"></span>
+          <label class="entry"><input type="number" id="number" aria-label="Exact reading percent" min="0" max="100" step="1" value="65">%</label>
+        </div>
+        <input id="reading" aria-label="Reading percent" type="range" min="0" max="100" step="1" value="65">
+        <div class="stops"><button data-reading="0">0</button><button data-reading="25">25</button><button data-reading="50">50</button><button data-reading="75">75</button><button data-reading="100">100</button></div>
+        <p id="lock" hidden>Reading locked in the editor.</p>
+        <div id="gear-train">
+          <dl>
+            <div><dt>Drive wheel <small>30 teeth</small></dt><dd id="driver"></dd></div>
+            <div><dt>Pinion <small>20 teeth</small></dt><dd id="pinion"></dd></div>
+          </dl>
+          <p>The pinion turns 1½ times as far as the drive wheel in the opposite direction.</p>
+        </div>
+      </section>
+      <section>
+        <h2>Construction</h2>
+        <div id="levels" class="segments" role="group" aria-label="Construction level"></div>
+        <p id="level-copy"></p>
+        <div class="bar spacing"><label for="explode">Separate layers</label><output id="distance" for="explode">0%</output></div>
+        <input id="explode" type="range" min="0" max="100" step="1" value="0">
+        <div class="bar"><button class="quiet" data-explode="0">Assembled</button><button class="quiet" data-explode="100">Exploded</button></div>
+      </section>
+      <section class="model">
+        <div class="bar"><h2>Gauge model</h2><button id="reset" class="quiet">Reset</button></div>
+        <p id="finish"></p>
+        <p id="missing-label" hidden>The 3D model supports printable ASCII lettering. Your original caption stays in the editor.</p>
+        <label id="include"><input type="checkbox" id="animation" checked> Include 8-second motion clip</label>
+        <span id="saved" role="status"></span>
+        <p class="note">The GLB contains the gauge and its pivot points. The host, signal lamp, inspection camera and layer spacing stay out of the file.</p>
+      </section>
+    </aside>
+  </div>
+  <footer>
+    <span>Live shading approximates the finish. Use the editor for a Cycles render.</span>
+    <a href="GLB.md">Model guide ↗</a>
+    <a class="back" href="../index.html">Instrument editor →</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Compare six editable Constellate designs. Change the light on a music cabinet, the metal on a wrist gauge or the rendering style of a volume dial.">
+  <title>Constellate examples · Materials Explorer</title>
+  <link rel="stylesheet" href="../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="../../desk/materials/studio/patterns/engine.js"></script>
+  <script defer src="../../desk/materials/studio/composer/design.js"></script>
+  <script defer src="../../desk/materials/studio/composer/previews.js"></script>
+  <script defer src="../../desk/materials/studio/composer/runtime.js"></script>
+  <script defer src="../../desk/materials/studio/library/scenes/data.js"></script>
+  <script defer src="../../desk/materials/studio/library/scenes/engine.js"></script>
+  <script defer src="../../desk/materials/studio/library/previews.js"></script>
+  <script defer src="../../desk/materials/studio/library/runtime.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body id="top">
+<svg width="0" height="0" class="icons" aria-hidden="true"><defs>
+  <symbol id="star" viewBox="0 0 42 42">
+    <circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/>
+    <path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12 14 19"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M12 2V16M6 10L12 16 18 10M3 15V21H21V15"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0V10M12 14V17"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</defs></svg>
+<header>
+  <div class="page mast">
+    <a class="brand" href="../../index.html"><svg aria-hidden="true"><use href="#star"/></svg>Materials Explorer</a>
+    <a class="library" href="../../desk/materials/studio/library/browse.html">Design library <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</header>
+<main class="page">
+  <div class="intro">
+    <div>
+      <p class="eyebrow">Project examples</p>
+      <h1>Constellate</h1>
+    </div>
+    <div class="summary">
+      <p>Change one setting at a time. Open the version you like in its editor or save the design as JSON.</p>
+      <nav aria-label="Examples">
+        <a href="#cabinet">Cabinet</a><a href="#cuff">Wrist cuff</a><a href="#dial">Dial</a>
+      </nav>
+    </div>
+  </div>
+  <noscript>Enable JavaScript for the comparisons or open the <a href="README.md">list of design files</a>.</noscript>
+  <div id="examples"></div>
+</main>
+<template id="example">
+  <article>
+    <button class="photo" type="button" aria-haspopup="dialog">
+      <span class="frame"></span>
+      <span class="enlarge"><svg aria-hidden="true"><use href="#zoom"/></svg></span>
+    </button>
+    <div class="notes">
+      <p class="eyebrow"></p>
+      <h2></h2>
+      <p class="description"></p>
+      <fieldset><legend></legend></fieldset>
+      <p class="fixed"><svg aria-hidden="true"><use href="#lock"/></svg><span></span></p>
+      <div class="actions">
+        <a class="edit">Open in editor <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="download" download><svg aria-hidden="true"><use href="#save"/></svg>Save JSON</a>
+      </div>
+    </div>
+  </article>
+</template>
+<dialog aria-labelledby="zoom-title">
+  <div class="bar"><h2 id="zoom-title"></h2><form method="dialog"><button aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button></form></div>
+  <div class="large"></div>
+</dialog>
+<footer class="page">
+  <span>Saved designs include the values and locks shown in the editor.</span>
+  <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+</body>
+</html>

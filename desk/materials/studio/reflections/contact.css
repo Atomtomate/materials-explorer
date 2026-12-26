@@ -1,0 +1,91 @@
+#proof{transform:scale(var(--mag,1));transform-origin:var(--x,50%) var(--y,50%)}
+#viewport #proof img{transform:none}
+.strip{position:absolute;height:1.45%;width:6.667%;box-shadow:0 0 0 1px #fff3a6,0 0 0 2px #1a1008cc}
+.strip b{position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-50%);border:1px solid #fffabd;color:#feecbc;background:#211908df;font:500 13px/1.48 var(--mono);text-align:center;min-width:1.6em;border-radius:100%}
+.strip.top{left:65.56%;top:12.96%;height:1.36%}
+.strip.lower{top:61.98%;left:52.22%}
+#rigs img{aspect-ratio:5/3;object-fit:cover}
+#rigs button{gap:clamp(10px,1vw,17px)}
+#tools{gap:6px}
+#lift svg{color:var(--warm)}
+#lift{border-color:#9c794b}
+#lift:disabled{opacity:.42;cursor:default}
+.trace{border-top:1px solid var(--line);margin-top:19px;padding:13px 0 17px}
+#trace{display:inline-flex;align-items:center;gap:8px;font-size:16px}
+.cross{width:24px;text-align:center;border:1px solid #92703c;display:inline-block;color:var(--warm);font:500 22px/1 var(--serif)}
+#trace[aria-pressed=true] .cross{background:#e8c689;color:#291f0c}
+.trace p{font-size:14px;max-width:45ch;margin-top:8px}
+.stat{display:flex;align-items:center;justify-content:space-between;font-size:15px;gap:15px}
+.stat strong{font:500 14px var(--mono);color:#e6c085}
+#measurements{margin-top:10px}
+#measurements a{color:var(--warm);white-space:nowrap}
+#mounts{margin-top:10px}
+.rail{display:flex;align-items:center;gap:26px;margin:0 0 26px;justify-content:space-between}
+.rail fieldset{margin:0;gap:6px}
+.rail button{white-space:nowrap}
+.rail p{max-width:58ch}
+#details{gap:clamp(16px,2.4vw,48px)}
+#details a{display:block;outline:1px solid #ae875987;cursor:zoom-in}
+#details a:hover,#details a:focus-visible{outline:2px solid var(--warm)}
+#details figcaption{margin-top:22px}
+#details h3{color:var(--paper)}
+#details figcaption span{flex:none}
+#details p{margin:0}
+.sequence{display:grid;grid-template-columns:repeat(3,1fr);margin-top:60px;gap:5%}
+.sequence article{border-top:1px solid var(--line);padding-top:22px}
+.sequence h3{margin:10px 0}
+#reference .texture-links{margin-top:34px;flex-wrap:wrap}
+.photo{display:block;position:relative;overflow:hidden;aspect-ratio:2.1;cursor:zoom-in}
+.photo img{position:absolute;inset:0}
+#reference figure:first-child img{width:326%;left:-27%;top:-9%}
+#reference figcaption span{text-align:right;font:12px var(--mono)}
+@media(min-width:901px) and (max-width:1130px){
+ #rigs span{font-size:19px}
+ #rigs em{font-size:11px}
+ .trace p{font-size:13px}
+}
+@media(max-width:980px){
+ .rail{flex-wrap:wrap;gap:12px}
+ .rail p{max-width:75ch}
+}
+@media(max-width:900px){
+ #rigs img{width:32%}
+ #rigs span{font-size:18px}
+ .trace{display:flex;align-items:center;gap:16px;justify-content:space-between;margin-top:13px;padding:12px 0 0}
+ .trace p{margin:0;font-size:13px}
+ #trace{flex-shrink:0}
+ .source{float:none;margin-top:4px;padding-block:6px}
+}
+@media(max-width:690px){
+ #tools{gap:4px}
+ #tools button,#tools a{min-height:40px}
+ #tools .toolset:first-child button{padding-inline:7px}
+ #lift{padding-inline:7px}
+ #rigs{grid-template-columns:repeat(3,1fr);gap:7px}
+ #rigs button{flex-direction:column;text-align:center;gap:6px;padding:5px 5px 8px;justify-content:flex-start}
+ #rigs span{font-size:clamp(16px,4.2vw,20px)}
+ #rigs img{width:100%;aspect-ratio:2.25;object-position:50% 70%}
+ .trace{display:block}
+ #trace{font-size:15px}
+ .trace p{margin-top:5px}
+ .stat{font-size:14px}
+ .rail fieldset button,#size fieldset button{flex:1;padding:8px 6px;font-size:13px}
+ .rail fieldset{width:100%;gap:3px}
+ #details{gap:26px}
+ #details figcaption{margin-top:13px}
+ .sequence{grid-template-columns:1fr;gap:20px;margin-top:28px}
+ .sequence h3{font-size:26px;margin-top:6px}
+ .sequence article{padding-top:14px}
+ #bench{padding-bottom:25px}
+ .strip b{font-size:10px}
+}
+@media(max-width:435px){
+ #tools .toolset:first-child button{padding-inline:4px}
+ #lift svg{display:none}
+}
+@media(max-width:378px){
+ #tools .toolset>*{font-size:12px;padding-inline:3px}
+ #tools .toolset:first-child button{padding-inline:3px}
+ #open{display:none}
+ .rail fieldset button{font-size:12px;padding-inline:3px}
+}

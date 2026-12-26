@@ -1,0 +1,24 @@
+{
+  "id":"nocturne.lamp@1",
+  "units":{"length":"mm","angle":"deg"},
+  "boundsMm":{"min":[-19,-19,0],"max":[19,19,21]},
+  "bodyRadiusMm":18,
+  "attachments":[
+    {"id":"mount.back","originMm":[0,0,0],"rotationDeg":[0,0,0]},
+    {"id":"optic.seat","originMm":[0,0,9],"rotationDeg":[0,0,0]}
+  ],
+  "slots":[
+    {"id":"lampHousing","type":"metal"},
+    {"id":"lampLens","type":"glass"},
+    {"id":"lampCore","type":"emissive"},
+    {"id":"steel","type":"metal"},
+    {"id":"shadow","type":"matte"}
+  ],
+  "parts":[
+    {"id":"barrel","slots":["lampHousing","steel","shadow"]},
+    {"id":"reflector","slots":["steel","lampCore","shadow"]},
+    {"id":"optic","attachment":"optic.seat","slots":["lampLens"]},
+    {"id":"retainer","slots":["lampHousing","steel","shadow"]},
+    {"id":"visor","slots":["lampHousing","steel","shadow"]}
+  ]
+}

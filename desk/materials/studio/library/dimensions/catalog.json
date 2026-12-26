@@ -1,0 +1,276 @@
+{
+  "model": "nocturne.scene@1",
+  "components": [
+    {"id":"scene","parent":null,"label":"Scene","description":"Host and orthographic framing."},
+    {"id":"gauge","parent":"scene","label":"Instrument","description":"One rear-mounted gauge with a pivoting hand."},
+    {"id":"presentation","parent":"scene","label":"Appearance","description":"Shading of the assembled object."},
+    {"id":"materials","parent":"scene","label":"Shared stock","description":"Metal and leather for the host and inherited instrument finish."},
+    {"id":"environment","parent":"scene","label":"Environment","description":"Versioned lighting and atmosphere."},
+    {"id":"light","parent":"environment","label":"Lighting","description":"Independent overrides of the selected rig."},
+    {"id":"medium","parent":"environment","label":"Air","description":"Density of the surrounding medium."}
+  ],
+  "facets": [
+    {"id":11,"group":"Scene","title":"Context","paths":["scene.host"]},
+    {"id":3,"group":"Scene","title":"Atmosphere","paths":["environment.id","light.azimuthDeg","light.elevationDeg","light.power","light.sizeMm","light.kelvin","light.fill","medium.density"]},
+    {"id":12,"group":"Scene","title":"Composition","paths":["scene.view","scene.yawDeg","scene.tiltDeg"]},
+    {"id":2,"group":"Object","title":"Elements","from":"gauge.construction","property":"parts"},
+    {"id":6,"group":"Object","title":"Geometry","fixed":"40 mm circular body, 270° scale and a rear mounting frame."},
+    {"id":4,"group":"Object","title":"Detail","paths":["gauge.construction"]},
+    {"id":1,"group":"Surface","title":"Materials","paths":["materials.alloy","materials.leather","gauge.alloy"]},
+    {"id":7,"group":"Surface","title":"Craftsmanship","paths":["gauge.ornament"]},
+    {"id":10,"group":"Surface","title":"Condition","paths":["materials.wear","materials.roughness","materials.leatherRoughness","gauge.wear","gauge.roughness"]},
+    {"id":5,"group":"Presentation","title":"Rendering","paths":["presentation.style"]},
+    {"id":9,"group":"Presentation","title":"Lettering","paths":["gauge.label"]},
+    {"id":8,"group":"Response","title":"Mechanics","paths":["gauge.reading"]},
+    {"id":13,"group":"Response","title":"Sound and touch","unsupported":"No audio or haptic output."}
+  ],
+  "axes": {
+    "scene.host": {
+      "group":"Scene","component":"scene","facet":11,"label":"Host",
+      "description":"Move this gauge between a control, curved strap and music cabinet.",
+      "affects":["host","mount socket","full view","output size"],
+      "type":"string","default":"cuff",
+      "options":[{"value":"cuff","label":"Wrist cuff"},{"value":"control","label":"Control"},{"value":"cabinet","label":"Music cabinet"}]
+    },
+    "scene.view": {
+      "group":"Presentation","component":"scene","facet":12,"label":"Framing",
+      "description":"Frame the full host, the instrument face or the right-hand movement.",
+      "affects":["camera target","camera span"],
+      "type":"string","default":"full",
+      "options":[{"value":"full","label":"Full view"},{"value":"gauge","label":"Dial"},{"value":"movement","label":"Movement"}]
+    },
+    "scene.yawDeg": {
+      "group":"Presentation","component":"scene","facet":12,"label":"Camera yaw",
+      "description":"Turn the camera around the selected focus. New cuff scenes start at 10°, the other hosts at 0°.",
+      "affects":["camera orientation"],
+      "type":"integer","min":-30,"max":30,"step":1,"unit":"°","default":10
+    },
+    "scene.tiltDeg": {
+      "group":"Presentation","component":"scene","facet":12,"label":"Camera tilt",
+      "description":"Raise or lower the camera around the selected focus. New cuff scenes start at −18°, the other hosts at 0°.",
+      "affects":["camera orientation"],
+      "type":"integer","min":-30,"max":30,"step":1,"unit":"°","default":-18
+    },
+    "gauge.reading": {
+      "group":"Response","component":"gauge","facet":8,"label":"Reading",
+      "description":"Sweep the hand between both stops and pose the meshing wheels.",
+      "affects":["pointer rotation","linked gear rotation"],
+      "type":"integer","min":0,"max":100,"step":1,"unit":"%","default":65
+    },
+    "gauge.construction": {
+      "group":"Object","component":"gauge","facet":4,"label":"Construction",
+      "description":"Choose the parts present on the instrument. The rear mount stays fixed.",
+      "affects":["functional parts","visible surface slots"],
+      "type":"integer","default":5,
+      "options":[
+        {"value":1,"label":"Minimal","parts":"Plain hand, rim, glass and two end stops."},
+        {"value":2,"label":"Graduated","parts":"Add graduations between the stops."},
+        {"value":3,"label":"Numbered","parts":"Add a numbered scale and bezel hardware."},
+        {"value":4,"label":"Solid plates","parts":"Fit a solid plate on each side of the dial."},
+        {"value":5,"label":"Open movement","parts":"Open the plates to expose the wheels and their bridge."}
+      ]
+    },
+    "gauge.ornament": {
+      "group":"Object","component":"gauge","facet":7,"label":"Engraving",
+      "description":"Vary decorative marks on the rim and any fitted plates.",
+      "affects":["decorative engraving"],
+      "type":"string","default":"dense",
+      "options":[{"value":"sparse","label":"Sparse"},{"value":"dense","label":"Dense"}]
+    },
+    "gauge.label": {
+      "group":"Presentation","component":"gauge","facet":9,"label":"Lettering",
+      "description":"Use up to twelve characters on one line. An empty line hides the lettering.",
+      "affects":["face lettering"],
+      "type":"string","maxLength":12,"default":"VOLUME"
+    },
+    "presentation.style": {
+      "group":"Presentation","component":"presentation","facet":5,"label":"Shading",
+      "description":"Use lit surfaces or an illustrated treatment on the same assembly.",
+      "affects":["shading"],
+      "type":"string","default":"physical",
+      "options":[{"value":"physical","label":"Physical"},{"value":"print","label":"Print"}]
+    },
+    "materials.alloy": {
+      "group":"Surface","component":"materials","facet":1,"label":"Shared alloy",
+      "description":"Choose the metal on the host fittings and any inheriting gauge.",
+      "affects":["hardware binding","inherited housing binding"],
+      "type":"string","default":"brass",
+      "options":[{"value":"brass","label":"Brass"},{"value":"copper","label":"Copper"},{"value":"nickel","label":"Nickel"}]
+    },
+    "materials.wear": {
+      "group":"Surface","component":"materials","facet":10,"label":"Shared wear",
+      "description":"Weather the shared metal and the cut and burnished areas of the hide.",
+      "affects":["hardware wear","leather edge wear","inherited housing and movement wear"],
+      "type":"number","min":0,"max":1,"step":0.01,"default":0.5
+    },
+    "materials.roughness": {
+      "group":"Surface","component":"materials","facet":10,"label":"Shared roughness",
+      "description":"Increase the spread of reflections on the metal.",
+      "affects":["hardware roughness","inherited housing roughness"],
+      "type":"number","min":0.05,"max":0.95,"step":0.005,"default":0.225
+    },
+    "materials.leather": {
+      "group":"Surface","component":"materials","facet":1,"label":"Leather",
+      "description":"Choose the leather on the wrist strap or cabinet backing.",
+      "affects":["leather binding"],
+      "type":"string","default":"saddle",
+      "options":[{"value":"saddle","label":"Saddle"},{"value":"forest","label":"Forest"},{"value":"oxblood","label":"Oxblood"}]
+    },
+    "materials.leatherRoughness": {
+      "group":"Surface","component":"materials","facet":10,"label":"Leather roughness",
+      "description":"Increase the spread of reflections on the grain.",
+      "affects":["leather roughness"],
+      "type":"number","min":0.1,"max":0.95,"step":0.01,"default":0.58
+    },
+    "gauge.alloy": {
+      "group":"Surface","component":"gauge","facet":1,"label":"Gauge alloy",
+      "description":"Set a local case metal or inherit the shared alloy.",
+      "affects":["housing binding"],
+      "type":"string","default":null,"inherits":"materials.alloy",
+      "options":[{"value":"brass","label":"Brass"},{"value":"copper","label":"Copper"},{"value":"nickel","label":"Nickel"}]
+    },
+    "gauge.wear": {
+      "group":"Surface","component":"gauge","facet":10,"label":"Gauge wear",
+      "description":"Set local wear on the case and oiled movement or inherit shared wear.",
+      "affects":["housing wear","movement wear"],
+      "type":"number","min":0,"max":1,"step":0.01,"default":null,"inherits":"materials.wear"
+    },
+    "gauge.roughness": {
+      "group":"Surface","component":"gauge","facet":10,"label":"Gauge roughness",
+      "description":"Set the case reflection spread or inherit shared roughness.",
+      "affects":["housing roughness"],
+      "type":"number","min":0.05,"max":0.95,"step":0.005,"default":null,"inherits":"materials.roughness"
+    },
+    "environment.id": {
+      "group":"Scene","component":"environment","facet":3,"label":"Environment",
+      "description":"Change the light rig and atmosphere. Explicit local settings persist.",
+      "affects":["rig","reference","inherited lighting","inherited medium"],
+      "type":"string","default":"bench",
+      "options":[{"value":"bench","label":"Workbench"},{"value":"parlour","label":"Parlour"},{"value":"platform","label":"Platform"}]
+    },
+    "light.azimuthDeg": {
+      "group":"Scene","component":"light","facet":3,"label":"Azimuth",
+      "description":"Set the key direction in the dial plane. Zero points right and 90° points up.",
+      "affects":["key direction"],
+      "type":"integer","min":-180,"max":180,"step":1,"unit":"°","default":null,"inherits":"environment.id"
+    },
+    "light.elevationDeg": {
+      "group":"Scene","component":"light","facet":3,"label":"Elevation",
+      "description":"Zero grazes the surface. Positive angles bring the key forward.",
+      "affects":["key direction"],
+      "type":"integer","min":-80,"max":90,"step":1,"unit":"°","default":null,"inherits":"environment.id"
+    },
+    "light.power": {
+      "group":"Scene","component":"light","facet":3,"label":"Power",
+      "description":"Scale the key light output.",
+      "affects":["key power"],
+      "type":"number","min":0.1,"max":3,"step":0.05,"unit":"×","default":null,"inherits":"environment.id"
+    },
+    "light.sizeMm": {
+      "group":"Scene","component":"light","facet":3,"label":"Source size",
+      "description":"Change the width of the key and softness of its shadows.",
+      "affects":["key size"],
+      "type":"integer","min":5,"max":300,"step":1,"unit":"mm","default":null,"inherits":"environment.id"
+    },
+    "light.kelvin": {
+      "group":"Scene","component":"light","facet":3,"label":"Temperature",
+      "description":"Set the colour temperature of the key light.",
+      "affects":["key colour"],
+      "type":"integer","min":2000,"max":9000,"step":100,"unit":"K","default":null,"inherits":"environment.id"
+    },
+    "light.fill": {
+      "group":"Scene","component":"light","facet":3,"label":"Fill",
+      "description":"Control the strength of the light in the shadows.",
+      "affects":["fill strength"],
+      "type":"number","min":0,"max":1,"step":0.01,"default":null,"inherits":"environment.id"
+    },
+    "medium.density": {
+      "group":"Scene","component":"medium","facet":3,"label":"Density",
+      "description":"Set the amount of suspended mist from clear air to dense steam.",
+      "affects":["participating medium"],
+      "type":"number","min":0,"max":1,"step":0.01,"default":null,"inherits":"environment.id"
+    }
+  },
+  "matrix": {
+    "axes":["gauge.construction","gauge.ornament","presentation.style"],
+    "values":{"scene.host":"control","scene.view":"full","gauge.reading":65,"materials.alloy":"brass","materials.wear":0.5,"environment.id":"bench"},
+    "locks":["materials.alloy","materials.leather","gauge.alloy","environment.id","light.azimuthDeg","light.elevationDeg","light.power","light.sizeMm","light.kelvin","light.fill","medium.density"]
+  },
+  "sweepLimit": 64,
+  "recipes": [
+    {"id":"bench","name":"Workbench","reference":null,"changes":{"environment.id":"bench"}},
+    {"id":"parlour","name":"Cool window","reference":"parlour","changes":{"environment.id":"parlour"}},
+    {"id":"platform","name":"Platform steam","reference":"platform","changes":{"environment.id":"platform"}},
+    {"id":"rig-defaults","name":"Inherit the lighting","changes":{"light.azimuthDeg":null,"light.elevationDeg":null,"light.power":null,"light.sizeMm":null,"light.kelvin":null,"light.fill":null,"medium.density":null}},
+    {"id":"control","name":"Control","changes":{"scene.host":"control"}},
+    {"id":"cuff","name":"Wrist cuff","changes":{"scene.host":"cuff"}},
+    {"id":"cabinet","name":"Music cabinet","changes":{"scene.host":"cabinet"}},
+    {"id":"front","name":"Front elevation","changes":{"scene.view":"full","scene.yawDeg":0,"scene.tiltDeg":0}},
+    {"id":"angle","name":"Oblique view","changes":{"scene.view":"full","scene.yawDeg":-20,"scene.tiltDeg":14}},
+    {"id":"gauge","name":"Dial close-up","changes":{"scene.view":"gauge","scene.yawDeg":0,"scene.tiltDeg":0}},
+    {"id":"movement","name":"Wheel detail","changes":{"scene.view":"movement","scene.yawDeg":0,"scene.tiltDeg":0}},
+    {"id":"minimal","name":"Hand and stops","changes":{"gauge.construction":1}},
+    {"id":"graduated","name":"Scale divisions","changes":{"gauge.construction":2}},
+    {"id":"numbered","name":"Numbered scale","changes":{"gauge.construction":3}},
+    {"id":"solid","name":"Solid plates","changes":{"gauge.construction":4}},
+    {"id":"open","name":"Exposed wheels","changes":{"gauge.construction":5}},
+    {"id":"sparse","name":"Sparse engraving","changes":{"gauge.ornament":"sparse"}},
+    {"id":"dense","name":"Dense engraving","changes":{"gauge.ornament":"dense"}},
+    {"id":"physical","name":"Physical light","changes":{"presentation.style":"physical"}},
+    {"id":"print","name":"Illustrated surfaces","changes":{"presentation.style":"print"}},
+    {"id":"clean","name":"Clean metal","changes":{"materials.wear":0}},
+    {"id":"handled","name":"Handled metal","changes":{"materials.wear":0.5}},
+    {"id":"stored","name":"Stored metal","changes":{"materials.wear":1}},
+    {"id":"shared-finish","name":"Inherit the metal finish","changes":{"gauge.alloy":null,"gauge.wear":null,"gauge.roughness":null}},
+    {"id":"small-control","name":"Minimal control","changes":{"scene.host":"control","scene.view":"full","scene.yawDeg":0,"scene.tiltDeg":0,"gauge.construction":1,"gauge.ornament":"sparse"}},
+    {"id":"layered-cuff","name":"Layered cuff","changes":{"scene.host":"cuff","scene.view":"full","scene.yawDeg":10,"scene.tiltDeg":-18,"gauge.construction":5,"gauge.ornament":"dense"}},
+    {"id":"cabinet-dial","name":"Cabinet instrument","changes":{"scene.host":"cabinet","scene.view":"full","scene.yawDeg":0,"scene.tiltDeg":0,"gauge.construction":5,"gauge.ornament":"dense"}},
+    {
+      "id":"skybridges","name":"High light through haze","reference":"skybridges",
+      "changes":{
+        "environment.id":"bench",
+        "light.azimuthDeg":64,"light.elevationDeg":58,"light.power":1.4,"light.sizeMm":170,
+        "light.kelvin":5300,"light.fill":0.52,"medium.density":0.18
+      }
+    },
+    {
+      "id":"lenses","name":"Illustrated brass optics","reference":"lenses",
+      "changes":{
+        "scene.view":"gauge","gauge.construction":4,"gauge.ornament":"dense",
+        "presentation.style":"print","gauge.alloy":"brass","environment.id":"bench",
+        "light.azimuthDeg":null,"light.elevationDeg":null,"light.power":null,"light.sizeMm":null,
+        "light.kelvin":null,"light.fill":null,"medium.density":null
+      }
+    },
+    {
+      "id":"terminal","name":"Copper station dial","reference":"terminal",
+      "changes":{
+        "gauge.construction":3,"gauge.ornament":"sparse","gauge.label":"3A",
+        "presentation.style":"physical","gauge.alloy":"copper","environment.id":"bench",
+        "light.azimuthDeg":null,"light.elevationDeg":null,"light.power":null,"light.sizeMm":null,
+        "light.kelvin":null,"light.fill":null,"medium.density":null
+      }
+    },
+    {
+      "id":"canal","name":"Amber clock light","reference":"canal",
+      "changes":{
+        "gauge.construction":3,"gauge.ornament":"dense","gauge.label":"","presentation.style":"physical",
+        "environment.id":"bench",
+        "light.azimuthDeg":27,"light.elevationDeg":16,"light.power":1.55,"light.sizeMm":62,
+        "light.kelvin":3100,"light.fill":0.21,"medium.density":0.08
+      }
+    },
+    {
+      "id":"watches","name":"Worn nickel cuff","reference":"watches",
+      "changes":{
+        "scene.host":"cuff","scene.view":"full","scene.yawDeg":-15,"scene.tiltDeg":18,
+        "gauge.construction":5,"gauge.ornament":"sparse","presentation.style":"physical",
+        "materials.alloy":"brass","materials.wear":0.72,"materials.leather":"oxblood",
+        "materials.leatherRoughness":0.66,"gauge.alloy":"nickel","gauge.wear":null,
+        "environment.id":"bench",
+        "light.azimuthDeg":null,"light.elevationDeg":null,"light.power":null,"light.sizeMm":null,
+        "light.kelvin":null,"light.fill":null,"medium.density":null
+      }
+    }
+  ]
+}

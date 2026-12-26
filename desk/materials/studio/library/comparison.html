@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Instrument studies · Nocturne materials studio</title>
+  <link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+  <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+  <link rel="stylesheet" href="comparison.css">
+  <script defer src="scenes/data.js"></script>
+  <script defer src="scenes/engine.js"></script>
+  <script defer src="previews.js"></script>
+  <script defer src="runtime.js"></script>
+  <script defer src="station/data.js"></script>
+  <script defer src="station/engine.js"></script>
+  <script defer src="station/previews.js"></script>
+  <script defer src="station/runtime.js"></script>
+  <script defer src="editor.js"></script>
+  <script defer src="comparison.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="mark" viewBox="0 0 96 76">
+        <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+          <g id="wing">
+            <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+            <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+            <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+            <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+          </g>
+          <use href="#wing" transform="translate(96) scale(-1 1)"/>
+          <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+          <circle cx="48" cy="33" r="4" fill="#151819"/>
+          <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+        </g>
+      </symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+      <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="shell mast">
+      <a class="brand" id="home" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
+      <span class="byline">Materials studio</span>
+      <nav aria-label="Studio">
+        <a href="../index.html">Music cabinet</a>
+        <a id="references" href="references.html">Recipe shelf</a>
+        <a id="return" href="index.html"><span id="return-label">Instrument editor</span><svg aria-hidden="true"><use href="#right"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="toolbar">
+      <div class="heading">
+        <h1>Instrument studies</h1>
+        <p>Five constructions, two engravings and two shading styles.</p>
+      </div>
+      <fieldset id="hosts">
+        <legend>Host</legend>
+        <div class="switch">
+          <button data-host="control">Control</button>
+          <button data-host="cuff">Wrist cuff</button>
+          <button data-host="cabinet">Music cabinet</button>
+          <button data-host="station">Signal panel</button>
+        </div>
+      </fieldset>
+      <fieldset id="sizes">
+        <legend>Grid size</legend>
+        <div class="switch">
+          <button data-size="fit">Enlarged</button>
+          <button data-size="actual">96 × 48 px</button>
+        </div>
+      </fieldset>
+    </div>
+    <noscript>Enable JavaScript to compare the bundled instrument previews.</noscript>
+    <div class="desk">
+      <section id="matrix" aria-label="Instrument comparisons" aria-describedby="hint">
+        <div class="headers" aria-hidden="true">
+          <span class="caps construction">Construction</span>
+          <span class="group sparse">Sparse engraving</span>
+          <span class="group dense">Dense engraving</span>
+          <span>Physical</span><span>Print</span><span>Physical</span><span>Print</span>
+        </div>
+        <div id="rows"></div>
+        <p id="hint">Select a study or use the arrow keys to compare neighbouring designs.</p>
+        <p id="availability" role="status" hidden></p>
+      </section>
+      <section id="detail" aria-label="Selected study">
+        <div class="detail-head">
+          <span class="caps">Selected study</span>
+          <button id="jump">Compare all 20<svg aria-hidden="true"><use href="#right"/></svg></button>
+          <div class="step">
+            <button data-step="-1" aria-label="Previous study"><svg aria-hidden="true"><use href="#right"/></svg></button>
+            <span id="counter"></span>
+            <button data-step="1" aria-label="Next study"><svg aria-hidden="true"><use href="#right"/></svg></button>
+          </div>
+        </div>
+        <button id="enlarge" aria-label="Enlarge selected study" aria-haspopup="dialog">
+          <img id="picture" alt="" width="900" height="450" hidden>
+          <span class="absent" hidden>Preview unavailable</span>
+          <svg aria-hidden="true"><use href="#expand"/></svg>
+        </button>
+        <div class="description">
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="title"></h2>
+            <p id="treatment"></p>
+          </div>
+          <p id="parts"></p>
+          <dl>
+            <div><dt>Reading</dt><dd id="reading"></dd></div>
+            <div><dt>Study ID</dt><dd id="identifier"></dd></div>
+          </dl>
+          <a class="action editor" href="index.html">Open in editor<svg aria-hidden="true"><use href="#right"/></svg></a>
+        </div>
+      </section>
+    </div>
+    <div class="fixed"><svg aria-hidden="true"><use href="#lock"/></svg>Brass and bench lighting stay locked across all 20 studies.</div>
+    <div id="quick" hidden>
+      <button id="inspect" aria-label="Inspect selected study">
+        <img id="thumbnail" width="96" height="48" alt="" hidden>
+        <span id="summary"></span>
+      </button>
+      <a class="editor" href="index.html">Edit<svg aria-hidden="true"><use href="#right"/></svg></a>
+    </div>
+  </main>
+  <dialog id="large" aria-labelledby="caption">
+    <div class="dialog-head">
+      <h2 id="caption"></h2>
+      <button id="close" aria-label="Close enlarged view" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <img id="full" width="900" height="450" alt="" hidden>
+    <p class="absent" hidden>Preview unavailable</p>
+    <div class="dialog-foot">
+      <div class="step">
+        <button data-step="-1" aria-label="Previous enlarged study"><svg aria-hidden="true"><use href="#right"/></svg></button>
+        <span id="detail-id"></span>
+        <button data-step="1" aria-label="Next enlarged study"><svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+      <a class="editor" href="index.html">Open in editor<svg aria-hidden="true"><use href="#right"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>

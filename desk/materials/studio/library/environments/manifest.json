@@ -1,0 +1,50 @@
+[
+  {
+    "id":"bench", "version":1, "name":"Watchmaker’s bench", "reference":null,
+    "values":{
+      "light.azimuthDeg":137, "light.elevationDeg":39, "light.power":1,
+      "light.sizeMm":46, "light.kelvin":4600, "light.fill":0.36, "medium.density":0
+    },
+    "exposureEV":1.35,
+    "key":{"radiusSpans":1.32, "heightRatio":1.53, "wattsPerRadiusMmSquared":4.05},
+    "ambientLinearRGB":[0.18,0.154,0.123],
+    "fillLights":[
+      {"name":"North strip","azimuthDeg":16,"elevationDeg":21,"radiusSpans":1.12,"widthSpans":0.16,"heightSpans":1.04,"wattsPerRadiusMmSquared":3.35,"linearRGB":[0.57,0.75,1.0]},
+      {"name":"Brass return","azimuthDeg":-106,"elevationDeg":22,"radiusSpans":1.18,"widthSpans":0.09,"heightSpans":0.75,"wattsPerRadiusMmSquared":1.36,"linearRGB":[1.0,0.59,0.25]},
+      {"name":"Linen","azimuthDeg":62,"elevationDeg":76,"radiusSpans":1.40,"widthSpans":1.31,"heightSpans":0.85,"wattsPerRadiusMmSquared":0.77,"linearRGB":[1.0,0.91,0.78]}
+    ],
+    "intent":"Warm work light, cool strip reflection and a narrow low return. Original studio recipe."
+  },
+  {
+    "id":"parlour", "version":1, "name":"Parlour window", "reference":"parlour",
+    "values":{
+      "light.azimuthDeg":162, "light.elevationDeg":29, "light.power":1.15,
+      "light.sizeMm":115, "light.kelvin":8200, "light.fill":0.42, "medium.density":0
+    },
+    "exposureEV":1.35,
+    "key":{"radiusSpans":1.26,"heightRatio":1.42,"wattsPerRadiusMmSquared":4.3},
+    "ambientLinearRGB":[0.098,0.157,0.24],
+    "fillLights":[
+      {"name":"Blue plaster","azimuthDeg":13,"elevationDeg":33,"radiusSpans":1.19,"widthSpans":0.65,"heightSpans":1.12,"wattsPerRadiusMmSquared":2.46,"linearRGB":[0.24,0.53,1.0]},
+      {"name":"Upholstery","azimuthDeg":-71,"elevationDeg":17,"radiusSpans":1.27,"widthSpans":0.18,"heightSpans":0.94,"wattsPerRadiusMmSquared":1.53,"linearRGB":[1.0,0.65,0.34]},
+      {"name":"Voile","azimuthDeg":146,"elevationDeg":74,"radiusSpans":1.35,"widthSpans":1.12,"heightSpans":0.78,"wattsPerRadiusMmSquared":0.52,"linearRGB":[0.76,0.86,1.0]}
+    ],
+    "intent":"Cool daylight from a tall window on the left. Blue wall bounce and a warm reflection off the furnishings. The supplied reference informs the light placement only."
+  },
+  {
+    "id":"platform", "version":1, "name":"Steam platform", "reference":"platform",
+    "values":{
+      "light.azimuthDeg":130, "light.elevationDeg":-18, "light.power":1.85,
+      "light.sizeMm":55, "light.kelvin":2700, "light.fill":0.29, "medium.density":0.45
+    },
+    "exposureEV":1.35,
+    "key":{"radiusSpans":1.16,"heightRatio":1.28,"wattsPerRadiusMmSquared":4.95},
+    "ambientLinearRGB":[0.17,0.104,0.068],
+    "fillLights":[
+      {"name":"Canopy","azimuthDeg":139,"elevationDeg":50,"radiusSpans":1.19,"widthSpans":0.42,"heightSpans":0.93,"wattsPerRadiusMmSquared":3.5,"linearRGB":[1.0,0.71,0.47]},
+      {"name":"Station lamp","azimuthDeg":-17,"elevationDeg":16,"radiusSpans":1.08,"widthSpans":0.12,"heightSpans":0.54,"wattsPerRadiusMmSquared":3.3,"linearRGB":[1.0,0.52,0.19]},
+      {"name":"Glazing","azimuthDeg":-58,"elevationDeg":70,"radiusSpans":1.25,"widthSpans":1.22,"heightSpans":0.83,"wattsPerRadiusMmSquared":0.88,"linearRGB":[0.6,0.74,1.0]}
+    ],
+    "intent":"Amber backlight through a thin bank of steam, keeping the foreground dark. The supplied reference informs the light placement only."
+  }
+]

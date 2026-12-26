@@ -1,0 +1,53 @@
+{
+  "id": "nocturne.gauge@1",
+  "units": { "length": "mm", "angle": "deg" },
+  "boundsMm": { "min": [-36, -23, 0], "max": [36, 23, 15] },
+  "bodyRadiusMm": 20,
+  "attachments": [
+    { "id": "mount.back", "originMm": [0, 0, 0], "rotationDeg": [0, 0, 0] },
+    { "id": "pointer.pivot", "originMm": [0, 0, 9], "rotationDeg": [0, 0, 0] },
+    { "id": "cover.seat", "originMm": [0, 0, 11.8], "rotationDeg": [0, 0, 0] },
+    { "id": "driver.arbor", "originMm": [26, 4, 5.1], "rotationDeg": [0, 0, 0] },
+    { "id": "pinion.arbor", "originMm": [28.52, -4.64, 5.1], "rotationDeg": [0, 0, 0] }
+  ],
+  "slots": [
+    { "id": "housing", "type": "metal" },
+    { "id": "face", "type": "enamel" },
+    { "id": "pointer", "type": "enamel" },
+    { "id": "cover", "type": "glass" },
+    { "id": "movement", "type": "metal" },
+    { "id": "steel", "type": "metal" },
+    { "id": "shadow", "type": "matte" },
+    { "id": "ivory", "type": "enamel" },
+    { "id": "jewel", "type": "gemstone" }
+  ],
+  "parts": [
+    { "id": "case", "fromLevel": 1, "slots": ["housing", "movement", "shadow", "steel"] },
+    { "id": "bezel", "fromLevel": 1, "slots": ["housing", "movement", "shadow", "steel"] },
+    { "id": "dial", "fromLevel": 1, "slots": ["face", "housing", "movement", "steel"] },
+    { "id": "scale.stops", "fromLevel": 1, "slots": ["ivory", "housing"] },
+    { "id": "scale.label", "fromLevel": 1, "slots": ["ivory"] },
+    { "id": "hand", "fromLevel": 1, "attachment": "pointer.pivot", "slots": ["pointer", "ivory", "housing", "movement", "steel", "shadow", "jewel"] },
+    { "id": "crystal", "fromLevel": 1, "attachment": "cover.seat", "slots": ["cover"] },
+    { "id": "engraving", "fromLevel": 1, "ornament": "dense", "slots": ["housing", "movement", "steel", "shadow"] },
+    { "id": "scale.graduations", "fromLevel": 2, "slots": ["ivory", "housing"] },
+    { "id": "scale.numbers", "fromLevel": 3, "slots": ["ivory", "housing"] },
+    { "id": "bezel.hardware", "fromLevel": 3, "slots": ["housing", "movement", "shadow", "steel"] },
+    { "id": "plates", "fromLevel": 4, "slots": ["housing", "movement", "shadow", "steel", "face"] },
+    { "id": "plates.caps", "fromLevel": 4, "untilLevel": 4, "slots": ["housing", "movement", "shadow", "steel", "face"] },
+    { "id": "plates.engraving", "fromLevel": 4, "ornament": "dense", "slots": ["housing", "movement", "shadow", "steel"] },
+    { "id": "movement.driver", "fromLevel": 5, "attachment": "driver.arbor", "slots": ["housing", "movement", "steel"] },
+    { "id": "movement.pinion", "fromLevel": 5, "attachment": "pinion.arbor", "slots": ["housing", "movement", "steel"] },
+    { "id": "movement.bridge", "fromLevel": 5, "slots": ["housing", "movement", "shadow", "steel", "jewel"] },
+    { "id": "movement.balance", "fromLevel": 5, "slots": ["housing", "movement", "shadow", "steel", "jewel", "face"] }
+  ],
+  "joints": [
+    { "id": "reading", "type": "revolute", "part": "hand", "attachment": "pointer.pivot", "axis": [0, 0, 1], "limitsDeg": [-135, 135], "input": "gauge.reading" },
+    { "id": "driver", "type": "revolute", "part": "movement.driver", "attachment": "driver.arbor", "axis": [0, 0, 1], "teeth": 30, "phaseDeg": -73.73979529168804 },
+    { "id": "pinion", "type": "revolute", "part": "movement.pinion", "attachment": "pinion.arbor", "axis": [0, 0, 1], "teeth": 20, "phaseDeg": 97.26020470831196 }
+  ],
+  "gearPair": {
+    "driver": "driver", "driven": "pinion",
+    "moduleMm": 0.36, "pressureAngleDeg": 20, "backlashMm": 0.026
+  }
+}

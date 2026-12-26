@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Music cabinet · Composed plate</title>
+<link rel="stylesheet" href="../../fonts.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100803;display:grid;place-items:center;min-height:100dvh;color:#ffdead}
+#machine{position:relative;overflow:hidden;isolation:isolate;width:min(100vw,150dvh);aspect-ratio:3/2;background:url(cabinet.webp) center / cover;touch-action:none}
+#machine>*{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+#sky{font-family:"EB Garamond",Georgia,serif;text-anchor:middle}
+#salt{background:url(../../art/salt.webp) center/cover}
+#glimmer{mix-blend-mode:screen}#shadow{mix-blend-mode:multiply}#wear{opacity:.42}
+</style></head>
+<body><main id="machine" role="img" aria-label="Music. A peacock leather and walnut cabinet with a turned brass dial. Halden Row sits among related artists."><div id="salt"></div><canvas width="1536" height="1024" id="wear"></canvas>
+<svg viewBox="0 0 1536 1024" id="sky">
+<defs>
+ <clipPath id="frame"><circle cx="756" cy="478" r="357"/></clipPath>
+ <radialGradient id="lumen"><stop stop-color="#fff"/><stop offset=".08" stop-color="#ffe4ab"/><stop offset=".19" stop-color="#ffbb65" stop-opacity=".46"/><stop offset=".53" stop-color="#ffb766" stop-opacity=".14"/><stop offset="1" stop-color="#ffc38d" stop-opacity="0"/></radialGradient>
+ <radialGradient id="depth" fx=".48" fy=".4"><stop stop-color="#1f4d56" stop-opacity=".5"/><stop offset=".75" stop-color="#304362" stop-opacity=".16"/><stop offset=".87" stop-color="#100e17" stop-opacity=".12"/><stop offset=".98" stop-color="#040306" stop-opacity=".75"/><stop offset="1" stop-color="#ceb984" stop-opacity=".14"/></radialGradient>
+ <linearGradient id="horizon" x1="25%" x2="53%" y1="0%" y2="95%"><stop stop-color="#fff0bd"/><stop offset=".33" stop-color="#b9ac86"/><stop offset=".37" stop-color="#5a4729"/><stop offset=".65" stop-color="#e6c18b"/><stop offset="1" stop-color="#bb8951"/></linearGradient>
+ <linearGradient id="window" x2="0%" y2="1"><stop stop-color="#ffefd7" stop-opacity=".24"/><stop offset="1" stop-color="#dcfcff" stop-opacity=".01"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)"><circle cx="756" cy="478" r="357" fill="url(#depth)"/>
+<g id="lathe"></g>
+<g fill="none" stroke="#fef0ac" stroke-width="2.8" opacity=".8"><path d="M512 510 601 371 693 448 766 486 822 348 982 404 936 510 766 486 872 654 695 710 573 634 512 510ZM766 486 711 609 573 634"/><path d="M601 371 673 260 777 232 822 348" stroke-dasharray="9 13"/></g>
+<g id="lamps"></g>
+<g id="glass"><path fill="url(#window)" d="M475 412Q502 209 705 154L627 321Q550 358 475 412M725 151Q763 143 809 153L746 304L652 314Z"/></g>
+<path d="M474 647 C645 934 1034 786 1082 536" fill="none" stroke="#ffe2c3" opacity=".16" stroke-width="6"/>
+</g>
+<text x="765" y="969" fill="#ffdf91" opacity=".74" font-size="68" letter-spacing="2" font-weight="600">Music</text>
+<text x="765" y="966" fill="#351903" font-size="68" letter-spacing="2" font-weight="600">Music</text>
+</svg><div id="shadow"></div><div id="glimmer"></div>
+</main><script src="plate.js"></script></body></html>

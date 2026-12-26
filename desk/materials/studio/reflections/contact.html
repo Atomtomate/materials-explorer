@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Brass on walnut · Nocturne</title>
+<link rel="stylesheet" href="../../../../assets/fonts/eb-garamond.css">
+<link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
+<link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
+<link rel="stylesheet" href="../studio.css">
+<link rel="stylesheet" href="light.css">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="mark" viewBox="0 0 96 76">
+ <g stroke="currentColor" stroke-width="1.45" fill="none" stroke-linejoin="round">
+ <g id="wing">
+ <path d="M45 32 Q26 12 3 19 Q8 44 31 39 Q12 46 21 55 Q29 61 39 48 Q39 61 31 69 Q47 63 45 37"/>
+ <path d="M45 36 Q13 32 3 19 Q23 19 45 36 L30 39 M16 49 Q33 47 45 36 Q35 46 28 57 M39 49 Q39 42 45 36 M46 31 Q42 13 34 12"/>
+ <circle cx="24" cy="27.5" r="3.3" fill="#192322"/>
+ <path d="M12 37 Q10 55 4 54 M43 15 48 4"/>
+ </g>
+ <use href="#wing" transform="translate(96) scale(-1 1)"/>
+ <path d="M48 22 Q55 32 48 58 Q41 32 48 22Z" fill="currentColor"/>
+ <circle cx="48" cy="33" r="4" fill="#151819"/>
+ <path d="m48 2 2 7 6 2-6 2-2 7-2-7-6-2 6-2Z" fill="currentColor"/>
+ </g></symbol>
+ <symbol id="turn" viewBox="0 0 24 24"><path d="M4 13c-5-7 20-7 18 0-.8 4-9 4.5-15 3m4 4-4-4 5-2.7M12 4v7"/></symbol>
+ <symbol id="loupe" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6M10 7v6"/></symbol>
+ <symbol id="split" viewBox="0 0 24 24"><path d="M12 1v22M9 5H3v14h6m6 0h6V5h-6M5 8v8m2-8v8"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
+</defs>
+</svg>
+<header>
+ <a class="brand" href="../studies.html"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Nocturne</h1><span>Contact study</span></a>
+ <nav aria-label="Studies"><a href="#mounts">Mounting details</a><a href="#size">Desk scale</a><a href="joints.md">Research</a><a class="back" href="index.html">← Lighting</a></nav>
+</header>
+<main>
+ <section id="bench" aria-label="Drawer contact experiment">
+  <div class="exposure">
+   <div id="viewport" tabindex="0" role="group" aria-label="Drawer pull. Select a point to magnify it. Move with arrow keys.">
+    <div class="scene" id="proof">
+     <img width="1350" height="810" src="seats/lamp-pull-set.webp" draggable="false" fetchpriority="high" alt="The brass pull casting a shadow on the walnut front">
+     <div id="marks" hidden><span class="strip top"><b>2</b></span><span class="strip lower"><b>1</b></span></div>
+    </div>
+    <span id="busy" hidden>Loading…</span>
+   </div>
+   <div id="tools">
+    <div class="toolset" role="group" aria-label="Drawer view">
+     <button data-layer="full" aria-pressed="true">Fitted</button>
+     <button data-layer="open" aria-pressed="false">Shadows</button>
+     <button data-layer="bare" aria-pressed="false">Wood only</button>
+    </div>
+    <div class="toolset">
+     <button id="lift" aria-pressed="false"><svg aria-hidden="true"><use href="#turn"/></svg><span>Lift pull</span></button>
+     <button id="zoom" aria-label="Magnify" title="Magnify" aria-pressed="false"><svg aria-hidden="true"><use href="#loupe"/></svg></button>
+     <a id="open" href="seats/lamp-pull-set.webp" target="_blank" rel="noopener" aria-label="Open full-size render" title="Open full-size render"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+    </div>
+   </div>
+   <div class="observation" aria-live="polite"><h2 id="name">Brass on walnut</h2><p id="hint">Lift the pull and watch the shadow move from the grain above the grip to the upper moulding.</p></div>
+  </div>
+  <aside>
+   <div class="legend"><span class="rubric">Shadow study</span><span>Left pull</span></div>
+   <div id="rigs" role="group" aria-label="Mount and lighting">
+    <button data-room="lamp" aria-pressed="true"><img src="seats/lamp-pull-set.webp" alt=""><span>Reading lamp<em>Fitted · low left</em></span></button>
+    <button data-room="rake" aria-pressed="false"><img src="seats/rake-pull-set.webp" alt=""><span>Side window<em>Fitted · high left</em></span></button>
+    <button data-room="alcove" aria-pressed="false"><img src="seats/alcove-pull.webp" alt=""><span>Earlier version<em>Flat board · soft fill</em></span></button>
+   </div>
+   <div class="trace">
+    <button id="trace" aria-pressed="false"><span class="cross">⊹</span><span>Track the shadow</span></button>
+    <p id="trace-note">Two strips of wood stay visible as the handle turns. Mark both to see how their brightness changes.</p>
+    <div id="measurements" hidden>
+     <div class="stat"><span>1 &nbsp; Above grip</span><strong id="grip"></strong></div>
+     <div class="stat"><span>2 &nbsp; Upper trim</span><strong id="trim"></strong></div>
+     <p>Brightness relative to the wood with the fittings removed. <a href="shadow.json">Readings ↗</a></p>
+    </div>
+   </div>
+   <a class="source" href="#mounts">Inspect the mounting seats ↓</a>
+  </aside>
+ </section>
+ <section class="chapter" id="mounts">
+  <div class="intro"><small>01 &nbsp; / &nbsp; Construction</small><h2>Where the brass <i>meets the wood</i></h2></div>
+  <div class="rail">
+   <fieldset aria-label="Mounting method"><button data-fit="plain" aria-pressed="false">Earlier fit</button><button data-fit="seat" aria-pressed="true">Recessed</button><button data-fit="bare" aria-pressed="false">Remove brass</button></fieldset>
+   <p>Same lamp and camera for each fit. Follow the scalloped lower edge of the pivot and the stepped corner of the plate.</p>
+  </div>
+  <div class="source-grid" id="details">
+   <figure><a id="foot" target="_blank" rel="noopener" href="seats/lamp-foot-set.webp"><img width="1350" height="810" loading="lazy" src="seats/lamp-foot-set.webp" alt="Left pivot foot seated in walnut"></a><figcaption><h3>Pivot foot</h3><span>14 lobes</span></figcaption><p id="pivot-desc"></p></figure>
+   <figure><a id="plate" target="_blank" rel="noopener" href="seats/lamp-plate-set.webp"><img width="1350" height="810" loading="lazy" src="seats/lamp-plate-set.webp" alt="Nameplate shoulder meeting the wood"></a><figcaption><h3>Nameplate</h3><span>2 fixing points</span></figcaption><p id="plate-desc"></p></figure>
+  </div>
+  <div class="sequence">
+   <article><small>Fixed</small><h3>Cut the seat</h3><p>The underside of each foot defines a matching recess in the drawer. The rim catches light and the brass shoulder rests on the bottom of the cut.</p></article>
+   <article><small>Raised</small><h3>Leave the openings</h3><p>The scrolls stand clear of the walnut. Light can reach through the curls. Only the bearing edges disturb the finish.</p></article>
+   <article><small>Moving</small><h3>Keep wear in place</h3><p>The pin turns in its bearing. The hanging grip clears the board, so it leaves no strike mark. Its shadow moves with the grip.</p></article>
+  </div>
+ </section>
+ <section class="chapter" id="size">
+  <div class="intro"><small>02 &nbsp; / &nbsp; Whole cabinet</small><h2>From the <i>desk</i></h2></div>
+  <div class="scale-layout">
+   <div class="sample">
+    <a class="scene" id="mini" href="seats/lamp-case-set.webp" target="_blank" rel="noopener" aria-label="Open cabinet render"><img width="2000" height="1200" src="seats/lamp-case-set.webp" alt="" loading="lazy"><span class="artist">Halden Row</span><span class="plaque">Music</span></a>
+    <div class="measure"><span></span><output id="px"></output><span></span></div>
+   </div>
+   <div class="options">
+    <h3>Which shadow survives?</h3>
+    <p>The lamp throws the grip’s shadow up the drawer. The window sends it towards the bottom trim. At the smallest size, watch the open space between the arms.</p>
+    <label>Setup <select id="small-room"><option value="lamp">Reading lamp</option><option value="rake">Side window</option><option value="alcove">Earlier version</option></select></label>
+    <fieldset><legend>Cabinet width</legend><button data-width="560" aria-pressed="true">560 px</button><button data-width="360" aria-pressed="false">360 px</button><button data-width="240" aria-pressed="false">240 px</button></fieldset>
+    <a id="large" href="seats/lamp-case-set.webp" target="_blank" rel="noopener">Open full cabinet ↗</a>
+   </div>
+  </div>
+ </section>
+ <section class="chapter" id="reference">
+  <div class="intro"><small>03 &nbsp; / &nbsp; Cleveland Museum of Art</small><h2>Look at the <i>shadow’s edge</i></h2></div>
+  <div class="source-grid">
+   <figure><a class="photo" href="../catalog/library/highboy.png" target="_blank" rel="noopener"><img src="../catalog/library/highboy.png" loading="lazy" width="1430" height="940" alt="Drop pull on figured maple, cropped from the museum photograph of a highboy"></a>
+    <figcaption><a href="https://www.clevelandart.org/art/1986.207">Highboy, 1700–1720 ↗</a><span>1986.207</span></figcaption>
+    <p>The edge hugs the rosette, then separates to the right of the hanging drop. The figure of the veneer continues through it.</p>
+   </figure>
+   <figure><a class="photo" href="../catalog/library/fitting.png" target="_blank" rel="noopener"><img src="../catalog/library/fitting.png" loading="lazy" width="1480" height="2060" alt="Brass knocker projecting a shadow on its backplate"></a>
+    <figcaption><a href="https://www.clevelandart.org/art/1964.33">Gillet House door knocker, c. 1840 ↗</a><span>1964.33</span></figcaption>
+    <p>Follow the shadow beneath the shell and around to the right arm. Even the bright brass plate has a deep shadow where the handle blocks the light.</p>
+   </figure>
+  </div>
+  <div class="texture-links"><a href="contact.md">Method &amp; limits ↗</a><a href="joints.md">Research notes ↗</a><a href="junctions.json" download>Joint profiles ↓</a><a href="contact-readings.json" download>Lighting &amp; render data ↓</a></div>
+ </section>
+</main>
+<footer><a href="index.html">← Lighting studies</a><svg aria-hidden="true"><use href="#mark"/></svg><a href="#bench">Back to the pull ↑</a></footer>
+<script src="patches.js"></script><script src="contact.js"></script>
+</body></html>

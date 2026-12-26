@@ -1,0 +1,3 @@
+EB Garamond
+https://registry.npmjs.org/@fontsource-variable/eb-garamond/-/eb-garamond-6.0.0.tgz
+sha512-LrUI1ByfMVH3iswgyj54seBR2LDfcsiTjVLn5y+/wHBUa1Kjxk+cxO2JDPLggs3DP0crkM4EZbIAk28DK2JmNA==

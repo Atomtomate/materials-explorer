@@ -1,0 +1,3 @@
+IBM Plex Mono
+https://registry.npmjs.org/@fontsource/ibm-plex-mono/-/ibm-plex-mono-6.0.0.tgz
+sha512-tx9ksbWJzCJLroqro+mscU1O82pkhY1EnMmzToY6GPJ+wmVPYiQfgykYzzk/XX59PP0PexpbpDZANHbidMAsQw==
