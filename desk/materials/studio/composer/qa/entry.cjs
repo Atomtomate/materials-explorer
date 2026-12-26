@@ -68,7 +68,8 @@ async function releasePages(page){
       const expected=JSON.parse(await fs.readFile(path.join(root,'examples/constellate',filename),'utf8'));
       const radios=row.getByRole('radio');
       assert.equal(await radios.count(),2);
-      await radios.nth(index).check();
+      await row.locator('fieldset label').nth(index).click();
+      assert.equal(await radios.nth(index).isChecked(),true,filename);
       await image(page,'#'+id+' .frame img');
 
       const [download]=await Promise.all([page.waitForEvent('download'),row.getByRole('link',{name:/^Save JSON/}).click()]);

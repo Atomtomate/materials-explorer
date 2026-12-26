@@ -297,7 +297,9 @@ async function checkVerifier(t,receipt,bytes,damaged) {
     assert.equal(result.sha256,receipt.sha256);
     assert.deepEqual(result.views,receipt.settings.views);
     assert.deepEqual(result.rawVerified,result.views);
-    assert.deepEqual(result.local,{changed:[],missing:[],skipped:[]});
+    // A checkout can verify a baked preview before generating the Cycles maps.
+    const missing=require('../prepare.cjs').maps.filter(file=>!fs.existsSync(path.resolve(root,file)));
+    assert.deepEqual(result.local,{changed:[],missing,skipped:[]});
     assert.deepEqual(fs.readdirSync(scratch),initial);
     assert.equal(sha(fs.readFileSync(receipt.file)),receipt.sha256);
   });

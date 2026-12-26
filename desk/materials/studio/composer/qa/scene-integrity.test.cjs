@@ -72,7 +72,10 @@ test('a scene ZIP rejects changed poses, lights, material records, image bytes, 
   const original=fs.readFileSync(receipt.file);
   const checked=await verify(receipt.file);
   assert.equal(checked.key,receipt.key);
-  assert.deepEqual(checked.local,{changed:[],missing:[],skipped:[]});
+  // Only the instrument's generated maps can be absent on a clean checkout.
+  const missing=Object.keys(require('../../library/previews.js').build.files)
+    .filter(file=>file.startsWith('.work/')&&!fs.existsSync(path.resolve(__dirname,'../..',file)));
+  assert.deepEqual(checked.local,{changed:[],missing,skipped:[]});
   const bad=path.join(temp,'changed.zip');
   async function alter(edit,expected){
     const zip=await JSZip.loadAsync(original);
