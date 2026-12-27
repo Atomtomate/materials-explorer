@@ -8,7 +8,8 @@ on:
         type: string
         required: false
   push:
-    tags: ['v*']
+    # Preview assets were built by workflow_dispatch before the tag was published.
+    tags: ['v*', '!v*-preview.*']
 
 permissions:
   contents: read
@@ -67,23 +68,30 @@ jobs:
           interpreter="$(uv python find --managed-python 3.13.11)"
           "$interpreter" -c 'import shutil,sys; shutil.copytree(sys.base_prefix, ".work/release/runtime/python", symlinks=True)'
           uv pip install --no-deps --only-binary=:all: --python "$interpreter" --target "$stage/modules" -r tools/renderer-requirements.txt
-      - name: Assemble offline editor and separate renderer
+      - name: Download matching Blender source and notices
+        timeout-minutes: 12
         run: |
           notices=.work/release/notices
           mkdir -p "$notices"
-          curl --retry 3 -fsSL https://codeload.github.com/blender/blender/tar.gz/refs/tags/v5.2.6 -o .work/blender-5.2.6.tar.gz
+          download=(curl --retry 3 --connect-timeout 20 --speed-limit 1024 --speed-time 45 -fsSL)
+          "${download[@]}" https://codeload.github.com/blender/blender/tar.gz/refs/tags/v5.2.6 -o .work/blender-5.2.6.tar.gz
           tar -xzf .work/blender-5.2.6.tar.gz -C "$notices" blender-5.2.6/COPYING blender-5.2.6/release/license
-          curl --retry 3 -fsSL https://raw.githubusercontent.com/lovell/sharp-libvips/v1.3.5/THIRD-PARTY-NOTICES.md -o "$notices/libvips.md"
+          "${download[@]}" https://raw.githubusercontent.com/lovell/sharp-libvips/v1.3.5/THIRD-PARTY-NOTICES.md -o "$notices/libvips.md"
+      - name: Assemble offline editor and separate renderer
+        timeout-minutes: 15
+        run: |
           node tools/package.cjs "$TAG"
           if [[ "$TARGET" == linux-x64 ]]; then
             cp .work/blender-5.2.6.tar.gz LICENSE THIRD_PARTY.md docs/SOURCES.md .work/release/dist/
           fi
           node tools/check-release.cjs --packaged
           app=.work/release/app
-          curl -fsSL "https://raw.githubusercontent.com/nodejs/node/$(node -v)/LICENSE" -o "$app/NODE-LICENSE.txt"
+          curl --retry 3 --max-time 60 -fsSL "https://raw.githubusercontent.com/nodejs/node/$(node -v)/LICENSE" -o "$app/NODE-LICENSE.txt"
           pnpm --dir "$app/desk/materials/studio/composer" install --prod --frozen-lockfile --node-linker=hoisted --ignore-scripts
           "$app/node" "$app/desk/materials/studio/composer/open.cjs" --check
-          "$app/node" tools/packaged-check.cjs
+      - name: Test local rendering, offline restart, repair and removal
+        timeout-minutes: 15
+        run: .work/release/app/node tools/packaged-check.cjs
       - name: Test installation and cancellation in the browser
         if: runner.os == 'Linux'
         run: CHROME_PATH="$(command -v google-chrome)" node tools/desktop/smoke.cjs

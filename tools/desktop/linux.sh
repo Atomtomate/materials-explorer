@@ -24,6 +24,9 @@ cat > materials-explorer.svg <<'SVG'
 <rect width="42" height="42" rx="8" fill="#10191a"/>
 <g fill="none" stroke="#efca8a"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></g></svg>
 SVG
+# AppImage desktops use a PNG for the file icon even when the app has an SVG.
+app/node -e 'require("./app/desk/materials/studio/composer/node_modules/sharp")("materials-explorer.svg", {density: 144}).png().toFile("materials-explorer.png")'
+ln -s materials-explorer.png .DirIcon
 cd "$build"
 asset=$(gh api repos/AppImage/appimagetool/releases/tags/continuous --jq '.assets[] | select(.name=="appimagetool-x86_64.AppImage") | .digest')
 [[ "$asset" == sha256:* ]]
