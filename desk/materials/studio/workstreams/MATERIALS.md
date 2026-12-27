@@ -4,9 +4,9 @@
 
 **Status** Complete
 
-**Owner** Codex · stock_rig
+**Owner** Codex · native_placement
 
-**Updated** 2026-12-26
+**Updated** 2026-12-27
 
 **Blocked by** None
 
@@ -21,12 +21,31 @@
 - [x] M6 Index selectable finishes, fixed stock and lighting from the versioned editors. Verify every binding, inherited default and source link in the Design library.
 - [x] M7 Build the window workbench and test both lighting settings with the original panel materials.
 - [x] M8 Test the cuff on the oak bench under two measured light directions. Hold the finish, camera and placement fixed, record grey-card gains and keep a bare reference for each light.
+- [x] M9 Render and verify named bench and rail placements from an editable design. Preserve the subject, camera and locks while varying the supported position, scene camera and light.
 
 ## Acceptance
 
 Reflections follow the light. Grain and wear stay attached as the object turns. Changing environments preserves material IDs, versions and locked values.
 
 After the instrument proof, extend coverage to scaled brick and mortar, reflective and refractive liquids, and volumetric steam and clouds.
+
+## Evidence · 2026-12-27
+
+### M9 · Reusable bench and rail placements
+
+The [placement contract](../library/placement/engine.js) keeps the complete instrument and its own camera. The [Blender worker](../library/trial/placement.py) positions the assembly, including Station's lamp spill, under a rigid parent. It compares every evaluated vertex to the original transformed assembly, checks for contact at the support and frames the result with a separate perspective camera.
+
+The three original fits reproduce the published mesh digests, mount locations and contact measurements. Across seven geometry checks the largest measured contact gap was 0.000037 mm against a 0.005 mm tolerance. The whole ±8 mm bench slide leaves at least 14.8 mm for the cuff and 31.3 mm for Station between the instrument and surrounding props, measured conservatively from their bounding boxes. The rail clamps hold Station at zero offset.
+
+| Edited instrument | Placement | Camera and light | Maximum contact gap |
+| --- | --- | --- | ---: |
+| Cuff · nickel · 35% | Bench at −8 mm | High · calibrated right | 0.000026 mm |
+| Station · nickel and ruby · 78% | Bench at +8 mm | Raised · platform | 0.000015 mm |
+| Station · nickel and ruby · 35% | Rail | Raised · inherited | 0.000008 mm |
+
+Both raised views use −8° yaw, 5° elevation and a 238 mm span. The bench and rail keep the same framing around the panel. The original front view remains available. All three edited examples preserve the locked alloy, locked reading and close-up gauge camera.
+
+From Studio, run `node --test composer/qa/placement-renderer.test.cjs` to verify [all ten exact previews](../composer/qa/placement-renderer.test.cjs) without Blender. With local rendering enabled, run `node composer/qa/placement-native.cjs --render` for the [geometry and replay checks](../composer/qa/placement-native.cjs), including cancellation and lease recovery. The [renderer](../composer/placement-renderer.cjs) writes 720 × 480 WebP previews, complete placement documents and their measured reports under `.work/placement-m9/` in this test. Omit `--render` for geometry checks alone.
 
 ## Evidence · 2026-12-26
 

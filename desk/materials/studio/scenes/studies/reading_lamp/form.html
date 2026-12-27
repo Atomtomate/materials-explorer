@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Compare the reading lamp at two mesh densities under the same finish. Hold the denser mesh fixed and study the brass in two settings.">
+  <title>Form and finish · Reading lamp · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="form.css">
+  <script defer src="form-data.js"></script>
+  <script defer src="form.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" focusable="false"><defs>
+  <symbol id="rose" viewBox="0 0 42 42"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="expand-icon" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="close-icon" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="swap-icon" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></symbol>
+  <symbol id="drag-icon" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4m8-8 4 4-4 4"/></symbol>
+  <symbol id="aim-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/></symbol>
+</defs></svg>
+<header>
+  <div class="page row">
+    <div class="brand row">
+      <a href="../../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
+      <a class="room" href="../../index.html">The Star Glass</a>
+      <a href="finish.html" class="lamp-route" title="Compare the blue star band and brass at 18× from the room camera">Star band · 18×</a>
+    </div>
+    <a class="return" href="index.html"><svg aria-hidden="true"><use href="#back"/></svg>Reading lamp</a>
+  </div>
+</header>
+<main class="page">
+  <noscript>Enable JavaScript to compare the saved images.</noscript>
+  <div id="dock">
+    <section id="viewer" aria-labelledby="heading">
+      <div class="controls">
+        <h1 id="heading">Form and finish</h1>
+        <div class="choices" id="cameras" role="group" aria-label="View"></div>
+        <div class="choices" id="pairs" role="group" aria-label="Compare changes">
+          <button data-pair="ab"><span>A/B</span>Mesh</button>
+          <button data-pair="bc"><span>B/C</span>Finish</button>
+          <button data-pair="ac"><span>A/C</span>Both</button>
+        </div>
+        <button id="enlarge" class="square bordered" aria-haspopup="dialog" aria-label="Expand comparison" title="Expand comparison">
+          <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+        </button>
+      </div>
+      <div id="well">
+        <div id="window">
+          <img id="after" alt="" draggable="false">
+          <div id="curtain"><img id="before" alt="" draggable="false"></div>
+          <div id="move" role="group" aria-label="Pan both images with the arrow keys"></div>
+          <div id="rule"><span><svg aria-hidden="true"><use href="#drag-icon"/></svg></span></div>
+          <input type="range" min="0" max="100" step="1" value="50" id="cut" aria-label="Reveal left image">
+          <div id="target" hidden></div>
+        </div>
+        <p id="message" role="status">Loading the saved comparison…</p>
+      </div>
+      <div class="under">
+        <div class="sides" role="group" aria-label="Show either image in full">
+          <button id="left-plate" title="Show the left image in full"></button>
+          <button id="reverse" class="square" title="Swap sides" aria-label="Swap sides"><svg aria-hidden="true"><use href="#swap-icon"/></svg></button>
+          <button id="right-plate" title="Show the right image in full"></button>
+        </div>
+        <div class="choices" id="scales" role="group" aria-label="Image scale">
+          <button data-scale="0">Fit</button>
+          <button data-scale="1" title="One source pixel per CSS pixel">100%</button>
+          <button data-scale="2" title="Magnify the saved pixels in the browser">200%</button>
+        </div>
+      </div>
+      <div class="hints">
+        <p id="instruction" role="status"></p>
+        <button id="macro-jump" hidden>Macro views ↓</button>
+      </div>
+    </section>
+  </div>
+  <section id="result" aria-labelledby="question">
+    <div>
+      <p class="eyebrow" id="series-title"></p>
+      <h2 id="question"></h2>
+      <p id="summary"></p>
+      <p id="observation"></p>
+    </div>
+    <dl id="capture"></dl>
+  </section>
+  <section id="details" aria-labelledby="detail-title">
+    <div class="row">
+      <div>
+        <h2 id="detail-title" tabindex="-1">Matched crops</h2>
+        <p id="location"></p>
+      </div>
+      <button id="choose" class="bordered"><svg aria-hidden="true"><use href="#aim-icon"/></svg>Pick detail</button>
+    </div>
+    <div id="strip"></div>
+  </section>
+  <section id="macros" aria-labelledby="macro-title" hidden>
+    <p class="eyebrow">C · Control assembly</p>
+    <h2 id="macro-title" tabindex="-1">Macro views</h2>
+    <p>These three narrower Cycles views preserve control C. Each scale bar measures a span across the image. Select a view for the original pixels. The <a class="lamp-route" href="finish.html">later star band at 18×</a> raises the enamel by 0.255 mm and the star centres by a further 0.226 mm. That lamp has 1,084,116 triangles.</p>
+    <div id="gallery"></div>
+  </section>
+  <section id="enamel" class="finish-studies" aria-labelledby="enamel-title" hidden>
+    <p class="eyebrow">Surface and construction</p>
+    <h2 id="enamel-title">Fired enamel</h2>
+    <p>Follow the reflected light across each band, from the smooth control on the left to the fired enamel on the right. Open any plate for the full image.</p>
+    <div class="pairs"></div>
+    <article id="bolt">
+      <div>
+        <h3>Miniature stop screws</h3>
+        <p class="finding"></p>
+      </div>
+    </article>
+  </section>
+  <section id="optics" class="finish-studies" aria-labelledby="optics-title" hidden>
+    <h2 id="optics-title">Why did the unlit bulb look orange?</h2>
+    <p>Amber surfaces reflect daylight even with the bulb off. The trial changes the surface colours with a cream reflector and opal glass. Room lighting and dimmer settings stay fixed within each pair.</p>
+    <div class="pairs"></div>
+  </section>
+  <section id="sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">Sources</h2>
+    <nav id="links" aria-label="Study sources"></nav>
+  </section>
+</main>
+<footer class="page row">
+  <a href="index.html">Reading lamp</a>
+  <a href="../../inventory/index.html">Inventory</a>
+  <a href="../../../concepts/index.html#concept=pbr">PBR materials</a>
+  <span>Blender Cycles</span>
+</footer>
+<dialog id="screen" aria-label="Expanded comparison"></dialog>
+<dialog id="macro-screen" aria-labelledby="macro-name">
+  <div class="row">
+    <h2 id="macro-name"></h2>
+    <form method="dialog"><button class="square" aria-label="Close detail"><svg aria-hidden="true"><use href="#close-icon"/></svg></button></form>
+  </div>
+  <div id="macro-stage" role="group" aria-label="Full-size render. Drag or use the arrow keys to pan." tabindex="0"></div>
+  <div class="row">
+    <div><p id="macro-scale"></p><p id="macro-target"></p></div>
+    <a id="macro-file" class="bordered" target="_blank" rel="noopener">Open WebP</a>
+  </div>
+</dialog>
+</body>
+</html>

@@ -22,6 +22,23 @@ h2{font-size:clamp(29px,3vw,38px);margin:0 0 18px}
 .links a{padding:18px 0;border-top:1px solid var(--line);font:500 25px/1.2 var(--serif)}
 small{display:block;color:#bbc6bf;font:400 15px/1.45 "IBM Plex Sans",system-ui,sans-serif;margin-top:5px}
 footer{margin-top:28px;padding:22px 0 34px;border-top:1px solid var(--line);color:var(--gold)}
+#placements{border-top:1px solid var(--line);margin-top:18px;padding:30px 0 10px;scroll-margin-top:12px}
+.room-study{display:grid;grid-template-columns:52fr 48fr;gap:5%;align-items:center;margin-top:18px;border-top:1px solid var(--line);padding:30px 0 12px}
+.room-view{display:grid;position:relative}
+.room-view img{grid-area:1/1}
+.room-view img+img{clip-path:inset(0 0 0 50%)}
+.room-view::after{content:"";position:absolute;inset:0 auto 0 50%;border-left:1px solid var(--gold)}
+.room-view:hover img{border-color:var(--gold)}
+.room-study h2{margin:10px 0}
+.room-study h2+p{margin:0;color:#c3ccc4;max-width:45ch}
+@media(max-width:740px){.room-study{grid-template-columns:1fr;gap:19px}}
+#placements h2{margin-bottom:10px}
+#placements p{color:#c3ccc4;margin:0 0 22px}
+.placement-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.placement-links span{display:block;font:500 clamp(22px,2.1vw,27px)/1.16 var(--serif);margin-top:12px}
+.placement-links a:is(:hover,:focus-visible) img{border-color:var(--gold)}
+.placement-links span::after{content:"\00a0→";color:var(--gold)}
+@media(max-width:740px){.placement-links{grid-template-columns:1fr}.placement-links img{aspect-ratio:2.1;object-fit:cover}.placement-links span{font-size:25px}}
 @media(max-width:900px){.links{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:1fr 1fr}.actions{margin-top:14px}}
 @media(max-width:680px){nav{gap:18px}.feature{grid-template-columns:1fr;gap:22px}.photo{grid-row:1}.photo img{aspect-ratio:2.1;object-fit:cover}.links{grid-template-columns:1fr}.links a{padding:14px 0}.brand{font-size:25px}h1{font-size:clamp(40px,10.6vw,54px);margin:12px 0}h1+p{margin:12px 0}footer{gap:14px}}
 

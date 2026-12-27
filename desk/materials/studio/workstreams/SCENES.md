@@ -4,7 +4,7 @@
 
 **Status** In progress
 
-**Owner** Codex · Star Glass
+**Owner** Codex · observatory review
 
 **Updated** 2026-12-27
 
@@ -25,13 +25,36 @@ S owns hosts, placement, bindings, serialization and replay. Preserve dial and c
 - [x] S6 Connect both editors to a single design library. Find a part by name, inspect its controls and compatible designs, then open a variant without changing the original. Check navigation on desktop and phone, offline and through Studio.
 - [x] S7 Render the two placements with native geometry independently of AI. Compare both routes and verify the source master, contacts and replay.
 - [x] S8 Replay the cuff and Station 3A on the same bench with independent placement, lighting and context cameras. Preserve the source documents and verify the original trial.
-- [ ] S9 Establish a single observatory with a fixed perspective camera. Resolve Mood into time of day, window light and a reading lamp. Compare and replay the same room in daylight and at night with a lamp-only control.
+- [x] S9 Establish a single observatory with a fixed perspective camera. Resolve Mood into time of day, window light and a reading lamp. Compare and replay the same room in daylight and at night with a lamp-only control.
+- [x] S10 Discover, save and replay the same placements through the editor, CLI, HTTP and MCP. Preserve the source design and reject unsupported supports or offsets. Owned independently by Codex · placement integration.
+- [ ] S11 Inventory the observatory, review its three focal objects against the gauge studies and verify the accepted versions together under the same lighting. Owned independently by Codex · observatory review.
 
 ## Acceptance
 
 All three paths produce identical resolved settings and diffs per host. Switching hosts preserves gauge identity, the 65% reading and locked material versions. Verify pointer legibility at 48 px and flush contact without clipping on both physical hosts.
 
 ## Evidence
+
+### S11 · Object register and design review · 2026-12-27
+
+In progress with Codex · observatory review. The [review plan](OBSERVATORY.md) assigns three independent investigations. It records the initial defects, the clock and gauge standard, and the evidence required before changing a detail score. S9 owns the unchanged room and original Mood controls.
+
+The [current table](../scenes/inventory/README.md) accounts for 202 entries in nine groups and 1,863 original Blender objects. User visual feedback and independent reviews are separate from detail and importance. The [review history](../scenes/inventory/README.md#review-history) links the intermediate designs and the five checks for each subject. [Agent queries](../scenes/inventory/AGENTS-API.md) return the same stable method IDs. Review the [combined build](../scenes/edition/RENDERER.md) before approving any increase in detail.
+
+### S9 · The Star Glass · 2026-12-27
+
+Completed by Codex · Star Glass. No blocker. The [first room](../scenes/frames/index.json), its original 36 Mood images and its measured light rig are preserved. [Scenes → Mood](../scenes/index.html) links to the [object register](../scenes/inventory/index.html) and Studio commands. The register takes the current time, lamp and locks plus the comparison in the `mood` fragment parameter. [Build and verification](../scenes/README.md) · [I13](INTEGRATION.md#checkpoints).
+
+The first model lit the chair and shelves too evenly and lost the character of the illustrations. [Compare the dawn painting](../scenes/index.html#time=06:15&ref=06:15,auto&match=paintings) with the second room. It adds 36 [new views](../scenes/atelier/index.json), including a [lamp-only comparison](../scenes/index.html#time=00:00&ref=00:00,off&view=atlas). The initial 36 images remain the control for S11. Both interpretations use the same saved Mood settings. The viewer also includes dawn, afterglow and midnight concept art for visual comparison.
+
+### S10 · Reusable placement · 2026-12-27
+
+Completed by Codex · placement integration. No blocker. The [placement checkpoint](INTEGRATION.md#checkpoints) coordinates C9, M9, D9 and S10 independently of the observatory.
+
+- Open [Scene placement](../../../../index.html#placements) or `Place in scene` on an edited panel or cuff. The [agent commands](../library/AGENTS-API.md#reusable-scene-placement) accept the same `nocturne.placement@1` document. The original instrument, its locks and its camera remain available under `design`.
+- `node --test composer/qa/placement-interfaces.test.cjs` checked six cases across Node, CLI, HTTP and MCP. All three default placements returned matching image bytes and measurements. The tests cover unsupported supports, invalid transforms, locked edits, cancellation of shared jobs and preserving existing output files.
+- `node composer/qa/placement-replay.cjs --native` opened all three home links, saved each placement, edited the files through the CLI, followed the links back and restored the original instruments. A custom cuff set to 54% at +4 mm rendered at 720 × 480 with the high camera and light from the right. The saved record matched the render request.
+- The [desktop package](../../../../tools/package.cjs) includes the placement engine, ten matching study frames and the Python inputs for custom renders. The file selection was checked in isolation. [Packaged checks](../../../../tools/packaged-check.cjs) cover the three pairings. No installer build was required for this source test.
 
 ### S8 · Reuse the window bench · 2026-12-27
 

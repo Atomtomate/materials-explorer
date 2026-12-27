@@ -140,6 +140,14 @@
     });
     gallery.append(row);
     show(saved);
+    const concepts = find('.concepts');
+    concepts.setAttribute('aria-label', title+' concepts');
+    for (const key of DesignConcepts.examples[id].concepts) {
+      const link = document.createElement('a');
+      link.href = studio+'concepts/index.html#concept='+key;
+      link.textContent = DesignConcepts.byId.get(key).title;
+      concepts.append(link);
+    }
   });
   document.addEventListener('click',e=>{
     if (e.target.closest('a:not([download])')) remember();

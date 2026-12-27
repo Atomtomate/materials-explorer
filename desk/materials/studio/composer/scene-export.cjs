@@ -83,9 +83,10 @@ function createExporter({
     for(const [name,data] of Object.entries(content(resolved)))add(name,data);
     let renderer,cached=true;
     const views=[];
+    const backend=await R.backendFor(specs,frameSettings,signal);
     for(const [i,view] of names.entries()){
       const progress=(p,stage)=>notify(95*(i+p/100)/names.length,(i+1)+'/'+names.length+' '+view+' · '+stage);
-      const frame=await R.frame(specs[i],frameSettings,signal,progress);
+      const frame=await R.frame(specs[i],frameSettings,signal,progress,backend);
       signal.throwIfAborted();
       if(renderer&&!same(frame.renderer,renderer))fail('INPUT_CHANGED','The renderer changed between views. Retry the export.');
       renderer=frame.renderer;
@@ -136,7 +137,7 @@ function createExporter({
     shape(renderer,Object.keys(current),'renderer');
     shape(renderer.output,Object.keys(current.output),'renderer/output');
     check(renderer.engine==='Blender Cycles'&&typeof renderer.bpy==='string'&&/^\d+\.\d+\.\d+$/.test(renderer.bpy)&&
-      ['CPU','CUDA'].includes(renderer.device)&&renderer.threads===8&&
+      require('./cycles.cjs').labels.includes(renderer.device)&&renderer.threads===8&&
       Object.values(renderer.output).every(v=>typeof v==='string'&&v.length>0),'renderer');
     for(const k of ['engine','bpy','device','threads','output'])if(!same(renderer[k],current[k]))local.changed.push('renderer/'+k);
     // Rebuild the key in canonical order, independent of JSON object key order.

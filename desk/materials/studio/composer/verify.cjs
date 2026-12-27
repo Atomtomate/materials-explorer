@@ -136,12 +136,12 @@ function provenance({provenance:p,renderer,values}) {
     check(same(JSON.parse(JSON.stringify(expected)),m.records),'provenance/materials/records');
   } else local.skipped.push('material record comparison');
 
-  const current=build(pack.build);
+  const current=build(pack.build,renderer.device);
   shape(renderer,Object.keys(current),'renderer');
   shape(renderer.files,Object.keys(current.files),'renderer/files');
   for(const file of Object.keys(current.files)) compare(file,renderer.files[file]);
   shape(renderer.output,Object.keys(current.output),'renderer/output');
-  check(renderer.engine==='Blender Cycles'&&['CPU','CUDA'].includes(renderer.device)&&
+  check(renderer.engine==='Blender Cycles'&&require('./cycles.cjs').labels.includes(renderer.device)&&
     Number.isInteger(renderer.threads)&&renderer.threads>0&&typeof renderer.bpy==='string'&&
     Object.values(renderer.output).every(v=>typeof v==='string'&&v.length>0),'renderer');
   for(const k of ['engine','device','threads','bpy','output']) {

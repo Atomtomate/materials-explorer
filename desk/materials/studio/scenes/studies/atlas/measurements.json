@@ -1,0 +1,403 @@
+{
+  "engine": "Blender 5.2.6 LTS",
+  "unit": "mm",
+  "commands": [
+    "python -B -m scenes.studies.atlas.fit",
+    "python -B -m scenes.studies.atlas.fit --settings '{\"gatherings\":20}'",
+    "python -B -m scenes.studies.atlas.fit --settings '{\"route\":\"exposed\"}'"
+  ],
+  "originalPairs": {
+    "Deckle.002": 5,
+    "Gathering.023": 2,
+    "Sheet.001": 11,
+    "Rules.001": 14
+  },
+  "default": {
+    "seats": {
+      "Left board": {
+        "vertices": 52,
+        "maxAbsGapMm": 2e-7
+      },
+      "Right board": {
+        "vertices": 52,
+        "maxAbsGapMm": 2e-7
+      }
+    },
+    "cosmeticWaxPairs": {
+      "Left board": 94,
+      "Right board": 90
+    },
+    "neighbourLowerBoundsMm": {
+      "optics": 15.1397,
+      "cup": 25.5114,
+      "lamp": 57.4755
+    },
+    "guard": {
+      "selfPairs": 0,
+      "sheetPairs": 0,
+      "paperGapMm": 0.043872,
+      "ribbonGapMm": 0.053067,
+      "maxPrintMm": 17
+    },
+    "lining": {
+      "samples": 1232,
+      "minLiningOverLeatherMm": 0.78013
+    },
+    "cover": {
+      "seams": {
+        "board.left / cap.head": {
+          "edges": 31,
+          "vertices": 32,
+          "lengthMm": 23.98719,
+          "maxGapMm": 0
+        },
+        "board.left / cap.tail": {
+          "edges": 31,
+          "vertices": 32,
+          "lengthMm": 23.98719,
+          "maxGapMm": 0
+        },
+        "board.left / spine": {
+          "edges": 2,
+          "vertices": 4,
+          "lengthMm": 580,
+          "maxGapMm": 0
+        },
+        "board.right / cap.head": {
+          "edges": 31,
+          "vertices": 32,
+          "lengthMm": 23.98719,
+          "maxGapMm": 0
+        },
+        "board.right / cap.tail": {
+          "edges": 31,
+          "vertices": 32,
+          "lengthMm": 23.98719,
+          "maxGapMm": 0
+        },
+        "board.right / spine": {
+          "edges": 2,
+          "vertices": 4,
+          "lengthMm": 580,
+          "maxGapMm": 0
+        },
+        "spine / cap.head": {
+          "edges": 400,
+          "vertices": 402,
+          "lengthMm": 69.00825,
+          "maxGapMm": 0
+        },
+        "spine / cap.tail": {
+          "edges": 400,
+          "vertices": 402,
+          "lengthMm": 69.00825,
+          "maxGapMm": 0
+        }
+      },
+      "weldedVertices": 14112,
+      "weldedEdges": 42330,
+      "triangles": 28220,
+      "signedVolumeMm3": 927822.7251,
+      "looseVertices": 0,
+      "openEdges": 0,
+      "nonManifoldVertices": 0,
+      "reversedEdges": 0,
+      "bvhCandidates": 0,
+      "penetratingPairs": 0,
+      "turn": {
+        "landingTriangles": 1791,
+        "endpointCount": 8,
+        "maxGrooveAngleDegrees": 0,
+        "maxTurnAngleDegrees": 2.242
+      }
+    },
+    "turns": {
+      "anchors": 515,
+      "maxMm": 0.008609
+    },
+    "hollow": {
+      "throughRays": 25,
+      "centreHeightMm": 14.36
+    },
+    "freeProbes": 33182,
+    "spineLining": {
+      "sampleCount": 450,
+      "closestMm": 0.027731,
+      "openEdges": 0
+    },
+    "maxSeamGapMm": {
+      "left": 0,
+      "right": 0,
+      "fold": 0
+    },
+    "nearCuts": {
+      "left": {
+        "edges": {
+          "count": 114,
+          "vertices": 351348,
+          "selfPairs": 0,
+          "minThicknessMm": 0.002899,
+          "minVerticalGapMm": 0.000502,
+          "peakFootGapMm": 0.206573
+        },
+        "leaves": {
+          "count": 6,
+          "vertices": 258188,
+          "selfPairs": 0,
+          "minThicknessMm": 0.120951,
+          "minVerticalGapMm": 0.013174,
+          "peakFootGapMm": 1.047834,
+          "topFootGapMm": [
+            0.002956,
+            4.297626
+          ],
+          "topRimMinMm": 0.120953
+        },
+        "rootedFibres": 1282,
+        "betweenGroups": 0,
+        "throughPlate": 0
+      },
+      "right": {
+        "edges": {
+          "count": 114,
+          "vertices": 437076,
+          "selfPairs": 0,
+          "minThicknessMm": 0.003435,
+          "minVerticalGapMm": 0.000807,
+          "peakFootGapMm": 0.149475
+        },
+        "leaves": {
+          "count": 6,
+          "vertices": 258188,
+          "selfPairs": 0,
+          "minThicknessMm": 0.102747,
+          "minVerticalGapMm": 0.002563,
+          "peakFootGapMm": 2.846792,
+          "topFootGapMm": [
+            0.03743,
+            7.497549
+          ],
+          "topRimMinMm": 0.102747
+        },
+        "rootedFibres": 1279,
+        "betweenGroups": 0,
+        "throughPlate": 0
+      }
+    },
+    "wrap": {
+      "left": {
+        "corners": 99528,
+        "maxUvError": 3.58e-7,
+        "arcMm": [
+          180.5166,
+          186.0266
+        ]
+      },
+      "right": {
+        "corners": 99528,
+        "maxUvError": 4.17e-7,
+        "arcMm": [
+          181.8181,
+          186.401
+        ]
+      }
+    },
+    "ribbonPairs": {},
+    "ribbonProbes": 37882,
+    "minPaperVerticalMm": 0.05896,
+    "minPaperDistanceMm": 0.019946,
+    "minWalnutDistanceMm": 0.019983
+  },
+  "alternates": [
+    {
+      "settings": {
+        "gatherings": 20
+      },
+      "coverMatchesDefault": true,
+      "seats": {
+        "Left board": {
+          "vertices": 52,
+          "maxAbsGapMm": 2e-7
+        },
+        "Right board": {
+          "vertices": 52,
+          "maxAbsGapMm": 2e-7
+        }
+      },
+      "lining": {
+        "samples": 1232,
+        "minLiningOverLeatherMm": 0.78013
+      },
+      "hollow": {
+        "throughRays": 25,
+        "centreHeightMm": 14.36
+      },
+      "spineLining": {
+        "sampleCount": 450,
+        "closestMm": 0.027731,
+        "openEdges": 0
+      },
+      "turns": {
+        "anchors": 515,
+        "maxMm": 0.008609
+      },
+      "ribbonPairs": {},
+      "minPaperDistanceMm": 0.019946,
+      "minWalnutDistanceMm": 0.019983,
+      "maxSeamGapMm": {
+        "left": 0,
+        "right": 0,
+        "fold": 0
+      },
+      "nearCuts": {
+        "left": {
+          "edges": {
+            "count": 114,
+            "vertices": 351348,
+            "selfPairs": 0,
+            "minThicknessMm": 0.002899,
+            "minVerticalGapMm": 0.000456,
+            "peakFootGapMm": 0.190189
+          },
+          "leaves": {
+            "count": 6,
+            "vertices": 258188,
+            "selfPairs": 0,
+            "minThicknessMm": 0.120951,
+            "minVerticalGapMm": 0.013174,
+            "peakFootGapMm": 1.047834,
+            "topFootGapMm": [
+              0.002956,
+              4.297626
+            ],
+            "topRimMinMm": 0.120953
+          },
+          "rootedFibres": 1282,
+          "betweenGroups": 0,
+          "throughPlate": 0
+        },
+        "right": {
+          "edges": {
+            "count": 114,
+            "vertices": 437076,
+            "selfPairs": 0,
+            "minThicknessMm": 0.003435,
+            "minVerticalGapMm": 0.000826,
+            "peakFootGapMm": 0.695358
+          },
+          "leaves": {
+            "count": 6,
+            "vertices": 258188,
+            "selfPairs": 0,
+            "minThicknessMm": 0.102747,
+            "minVerticalGapMm": 0.002563,
+            "peakFootGapMm": 2.846792,
+            "topFootGapMm": [
+              0.03743,
+              7.497549
+            ],
+            "topRimMinMm": 0.102747
+          },
+          "rootedFibres": 1279,
+          "betweenGroups": 0,
+          "throughPlate": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "route": "exposed"
+      },
+      "coverMatchesDefault": true,
+      "seats": {
+        "Left board": {
+          "vertices": 52,
+          "maxAbsGapMm": 2e-7
+        },
+        "Right board": {
+          "vertices": 52,
+          "maxAbsGapMm": 2e-7
+        }
+      },
+      "lining": {
+        "samples": 1232,
+        "minLiningOverLeatherMm": 0.78013
+      },
+      "hollow": {
+        "throughRays": 25,
+        "centreHeightMm": 14.36
+      },
+      "spineLining": {
+        "sampleCount": 450,
+        "closestMm": 0.026396,
+        "openEdges": 0
+      },
+      "turns": {
+        "anchors": 516,
+        "maxMm": 0.008807
+      },
+      "ribbonPairs": {},
+      "minPaperDistanceMm": 0.019949,
+      "minWalnutDistanceMm": 0.019982,
+      "maxSeamGapMm": {
+        "left": 0,
+        "right": 0,
+        "fold": 0
+      },
+      "nearCuts": {
+        "left": {
+          "edges": {
+            "count": 114,
+            "vertices": 351348,
+            "selfPairs": 0,
+            "minThicknessMm": 0.002899,
+            "minVerticalGapMm": 0.000502,
+            "peakFootGapMm": 0.206573
+          },
+          "leaves": {
+            "count": 6,
+            "vertices": 258188,
+            "selfPairs": 0,
+            "minThicknessMm": 0.120951,
+            "minVerticalGapMm": 0.013174,
+            "peakFootGapMm": 1.047834,
+            "topFootGapMm": [
+              0.002956,
+              4.297626
+            ],
+            "topRimMinMm": 0.120953
+          },
+          "rootedFibres": 1282,
+          "betweenGroups": 0,
+          "throughPlate": 0
+        },
+        "right": {
+          "edges": {
+            "count": 114,
+            "vertices": 437076,
+            "selfPairs": 0,
+            "minThicknessMm": 0.003435,
+            "minVerticalGapMm": 0.000807,
+            "peakFootGapMm": 0.149475
+          },
+          "leaves": {
+            "count": 6,
+            "vertices": 258188,
+            "selfPairs": 0,
+            "minThicknessMm": 0.102747,
+            "minVerticalGapMm": 0.002563,
+            "peakFootGapMm": 2.846792,
+            "topFootGapMm": [
+              0.03743,
+              7.497549
+            ],
+            "topRimMinMm": 0.102747
+          },
+          "rootedFibres": 1279,
+          "betweenGroups": 0,
+          "throughPlate": 0
+        }
+      }
+    }
+  ]
+}

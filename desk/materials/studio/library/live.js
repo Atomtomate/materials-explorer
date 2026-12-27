@@ -123,5 +123,5 @@
     });
     return {show,hide,close};
   }
-  window.InstrumentLive=Object.freeze({create});
+  window.InstrumentLive=Object.freeze({create,prepare});
 })();

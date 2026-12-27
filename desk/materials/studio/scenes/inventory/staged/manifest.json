@@ -1,0 +1,36 @@
+{
+  "version": "nocturne.atelier-inventory@1",
+  "identity": {
+    "scene": "nocturne.star-glass@1",
+    "inputs": "0a38b90f4884a3ebd2d429519dc17d1545efeed8a1bef47851b0ce0988048195",
+    "stageSHA256": "77734828a8a69d47bcb5cd43264f3d1e747cbd79b9eb6f5bd479f6798df1c158",
+    "geometrySHA256": "f998a9e82387beff6952e0a46416c20757aeda416b188f663eb1aa7dc0f2d886",
+    "pieces": 1644
+  },
+  "generatorSHA256": "ebb4fa67891f020ae0b77e691639a3989375a4816f995c2820b2c989694e89de",
+  "reference": "0615-off",
+  "indexSHA256": "faa0e914c17ae9572b2e56a566376969953c272f8f2d45a2dfdcf9cd887e7ce6",
+  "packed": 1648,
+  "rig": 34,
+  "objects": 1682,
+  "families": 260,
+  "picker": {
+    "width": 832,
+    "height": 468,
+    "surfaces": 1005,
+    "cells": 389344,
+    "compared": 377,
+    "volumes": [
+      "Boiler draught",
+      "Lamplight in the air",
+      "Steam"
+    ],
+    "gridSHA256": "72375ca2334d72c63458f9ca7eec47b528cb5cd257be320a4a7b92f69539387b"
+  },
+  "files": {
+    "objects.csv": "2fcebf948b7a7ea4183ace8979bd8e3410d6f5a1cecd623c950286198a2d3fa6",
+    "parts.csv": "51b00750fb5f1f6340a7fd597f74e00e46071bbfb7bf222cfa8fd28cdd0c811a",
+    "TABLE.md": "10d3f9c1f65457227d9c246555407c9dbe41cdda847b37ec0bd5d55c8171af9e",
+    "room.js": "13b9a0956845a05a9d091b1a77f734bdcf1ce20837a45bbc2b0b0ae11262e7ef"
+  }
+}

@@ -15,9 +15,12 @@ def main():
                  f'Check .work/blender and set NOCTURNE_PYTHON to an interpreter with bpy {expected}.')
 
     from model import render
+    from cycles_device import bind
     for line in sys.stdin.buffer:
         if line.strip():
-            render(json.loads(line))
+            job = json.loads(line)
+            with bind(job.get('backend')):
+                render(job)
 
 
 if __name__ == '__main__':

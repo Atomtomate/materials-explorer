@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>The open atlas · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="atlas.css">
+  <script defer src="atlas.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="atlas"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true">
+    <symbol id="rose" viewBox="0 0 42 42">
+      <circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/>
+      <path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/>
+    </symbol>
+    <symbol id="grow" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  </svg>
+  <header>
+    <div class="page mast">
+      <a href="../../inventory/index.html" class="brand"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
+      <nav aria-label="Study"><a href="#detail">Close up</a><a href="#turn">Corner trials</a><a href="#size">At scale</a><a href="#recipe">Settings</a><a href="../../inventory/index.html">← Object table</a></nav>
+    </div>
+  </header>
+  <main class="page">
+    <div class="intro">
+      <div>
+        <p class="kicker">The Star Glass &nbsp; / &nbsp; Object 04</p>
+        <h1>The open <i>atlas</i></h1>
+        <a href="progress.html">Illustrated progress →</a>
+      </div>
+      <div class="choices" id="pairs" role="group" aria-label="Compare renders"></div>
+    </div>
+    <noscript>Open the <a href="spread.webp">engraved atlas</a> and <a href="whole.webp">uncropped binding</a> directly, or enable JavaScript to compare the proofs.</noscript>
+    <section class="study" aria-label="Compare the atlas">
+      <div>
+        <div class="viewer" id="viewer">
+          <img id="imageB" src="spread.webp" alt="The Lantern and Spiral Nebula at first light">
+          <img id="imageA" alt="">
+          <div class="line" aria-hidden="true"><span>‹ ›</span></div>
+          <input type="range" min="0" max="100" value="0" aria-label="Reveal left image" id="reveal">
+        </div>
+        <div class="bar">
+          <div class="choices" role="group" aria-label="Show comparison">
+            <button data-pos="100" id="showA"></button>
+            <button data-pos="50">Split</button>
+            <button data-pos="0" id="showB"></button>
+          </div>
+          <a id="zoom" href="spread.webp" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#grow"/></svg><span>Full size</span></a>
+        </div>
+      </div>
+      <aside aria-live="polite">
+        <p class="kicker" id="sequence"></p>
+        <h2 id="heading"></h2>
+        <p id="observe"></p>
+        <dl id="metadata"></dl>
+        <a href="#recipe" id="load">Edit this design ↓</a>
+      </aside>
+    </section>
+    <section id="detail" class="section">
+      <div class="section-head">
+        <div><p class="kicker">Native detail &nbsp; / &nbsp; Cycles</p><h2>Along the cut</h2></div>
+        <div id="distances" class="choices" role="group" aria-label="Inspect the binding"></div>
+      </div>
+      <div class="study detail-view">
+        <a id="openDetail" href="hinge.webp" target="_blank" rel="noopener">
+          <img id="detailImage" alt="The ribbon above the sewn tailband" src="hinge.webp">
+        </a>
+        <aside aria-live="polite">
+          <p class="kicker" id="detailScale"></p>
+          <h2 id="detailName"></h2>
+          <p id="detailText"></p>
+          <a id="detailLink" href="hinge.webp" target="_blank" rel="noopener">View at full size ↗</a>
+        </aside>
+      </div>
+    </section>
+    <section id="turn" class="section">
+      <p class="kicker">Corner trials &nbsp; / &nbsp; Assembled observatory</p>
+      <h2>Which leaves should lift?</h2>
+      <p class="lede">Compare the silhouettes at the desk, then open a detail at 18×. All three printed trials use the same camera and first light. The trials vary the shape of the right-hand pages while keeping their paper and ink fixed.</p>
+      <div class="turns">
+          <figure>
+            <a href="desk-p.webp" target="_blank" rel="noopener"><img src="desk-p.webp" alt="P at the desk · Six raised tips"></a>
+            <a href="corner-p.webp" target="_blank" rel="noopener"><img src="corner-p.webp" alt="P at 18 times magnification · Six raised tips"></a>
+            <figcaption><strong>P · Six raised tips</strong>The top edges land almost in line. A deep shadow cuts across the paper beneath them.</figcaption>
+          </figure>
+          <figure>
+            <a href="desk-q.webp" target="_blank" rel="noopener"><img src="desk-q.webp" alt="Q at the desk · Settle the lower four"></a>
+            <a href="corner-q.webp" target="_blank" rel="noopener"><img src="corner-q.webp" alt="Q at 18 times magnification · Settle the lower four"></a>
+            <figcaption><strong>Q · Settle the lower four</strong>The rounded corners have weight. At desk size the second opening almost disappears and the rule pinches at the tip.</figcaption>
+          </figure>
+          <figure>
+            <a href="desk-r.webp" target="_blank" rel="noopener"><img src="desk-r.webp" alt="R at the desk · Lift two leaves"></a>
+            <a href="corner-r.webp" target="_blank" rel="noopener"><img src="corner-r.webp" alt="R at 18 times magnification · Lift two leaves"></a>
+            <figcaption><strong>R · Lift two leaves</strong>The outer corner rises another 3.2 mm. The leaf below follows part of the bend. The compressed sheets stay together.</figcaption>
+          </figure>
+      </div>
+      <details>
+        <summary>Check the shape without the engraving</summary>
+        <p class="fine">In these two controls the entire paper surface has one matte finish. The tapered shadows persist. Compare the lower corners and the depth of the openings.</p>
+        <div class="details">
+          <figure><a href="matte-p.webp" target="_blank" rel="noopener"><img src="matte-p.webp" alt="Unprinted fanned edges"></a><figcaption>P · Fanned</figcaption></figure>
+          <figure><a href="matte-q.webp" target="_blank" rel="noopener"><img src="matte-q.webp" alt="Unprinted rounded edges"></a><figcaption>Q · Settled</figcaption></figure>
+        </div>
+      </details>
+    </section>
+    <section id="craft" class="section">
+      <p class="kicker">Binding &nbsp; / &nbsp; Contact</p>
+      <h2>From the fold to the desk</h2>
+      <div class="details">
+        <figure>
+          <a target="_blank" rel="noopener" href="whole.webp"><img src="whole.webp" alt="Complete atlas with the cobalt ribbon draped over the walnut and its V-cut tip in view"></a>
+          <figcaption><strong>From the head to the notch</strong> The 11.6 mm marker starts under the spine lining, curls over the headband and runs beneath a folded paper guard. Two corded edges frame a cobalt herringbone weave. Follow them to the compass point above the notch.</figcaption>
+        </figure>
+        <figure>
+          <a target="_blank" rel="noopener" href="sewn.webp"><img src="sewn.webp" alt="Gatherings above the rolled and gilded oxblood cover at the foot of the book"></a>
+          <figcaption><strong>The foot of the book</strong> On each side, six loose leaves rest above 114 compressed ones. The paper arches above the flexible spine. Indigo and linen wind around a cord along that arch. See the <a href="REFERENCES.md">binding references and inspection checklist</a>.</figcaption>
+          <div class="measure"><span><b>104</b> board probes</span><span><b>0</b> ribbon crossings</span><span><b>0.020 mm</b> closest walnut sample</span></div>
+        </figure>
+      </div>
+    </section>
+    <section id="size" class="section">
+      <p class="kicker">Camera &nbsp; / &nbsp; Actual size</p>
+      <h2>What survives the room view?</h2>
+      <p class="lede">Only the star points and their connecting strokes change between rows. At 240 px look for the linked figure on the left, the dark curve on the right and the cobalt marker. Use the higher view to read titles, coordinates and observations.</p>
+      <div class="sizes" id="sizes"></div>
+      <p class="fine">Both rows use the same fixed camera crop, 06:15 lighting, seed 23 and 12 Cycles samples. Widths refer to the whole crop in CSS pixels. Scroll horizontally on narrow screens. The <a href="README.md">image checks</a> use Lanczos reduction for both rows.</p>
+    </section>
+    <section id="recipe" class="section">
+      <div class="section-head">
+        <div><p class="kicker">Rebuild &nbsp; / &nbsp; Blender Cycles</p><h2>Set a new edition</h2></div>
+        <div id="examples" class="choices" role="group" aria-label="Saved designs"></div>
+      </div>
+      <div class="editor">
+        <div>
+          <div id="fields"></div>
+          <p class="fine">Edits update the JSON and the page address. The viewer above compares saved native renders. Render a custom mix locally with the command in the <a href="README.md">study notes</a>.</p>
+        </div>
+        <div class="code">
+          <div class="code-top">
+            <span id="current" role="status"></span>
+            <a id="download" download="atlas.json"><svg aria-hidden="true"><use href="#save"/></svg>Save JSON</a>
+          </div>
+          <pre id="json"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page"><a href="../../inventory/index.html">← Object table</a><a href="AGENT-GUIDE.md">Agent guide</a><a href="progress.html">Picture history</a><a href="INVESTIGATION.md">Investigation</a><a href="study.py">Builder</a><a href="README.md">Evidence &amp; replay</a></footer>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Making the open atlas · Illustrated progress</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="atlas.css">
+  <style>
+    .page {max-width:1320px}
+    .mast {flex-wrap:wrap;gap:12px;padding:13px 0}
+    .opening {padding-top:clamp(28px,4vw,48px)}
+    .opening p:not(.kicker) {font-size:clamp(17px,1.35vw,20px);line-height:1.55;max-width:76ch;margin-top:16px}
+    .contents,.links {display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;font-size:15px}
+    .contents {padding:15px 0;margin-top:30px;border-block:1px solid var(--rule)}
+    .contents a,.links a,footer a {padding:4px 0}
+    .contents a {color:var(--ink)}
+    .contents span {color:var(--gold);font:13px var(--mono);margin-right:7px}
+    .contents a:hover {color:var(--gold)}
+    .links {margin-top:20px}
+    .section {padding-top:clamp(25px,3vw,40px);margin-top:clamp(32px,4vw,54px);scroll-margin-top:10px}
+    .contents+.section {border:0;margin-top:0}
+    .section h2 {font-size:clamp(33px,3vw,46px);line-height:1.06;text-wrap:balance}
+    .section .lede {font-size:17px;max-width:86ch}
+    .turns,.details {gap:clamp(18px,2vw,30px);margin-top:24px}
+    figure > a {cursor:zoom-in}
+    figure > a:hover img {outline:1px solid var(--gold);outline-offset:3px}
+    figure img {height:auto}
+    figcaption {margin-top:14px;font-size:16px}
+    figcaption strong {font-size:clamp(23px,2vw,29px)}
+    @media screen and (min-width:801px) {
+      #marker figure > a {display:grid;align-items:center;aspect-ratio:832/549;background:var(--panel)}
+    }
+    @media (max-width:800px) {
+      .turns,.details {grid-template-columns:1fr;gap:26px}
+      .contents,.links {gap:6px 17px}
+      .contents {margin-top:20px}
+      .section .lede {font-size:16px}
+      figcaption {margin-top:11px}
+    }
+    @media print {
+      @page {size:A4 portrait;margin:13mm}
+      :root {--ivory:#191919;--ink:#17202a;--gold:#724b23;--muted:#354252;--rule:#bbb;--bg:white}
+      body,figcaption,.section .lede,.opening p:not(.kicker) {font-size:10pt;line-height:1.35}
+      .page {width:100%}
+      header,footer,.contents,.links {display:none}
+      .opening {padding:0}
+      .section {break-inside:avoid;padding:4mm 0 0;margin:5mm 0 0}
+      h1 {font-size:32pt}
+      .section h2 {font-size:20pt}
+      figcaption strong {font-size:14pt}
+      .turns {grid-template-columns:repeat(3,minmax(0,1fr))}
+      .details {grid-template-columns:repeat(2,minmax(0,1fr))}
+      .turns,.details {gap:4mm;margin-top:3mm}
+      figcaption,.section .lede {margin:2mm 0}
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="page mast">
+      <a class="brand" href="index.html">← The open atlas</a>
+      <nav aria-label="Atlas"><a href="AGENT-GUIDE.md">Build guide</a><a href="INVESTIGATION.md">Experiment notes</a><a href="../../inventory/index.html">Object table</a></nav>
+    </div>
+  </header>
+  <main class="page">
+    <div class="opening">
+      <p class="kicker">Object 04 &nbsp; / &nbsp; Illustrated progress</p>
+      <h1>Making the open <i>atlas</i></h1>
+      <p>Follow the shadow beneath the star chart and the space under the striped thread. Giving individual sheets their own bends made them easier to see. Lifting the sewing away from the leather opened the spine.</p>
+    </div>
+    <div class="details">
+      <figure>
+        <a href="first-pass.webp"><img src="first-pass.webp" width="768" height="308" alt="Pale plates, straight bands of paper and a broad blue strip above a central post"></a>
+        <figcaption><strong>First room trial</strong>The links between stars nearly vanish. Evenly spaced stripes make the stack look solid, and the ribbon seems to start halfway down the page.</figcaption>
+      </figure>
+      <figure>
+        <a href="room.webp"><img src="room.webp" width="832" height="335" alt="A raised chart and a curled right corner flank a sewn arch over a hollow spine"></a>
+        <figcaption><strong>R · Selected for the room</strong>The chart casts a tapered shadow on the next leaf. The folded paper rises over a hollow, and a narrow silk marker emerges from beneath a guard.</figcaption>
+      </figure>
+    </div>
+    <p class="fine">Open any picture at its native size. These two historical frames differ in resolution. The tests below identify which settings stayed fixed.</p>
+    <div class="contents" role="navigation" aria-label="Progress by subject">
+      <a href="#pages"><span>01</span>Pages</a>
+      <a href="#tests"><span>02</span>Paper tests</a>
+      <a href="#light"><span>03</span>Surface</a>
+      <a href="#spine"><span>04</span>Hinge</a>
+      <a href="#leather"><span>05</span>Attachment</a>
+      <a href="#grain"><span>06</span>Leather grain</a>
+      <a href="#marker"><span>07</span>Bookmark</a>
+      <a href="#fibres"><span>08</span>Fibres</a>
+      <a href="#corner"><span>09</span>Final corner</a>
+    </div>
+    <section class="section" id="pages">
+      <p class="kicker">01 &nbsp; / &nbsp; Pages</p>
+      <h2>When did the stack start to look like paper?</h2>
+      <p class="lede">We tried a stronger engraving, darker edges and a turned corner. At desk distance, the real clue was where one edge ended and the next one took the light.</p>
+      <div class="turns">
+        <figure>
+          <a href="block.webp"><img src="block.webp" width="832" height="335" alt="Engraved atlas with a flush front edge"></a>
+          <figcaption><strong>One lifted tip</strong>The far right corner lifts, but the front of the book is still a striped wall. More marks on that wall did little.</figcaption>
+        </figure>
+        <figure>
+          <a href="sprung.webp"><img src="sprung.webp" width="832" height="335" alt="Upper leaves separated by long black gaps"></a>
+          <figcaption><strong>Too much air</strong>Separate cuts finally show the leaves. Long dark gaps run almost from the fold to the corner, making several sheets seem to float.</figcaption>
+        </figure>
+        <figure>
+          <a href="desk-r.webp"><img src="desk-r.webp" width="790" height="352" alt="The right page catches light above a second, smaller overlap"></a>
+          <figcaption><strong>Two distinct overlaps</strong>Six freer sheets sit on 114 compressed ones per side. At the right, four settle against the stack and two turn at different heights.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Design stages · The room and materials also evolved.</p>
+      <div class="links"><a href="index.html?view=leaves">Compare the page edges</a><a href="index.html?view=rebinding">Inspect the engraving</a><a href="index.html#size">Check at 240 px</a></div>
+    </section>
+    <section class="section" id="tests">
+      <p class="kicker">02 &nbsp; / &nbsp; Paper tests</p>
+      <h2>What did the extra geometry buy us?</h2>
+      <p class="lede">We removed the ink and used the same matte finish on all 240 leaves. Both versions already show the two openings. A finer mesh helps the small bend along the top rim.</p>
+      <div class="details">
+        <figure>
+          <a href="coarse.webp"><img src="coarse.webp" width="816" height="481" alt="Unprinted corner showing a slightly angular ivory rim"></a>
+          <figcaption><strong>4 mm grid</strong>The top edge straightens between samples. We measured a root mean square error of 0.71 px against the intended curve.</figcaption>
+        </figure>
+        <figure>
+          <a href="lift.webp"><img src="lift.webp" width="816" height="481" alt="Unprinted corner showing a finer rim and two tapered shadows"></a>
+          <figcaption><strong>1 mm grid</strong>The edge follows the bend more closely. The same error fell to 0.08 px. The overlap comes from the way the individual sheets rest on each other.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Matched R pair · 128 mm across · 16 samples · Same material, camera and light.</p>
+      <div class="links"><a href="index.html?view=geometry">Move the divider</a><a href="README.md#controlled-comparisons">Read the measurements</a></div>
+    </section>
+    <section class="section" id="light">
+      <p class="kicker">03 &nbsp; / &nbsp; Surface</p>
+      <h2>How much difference did light through paper make?</h2>
+      <p class="lede">Look just below the blue margin rule. We reduced the broad brown stains, kept a fine surface ripple and tested what happens when light scatters through the top leaf.</p>
+      <div class="turns">
+        <figure>
+          <a href="previous.webp"><img src="previous.webp" width="864" height="593" alt="Strong brown flecks along the printed margin"></a>
+          <figcaption><strong>Earlier paper</strong>The dark mottling around the lower edge competes with the little red star. We reduced that wash.</figcaption>
+        </figure>
+        <figure>
+          <a href="opaque.webp"><img src="opaque.webp" width="864" height="593" alt="Revised pale edge with an opaque upper sheet"></a>
+          <figcaption><strong>New paper, scattering off</strong>The bright sheet below the chart is clearly separate even with the scattering disabled. The shadow patch averages 190.62 out of 255.</figcaption>
+        </figure>
+        <figure>
+          <a href="stock.webp"><img src="stock.webp" width="864" height="593" alt="The shadow below the raised paper appears a little lighter"></a>
+          <figcaption><strong>Scattering on</strong>The same shadow patch brightens to 192.30. The subtle shift helps the lip look thin. It cannot explain the large change in silhouette.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">N binding · 151 mm across · Only scattering changes between the last two images.</p>
+      <div class="links"><a href="index.html?view=paper">Compare the stock</a><a href="index.html?view=transmission">Isolate scattering</a></div>
+    </section>
+    <section class="section" id="spine">
+      <p class="kicker">04 &nbsp; / &nbsp; Hinge</p>
+      <h2>Why the first hinge failed</h2>
+      <p class="lede">Looking along a real open binding changed our model. In this kind of book the sewn sections arch away from the leather, leaving a hollow between the two shoulders. Follow the striped endband.</p>
+      <div class="turns">
+        <figure>
+          <a href="joint-before.webp"><img src="joint-before.webp" width="960" height="629" alt="Striped cord droops towards a block between two leather boards"></a>
+          <figcaption><strong>J · Central post</strong>Softer leather and rounded ends still leave the two stacks meeting in a V. The endband dips into a solid post.</figcaption>
+        </figure>
+        <figure>
+          <a href="deep.webp"><img src="deep.webp" width="960" height="629" alt="Steep arch with a conspicuous blue inner surface"></a>
+          <figcaption><strong>K · First hollow</strong>The endband now follows the raised paper. A 16.66 mm rise over 30 mm makes a tall arch and the blue lining draws attention away from the silk.</figcaption>
+        </figure>
+        <figure>
+          <a href="hinge.webp"><img src="hinge.webp" width="960" height="629" alt="Warm lining under a broad arch joining two red leather shoulders"></a>
+          <figcaption><strong>P · Two shoulders</strong>The 36 mm span and 14.36 mm rise from L give the binding a lower arch. The warm lining and fitted leather close it at both ends. R retains this joint.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Design stages · Same 78 mm view · Multiple changes to fit and finish.</p>
+      <div class="links"><a href="REFERENCES.md">Read the photograph comparisons</a><a href="index.html?view=hinge">Compare the opening</a><a href="shoulder.webp">View L before the leather repair</a></div>
+    </section>
+    <section class="section" id="leather">
+      <p class="kicker">05 &nbsp; / &nbsp; Attachment</p>
+      <h2>Where did the leather stop fitting?</h2>
+      <p class="lede">The applied roll left an estimated 0.98 mm gap behind it at one section. We made the leather follow the board’s radius, then inspected the reflection where the two gilt lines end. The first smooth-looking repair still failed a geometry check.</p>
+      <div class="turns">
+        <figure>
+          <a href="squared.webp"><img src="squared.webp" width="832" height="591" alt="A squared patch in the leather reflection past the gilt lines"></a>
+          <figcaption><strong>N · Visible patch</strong>The edges meet, but the surfaces point in different directions where the gold stops. The dark rectangle and equally deep creases make the turn look glued on.</figcaption>
+        </figure>
+        <figure>
+          <a href="trial-return.webp"><img src="trial-return.webp" width="832" height="591" alt="Smoother highlight on an otherwise defective turn"></a>
+          <figcaption><strong>O · Rejected repair</strong>The highlight flows past the gilt. Underneath, some flat triangles reverse direction and overlap. A test for penetration alone missed this fault.</figcaption>
+        </figure>
+        <figure>
+          <a href="joint.webp"><img src="joint.webp" width="832" height="591" alt="A continuous highlight on the worn leather curving from board to spine"></a>
+          <figcaption><strong>P · Fitted return</strong>The fold lands flat, the grooves fade out and the grain softens where the leather stretches. All 928 boundary edges match. The foldover check now passes.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">33 mm across · Same view and light · Shape, shading and wear changed together.</p>
+      <div class="links"><a href="index.html?view=shoulder">Compare N and P</a><a href="index.html?view=leather">Isolate the grain</a><a href="lining-before.webp">Find the exposed red seam in M</a><a href="measurements.json">Check the fit</a></div>
+    </section>
+    <section class="section" id="grain">
+      <p class="kicker">06 &nbsp; / &nbsp; Leather grain</p>
+      <h2>What made the leather look like scales?</h2>
+      <p class="lede">We started from the Studio saddle grain scale of 0.67 mm. Fine pores, larger flex creases and wear from handling need separate controls. For a different hide, check the scale under a grazing light before reusing those settings.</p>
+      <div class="turns">
+        <figure>
+          <a href="scale-grain.webp"><img src="scale-grain.webp" width="960" height="629" alt="Nearly black polygon outlines on the raised red leather edge"></a>
+          <figcaption><strong>J · Dark cells</strong>Strong outlines repeated across the leather like ink. The pattern hardly changed at the bend. This earlier test also used a different joint.</figcaption>
+        </figure>
+        <figure>
+          <a href="hide.webp"><img src="hide.webp" width="960" height="629" alt="Soft uninterrupted reflection on the leather return"></a>
+          <figcaption><strong>P · Smoother control</strong>On the fitted joint, the shoulder reads clearly even with a quieter finish. The highlight is broad and there is little relief between the long creases.</figcaption>
+        </figure>
+        <figure>
+          <a href="hinge.webp"><img src="hinge.webp" width="960" height="629" alt="Fine grain across the board and a smoother worn bend"></a>
+          <figcaption><strong>P · Revised grain</strong>Fine pores break up the reflection on the rigid board. We softened the grain across the stretched lip and localised rubbed patches at the shoulder.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">78 mm across · The last two images hold the fit, camera and light fixed. Only the leather shader changes.</p>
+      <div class="links"><a href="index.html?view=leather">Compare the two finishes</a><a href="INVESTIGATION.md#how-much-grain-belongs-in-book-leather">Read the grain settings</a></div>
+    </section>
+    <section class="section" id="marker">
+      <p class="kicker">07 &nbsp; / &nbsp; Bookmark</p>
+      <h2>Where should the silk begin?</h2>
+      <p class="lede">The early ribbon lacked a convincing anchor. Attaching it to the outer leather would leave it on the part that moves away from the pages. We followed the sewing to the far end of the book.</p>
+      <div class="turns">
+        <figure>
+          <a href="early-binding.webp"><img src="early-binding.webp" width="1152" height="562" alt="Broad blue strip ending halfway down an early chart"></a>
+          <figcaption><strong>A strip on the chart</strong>The flat band starts abruptly. In the original scene the marker crossed 32 polygon pairs, including 11 against a sheet.</figcaption>
+        </figure>
+        <figure>
+          <a href="hinge-before.webp"><img src="hinge-before.webp" width="960" height="629" alt="Herringbone silk dissolves into wavy stripes beside the fold"></a>
+          <figcaption><strong>A weave that buckled</strong>Woven strands helped, but the pattern turned into pink waves near the fold. We aligned the weave to the length of the strip and softened it at shallow angles.</figcaption>
+        </figure>
+        <figure>
+          <a href="head.webp"><img src="head.webp" width="832" height="549" alt="Ribbon folded behind the striped thread at the far end"></a>
+          <figcaption><strong>Attachment at the head</strong>From the opposite end, follow the corded edges behind the endband. The silk starts under the lining, clears the winding, then turns. No crossings remain.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Different views · The desk camera crops the loose tail.</p>
+      <div class="links"><a href="whole.webp">Follow the full length to the notch</a><a href="index.html?view=ribbon">Compare the 16 mm and 11.6 mm routes</a><a href="index.html?zoom=head#detail">Inspect the head</a></div>
+    </section>
+    <section class="section" id="fibres">
+      <p class="kicker">08 &nbsp; / &nbsp; Fibres</p>
+      <h2>When did the fibres become distracting?</h2>
+      <p class="lede">Under raking light the longest strands looked like little white teeth. The useful change was to shorten those outliers without polishing away the broken edge.</p>
+      <div class="details">
+        <figure>
+          <a href="splinters.webp"><img src="splinters.webp" width="832" height="488" alt="Bright angular filaments below the cut"></a>
+          <figcaption><strong>N · Bright spikes</strong>Look at the left edge and centre. A few long, angular ends stand out against the shadow on the next leaf.</figcaption>
+        </figure>
+        <figure>
+          <a href="fibre.webp"><img src="fibre.webp" width="832" height="488" alt="Short feathered ends along the edge of the printed leaf"></a>
+          <figcaption><strong>P · Short, uneven ends</strong>We varied the break and tapered the longest bundles. The finest feathering remains visible on the right. R keeps this treatment.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">13.6 mm across · 18 samples · Same edge and fibre roots.</p>
+      <div class="links"><a href="index.html?view=fibres">Compare the cut</a><a href="lip.webp">Step back to 65 mm</a></div>
+    </section>
+    <section class="section" id="corner">
+      <p class="kicker">09 &nbsp; / &nbsp; Final corner</p>
+      <h2>Which leaves should lift at 18×?</h2>
+      <p class="lede">At room size the first corner seemed to work. A fresh close render showed that six tips ended together. We tested the shape without ink, then put the blue and gold rules back to see where the print distorted.</p>
+      <div class="turns">
+        <figure>
+          <a href="corner-p.webp"><img src="corner-p.webp" width="1656" height="1152" alt="Several equally raised page tips separated by deep gaps"></a>
+          <figcaption><strong>P · Too many lifted tips</strong>The straight cuts line up. Several deep gaps continue across the corner, giving the stack the stiffness of a fan.</figcaption>
+        </figure>
+        <figure>
+          <a href="corner-q.webp"><img src="corner-q.webp" width="1656" height="1152" alt="Rounded page tips resting closer together, with a pinched printed rule"></a>
+          <figcaption><strong>Q · Better weight</strong>Four leaves settle onto the stack. The first placement caused 22 crossing pairs, corrected here. The blue rule still pinches and the second opening almost disappears at desk size.</figcaption>
+        </figure>
+        <figure>
+          <a href="corner-r.webp"><img src="corner-r.webp" width="1656" height="1152" alt="A separate raised tip above a second curled leaf on the stack"></a>
+          <figcaption><strong>R · Selected</strong>The top tip rises another 3.15 mm. Its neighbour follows partway, opening a second gap of up to 2.85 mm. The lower pages stay close and the rule stays distinct through the bend.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">18× · 1,656 × 1,152 px · 28 samples · Same view and light. The shared scene also evolved.</p>
+      <div class="links"><a href="index.html#turn">Compare all three at the desk</a><a href="index.html?view=corner">Slide between P and R</a><a href="evidence/corner-trials.json">View the render settings</a></div>
+    </section>
+    <section class="section" id="reading">
+      <p class="kicker">Reading the result</p>
+      <h2>Back in the room</h2>
+      <p class="lede">At 240 px the linked stars, dark spiral and blue marker survive. The headings and coordinates need the higher view below. Open either spread to read the engraving.</p>
+      <div class="details">
+        <figure>
+          <a href="spread.webp"><img src="spread.webp" width="1504" height="1123" alt="The engraved lantern and spiral in cool window light"></a>
+          <figcaption><strong>06:15 · First light</strong>The ink follows the lifted sheet. The original raised lines cast small shadows of their own.</figcaption>
+        </figure>
+        <figure>
+          <a href="lamp.webp"><img src="lamp.webp" width="1504" height="1123" alt="The same atlas with the reading lamp lighting the right chart"></a>
+          <figcaption><strong>22:30 · Reading lamp</strong>The right chart stays bright. The title over the lantern is darker. Both time and lamp state changed here.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">This is a fixed opening. The pages and ribbon do not move, some seams stay dark in close-up, and the room’s decorative wax marks intersect the undersides of the boards. The book’s fit checks cover the physical tabletop separately.</p>
+      <div class="links"><a href="index.html?view=light">Compare the light</a><a href="original.webp">Original spread</a><a href="INVESTIGATION.md">Experiment notes</a><a href="README.md">Measurements and reproduction</a></div>
+    </section>
+  </main>
+  <footer class="page"><a href="index.html">← Open the comparison study</a><a href="#top">Back to the first trial ↑</a><a href="../../inventory/index.html">Object table</a></footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+{
+  "frame": "0615-off",
+  "sourceSHA256": "515c7fc04a8d508223cd65254bc8afe40838f8ad2479a2cf916cfc35f6357127",
+  "geometrySHA256": "49f70fce746def35156665a2f11497de3f58ab84f0088482c5d3b58f444c2483",
+  "targetsSHA256": "4e510e8a7b07dfe5aa663f568709734e12371826956cd8b449db9c7b212b2ef1",
+  "workerSHA256": "f8b1ee49dc63da2fe88e568b9596d7cb62063bcf282c3037550b1da16fce4a80",
+  "settings": {
+    "engine": "CYCLES",
+    "samples": 12,
+    "threads": 4,
+    "seed": 23,
+    "denoise": true,
+    "adaptive": false,
+    "maxBounces": 6,
+    "glossyBounces": 3,
+    "diffuseBounces": 2,
+    "transmissionBounces": 5,
+    "clampIndirect": 7,
+    "skySize": [
+      1536,
+      1536
+    ],
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposureEV": 1,
+    "lensMm": 37.67942428588867,
+    "eyeMm": [
+      0,
+      310,
+      1200
+    ]
+  },
+  "renderer": "5.2.6 LTS",
+  "buildHash": "7ff2de0bb2c1",
+  "images": {
+    "glass-carriage-early.webp": {
+      "subject": "star-glass",
+      "factor": 6,
+      "rect": [
+        298,
+        224,
+        262,
+        190
+      ],
+      "width": 1572,
+      "height": 1140,
+      "maxErrorPx": 0.0006394994186717963,
+      "webpSHA256": "8ee23a587cbb7c57fca154f80b1c3f57ef7d230698eeab4868a0afa4b0dc8f86",
+      "rgbSHA256": "ef79f90360d49df188362bb9356a5343a8b57eab8d70886d48904df7eccdddb9"
+    },
+    "glass-scale-early.webp": {
+      "subject": "star-glass",
+      "factor": 18,
+      "rect": [
+        388,
+        302,
+        88,
+        64
+      ],
+      "width": 1584,
+      "height": 1152,
+      "maxErrorPx": 0.0017694794102061043,
+      "webpSHA256": "896b5d9c3594e02ee3b43da9aa974d7ff3869fd0263516094c24362662d0f014",
+      "rgbSHA256": "5d40d9f1d8aaf7c1c5fcf953e143fca31ad0beb03c36e6500900a8cb919269e9"
+    },
+    "lamp-joint-early.webp": {
+      "subject": "reading-lamp",
+      "factor": 6,
+      "rect": [
+        1326,
+        266,
+        268,
+        190
+      ],
+      "width": 1608,
+      "height": 1140,
+      "maxErrorPx": 0.0007782823853722826,
+      "webpSHA256": "2711f9ecb4312c26a0f60a788d186a2ba8e772db1985abbe7edb9663eae946c6",
+      "rgbSHA256": "43c8c1b650561afc7a6c47d4aa46cb2bed6a7013ce81836bf88c54411ef79846"
+    },
+    "lamp-hem-early.webp": {
+      "subject": "reading-lamp",
+      "factor": 18,
+      "rect": [
+        1378,
+        356,
+        88,
+        66
+      ],
+      "width": 1584,
+      "height": 1188,
+      "maxErrorPx": 0.002309364414383795,
+      "webpSHA256": "4ad682e29b1e7c0be59d647333c4fa8cbcce7a0ec5cd6aa9413bc52eb1dff427",
+      "rgbSHA256": "1d542f135269a3932dc1ed32bce6dd51498c0325dd258e7d6b8e52599982cf84"
+    },
+    "atlas-pages-early.webp": {
+      "subject": "atlas",
+      "factor": 6,
+      "rect": [
+        1294,
+        664,
+        280,
+        168
+      ],
+      "width": 1680,
+      "height": 1008,
+      "maxErrorPx": 0.0009061812805813601,
+      "webpSHA256": "5dfd36ae10c92544e21d702bb678cf8207da907d179d4bfba7f962cc9854a8b7",
+      "rgbSHA256": "e9f1b87e1bc02d27355010b01a2e1c39a6cb3f161664833b334ffbb73f06a1bb"
+    },
+    "atlas-tips-early.webp": {
+      "subject": "atlas",
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "width": 1656,
+      "height": 1152,
+      "maxErrorPx": 0.0018469683534912862,
+      "webpSHA256": "176c05dd2962a9d57f432f6e75b62c58e48d159330dc2b9810714da451002862",
+      "rgbSHA256": "93c8c51412f701bed2ee97354130b1eba45cfbd69e3db5c24bb8cd34d750f327"
+    }
+  }
+}

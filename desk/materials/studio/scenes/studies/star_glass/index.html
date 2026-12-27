@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Inspect the Star glass transit vernier at three readings. Compare the scale, the glazing and the fit above the cobalt press.">
+  <title>Star glass · The transit vernier · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="trials.js"></script>
+  <script defer src="finish.js"></script>
+  <script defer src="study.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="star-glass"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false"><defs>
+  <symbol id="rose" viewBox="0 0 42 42">
+    <circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/>
+  </symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+  <symbol id="open" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+  <symbol id="split" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6"/></symbol>
+  <symbol id="arrows" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></symbol>
+  <symbol id="save" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="adjust" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10m-18 10h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</defs></svg>
+<header>
+  <div class="page row">
+    <a class="brand" href="../../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
+    <a href="../../inventory/index.html"><svg aria-hidden="true"><use href="#back"/></svg>Object inventory</a>
+  </div>
+</header>
+<main class="page">
+  <div class="lead row">
+    <div>
+      <p class="label">02 &nbsp; / &nbsp; Star glass</p>
+      <h1>The transit vernier</h1>
+      <a href="examples/vitreous/index.html" class="label">Cobalt over silver · 18× comparison<svg aria-hidden="true"><use href="#open"/></svg></a>
+    </div>
+    <nav aria-label="Study sections"><a href="#zoom">Zoom</a><a href="#finish">Finish</a><a href="#physical">Trials</a><a href="#methods">Early optics</a><a href="#details">Mechanism</a><a href="#sizes">Display size</a><a href="#room">In the room</a></nav>
+  </div>
+  <noscript>Enable JavaScript to change the reading and compare the saved designs.</noscript>
+  <section class="workbench" aria-label="Compare the upper instrument">
+    <figure>
+      <div class="bar row">
+        <div class="pair">
+          <button id="compare" aria-pressed="false" class="button"><svg aria-hidden="true"><use href="#split"/></svg>Compare</button>
+          <label>with <select id="against" aria-label="Reference design"></select></label>
+        </div>
+        <a id="full-plate" target="_blank" rel="noopener" href="plates/transit.webp">Full image<svg aria-hidden="true"><use href="#open"/></svg></a>
+      </div>
+      <div id="bench" class="viewer">
+        <img id="current" src="plates/transit.webp" alt="The twin stars inside the brass and blue meridian above the press." draggable="false">
+        <img id="reference" class="left" src="plates/original.webp" alt="The original Star glass." draggable="false" hidden>
+      </div>
+      <figcaption>
+        <div class="row"><span id="caption">Transit · 34.6°</span><span id="resolution">Blender Cycles</span></div>
+        <p id="change" role="status" hidden></p>
+      </figcaption>
+    </figure>
+    <div class="rail">
+      <div class="row"><h2>Saved views</h2><span id="position" class="label"></span></div>
+      <div id="presets" role="group" aria-label="Saved views"></div>
+      <div id="description" role="status">
+        <h3 id="name">Transit · 34.6°</h3>
+        <p id="observe">Find the zero on the sliding scale. It sits between 34° and 35°. The sixth line gives the fraction.</p>
+      </div>
+      <dl id="values"></dl>
+      <div class="actions">
+        <button id="edit" aria-haspopup="dialog" class="button primary"><svg aria-hidden="true"><use href="#adjust"/></svg>Edit a copy</button>
+        <a id="settings" href="examples/transit.json" class="button" download><svg aria-hidden="true"><use href="#save"/></svg>Save JSON</a>
+        <a id="stock" href="../../trial/instrument.py" hidden>Original builder<svg aria-hidden="true"><use href="#open"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section id="zoom" class="chapter" aria-labelledby="zoom-title">
+    <div class="row heading">
+      <div><p class="label">Optical zoom &nbsp; / &nbsp; 34.6°</p><h2 id="zoom-title">From assembly to detail</h2></div>
+      <div class="steps" role="group" aria-label="Inspect a part">
+        <button data-sequence="bearing" aria-pressed="true">Bearing</button>
+        <button data-sequence="vernier" aria-pressed="false">Vernier</button>
+        <button data-sequence="glass" aria-pressed="false">Glass</button>
+      </div>
+    </div>
+    <div class="zoom-layout">
+      <a id="zoom-plate" href="plates/collet.webp" target="_blank" rel="noopener">
+        <img src="plates/collet.webp" alt="The jewel at the centre of the bearing." loading="lazy">
+        <span class="row">
+          <span>Full image <svg aria-hidden="true"><use href="#open"/></svg></span>
+          <span id="zoom-size"></span>
+        </span>
+      </a>
+      <div>
+        <div id="zoom-steps" role="group" aria-label="Field width at the camera target"></div>
+        <div id="zoom-caption" aria-live="polite">
+          <h3 id="zoom-name"></h3>
+          <p id="zoom-note"></p>
+        </div>
+        <p class="zoom-foot">Each step is a separate Cycles render. Widths are measured at the camera target.</p>
+      </div>
+    </div>
+  </section>
+  <section id="finish" class="chapter" aria-labelledby="finish-heading">
+    <div class="row heading">
+      <div><p class="label">Room camera &nbsp; / &nbsp; 18×</p><h2 id="finish-heading">Enamel and brass</h2></div>
+      <div class="steps" role="group" aria-label="Show a single image or drag the divider">
+        <button data-finish-mode="control" aria-pressed="false">A only</button>
+        <button data-finish-mode="split" aria-pressed="true">Divider</button>
+        <button data-finish-mode="revised" aria-pressed="false">B only</button>
+      </div>
+    </div>
+    <div id="finish-choices" role="group" aria-label="Surface comparisons"></div>
+    <div class="zoom-layout">
+      <figure>
+        <div id="finish-view" class="viewer">
+          <img alt="" draggable="false">
+          <img alt="" draggable="false" class="left">
+        </div>
+        <figcaption class="row">
+          <a id="finish-control" target="_blank" rel="noopener"><span></span><svg aria-hidden="true"><use href="#open"/></svg></a>
+          <a id="finish-revised" target="_blank" rel="noopener"><span></span><svg aria-hidden="true"><use href="#open"/></svg></a>
+        </figcaption>
+      </figure>
+      <div aria-live="polite">
+        <p id="finish-light" class="label" hidden>B adds inspection light</p>
+        <h3 id="finish-title"></h3>
+        <p id="finish-method"></p>
+        <p id="finish-note"></p>
+        <p id="finish-spec"></p>
+        <a class="button primary" href="examples/vitreous/index.html">Inspect the separate glass and silver<svg aria-hidden="true"><use href="#open"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section id="physical" class="chapter" aria-labelledby="physical-heading">
+    <div class="row heading">
+      <div><p class="label">Controlled comparisons</p><h2 id="physical-heading">Geometry and materials</h2></div>
+      <div class="steps" role="group" aria-label="Comparison layout">
+        <button id="paired" aria-pressed="true">Pair</button>
+        <button id="split-pair" aria-pressed="false">Divider</button>
+      </div>
+    </div>
+    <p>Keep the twin stars sharp inside a hollow, coated glass shell. If the sky looks flat, compare the window reflection before adding more geometry.</p>
+    <p>Each pair uses the same camera, lighting, exposure and seed. Triangle counts cover the upper instrument, even in a close view. <a href="AGENT-GUIDE.md">Practical recipe</a> · <a href="INVESTIGATION.md">Experiment log</a> · <a href="PHYSICS.md">Physical references</a></p>
+    <div id="physical-choices" role="group" aria-label="Geometry and material trials"></div>
+    <article aria-labelledby="physical-title">
+      <div class="row">
+        <h3 id="physical-title" aria-live="polite"></h3>
+        <span id="physical-spec"></span>
+      </div>
+      <p id="physical-method"></p>
+      <div id="physical-plates">
+        <div id="physical-view" class="viewer" hidden>
+          <img alt="" draggable="false">
+          <img alt="" draggable="false" class="left">
+        </div>
+        <div class="physical-pair">
+          <a id="physical-control" target="_blank" rel="noopener">
+            <img alt="">
+            <span class="row"><span>Control<svg aria-hidden="true"><use href="#open"/></svg></span><span class="count"></span></span>
+          </a>
+          <a id="physical-revised" target="_blank" rel="noopener">
+            <img alt="">
+            <span class="row"><span>Revised<svg aria-hidden="true"><use href="#open"/></svg></span><span class="count"></span></span>
+          </a>
+        </div>
+      </div>
+      <p class="result"><span class="label">Finding</span><span id="physical-finding"></span></p>
+    </article>
+  </section>
+  <section id="methods" class="chapter">
+    <div class="row heading">
+      <div><p class="label">Study archive</p><h2>First optical trials</h2></div>
+      <div class="steps" role="group" aria-label="Treatment">
+        <button data-trial="facets" aria-pressed="true">Glass cuts</button>
+        <button data-trial="quiet" aria-pressed="false">Star field</button>
+        <button data-trial="wear" aria-pressed="false">Gilt</button>
+      </div>
+    </div>
+    <p>These earlier renders show how the glass cuts, star field and gilding evolved. Both sides of each comparison use the <a href="plates/cut-checkpoint.webp">earlier glass assembly</a>.</p>
+    <div class="reading">
+      <figure>
+        <div id="method-view" class="viewer">
+          <img id="treated" src="plates/method-transit.webp" alt="Finished viewing shoulders" loading="lazy" draggable="false">
+          <img id="control" class="left" src="plates/method-transit-without-facets.webp" alt="Shoulders without the polished facet relief" loading="lazy" draggable="false">
+        </div>
+        <figcaption class="row">
+          <a id="raw" target="_blank" rel="noopener" href="plates/method-transit-without-facets.webp">Control<svg aria-hidden="true"><use href="#open"/></svg></a>
+          <a id="finished" target="_blank" rel="noopener" href="plates/method-transit.webp">Revised<svg aria-hidden="true"><use href="#open"/></svg></a>
+        </figcaption>
+      </figure>
+      <div>
+        <div id="angle" class="steps" role="group" aria-label="Trial view">
+          <button data-angle="transit" aria-pressed="true">Bench</button>
+          <button data-angle="detail" aria-pressed="false">Room</button>
+        </div>
+        <h3 id="trial-title"></h3>
+        <p id="trial-finding" role="status"></p>
+        <p class="label" id="trial-ids"></p>
+        <p id="trial-spec"></p>
+        <p>Drag to compare. The control is on the left. Both views keep the reading at 34.6°.</p>
+      </div>
+    </div>
+  </section>
+  <section id="details" class="chapter">
+    <p class="label">Mechanism</p>
+    <figure class="reading">
+      <a class="enlarge" href="plates/vernier.webp" target="_blank" rel="noopener"><img src="plates/vernier.webp" loading="lazy" alt="The sliding vernier against the main degree scale."><svg aria-hidden="true"><use href="#open"/></svg></a>
+      <figcaption>
+        <h2>How to read 34.6°</h2>
+        <p>Find the short black stroke above the vermilion pointer. It sits just past the fourth line after 30° on the fixed ring, giving 34 whole degrees.</p>
+        <p>Now count six intervals from that zero stroke. The sixth line meets the 40° mark above. Ten divisions on the slider span nine degrees on the ring, so each step adds one tenth to the reading.</p>
+        <p class="equation">34° + 6 × 0.1° = 34.6°</p>
+        <p>The original ring had 240 marks, one every 1.5°. The new ring has 360. Only the carriage moves through the 50° adjustment range.</p>
+      </figcaption>
+    </figure>
+    <div class="twins">
+      <figure>
+        <a class="enlarge" href="plates/crown.webp" target="_blank" rel="noopener"><img src="plates/crown.webp" loading="lazy" alt="Detail of the turned fittings on the blue meridian."><svg aria-hidden="true"><use href="#open"/></svg></a>
+        <figcaption>
+          <h3>One axis for four rings</h3>
+          <p>The inner rings share a tilted axis. Their nominal radii of 139, 132, 126 and 120 mm leave space where the bands appear to cross. The stepped crown sits against the bearing in the blue meridian. Both stay fixed as the vernier slides.</p>
+        </figcaption>
+      </figure>
+      <figure>
+        <a class="enlarge" href="plates/seat.webp" target="_blank" rel="noopener"><img src="plates/seat.webp" loading="lazy" alt="The support fork and bronze socket on the press spindle."><svg aria-hidden="true"><use href="#open"/></svg></a>
+        <figcaption>
+          <h3>From the glass to the press</h3>
+          <p>The centre of the globe sits 16 mm to the right of the press spindle. A stepped saddle spans that offset and a dark gasket supports the flat base of the glass. The fork beside it carries the blue arc.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <details class="evidence">
+      <summary>Inspect the register at 18× and the grip at 7.8 mm</summary>
+      <div class="twins">
+        <figure>
+          <a class="enlarge" href="plates/register18.webp" target="_blank" rel="noopener"><img src="plates/register18.webp" loading="lazy" alt="The close room camera shows the zero stroke and vermilion triangle with a small gap."><svg aria-hidden="true"><use href="#open"/></svg></a>
+          <figcaption><h3>Read the zero</h3>A 0.25 mm gap of clear glaze separates the short black stroke from the vermilion pointer. Compare the <a href="plates/register18-draft.webp">first fired trial</a> with the <a href="#finish">revised enamel and brass</a> in the same room view.</figcaption>
+        </figure>
+        <figure>
+          <a class="enlarge" href="plates/knurl.webp" target="_blank" rel="noopener"><img src="plates/knurl.webp" loading="lazy" alt="The fine turning grooves on a raised land of the winding head."><svg aria-hidden="true"><use href="#open"/></svg></a>
+          <figcaption><h3>Follow the tool</h3>The 7.8 mm view crosses a ridge on the winding head. Follow the fine lines into the burnished face and the darker grooves between the lands. The lines turn with the workpiece.</figcaption>
+        </figure>
+      </div>
+    </details>
+    <details class="evidence">
+      <summary>Inspect the guide section and measured clearances</summary>
+      <div class="twins">
+        <figure>
+          <svg class="section" viewBox="0 0 450 250" role="img" aria-label="Section of a bronze T rail within the sliding carriage. A 0.30 millimetre space separates the return lips from the neck.">
+            <defs>
+              <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="scale(.07) rotate(42)">
+                <path d="M0 0V6" stroke="#432719" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <!-- Same radial section as the native model, drawn at 16 units/mm. -->
+            <g stroke="none" transform="translate(130 64) scale(16 -16) translate(-159 8)">
+              <path fill="#d69e58" d="M159 3V-7.52L159.48 -8H164.52L165 -7.52V3Z"/>
+              <path fill="#354a62" d="M165 3V-7.82L165.18 -8H165.82L166 -7.82V3Z"/>
+              <path fill="#b27142" d="M160.7 -11.6H164.3V-10H163.4V-8H161.6V-10H160.7Z"/>
+              <defs><path id="cross-section" d="M159 -18.5H165.5L166 -18V-8.35H163.7V-9.7H164.6V-11.9H160.4V-9.7H161.3V-8.35H159Z"/></defs>
+              <use href="#cross-section" fill="#d5aa68"/>
+              <use href="#cross-section" fill="url(#hatch)" opacity=".32"/>
+              <path fill="#fae8c1" d="M166 -17.45H166.22V-8.44H166Z"/>
+            </g>
+            <path d="M207 35H289M165 107H86L69 89M187 192H289M203 78H289" stroke="#e9dcc6" stroke-width="1.25" fill="none"/>
+            <g fill="#e9dcc6" stroke="none">
+              <circle cx="207" cy="35" r="3"/><circle cx="165" cy="107" r="3"/>
+              <circle cx="187" cy="192" r="3"/><circle cx="203" cy="78" r="3"/>
+              <text x="298" y="41">Fixed ring</text><text x="10" y="82">T rail</text>
+              <text x="298" y="84">0.30 mm</text><text x="298" y="198">Carriage</text>
+            </g>
+          </svg>
+          <figcaption>Section normal to the direction of travel. The return lips capture the rail on both sides. The drawing omits the small corner radii and fasteners.</figcaption>
+        </figure>
+        <div>
+          <h3>A captured slide</h3>
+          <p>As the slider travels, its distance from the equatorial axis and its height on that axis stay constant. The mesh check uses those two dimensions to bound the free space throughout the arc, including between saved positions.</p>
+          <dl class="checks">
+            <dt>Carriage to fixed stock</dt><dd>≥ 0.298 mm</dd>
+            <dt>Travel to either stop</dt><dd>≥ 1.810 mm</dd>
+            <dt>Pin to bush</dt><dd>≥ 0.398 mm</dd>
+            <dt>Outer hoop to blue arc</dt><dd>≥ 1.98 mm</dd>
+          </dl>
+          <p>These are conservative bounds on the model. The travel limits leave a small margin before the stops. The study does not simulate friction, load or wear.</p>
+        </div>
+      </div>
+    </details>
+    <details class="evidence">
+      <summary>Review the workshop iterations</summary>
+      <div class="twins">
+        <figure>
+          <a href="plates/pilot.webp"><img loading="lazy" src="plates/pilot.webp" alt="Early trial with broad reflections in the glass and a squared fork."></a>
+          <figcaption><h3>Recover the transit</h3>The first clear belt caught bright window bars around the stars. A narrower belt, quieter face reflections and a finer line between the minute dots make the pair easier to follow.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/pilot-register.webp"><img loading="lazy" src="plates/pilot-register.webp" alt="Earlier brass vernier with a narrow red index and a clipped star at the top."></a>
+          <figcaption><h3>Separate the two scales</h3>In this early close view the brass plate is distinct. In the full view it merged with the rings behind it. The revised slide carries an ivory insert and a wider red index. The screw heads stay outside the graduations.</figcaption>
+        </figure>
+      </div>
+      <div class="twins">
+        <figure>
+          <a href="plates/first-build.webp"><img loading="lazy" src="plates/first-build.webp" alt="The earlier clear round glass on narrow hoops above the press."></a>
+          <figcaption><h3>Give the cage weight</h3>The first working assembly left the open space inside the glass almost blank. The new pierced brass hoop and the larger bearing with its three retaining fingers make the support visible at room size.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/mapped-early.webp"><img loading="lazy" src="plates/mapped-early.webp" alt="An early dense sky with a bright round grid behind the gold pattern."></a>
+          <figcaption><h3>Let the chart recede</h3>The first mapped glass read like a flat dial. Two rows of broad cuts replaced three fine ones. Fainter grid lines and fewer small stars leave space between the warm constellations and the two bright reticles.</figcaption>
+        </figure>
+      </div>
+    </details>
+  </section>
+  <section id="sizes" class="chapter">
+    <div class="row heading">
+      <div><p class="label">Display size</p><h2>The instrument at three widths</h2></div>
+      <div class="steps" role="group" aria-label="Width of each instrument view">
+        <button aria-pressed="false" data-size="560">560 px</button><button aria-pressed="true" data-size="360">360 px</button><button aria-pressed="false" data-size="240">240 px</button>
+      </div>
+    </div>
+    <p id="size-note" role="status"></p>
+    <div class="sizes">
+      <figure><img src="plates/original.webp" alt="Original glazing and crossed brass rings." loading="lazy"><figcaption>Original</figcaption></figure>
+      <figure><img src="plates/transit.webp" alt="Revised glazing and vernier set to 34.6 degrees." loading="lazy"><figcaption>Transit · 34.6°</figcaption></figure>
+    </div>
+  </section>
+  <section class="chapter" id="room">
+    <div class="row heading">
+      <div><p class="label">The observatory &nbsp; / &nbsp; 06:15</p><h2>At first light</h2></div>
+      <a href="../../index.html">Open the original room<svg aria-hidden="true"><use href="#open"/></svg></a>
+    </div>
+    <p>Drag across the instrument on the left. The cobalt press, its printed tape and the room keep their original positions. The reading lamp is off.</p>
+    <p>Keep the viewpoint fixed and inspect the <a href="plates/register5.webp" target="_blank" rel="noopener">star and rule at 5×</a> or the <a href="#finish">enamel at 18×</a>.</p>
+    <figure>
+      <div id="room-view" class="viewer">
+        <img src="plates/room.webp" alt="The revised instrument in the observatory at 06:15." loading="lazy" draggable="false">
+        <img class="left" src="../../frames/0615-off.webp" alt="Original observatory at the same time." loading="lazy" draggable="false">
+      </div>
+      <figcaption class="row"><a href="../../frames/0615-off.webp" target="_blank" rel="noopener">Original<svg aria-hidden="true"><use href="#open"/></svg></a><a href="plates/room.webp" target="_blank" rel="noopener">Transit · 34.6°<svg aria-hidden="true"><use href="#open"/></svg></a></figcaption>
+    </figure>
+  </section>
+</main>
+<footer class="page row">
+  <a href="../../inventory/index.html"><svg aria-hidden="true"><use href="#back"/></svg>Object inventory</a>
+  <a href="README.md">Build notes and tests<svg aria-hidden="true"><use href="#open"/></svg></a>
+</footer>
+<template id="wipe">
+  <div class="divider">
+    <div class="rule"><svg aria-hidden="true"><use href="#arrows"/></svg></div>
+    <input type="range" min="0" max="100">
+  </div>
+</template>
+<dialog id="editor" aria-labelledby="edit-name">
+  <form method="dialog">
+    <div class="row"><h2 id="edit-name">Edit a copy</h2><button type="button" id="cancel" class="button" aria-label="Close editor"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+    <p id="source"></p>
+    <label class="row" for="degrees">Vernier reading <span class="number"><input id="degrees" type="number" required min="0" max="50" step="0.1" inputmode="decimal">°</span></label>
+    <input type="range" min="0" max="50" step="0.1" id="reading" aria-label="Adjust the reading in degrees">
+    <div class="row bounds"><span>0°</span><span>50°</span></div>
+    <figure id="rule">
+      <figcaption class="row"><span>Unwrapped scale</span><span id="coincidence"></span></figcaption>
+      <svg viewBox="0 0 480 106" aria-hidden="true"></svg>
+    </figure>
+    <label class="row">Scale <select id="scale"><option value="ink">Ink</option><option value="brass">Brass</option></select></label>
+    <label class="row">Glass cut <select id="cut"><option value="table">Table</option><option value="prism">Prism</option></select></label>
+    <pre id="json"></pre>
+    <p role="status" id="availability"></p>
+    <div class="actions">
+      <a class="button primary" id="download" download="star-glass.json"><svg aria-hidden="true"><use href="#save"/></svg>Save JSON</a>
+      <button type="button" class="button" id="match">View render</button>
+      <button class="button" type="button" id="reset">Reset</button>
+    </div>
+    <details>
+      <summary>Render a custom view</summary>
+      <p>Save <code>star-glass.json</code> under <code>desk/materials/studio/.work/study-star_glass</code>. With the <a href="README.md" target="_blank" rel="noopener">local renderer set up</a>, run this from Studio.</p>
+      <pre>python -B -m scenes.studies.star_glass.render transit --settings .work/study-star_glass/star-glass.json</pre>
+    </details>
+  </form>
+</dialog>
+</body>
+</html>

@@ -2,6 +2,8 @@
 
 Open the [gallery](index.html) from a local copy of Materials Explorer. Each pair changes one field. **Open in editor** carries the selected values and locks into the corresponding editor. **Save JSON** downloads that same design.
 
+The links below each example open related techniques in the [Concepts library](../../desk/materials/studio/concepts/index.html). Try nickel on the cuff, then open **Roughness** to compare two finishes on brass. Use Back to return to your nickel selection.
+
 | Design | First version | Second version | What to compare |
 | --- | --- | --- | --- |
 | Music cabinet | [Window](cabinet-window.json) | [Lamp](cabinet-lamp.json) | `scene.lighting` moves the highlights on the glass. The pulls keep their shared brass finish. |

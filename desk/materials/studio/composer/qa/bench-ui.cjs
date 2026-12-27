@@ -45,7 +45,7 @@ async function run(){
     if(draft) await p.goto(study);
     else{
       await p.goto(file(path.join(root,'index.html')));
-      await p.getByRole('link',{name:'Cuff on oak'}).click();
+      await p.getByRole('link',{name:'Cuff study',exact:true}).click();
       await p.waitForURL(study);
     }
     await imageReady(p,'#pair img');

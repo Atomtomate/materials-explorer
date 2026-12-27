@@ -1,0 +1,11 @@
+{
+  "model": "nocturne.room@1",
+  "scene": "nocturne.star-glass@1",
+  "mood": {
+    "time": "00:00",
+    "lamp": "on"
+  },
+  "locks": [
+    "mood.time"
+  ]
+}

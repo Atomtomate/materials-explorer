@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node cli.cjs serve",
     "mcp": "node mcp.mjs",
-    "test": "node --test --test-concurrency=2 qa/*.test.cjs ../library/qa/*.test.cjs ../library/mechanism/*.test.cjs ../library/station/*.test.cjs ../reflections/evidence.test.cjs"
+    "test": "node --test --test-concurrency=2 qa/*.test.cjs ../library/qa/*.test.cjs ../library/mechanism/*.test.cjs ../library/station/*.test.cjs ../reflections/evidence.test.cjs ../scenes/qa/*.test.cjs ../scenes/edition/*.test.cjs ../scenes/edition/inspection/*.test.cjs ../scenes/edition/qa/*.test.cjs"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "2.6.0",

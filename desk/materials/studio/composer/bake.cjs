@@ -46,7 +46,7 @@ function jobsFor(renderer,options=settings){
     const id=sha(scene).slice(0,20);
     const key=digest({model:C.catalog.model,buildKey,settings:options,camera:variant.camera,scene});
     const {width,samples,seed}=options;
-    return {...variant,id,key,width,samples,seed};
+    return {...variant,id,key,width,samples,seed,backend:renderer.device};
   });
 }
 function frame(job,generation){
@@ -56,7 +56,7 @@ function frame(job,generation){
   return path.join(work,job.id+suffix+'.png');
 }
 function matches(job,old){
-  return old?.id===job.id&&old.key===job.key&&Number.isSafeInteger(old.generation)&&old.generation>=0
+  return old?.id===job.id&&old.key===job.key&&(old.backend||'CPU')===job.backend&&Number.isSafeInteger(old.generation)&&old.generation>=0
     &&old.width===job.width&&old.samples===job.samples&&old.seed===job.seed
     &&JSON.stringify(old.camera)===JSON.stringify(job.camera)
     &&old.output===frame(job,old.generation);
@@ -80,12 +80,14 @@ async function decode(bytes){
 function saveRecords(records){
   write(manifest,JSON.stringify(records,null,2));
 }
-async function plan(target='requests.jsonl'){
+async function plan(target='requests.jsonl',backend){
   if(!/^[a-zA-Z0-9_-]+\.jsonl$/.test(target))throw Error('Choose a local .jsonl filename.');
   const previous=json(manifest);
   const known=new Map((Array.isArray(previous)?previous:[]).map(r=>[r.id,r]));
   const records=[],pending=[];
-  for(const job of jobsFor(build())){
+  backend??=require('./cycles.cjs').direct().backend;
+  console.log('Planning Cycles renders on',backend);
+  for(const job of jobsFor(build(null,backend))){
     const old=known.get(job.id);
     if(matches(job,old)){
       try{
@@ -111,7 +113,10 @@ async function plan(target='requests.jsonl'){
   console.log(records.length+' total, '+pending.length+' to render in '+target);
 }
 async function pack(partial=false){
-  const renderer=build(),jobs=jobsFor(renderer),records=json(manifest);
+  const records=json(manifest);
+  const backend=records?.[0]?.backend||'CPU';
+  if(!require('./cycles.cjs').labels.includes(backend))throw Error('Unknown device in render plan.');
+  const renderer=build(null,backend),jobs=jobsFor(renderer);
   if(!Array.isArray(records)||records.length!==jobs.length||
      jobs.some((job,i)=>!matches(job,records[i])))
     throw Error('Missing or outdated render plan. Run node composer/bake.cjs plan again.');
@@ -129,7 +134,7 @@ async function pack(partial=false){
     plates.push({changes:job.changes,file,sha256});
     encoded.push({file:path.join(root,file),bytes,sha256});
   }
-  if(digest(build())!==digest(renderer)||digest(json(manifest))!==originalPlan)
+  if(digest(build(null,backend))!==digest(renderer)||digest(json(manifest))!==originalPlan)
     throw Error('Renderer or plan changed during encoding. Run plan again.');
   // Validate and encode the entire batch before changing any published files.
   for(const {file,bytes,sha256} of encoded){

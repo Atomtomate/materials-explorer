@@ -1,0 +1,276 @@
+[
+  {
+    "image": "../desk-p.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 1,
+      "rect": [
+        828,
+        584,
+        790,
+        352
+      ]
+    },
+    "width": 790,
+    "height": 352,
+    "maxMappingErrorPx": null,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 702240,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 12,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "f6f0c36b37a8d94d336a3445065b46bba37b41bb44cb7e66377e7df950275c6e",
+    "sha256": "d7a825a7144966836e8a63a45a98da745aa3f47bfffce5d77b202dcd310014c7",
+    "plate": "printed",
+    "shape": "P"
+  },
+  {
+    "image": "../corner-p.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 702240,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "f6f0c36b37a8d94d336a3445065b46bba37b41bb44cb7e66377e7df950275c6e",
+    "sha256": "bfb763a638d4101f8865a433e7b06c98069744efb3628372b557cbffd061c4b6",
+    "plate": "printed",
+    "shape": "P"
+  },
+  {
+    "image": "../matte-p.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 702240,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CPU",
+    "tile": null,
+    "sharedJobSourceSHA256": "46e4f0e192ba2f23960ccccf6bfc266e9199e6a4ced71bb81422d60fdbdfa178",
+    "sha256": "115b7d2b9fd48352268d622041ef673cb019331d85f764993b682000782a0c14",
+    "plate": "matte",
+    "shape": "P"
+  },
+  {
+    "image": "../desk-q.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 1,
+      "rect": [
+        828,
+        584,
+        790,
+        352
+      ]
+    },
+    "width": 790,
+    "height": 352,
+    "maxMappingErrorPx": null,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 12,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "46e4f0e192ba2f23960ccccf6bfc266e9199e6a4ced71bb81422d60fdbdfa178",
+    "sha256": "26ff97eb3d6a5999927e4cfdbdb381c61c43246602183975ef252f288e92017b",
+    "plate": "printed",
+    "shape": "Q"
+  },
+  {
+    "image": "../corner-q.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "35b1051e94ed1b61accec40d4232dea83232b7d544ad86ac95f39b6bc15325e1",
+    "sha256": "88de68d6270e336a5cfd760edfed9d15e58e33c48963ab3f8e65a6b2bcd0d5cc",
+    "plate": "printed",
+    "shape": "Q"
+  },
+  {
+    "image": "../matte-q.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CPU",
+    "tile": null,
+    "sharedJobSourceSHA256": "46e4f0e192ba2f23960ccccf6bfc266e9199e6a4ced71bb81422d60fdbdfa178",
+    "sha256": "967677a3223adaa2a1005eef3c9dff588d4d5bd289a2df1ff2feda3dba92665a",
+    "plate": "matte",
+    "shape": "Q"
+  },
+  {
+    "image": "../desk-r.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 1,
+      "rect": [
+        828,
+        584,
+        790,
+        352
+      ]
+    },
+    "width": 790,
+    "height": 352,
+    "maxMappingErrorPx": null,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 12,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "46e4f0e192ba2f23960ccccf6bfc266e9199e6a4ced71bb81422d60fdbdfa178",
+    "sha256": "6b687bba3c8f55ce2cb7cb8706566efa8f5c2e8b9f478e12a68c1357dd5f8707",
+    "plate": "printed",
+    "shape": "R"
+  },
+  {
+    "image": "../corner-r.webp",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "46e4f0e192ba2f23960ccccf6bfc266e9199e6a4ced71bb81422d60fdbdfa178",
+    "sha256": "d9ed56fbbc6465815ab6047e0bb802bd23644c4a2dc1a3501d27ec356eeb15c8",
+    "plate": "printed",
+    "shape": "R"
+  }
+]

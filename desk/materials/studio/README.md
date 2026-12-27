@@ -6,11 +6,15 @@ Materials Explorer lets a designer or agent define a visual language once, then 
 
 - **Interfaces.** Test which details keep a 48 px volume control readable.
 - **Objects and props.** Fit the same steampunk gauge to a leather cuff, a music cabinet or a [signal panel](library/index.html?host=station).
-- **Scenes.** Compare [light and air](library/index.html?study=station-light) on one assembly. In the [Station 3A trial](../../../output/nocturne/scene-trial/index.html), move it between an oak bench and a railway railing, then change the light or the design independently.
+- **Scenes.** Move Station 3A from an [oak bench](library/index.html?place=station&support=bench) to a [railway railing](library/index.html?place=station&support=rail&light=platform), or put a [cuff on the bench](library/index.html?place=cuff&support=bench). Change the view or light independently. [Save and reopen the placement](library/README.md#place-an-instrument) with the original design intact.
 - **Fit and visibility.** Check [reflections on brass](reflections/index.html), [lift a drawer pull](reflections/contact.html) or [move the light over a wrist cuff](../../../output/nocturne/bench-study/index.html). Compare the dial at 560, 360 and 240 px across the cuff.
 - **Production.** Generate variants and hand off editable settings, images or an animated 3D gauge.
+- **Rooms.** In [The Star Glass](scenes/index.html), compare the original painting with the rendered room, then change the time and switch the reading lamp. Open the [inventory](scenes/inventory/index.html) to inspect an object in the first model and follow its closer study.
+- **Object design.** Use the [building guides](scenes/studies/README.md) to diagnose a flat page edge, a glass reflection hiding a star or a faceted bend in brass. Follow the short check in the app, get a recipe for that type of object or look up a particular experiment.
 
 ## How it works
+
+If you know the effect you want, browse the [Concepts library](concepts/index.html) by need. For example, [contact shadows](concepts/index.html#concept=contact) show how to seat a drawer pull. Follow the links into the study or copy the prompt into a brief. The [concept records](concepts/README.md) are also available to agents.
 
 Start in the [design library](library/browse.html). Find the [signal lamp](library/browse.html#item=nocturne.lamp@1), inspect its five controls and try the [ruby preset](library/browse.html#item=nocturne.lamp@1&preset=preset.ruby). Open it in the editor, lock the lens and vary the housing finish. The agent tools replay the same versioned design.
 

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Find a design technique by the effect you want. Compare surfaces, light and scenery, open worked examples and copy a direction for your brief.">
+  <title>Concepts library · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="library.js"></script>
+  <script defer src="matcher.js"></script>
+  <script defer src="../composer/previews.js"></script>
+  <script defer src="../library/previews.js"></script>
+  <script defer src="../library/station/previews.js"></script>
+  <script defer src="comparisons.js"></script>
+  <script defer src="illustrations.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="icons" aria-hidden="true"><defs>
+    <symbol id="star" viewBox="0 0 42 42">
+      <circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/>
+      <path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12 14 19"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></symbol>
+    <symbol id="split" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+  </defs></svg>
+  <header>
+    <div class="page mast">
+      <a class="brand" href="../../../../index.html"><svg aria-hidden="true"><use href="#star"/></svg>Materials Explorer</a>
+      <nav aria-label="Explore">
+        <a href="../../../../examples/constellate/index.html">Examples</a>
+        <a href="../library/browse.html">Design library</a>
+        <a href="../catalog/index.html">Material catalog</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <div class="toolbar">
+      <h1>Concepts library</h1>
+      <label class="search">
+        <svg aria-hidden="true"><use href="#search"/></svg>
+        <input id="query" type="search" aria-label="Search concepts" placeholder="Describe a problem or technique" maxlength="240" autocomplete="off">
+      </label>
+      <label class="selector">
+        <select id="collection" aria-label="Choose a collection"></select>
+        <svg aria-hidden="true"><use href="#chevron"/></svg>
+      </label>
+    </div>
+    <noscript>Enable JavaScript to compare concepts, or open the <a href="../../../../examples/constellate/README.md">example guide</a>.</noscript>
+    <div class="layout">
+      <aside aria-label="Concept index">
+        <button id="browse" aria-controls="index" aria-expanded="false">Browse by need<svg aria-hidden="true"><use href="#chevron"/></svg></button>
+        <div id="index">
+          <div class="index-head"><h2 class="label" id="heading">What do you need?</h2><button class="reset" hidden>Clear</button></div>
+          <div id="results"></div>
+          <div id="credit"></div>
+        </div>
+      </aside>
+      <section id="empty" hidden>
+        <h2>No matching concepts</h2>
+        <p>Try a shorter phrase like “glare” or “roughness”, or broaden the collection.</p>
+        <button class="reset">Show all concepts</button>
+      </section>
+      <article id="detail" aria-labelledby="name">
+        <div id="diagnosis" hidden></div>
+        <div class="row heading">
+          <div>
+            <p class="label" id="category"></p>
+            <h2 id="name" tabindex="-1"></h2>
+          </div>
+          <div class="step">
+            <a id="previous" aria-label="Previous concept"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a id="next" aria-label="Next concept"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <p id="description"></p>
+        <figure>
+          <div id="viewer">
+            <div id="images"></div>
+            <div class="rule"><svg aria-hidden="true"><use href="#split"/></svg></div>
+            <input id="reveal" type="range" min="0" max="100" step="1" value="50" aria-label="Drag to compare" aria-describedby="check">
+          </div>
+          <div id="choices" role="group" aria-label="Comparison view">
+            <button data-value="100"></button>
+            <button data-value="50">Split</button>
+            <button data-value="0"></button>
+          </div>
+          <figcaption id="check"></figcaption>
+        </figure>
+        <div id="studies"></div>
+        <section class="brief" aria-labelledby="brief-title">
+          <div class="row">
+            <h3 class="label" id="brief-title">Design prompt</h3>
+            <button id="copy"><svg aria-hidden="true"><use href="#copy-icon"/></svg><span>Copy prompt</span></button>
+          </div>
+          <p id="prompt"></p>
+        </section>
+        <nav class="related" aria-label="Related concepts"><h3>Related concepts</h3><div id="related"></div></nav>
+        <p id="sources"></p>
+      </article>
+    </div>
+    <p class="sr" role="status" id="status"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,681 @@
+{
+  "scene": "nocturne.star-glass@1",
+  "originalGeometrySHA256": "b93df1f1992d716afe93c5d373b144f5a9873226e2f69676cc4bf851b4a4e934",
+  "importance": [
+    "Atmosphere",
+    "Supporting detail",
+    "Sets context",
+    "Directs the eye",
+    "Focal or functional"
+  ],
+  "levels": [
+    "Silhouette",
+    "Shape and surface",
+    "Assembled object",
+    "Close-up detail",
+    "Verified reusable study"
+  ],
+  "studies": [
+    {
+      "id": "star-glass",
+      "name": "Star Glass",
+      "path": "star_glass",
+      "status": "Review",
+      "assessment": "The closed glass layer reveals the silver cuts behind 40. The small satin rule carries a separate glint. Verify how the two stars, the scale near 70° and the zero read together at night.",
+      "criterion": "Show a celestial instrument at room scale. Keep both main stars legible through faceted glass, distinguish the nested rings and seat their bearings throughout adjustment.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "Baseline",
+          "note": "The meridian intersects two rings. The first mesh audit found 94 and 22 overlapping polygon pairs. Check the mechanism in motion and at rest."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "The visual rating was about 3/10, with no particular iteration identified. The first combined draft lost edge glints on the glass. Rework the optical depth, graduated brass, bearing structure and hierarchy of stars. Compare at the same camera and light."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Matched comparison",
+          "note": "The first-light comparison at the same 960 × 540 size and 10 samples confirms that the improved scale came at the expense of the cut surface. Restore depth without overwhelming the two stars."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Provisional review",
+          "note": "The first engraved version crowded the stars. Darkening the secondary sky and broadening the glass facets restored the silhouette. The new close-up merits 8/10. Check the remaining flecks at the scale, then assess daylight and night together.",
+          "proof": "proofs/glass-shoulder.png"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Matched comparison",
+          "note": "Glass and lamp together at midnight with the original atlas. Both views use 960 × 540, 10 samples, the same camera, lamp state, rig, exposure, seed and encoder. The close clutter at the 50–60° marks has cleared.",
+          "proof": "proofs/two-midnight.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Realism review reopened",
+          "note": "The earlier 8/10 covered a single view of the shoulder. Withhold an overall rating. Compare denser profiles at the same finish, then compare thickness, absorption and reflection with the exact same geometry."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Close inspection",
+          "note": "The new optical treatment gives the right star a warm edge through the crystal. The numbers sat proud of the scale in the first close render. Inspect the inlay at the brass rim and check the new tool cuts under both lights.",
+          "proof": "proofs/glass-optics.png"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "At 18× the red triangle meets the zero stroke and casts a dark wedge. Recess the marks and distinguish the large enamel and pale register surfaces at grazing light. This first native view is a 12-sample diagnostic of the earlier assembly.",
+          "proof": "proofs/glass-scale-early.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Matched comparison",
+          "note": "Increasing mesh density preserved the outline but left the reflected window nearly unchanged. A change to the optical coating at the same density weakened the glare across the upper chart. Inspect both in Design methods."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Scale and sightline",
+          "note": "At 6× the carriage sits below the graduated arc and frames a single star. The wider field makes the separation easy to see. The earlier 18× study above exposes the collision at zero.",
+          "proof": "proofs/glass-carriage-early.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Grip comparison",
+          "note": "At a 7.8 mm field the coarse grip breaks the reflection. The denser grip rounds the highlight. On that same mesh, directional turning changes the surface from a hammered appearance to a machined one."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Material revision requested",
+          "note": "User feedback singled out the numbered blue face and the adjacent metal in the earlier close-ups. The later grip sequence showed improvement. Retain the successful turning and check the dial independently against a roughness-only change and a second light."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Dial test",
+          "note": "On the earlier dial the blue changed by 0.18 levels in 255 between 12 and 112 samples. Increasing roughness on a later dial softened the rim. The rolled profile and cobalt over silver restored a reflection across 40, but the pale vernier still resembled a paper label."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Reading scale retest",
+          "note": "A shallow roll carries a reflection across the lower scale beneath the black ticks. The gold diamonds now have separate polished facets. The red point stays clear of zero. Retain the design for the combined comparison."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "First-light assembly",
+          "note": "Both lights are distinct in the combined room. In the 18× frame the blue has a fine turned layer beneath a broad reflection. The ivory rule shows its own highlight. Check the numerals near the glare at 70° and the rule under the night lighting."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Equal samples",
+          "note": "At 28 samples the earlier face beside 40 is still uniform. The new dial shows turning under a glancing reflection in daylight. At midnight the blue deepens and the narrow glint beneath the lower rule remains visible.",
+          "proof": "proofs/glass-scale-matched.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Surface review reopened",
+          "note": "The blue behind the numerals still reads as a single surface at close range. Test a separate translucent layer over cut silver. Check whether the divisions stay legible through the glass and whether a turn of the silver changes the reflected light."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Separate glass and silver",
+          "note": "At 32 samples and the same camera, the pattern in the cut silver remains visible through cobalt glass. A hollow 0.145 mm deep returns a broader highlight beside the short marks. A clear layer leaves too little contrast for the numeral."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Dial selection",
+          "note": "At 64 samples under the same first light, the 20 µm cuts and clear outer reflection remain distinct at 390 px. The separate glass measures 0.426–0.691 mm over the silver. Try this construction in the combined room. Check legibility around the sides of the dial."
+        }
+      ],
+      "userVisual": {
+        "score": 3,
+        "outOf": 10,
+        "approximate": true,
+        "date": "2026-12-27"
+      },
+      "methods": [
+        {
+          "id": "hierarchy",
+          "check": "At room size, find the two bright stars first, then the arcs and bearing that explain how the globe turns."
+        },
+        {
+          "id": "specular",
+          "check": "Look for narrow glints on cut glass that still leave a clear view of both stars as the sun moves."
+        },
+        {
+          "id": "roughness",
+          "check": "Watch the gold rim above 40. A rougher finish spreads the highlight. Compare the pattern in the silver under clear and blue glass before changing the polish again."
+        },
+        {
+          "id": "wear",
+          "check": "Look for polished finger contact on the adjuster and darker metal inside protected cuts."
+        },
+        {
+          "id": "contact",
+          "check": "Inspect the shoulder of each bearing for a small, continuous shadow where the parts actually meet."
+        }
+      ],
+      "reviewVisual": null,
+      "comparisons": [
+        {
+          "id": "mesh",
+          "title": "Geometry",
+          "left": {
+            "src": "../studies/star_glass/plates/physics-knurl-checkpoint.webp",
+            "label": "Coarse grip"
+          },
+          "right": {
+            "src": "../studies/star_glass/plates/physics-knurl-density.webp",
+            "label": "Finer grip"
+          },
+          "note": "A 7.8 mm view of the winding head. With the same finish and light, a denser curve removes the hard horizontal break through the bright reflection."
+        },
+        {
+          "id": "finish",
+          "title": "Materials",
+          "left": {
+            "src": "../studies/star_glass/plates/physics-knurl-density.webp",
+            "label": "Finer grip"
+          },
+          "right": {
+            "src": "../studies/star_glass/plates/physics-knurl-metal.webp",
+            "label": "Turned brass"
+          },
+          "note": "Same grip, shape and light. The earlier roughness breaks up the highlight in patches. Fine turning marks now follow the curve of the metal."
+        },
+        {
+          "id": "optics",
+          "title": "Glass",
+          "left": {
+            "src": "../studies/star_glass/plates/physics-detail-refraction.webp",
+            "label": "Bare glass"
+          },
+          "right": {
+            "src": "../studies/star_glass/plates/physics-detail-coating.webp",
+            "label": "Coated glass"
+          },
+          "note": "Same wall, stars, light and camera. The coating weakens the reflected window below the upper constellation. Follow the small stars through the bright patch."
+        },
+        {
+          "id": "wear",
+          "title": "Wear",
+          "left": {
+            "src": "../studies/star_glass/plates/method-crown-without-wear.webp",
+            "label": "Uniform gilding"
+          },
+          "right": {
+            "src": "../studies/star_glass/plates/method-crown.webp",
+            "label": "Burnished lands"
+          },
+          "note": "Same crown geometry and light. Compare the ridges touched by a hand with the sheltered grooves between them."
+        },
+        {
+          "id": "roughness",
+          "title": "Roughness",
+          "left": {
+            "src": "../studies/star_glass/plates/finish-fired.webp",
+            "label": "Fired dial"
+          },
+          "right": {
+            "src": "../studies/star_glass/plates/finish-rough.webp",
+            "label": "Rougher by 0.125"
+          },
+          "note": "Same dial, camera and light. Increasing roughness widens the two bright lines above 40. The blue between the numeral and the gold diamond still looks flat."
+        },
+        {
+          "id": "glaze",
+          "title": "Glaze",
+          "left": {
+            "src": "../studies/star_glass/plates/finish-rolled.webp",
+            "label": "Earlier enamel"
+          },
+          "right": {
+            "src": "../studies/star_glass/plates/finish-glaze.webp",
+            "label": "Cobalt over silver"
+          },
+          "note": "Both dials have the same curved profile. A tinted coat over finely turned silver gives the blue a broader sweep of light. Follow the reflection above 40 and check that the ticks stay clear."
+        },
+        {
+          "id": "absorption",
+          "title": "Tint",
+          "left": {
+            "src": "../studies/star_glass/examples/vitreous/plates/barley-dish-water.webp",
+            "label": "Clear glass"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/vitreous/plates/barley-dish-azure.webp",
+            "label": "Cobalt glass"
+          },
+          "note": "Only the absorption in the glass changes. The cut silver behind 40 stays in place. The clear face makes the pale numeral hard to read. Cobalt brings it forward while keeping the pattern visible."
+        },
+        {
+          "id": "silver",
+          "title": "Silver",
+          "left": {
+            "src": "../studies/star_glass/examples/vitreous/plates/coat-dial.webp",
+            "label": "Earlier coating"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/vitreous/plates/enamel-dial.webp",
+            "label": "Glass over cut silver"
+          },
+          "note": "First light, 64 samples per pixel on both sides. Under 40 the cut silver produces narrow glints beneath a smoother reflection. The sliding rule below also changes to satin silver. The Tint comparison isolates absorption."
+        }
+      ],
+      "takeaway": "Find both stars through the glass. Follow a groove behind the zero in 40. Compare clear and blue glass, then check whether the silver cuts and the numeral still read at a smaller size."
+    },
+    {
+      "id": "reading-lamp",
+      "name": "Reading lamp",
+      "path": "reading_lamp",
+      "status": "Review",
+      "assessment": "The beam reaches the pages at the centre and both tested tilt limits. Inspect the glass with power off, then check whether the revised fittings and lining change the light on the paper.",
+      "criterion": "Connect the bulb, articulate the joint and show that the reading light follows the socket.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "Baseline",
+          "note": "The nearest bulb vertex measured 16.05 mm from the socket. The shade and lining overlap. Inspect the complete counterweight outside the room crop."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "The new outline and foot are legible, but the central screw reads as a dark stripe across a white disk. Show a seated fastener with a cut slot. Check how the scale and red indicator line up at the two motion stops."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Provisional review",
+          "note": "The revised pivot merits 8/10 in close-up. The limited scale corresponds to the two stops. The slot now has a floor and a visible edge. Check the assembled light on the atlas in the complete scene.",
+          "proof": "proofs/lamp-pivot.png"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Matched comparison",
+          "note": "The original arm ran out of the picture. The shorter returning arm keeps the end weight inside the frame. The revised case is shown in the Star Glass review. Both use the same original book.",
+          "proof": "proofs/original-midnight.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Realism review reopened",
+          "note": "The earlier 8/10 concerned the hinge. The whole lamp remains under review. Test smoother silhouettes and a spun finish separately. Inspect the inner lining and the light on the paper."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "The knurled grip and directional brass are distinct. At close range the blue band is almost uniform. Check the reflected light across fired enamel, the protected corners and both small screw slots at an angle.",
+          "proof": "proofs/lamp-seat-c.png"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "The 18× view at first light shows the spun finish and rolled lip. The blue strip lacks the finer surface variation of the adjacent metal. The lining and frosted bulb are both orange even with the lamp off. Test each response separately and recheck the reading beam.",
+          "proof": "proofs/lamp-hem-early.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Matched comparison",
+          "note": "Finer geometry improved the bend and fluting more than the broad shade. With the new finish on the same form, the warm lining and grey-white bulb separate. See the unlit head in Design methods."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Framing check",
+          "note": "The earlier 6× frame left only about eight image pixels beside the hinge. Shift the sampled area ten room pixels to the right while keeping the camera fixed. Compare the lining in the smaller field below the rim.",
+          "proof": "proofs/lamp-joint-early.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Material revision requested",
+          "note": "User feedback singled out the blue star band and the broad metal above it in the earlier close-up. Compare the old version with the fired band, isolate roughness and follow a reflection across the junction. Preserve the useful unlit contrast."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Shade test",
+          "note": "At the same 18× frame the earlier 112-sample run recovered fine turning but kept a broad white highlight. On the later shade, adding 0.095 to roughness dulled the window and hid ripples beside the stars."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Shade retest",
+          "note": "The 0.255 mm crown breaks up the reflected light on the blue at phone size. Small facets divide the central stars into bright and dark faces while retaining the broad brushed window on the bell. Keep this design for the combined comparison."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Beam check",
+          "note": "In the combined room the beam meets the left page at −12° and the right at 0° and +12°. At midnight the lamp raises the measured atlas patch by 21.96 points on a 0–100 brightness scale. The window shifts by less than 0.01."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Equal samples",
+          "note": "In the earlier 28-sample image the central star still reflects white. On the revised shade, each point carries a dark and a bright face. A shallow curve in the enamel changes the reflection even at phone size.",
+          "proof": "proofs/lamp-hem-matched.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Surface review reopened",
+          "note": "The band has a more convincing reflection. The bulb still reads as a flat disc in the unlit view, and some fittings look too clean. Compare the glass envelope, the return of the lining and the fasteners under the same light."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Glass and fittings",
+          "note": "The earlier bulb reads as a disc. The new one reflects the window against a pale lining. At 390 px the warmer brass remains clear while the fine cuts under the enamel almost disappear. Reject the strong deposit at the rim because it makes the lining look detached."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Colour and depth",
+          "note": "At first light, with the lamp off, four 28-sample trials used the same camera, lights, seed and CUDA device. At phone size the star shadows and dark edge survive. At 1:1 the silver ripples become visible through the glass. Use the clear surface with colour in the glass for the room test."
+        }
+      ],
+      "methods": [
+        {
+          "id": "hierarchy",
+          "check": "Read the shade, pivot and counterweight as a balanced arm without letting the bulb pull attention off the atlas."
+        },
+        {
+          "id": "pbr",
+          "check": "With the lamp off, follow the window reflection from the brushed brass to the blue enamel. Increase roughness, then look at the change from bowing the band instead."
+        },
+        {
+          "id": "contact",
+          "check": "Look at the socket, hinge and foot for a narrow seated joint or a plausible running clearance."
+        },
+        {
+          "id": "lighting",
+          "check": "Switch the lamp at the same hour. Its pool of light should fall on the open chart."
+        },
+        {
+          "id": "shadows",
+          "check": "Look for a tight edge at the foot that softens as the shadow moves away from the support."
+        }
+      ],
+      "reviewVisual": null,
+      "takeaway": "Switch the lamp off and trace the reflected window across the blue star band. Compare a rougher finish with a slight curve in the enamel. Check the light on the atlas when you switch it back on.",
+      "comparisons": [
+        {
+          "id": "mesh",
+          "title": "Geometry",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/form/head-a.webp",
+            "label": "Coarser bends"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/form/head-b.webp",
+            "label": "Finer bends"
+          },
+          "note": "Same materials and light. Follow the bent tube and the grip below it. The denser model softens the turns and separates the flutes."
+        },
+        {
+          "id": "finish",
+          "title": "Materials",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/form/head-b.webp",
+            "label": "Earlier finish"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/form/head-c.webp",
+            "label": "Spun and fired"
+          },
+          "note": "Same geometry, camera and light. Compare the reflection across the bell, the rolled edge and the separation between bulb and reflector when switched off. Several finishes changed together."
+        },
+        {
+          "id": "roughness",
+          "title": "Roughness",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/finish/dawn-current.webp",
+            "label": "Earlier finish"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/finish/dawn-rough.webp",
+            "label": "Rougher by 0.095"
+          },
+          "note": "Same shade, camera and light. More roughness softens the reflected window on the brass. The broad pale patch on the blue hides the small ripples beside the stars."
+        },
+        {
+          "id": "profile",
+          "title": "Profile",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/finish/dawn-formed.webp",
+            "label": "Rounded borders"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/finish/dawn-pooled.webp",
+            "label": "Crowned enamel"
+          },
+          "note": "Same finishes and light. Bowing the enamel by 0.255 mm changes the window reflection between the middle stars. The narrow edges of the brass remain separate from the blue."
+        },
+        {
+          "id": "silver",
+          "title": "Glass",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/dawn-macro-diecut.webp",
+            "label": "Shaped enamel"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/fitting/dawn-macro-glassfit.webp",
+            "label": "Glass over cut silver"
+          },
+          "note": "Both shades have the same brass and stars. Look just below the second round stud. The silver ripples show through the glass and the trim casts a narrow shadow on them. The window stays pale."
+        },
+        {
+          "id": "tint",
+          "title": "Tint",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/dawn-macro-foilfit.webp",
+            "label": "Tinted surface"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/fitting/dawn-macro-glassfit.webp",
+            "label": "Colour within glass"
+          },
+          "note": "Follow the reflected window across the middle star. Tint on the surface turns the reflection bright blue. Colour inside the glass keeps the window pale while the left edge deepens to navy."
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "name": "Celestial atlas",
+      "path": "atlas",
+      "status": "Review",
+      "assessment": "The turned corner and print hold up in the assembled room. The lower edges still form several similar bright ledges. Check a variation in compression and cut before deciding.",
+      "criterion": "Show a bound stack of separate, thin leaves at desk scale. Individual leaves must overlap, curl and cast shadows, with natural gaps near the folded sections and under the silk. Check the engraved figures in daylight and under the lamp.",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "event": "Baseline",
+          "note": "The bookmark crosses the top sheet and a gathering. Inspect the chart, the two boards, the sewn edge and ribbon across the gutter."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "The new print appeared stronger at 240 px, but the pilot used different source resolutions and sample counts. Repeat the original and the revised design with the same camera, exposure, seed, resolution, sampling and resizing."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "The visual rating was about 3/10, with no particular iteration identified. Revisit the engraved chart, binding, edge variation and ribbon. Recheck legibility at room scale alongside the instrument and lamp."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Matched comparison",
+          "note": "The matched 960 × 540 first-light view confirmed the early chart was weaker than the original at the same sample count. Preserve an immediate figure on each page."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "Candidate D scored 5/10. A matched comparison confirmed the stronger main figure. Keep the fine engraving. Narrow the ribbon, show where the paper laps over it, give the sections distinct curves and strengthen the spiral and its legend.",
+          "proof": "proofs/atlas-d.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "Candidate E scored 7/10. The stronger spiral and shorter exposed ribbon improved the reading. Break up the uniform gaps between folded sections and show thin leaves at the near corner. Inspect how the guard closes over the silk.",
+          "proof": "proofs/atlas-e.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Provisional rating withdrawn",
+          "note": "The 7/10 for candidate E gave the plate and marker too much weight. The paper still looks flat and individual leaves cannot be distinguished. Rebuild the exposed leaves and review the fore-edge, top corner, gutter and lifted shadows at the scale of the whole desk before scoring again."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Realism review reopened",
+          "note": "Test real leaves against the stepped page block. Show that the shape survives on unprinted stock. Isolate the material response to light on the same curved paper."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "At binding scale the dark polygonal grain resembles scales. The bookmark develops broad stripes at the fold and the upper gaps are nearly black. Test finer leather grain, continuous weave and paper transmission. Check that the loose sheets rest on a broken fore-edge.",
+          "proof": "proofs/atlas-hinge-h.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Binding review",
+          "note": "Fine creases now follow the leather and the silk no longer forms abrupt bands. The sharp mirrored V between the folded groups and the horizontal dark gaps still draw the eye. Check the gathering offsets, leather returns and cast shadows.",
+          "proof": "proofs/atlas-hinge-i.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Close inspection",
+          "note": "A 56.5 mm field reveals individual lifted sheets and real shaded undersides. The top leaf edge in this earlier 12-sample room diagnostic is smooth enough to look die-cut. Compare with the softened tips and cut fibres in the next build.",
+          "proof": "proofs/atlas-tips-early.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Binding reconstruction",
+          "note": "The earlier 6× room view shows loose leaves with clear shadows but an angular upper lip and an overlarge grain on the cover. The hinge study replaced a central post with a hollow between the sewn pages and the case. Its opening measures 14.36 mm at the centre.",
+          "proof": "proofs/atlas-pages-early.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Joint reopened",
+          "note": "The spine ended about 1 mm short of the board at the roundover. A separate roll covered the gap. Seat the leather on the actual curved edge, check for folds and compare both grain treatments over the same fit."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Joint and leaf review",
+          "note": "The lining and leather now meet through the curved return. In the closer view a square change of grain shows where the gold rules end, and a few straight white fibres stand out against the paper shadow. Check the transition and the fibre tips before integration."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Cover and paper retest",
+          "note": "Coincident leather edges differed in shading direction by 26.6°. Matching the directions removes the square highlight at the end of the gold lines. The cut sheet now has short, sparse fibre tips. Carry this version into the combined room."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Page-corner study requested",
+          "note": "At 18× the lower stack no longer bends at a single crease. Several loose tips still lift together and the outer corners look stiff. Compare a denser cut with more local contact. Keep the existing binding for the test."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Equal samples",
+          "note": "At 28 samples the earlier corner still has a sharp bend running through the lower stack. The revised sheets remove that bend, but the upper tips still turn up together. Compare the loose pages without print to isolate their shape.",
+          "proof": "proofs/atlas-tips-matched.webp"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Page-corner decision",
+          "note": "In P, five lifted tips cast broad dark stripes. Q brings the lower leaves together, but squeezes the printed rule near the turn. R keeps the lower contacts and lifts the outer corner enough for the line to turn clearly. The top leaf still separates from the stack at desk scale. Use R for the combined retest."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Combined corner review",
+          "note": "R keeps the printed margin clear in the combined 18× view. Some compressed sections below the top leaves form repeating bright ledges. Test a lighter variation at the cut without losing the narrow folds, the fine rule or the contact shadows."
+        }
+      ],
+      "userVisual": {
+        "score": 3,
+        "outOf": 10,
+        "approximate": true,
+        "date": "2026-12-27"
+      },
+      "methods": [
+        {
+          "id": "hierarchy",
+          "check": "At a width of 240 pixels, find the main figure on each page. The marker should recede behind the print."
+        },
+        {
+          "id": "contact",
+          "check": "Start at the fore-edge and follow a single lifted sheet until its shadow narrows into contact with the leaf below."
+        },
+        {
+          "id": "shadows",
+          "check": "Keep the camera fixed. Switch the lamp and watch the shadow change where the right corner and the silk lift away from the stack."
+        },
+        {
+          "id": "scattering",
+          "check": "Inspect the backlit margin. A thin exposed leaf can catch transmitted light while the stack stays opaque. Watch for an artificial glow."
+        },
+        {
+          "id": "textures",
+          "check": "Look for fine paper fibres and ink following the fold. Repeated streaks or a dark line continuing through every exposed section weaken the illusion of separate leaves."
+        }
+      ],
+      "reviewVisual": null,
+      "takeaway": "Look along the spine for a hollow that closes at both hinges. Then follow one lifted page to where its shadow tapers away.",
+      "comparisons": [
+        {
+          "id": "mesh",
+          "title": "Geometry",
+          "left": {
+            "src": "../studies/atlas/coarse.webp",
+            "label": "Sparse grid"
+          },
+          "right": {
+            "src": "../studies/atlas/lift.webp",
+            "label": "Fine grid"
+          },
+          "note": "Same model and light with the print removed. The finer grid smooths a few corners on the upper leaves. The larger curl and shadow change very little."
+        },
+        {
+          "id": "finish",
+          "title": "Materials",
+          "left": {
+            "src": "../studies/atlas/previous.webp",
+            "label": "Earlier stock"
+          },
+          "right": {
+            "src": "../studies/atlas/stock.webp",
+            "label": "Revised stock"
+          },
+          "note": "Same page, print and light. Compare the brown spots below the double rule. The revised stock keeps a fine uneven surface with less staining."
+        },
+        {
+          "id": "binding",
+          "title": "Binding",
+          "left": {
+            "src": "../studies/atlas/hinge-before.webp",
+            "label": "Early spine"
+          },
+          "right": {
+            "src": "../studies/atlas/hinge.webp",
+            "label": "Hollow back"
+          },
+          "note": "Look below the striped endband. The folded pages arch over an opening that closes at both shoulders. Binding, paper, ribbon and leather all changed between these versions."
+        },
+        {
+          "id": "leather",
+          "title": "Leather",
+          "left": {
+            "src": "../studies/atlas/hide.webp",
+            "label": "Smooth cover"
+          },
+          "right": {
+            "src": "../studies/atlas/hinge.webp",
+            "label": "Grained cover"
+          },
+          "note": "Same binding, camera and light. Follow the return of leather from the board into the spine. The fold should remain legible on a smoother finish."
+        },
+        {
+          "id": "corners",
+          "title": "Corners",
+          "left": {
+            "src": "../studies/atlas/corner-p.webp",
+            "label": "Several lifted tips"
+          },
+          "right": {
+            "src": "../studies/atlas/corner-r.webp",
+            "label": "One raised corner"
+          },
+          "note": "At the same 18× camera and light, the earlier tips lift together. In the later version, one corner turns up, the next casts a shorter shadow and the printed border stays readable. Look at the ledges farther down the stack."
+        }
+      ]
+    }
+  ]
+}

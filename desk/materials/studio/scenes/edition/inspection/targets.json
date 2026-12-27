@@ -1,0 +1,111 @@
+{
+  "width": 1664,
+  "height": 936,
+  "views": {
+    "star-glass": [
+      {
+        "factor": 2,
+        "rect": [
+          18,
+          0,
+          668,
+          510
+        ],
+        "name": "Glass and carrier",
+        "check": "Follow the two stars through the glass. Check how the reflected window moves across the cut shoulders and the brass rings."
+      },
+      {
+        "factor": 6,
+        "rect": [
+          298,
+          224,
+          262,
+          190
+        ],
+        "name": "Graduated ring",
+        "check": "Follow the arc past the index. The scale, rim and sliding carriage should sit at different depths."
+      },
+      {
+        "factor": 18,
+        "rect": [
+          388,
+          302,
+          88,
+          64
+        ],
+        "name": "Vernier and rim",
+        "check": "Look at the incised divisions, the fit of the index and the different finishes on the raised edge and protected recess."
+      }
+    ],
+    "reading-lamp": [
+      {
+        "factor": 2,
+        "rect": [
+          1234,
+          222,
+          430,
+          570
+        ],
+        "name": "Balance and reach",
+        "check": "Follow the line from foot to pivot, through the bent neck to the shade. Check that the counterweight clears the upright."
+      },
+      {
+        "factor": 6,
+        "rect": [
+          1336,
+          266,
+          268,
+          190
+        ],
+        "name": "Spun shade and pivot",
+        "check": "Trace the silhouette through the elbow and collar. Check the hinge, the two sides of the shade and the opening below it."
+      },
+      {
+        "factor": 18,
+        "rect": [
+          1378,
+          356,
+          88,
+          66
+        ],
+        "name": "Brass, band and rolled lip",
+        "check": "Follow the turning marks around the bell and inspect the way enamel, gilding and metal meet at the edge."
+      }
+    ],
+    "atlas": [
+      {
+        "factor": 2,
+        "rect": [
+          828,
+          584,
+          790,
+          352
+        ],
+        "name": "The open volume",
+        "check": "Read the silhouettes of the two engraved plates. Follow the ribbon out of the gutter and over the table."
+      },
+      {
+        "factor": 6,
+        "rect": [
+          1294,
+          664,
+          280,
+          168
+        ],
+        "name": "The right fore-edge",
+        "check": "Trace individual free edges. Where a leaf rises, its underside and shadow should separate from the stack."
+      },
+      {
+        "factor": 18,
+        "rect": [
+          1450,
+          724,
+          92,
+          64
+        ],
+        "name": "Paper at the corner",
+        "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+      }
+    ]
+  }
+}

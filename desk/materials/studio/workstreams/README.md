@@ -22,7 +22,9 @@ Start in the [design library](../library/browse.html) or use the [same search fr
 | A combination of values worth applying again | A named preset listing only the fields to write | [Ruby signal in polished nickel](../library/browse.html#item=nocturne.lamp@1&preset=preset.ruby) |
 | The surface or optical properties | A material with its source, allowed slots and supported controls | [Ruby glass](../library/browse.html#item=material.ruby) is a lens option. The clear gauge cover is fixed. |
 | Light and air | An environment with explicit defaults | [Steam platform](../library/browse.html#item=environment.platform) |
-| The support or surroundings | A separate placement study with dimensions and contact points | The [bench and rail](../library/trial/README.md) accept the same front-facing panel under either light preset. |
+| The hour and lighting of a fixed room | A Mood document with a chosen time and lamp state | [The Star Glass](../scenes/index.html) keeps the desk, books, glass and window in place while the lights change. |
+| Construction of an object in a room | An isolated component, an entry in the [object register](../scenes/inventory/index.html) and an independent review | The [three observatory studies](OBSERVATORY.md) test the instrument, reading lamp and open volume in the same room. |
+| The support or surroundings | A fitted placement with dimensions and contact points | The [bench and rail](../library/placement/README.md) accept the same Station panel. The bench also accepts the wrist cuff. |
 | The physical part, how it fits or how it moves | A versioned component with a defined interface | The [signal lamp](../library/browse.html#item=nocturne.lamp@1) inherits three housing settings and has independent lens and power controls. |
 | How two surfaces meet or move against each other | A joint in the assembly using the parts’ local frames | In the [pull study](../reflections/contact.md), the feet stay fixed while the grip swings. A cast shadow follows the pose and light. |
 | How several parts fit together | An assembly with named mounts, placements and bindings | [Station 3A](../library/browse.html#item=nocturne.station@1) mounts the existing gauge and lamp. |
@@ -51,9 +53,9 @@ The [offline comparison](../../../../output/nocturne/scene-trial/index.html) inc
 
 ## Reusing the bench
 
-The [wrist cuff study](../../../../output/nocturne/bench-study/index.html) uses the [same oak bench](../library/trial/window.py) as Station 3A. The [saved cuff](../library/scenes/examples/cuff.json) retains its physical scale, three locks, seed, camera and 65% reading. The [trial runners](../library/trial/README.md#cuff-on-oak) supply placement and framing.
+Use **Place in scene** on a saved panel or wrist cuff, or open [Station on oak](../library/index.html?place=station&support=bench), [Station on the railway](../library/index.html?place=station&support=rail&light=platform) or [cuff on oak](../library/index.html?place=cuff&support=bench). The editor and [agent tools](../library/AGENTS-API.md#reusable-scene-placement) save a single placement with the complete original design. The [wrist cuff study](../../../../output/nocturne/bench-study/index.html) shows why the fit, camera and light have separate controls.
 
-Use the [high view](../../../../output/nocturne/bench-study/index.html?view=high&width=240#size) to judge the pointer and the [low view](../../../../output/nocturne/bench-study/index.html?compare=camera&light=left&width=240#size) to judge clearance. At 240 px the low view with light from the left can confuse a reflection with the hand. The [roadmap](../ROADMAP.md) proposes how to make tested placements available in the editor and agent tools.
+Use the [high view](../../../../output/nocturne/bench-study/index.html?view=high&width=240#size) to judge the pointer and the [low view](../../../../output/nocturne/bench-study/index.html?compare=camera&light=left&width=240#size) to judge clearance. At 240 px the low view with light from the left can confuse a reflection with the hand. The [saved cuff](../library/scenes/examples/cuff.json) preserves its physical scale, three locks, seed, original camera and exact 65% reading across views.
 
 ### What the cabinet studies contribute
 

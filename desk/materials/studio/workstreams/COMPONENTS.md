@@ -4,9 +4,9 @@
 
 **Status** Complete
 
-**Owner** Codex · scene_contract
+**Owner** Codex · placement_contract
 
-**Updated** 2026-12-26
+**Updated** 2026-12-27
 
 **Blocked by** None
 
@@ -25,8 +25,13 @@ Build a gauge and an independent signal lamp using the [shared coordinate conven
 - [x] C6 Index editable components, assemblies, presets, stock and environments across the three models. Verify relationships and deterministic new designs in Node and offline browser scripts.
 - [x] C7 Check the two locked Station 3A masters in the editor and provide a physical mounting support for the platform.
 - [x] C8 Check a second assembly on the original oak bench. Verify all four cuff straps, gauge seating, unchanged local transforms and clearance from the bench plane.
+- [x] C9 Define a shared, versioned placement record for Station 3A on the bench or rail and the wrist cuff on the bench. Validate the fit, retain the original design and match only verified offline previews.
 
-## Evidence · 2026-12-26
+## Evidence · 2026-12-27
+
+### C9 · Fitted supports · 2026-12-27
+
+The [placement contract](../library/placement/README.md) keeps the complete original design and validates the three supported fits. The bench allows ±8 mm of horizontal travel. The railing has fixed seats. [Six tests](../library/qa/placement.test.cjs) passed with `node --test library/qa/placement.test.cjs`. They exercised all 176 combinations of named choices and offsets using the two study masters. They checked the ten archived views, source locks, JSON and link replay, invalid pairings, tampered transforms and agreement between Node and offline browser scripts. Draft 2020-12 validation also accepted all 176 records and rejected six incompatible records. This is a contract test. Fresh native renders and the editor round trip are verified separately under I12.
 
 ### C8 · Cuff fit on the Station workbench · 2026-12-26
 

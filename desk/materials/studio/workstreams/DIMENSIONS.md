@@ -4,7 +4,7 @@
 
 **Status** Complete
 
-**Owner** Codex · finish_measurements
+**Owner** Codex · placement_ui
 
 **Updated** 2026-12-27
 
@@ -25,12 +25,21 @@ D owns control meanings, overrides and comparisons. Preserve both version 1 mode
 - [x] D6 Search and inspect the shared Design library through Node, CLI, HTTP and MCP. Return an editable design and exact changes without requiring the caller to identify its model. Check invalid requests, locks and compatibility with earlier copies.
 - [x] D7 Measure visual drift in two AI scene edits. Compare registered panel features and distinguish appearance from exact state.
 - [x] D8 Compare moving shadows, reflections and gauge readability on the cuff. Probe fixed wood patches across lights and inspect two cameras at the target sizes.
+- [x] D9 Place a Station panel on the bench or railing and a cuff on the bench. Select a camera, light and supported position in the editor. Verify offline previews and the saved document replay without changing the source design.
 
 ## Acceptance
 
 Two runs yield the same 20 unique cases in the same order. In paired comparisons, engraving preserves functional parts and shading preserves geometry. At 48 px high the pointer direction and scale endpoints remain clear without numerals. Flag wheels that compete with the pointer. Never simplify a saved design silently.
 
 ## Evidence · 2026-12-27
+
+### D9 · Reusable scene placement · 2026-12-27
+
+Choose **Place in scene** in the [Instrument editor](../library/index.html) or open [Station on oak](../library/index.html?place=station&support=bench), [Station on the railing](../library/index.html?place=station&support=rail) or [cuff on oak](../library/index.html?place=cuff&support=bench). The [editor](../library/placement/editor.js) keeps the original instrument, locks and camera inside the placement. Both bench placements slide ±8 mm in 1 mm steps. The rail centres the panel on its brackets. **Save JSON**, **Open design**, **Share** and **Agent request** use the same record.
+
+The [live preview](../library/placement/preview.js) uses the instrument meshes with simpler scenery and lights. Only matching frames appear as included or local renders. Use a local render for shadows, reflections and final materials. Without WebGL, a front elevation shows the position.
+
+From Studio, `node composer/qa/placement-ui.cjs --live` passed. The [browser checks](../composer/qa/placement-ui.cjs) cover 11 widths from 320 to 1,440 px, edits to a Station gauge and its original camera, locks, shelf links, JSON replay and a custom 720 × 480 cuff render downloaded as WebP. Changing the position removed that frame immediately. Run without `--live` for offline checks. The existing `instrument-layout.cjs` and `station-layout.cjs` suites also passed.
 
 ### D8 · Wrist cuff on oak · 2026-12-27
 

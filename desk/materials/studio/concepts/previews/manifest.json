@@ -1,0 +1,126 @@
+{
+  "roughness": {
+    "input": "9f891fd70b476ef3d6e43d1c288922acb1c7420bf3daedec75e582a2c3f3d55f",
+    "sha256": "51fbcef485dcec81db3f054ace6db044a5a05bb527b7e7716ae06022368bcaaa"
+  },
+  "pbr": {
+    "input": "15c84f532b2d165d616e37c2bafe9935d7b836a8fca7b96f8e2384e913ae2e7a",
+    "sha256": "340d11af00f47a4e992093fad6b153486281e1ccb34e458300e82daae9ebf862"
+  },
+  "textures": {
+    "input": "476c9d6de4c244760c7c251168decc43141c58149e8a78cd1b00a0e918095e9f",
+    "sha256": "e9bce21e4394809f130504951d3b944e1e2f7c528c94a78cb0081a5397689dfa"
+  },
+  "normals": {
+    "input": "115f0fb3417ce6de20a97e651f7c378d57004c359389966ef5fd18a2522b1ce6",
+    "sha256": "f8fa50b9f61a94361408e1dc88c985bf9d44c53e513e8772cf996232fdd6c4a0"
+  },
+  "height": {
+    "input": "5bd17b048f18b628668588ed2fb649e36cfb2b97e15f3649dff3dc34985da968",
+    "sha256": "9b146ff3129d39c999d1790d23af72abeea0936d0ae85fca1bc7a45486f85772"
+  },
+  "wear": {
+    "input": "065a6f1d729ae7ac8c01edfdc5b8df48165f7a9d8ddf3452046046bb6d458858",
+    "sha256": "80b5ab0917f65e21a1fc33d21b2abc9970cbc01d760d62e8248f9fe2ce1e6b7e"
+  },
+  "scattering": {
+    "input": "e6e7d8b338a59fc91665ae4cf1e8463a870489cf2f865391c60e07fc192b1301",
+    "sha256": "2dcaf180da317cad2bc9e4de567f82c4e078edbff9d7b5cd848f0e40d496f997"
+  },
+  "lighting": {
+    "input": "aabf552136cb0bbf180d8ca0b880dd57d71cf2077a0725f91bb330443fa2d203",
+    "sha256": "3bd42c3d65eb1925491b982c96ab24eaeecdce5abe71253c95653c3791906e75"
+  },
+  "shadows": {
+    "input": "72085db081b2b6b6caf050405ad806e98ef1a7413a073ff383af0c69806c889a",
+    "sha256": "8a87afab7f33deb7d0064d378b248880cf689118d907fedaacba3f7cf95a125d"
+  },
+  "contact": {
+    "input": "f7f716a2168e853bd92beae7c672a27cb71659030790f09115c1ddf6467a04b9",
+    "sha256": "ae388fdf700ad40837eb2179e9275954ddc3f205ec856116e9721c3138583ef6"
+  },
+  "occlusion": {
+    "input": "4521498b316b1ce9b940d4df90eaf7360b23662303336144ef510addb4001cb6",
+    "sha256": "005e1fb1960831e1e5678804398b7d3434d409c3bfe5a8c5d6be988ab27ca139"
+  },
+  "hdri": {
+    "input": "147f3ab3f21bbf0dfc7b5fab390310e9abb5be5addc86274dbf5e3faa50dc626",
+    "sha256": "a96e8960cdd66bdbcaa7688ba5f4f59af3307ae6fe59030c656798dbbb19d731"
+  },
+  "specular": {
+    "input": "79fadf336a7d80edaa23b70448d99b17aefa6089ec5d3786dd4cf4b008bf2962",
+    "sha256": "7dfb466f6435ac1ea90d110403a91936f85462966387fae2d408fd115d77f1f2"
+  },
+  "planar": {
+    "input": "02f40c3085e90f3bb1de176fbf76f4b79693bfecea5d7004a64061c9425b67c7",
+    "sha256": "5d2558359eb8aca0f7526a9028f06bb5e51283b065ca65dd89370714062f6094"
+  },
+  "ssr": {
+    "input": "28052ae8464085a336b44055e5f4fdf6899a59075b2d5b06572a8973d877270a",
+    "sha256": "f9d2481371457bf6426355a7df1cbed84bf7ae54dd15898f023f81a6ebf4496f"
+  },
+  "noise": {
+    "input": "f0521cd1955d97d23837424faf7be022a0625bf901b41be01e84bb1172babb65",
+    "sha256": "cd4570be0bde1f0450faa44ebc8a75c0224d772252c52ff0656d068b380f0f60"
+  },
+  "terrain": {
+    "input": "38f90113d779d21bc45fd046a23e81f83313d6ce7144aab23caee7aa1b14e2f4",
+    "sha256": "9154cc3085d18b9e7b0303d1fcc9465dcfc46a5d233b593d281eadd400f7baaf"
+  },
+  "foliage": {
+    "input": "78045ec673fa2dc23247dfb1106974a1de07f560cecc71a850e3c603e0080b5f",
+    "sha256": "b1789617d421c4a28fd7f51c563c65e2e6bd5cfe0d4c0bf344b0e4f98532643d"
+  },
+  "city": {
+    "input": "3f42dd2524f256b2c3b7253de95b7c7c0f28a944efe1e7d6d37948207bdf2d0f",
+    "sha256": "80254c465de46f72dfddf2558763022e43a6a6fbd56c8eb8e4c16c6aa7086766"
+  },
+  "ocean": {
+    "input": "53b9ec077dbdebf322038413a8b47ef2950cca214dd2cc153481ea8983a7ec22",
+    "sha256": "be8015e5621da8bcdab38dfba17ff9ba8b981d2e54776ae29dfaaa471e3579ec"
+  },
+  "volume": {
+    "input": "aa0ffd27b702a76f6bdc49e6e3629cf81497c7938fe93226001fa55e1ad351d9",
+    "sha256": "09c43236c873ae15889d8c8aaf89c53a48005d8a5ecbb621cf929a27516b5800"
+  },
+  "rays": {
+    "input": "fc8e01bbd366a2ee3ebe3e7dbc933578882b57e8f0432f02e349256df27ca315",
+    "sha256": "8fd63321a23501e2852c76b50a96d3af772d1b0a7593fcae5f3aecb15cfeb193"
+  },
+  "clouds": {
+    "input": "695d5d8982edbad727f3d8c8176211dbf042e5e4b5b949990b1bf1769ed83762",
+    "sha256": "c12d7484e30ab3303ba682200f9f85a2dbd37a8bec1f47bffdf70c028fed6de3"
+  },
+  "vapor": {
+    "input": "d4fa58cc44a936de80b4a185df2b10125ba628ae885767ee6c0398d97737d640",
+    "sha256": "f31ae491934fc53bba4fd8056b888619cde51166b2ec9b2e6f375c7df12ce2a6"
+  },
+  "particles": {
+    "input": "9a3999f0e3f9b4f51efc4f135340ae9a2a6a2168a77afe756553d2903396a182",
+    "sha256": "3f052a639e384c8c25db1a543dbbc39fecb7c1e4a5a7cb9206c44b082ba8de4e"
+  },
+  "blur": {
+    "input": "0b9f608dba979bd590fdb2879adb6fdb1c7dd816386d3d718dd4207725c26dda",
+    "sha256": "36ecb2f59e5434ce8f4b81a80aab1ff192716ec73e5a8c271765c2946dd4ba82"
+  },
+  "camera": {
+    "input": "c3dc8f4b045260c30fe7d3884d85b2dafd47d692017e76691524734da0f119d8",
+    "sha256": "f14b6f7427e1338939afd06549de6b7e85835bb34431c5b249dccda7f8f63550"
+  },
+  "shading": {
+    "input": "545af78e131878e69f6a3b93cef7cac51f734f7872a21b1eafa5253e5fd7e32c",
+    "sha256": "59c94dfab6b3a0883e8c6b955062015fd0f972b6ed3db25da14c8eb42921ddad"
+  },
+  "hierarchy": {
+    "input": "62906daff026fc336e7aa15bda1c57ec0f6403c80112e030a7a0ab54200e2168",
+    "sha256": "7941184bd60f92ded09076fbf450fd123547955a41f0b329828c6a5e1833a926"
+  },
+  "grade": {
+    "input": "c2fc007c7e8b86ca3fd4c3670eb398bb3e393b7a91285eef948ff5c28f3a8070",
+    "sha256": "a35c0c4f8eb51510d368173c34f84ea67dd0dbb2fddf8b0c12da01bb057885de"
+  },
+  "anamorphic": {
+    "input": "b3adb63398d06d3d4563447129658c75508b381d1ab9c40f302bf840955e1ec3",
+    "sha256": "6c7e208467d49109f603da50e0c677253ccf468366b7638085119080dbebcb2b"
+  }
+}

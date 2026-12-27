@@ -49,7 +49,7 @@ node cli.cjs resolve examples/asymmetric-wear.json
 node verify.cjs cabinet.zip
 ~~~
 
-The [agent guide](AGENT-API.md) covers the 17 commands, exact JSON shapes, local HTTP endpoint and stdio MCP server. To print a client configuration with local absolute paths, run `node examples/mcp-config.cjs`. No client settings are changed. Natural-language interpretation belongs to the calling agent.
+The [agent guide](AGENT-API.md) covers the 17 commands, exact JSON shapes, local HTTP endpoint and stdio MCP server. To print a client configuration with local absolute paths, run `node examples/mcp-config.cjs`. No client settings are changed. The [Concepts library](../concepts/README.md#design-briefs-over-mcp) can suggest techniques, point to controls and show a comparison. The calling agent interprets the brief and chooses the combination.
 
 ## Verification
 
@@ -85,6 +85,8 @@ node composer/qa/scene-handoff.cjs
 node composer/qa/scene-review-ui.cjs
 node composer/qa/bench-study.cjs
 node composer/qa/bench-ui.cjs
+node composer/qa/placement-ui.cjs
+node composer/qa/placement-replay.cjs
 & '.\Open Studio.cmd' --check
 & '.\Open Instrument.cmd' --check
 ~~~
@@ -106,6 +108,8 @@ The following checks use the Python interpreter selected by `NOCTURNE_PYTHON` or
 .\run.ps1 -m library.station.test_optic --render
 .\run.ps1 library/station/extract.py --check
 .\run.ps1 library/qa/test_glb.py
+node composer/qa/placement-native.cjs --render
+node composer/qa/placement-replay.cjs --native
 ~~~
 
 The [research notebook](../DESIGN.md) describes the earlier cabinet studies, material limitations and source preparation. The [volume dial](../patterns/README.md) retains its separate `nocturne.volume@1` contract and 90 baked variants.

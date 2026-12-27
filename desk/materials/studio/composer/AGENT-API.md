@@ -1,5 +1,7 @@
 # Nocturne cabinet API
 
+For Station 3A on a bench or rail, or a cuff on the bench, see [reusable scene placement](../library/AGENTS-API.md#reusable-scene-placement). A placement wraps an existing design and adds a fitted support, scene camera and light.
+
 For the shared gauge on a control, wrist cuff or cabinet, use the [instrument scene API](../library/AGENTS-API.md). The same CLI, HTTP and MCP commands accept `nocturne.scene@1` for that model. Use `nocturne.cabinet@1` or omit the model on discovery and creation for the original cabinet documented below.
 
 The Materials Explorer uses one versioned specification for the editor, CLI, local HTTP endpoint and MCP tools. A specification carries its own inputs and locks. Every edit returns a new specification.
@@ -7,6 +9,8 @@ The Materials Explorer uses one versioned specification for the editor, CLI, loc
 Use Node.js 22 or newer. Run the examples in `desk/materials/studio/composer`. On a fresh checkout install the locked dependencies with `pnpm install --frozen-lockfile`. The catalog, editor and design operations work without Blender. See [Renderer setup](RENDERER.md) for rendering combinations outside the bundled previews.
 
 ## First design
+
+For a visual brief or critique, start with the [Concepts library](../concepts/README.md#design-briefs-over-mcp) even when the designer names no techniques. Try `{"concepts":{"task":"The handles look detached and the shadows are too harsh.","host":"cabinet-editor"}}` with `catalog`. Inspect the proposed controls with `describe` before editing. A saved design can replace the host via `concepts.spec`.
 
 Run `node examples/compare-handles.cjs` for a [complete example](examples/compare-handles.cjs) with bundled previews. It changes both handles to copper, locks the light and adds wear to the left handle. It checks the diff and prints two comparison image URLs, a ZIP URL and an editor link. If the required previews are unavailable, the example stops before requesting a render.
 
@@ -51,12 +55,18 @@ console.log(variants.length) // 6
 
 ## Command reference
 
+For the [observatory](../scenes/README.md#agent-handoff), use `catalog` with `{"model":"nocturne.room@1"}`. The room supplies its own time and reading lamp settings. Use `resolve` for one frame or `diff` to open a pair with a divider. All 36 combinations have offline images. Native room generation is a source tool.
+
+When comparing with the painting, use `resolve.atelier.preview` for the room the Mood viewer shows and `atelier.relativeLuminancePercent` for its five readings. The same fields appear in each item of `diff.frames`. The top-level `preview` and readings remain the first model. A separate `revised` field, when present, belongs to the object register. Compare a pair within one version to isolate a lighting change. All three use the same time and lamp controls.
+
+Use the [object register](../scenes/inventory/AGENTS-API.md) for a study or component. For example, `{"model":"nocturne.room@1","objects":{"id":"atlas","guide":"recipe"}}` gives the open-book construction guide. Choose `"guide":"index"` to find intermediate trials and request a single section only when the design question calls for it.
+
 Each command accepts one JSON parameter object. Keys marked `?` are optional. All field names are flat dotted paths. A complete `spec` has `model`, `values` containing every field, and a `locks` array. The model identifier is `nocturne.cabinet@1`.
 
 | Command | Parameters | Result |
 | --- | --- | --- |
 | `describe` | `model?`, one optional selector `path`, `component` or `asset` | Short index, field definition and samples, component controls or asset record with map hashes |
-| `catalog` | `model?` | Axes, components, facets, cameras, recipes and all reviewed assets |
+| `catalog` | `model?`, `library` or `concepts` | Model assets and axes, cross-model designs, or techniques and combinations by need |
 | `schema` | `model?` | JSON Schema for complete specifications |
 | `references` | `model?` | Seven rendered recipe studies with Studio-relative WebP paths. Instrument and station results include the matching recipe IDs |
 | `new` | `model?`, `values?`, `locks?` | Default specification with any provided values and locks |

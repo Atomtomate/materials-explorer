@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Study the light in a celestial observatory. Change the time, isolate the reading lamp and compare two exposures of the same room.">
+  <title>The Star Glass · Scenes · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../fonts.css">
+  <link rel="stylesheet" href="scenes.css">
+  <script defer src="model.js"></script>
+  <script defer src="frames/samples.js"></script>
+  <script defer src="atelier/samples.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" focusable="false"><defs>
+  <symbol id="rose" viewBox="0 0 42 42">
+    <circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/>
+  </symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6M6 9v6m12-6v6"/></symbol>
+  <symbol id="i-open" viewBox="0 0 24 24"><path d="M2 7V5h7l3 3h8v3M2 7v12h17l3-8H6l-4 8"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 6l2-2a5.5 5.5 0 0 1 8 8l-3 3a5.5 5.5 0 0 1-7-1M14 18l-2 2a5.5 5.5 0 0 1-8-8l3-3a5.5 5.5 0 0 1 7 1"/></symbol>
+  <symbol id="i-wide" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="i-narrow" viewBox="0 0 24 24"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5 19 12 8 19Z" fill="currentColor"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" stroke-width="3.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4m8-8 4 4-4 4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></symbol>
+  <symbol id="i-art" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="2"/><path d="m3 18 6-4 4 3 4-6 4 3"/></symbol>
+  <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M4 21h16M8 21l8-9-5-6M9 3l4 4-5 5-4-4zM3 14l-1 1m5 0-1 2M2 10H1"/><circle cx="17" cy="12" r="1.9"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+  <symbol id="i-unlock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0m-4 7v3"/></symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 4l-4 16"/></symbol>
+</defs></svg>
+<header class="mast">
+  <div class="page row">
+    <div class="row brand">
+      <a href="../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
+      <span class="slash">/</span><span class="location">Scenes</span>
+    </div>
+    <div class="actions row">
+      <a class="objects-link" data-register href="inventory/index.html" title="Inspect the first model and object studies at this hour">Objects</a>
+      <a class="explore" href="../concepts/index.html">Concepts</a>
+      <button id="open" class="plain" aria-label="Open design" title="Open a saved room design"><svg aria-hidden="true"><use href="#i-open"/></svg><span>Open</span></button>
+      <input id="upload" type="file" accept=".json,application/json" hidden>
+      <button id="save" class="framed" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-download"/></svg>Save</button>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <noscript>Enable JavaScript to change the time. The room at first light is shown below.</noscript>
+  <section class="study" id="study" aria-label="Observatory mood study">
+    <div class="titlebar row">
+      <div class="identity"><span class="eyebrow">Scene 01</span><h1>The Star Glass</h1></div>
+      <div class="tools row">
+        <div class="focus-set row" aria-label="Inspect a detail" role="group">
+          <button data-view="room" aria-pressed="true">Room</button>
+          <button data-view="glass" aria-pressed="false">Glass</button>
+          <button data-view="window" aria-pressed="false">Window</button>
+          <button data-view="atlas" aria-pressed="false">Atlas</button>
+        </div>
+        <button id="art" class="framed" title="Compare with a painting in similar light" aria-pressed="false" aria-label="Compare with a painting in similar light"><svg aria-hidden="true"><use href="#i-art"/></svg><span>Painting</span></button>
+        <button id="compare" class="framed" aria-pressed="false"><svg aria-hidden="true"><use href="#i-compare"/></svg>Compare</button>
+        <button id="wide" class="square" title="Expand the study" aria-label="Expand the study" aria-pressed="false"><svg aria-hidden="true"><use href="#i-wide"/></svg></button>
+      </div>
+    </div>
+    <div class="workspace">
+      <div class="easel">
+        <div id="mount" class="mount">
+          <div class="image-box" id="stage">
+            <div class="scene-image" id="current">
+              <img src="atelier/0615-off.webp" width="1664" height="936" alt="The observatory in morning light. A brass instrument holds a faceted globe opposite an open atlas and a window over the clouds." draggable="false">
+            </div>
+            <div class="scene-image" id="reference" hidden></div>
+            <div id="wipe" hidden>
+              <div id="split-line"><span><svg aria-hidden="true"><use href="#i-split"/></svg></span></div>
+              <input type="range" min="0" max="100" value="50" id="split" aria-label="Reveal the reference on the left">
+            </div>
+            <p id="unavailable" role="alert" hidden></p>
+          </div>
+          <div id="comparebar" class="row" hidden>
+            <label class="pinned"><span class="ref-key">A</span><span id="ref-time"></span><svg aria-hidden="true"><use href="#i-down"/></svg>
+              <select id="ref-choose" aria-label="Reference time and reading lamp"></select>
+            </label>
+            <button type="button" class="square" id="swap" title="Swap the two views" aria-label="Swap the two views"><svg aria-hidden="true"><use href="#i-swap"/></svg></button>
+            <span class="actual"><span class="ref-key">B</span><span id="live-time"></span></span>
+          </div>
+        </div>
+        <div class="transport">
+          <div class="step row">
+            <button class="square" id="prev" title="Previous time" aria-label="Previous time"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+            <button class="square" id="play" title="Play the day" aria-label="Play the day" aria-pressed="false"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+            <button class="square" id="next" title="Next time" aria-label="Next time"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+          </div>
+          <div class="track">
+            <div class="band"></div>
+            <div class="ticks" aria-hidden="true"></div>
+            <input id="time" type="range" min="0" max="17" step="1" value="4" aria-label="Time of day">
+            <div class="times" aria-hidden="true"></div>
+          </div>
+          <button class="square lock" data-lock="time" title="Lock time of day" aria-label="Lock time of day" aria-pressed="false"><svg aria-hidden="true"><use href="#i-unlock"/></svg></button>
+        </div>
+      </div>
+      <aside class="inspector" aria-labelledby="mood">
+        <div class="heading row">
+          <div class="row"><h2 class="eyebrow" id="mood">Mood</h2><span class="subtle" id="count"></span></div>
+          <button id="meter-button" aria-haspopup="dialog">Inspect light<svg aria-hidden="true"><use href="#i-go"/></svg></button>
+        </div>
+        <div class="moment">
+          <svg id="clock" aria-hidden="true" viewBox="0 0 98 68"><g id="clockmarks"></g>
+            <path d="M10 53 Q49 -22 88 53" opacity=".47" stroke-dasharray="2 3"/>
+            <g id="sunmark"><circle r="7" fill="currentColor" stroke="none"/><path d="M-12 0h2m20 0h2M0-12v2M0 10v2M-8.5-8.5l1.5 1.5M7 7l1.5 1.5M-8.5 8.5-7 7M7-7l1.5-1.5"/></g>
+            <g id="moonmark"><path d="M4-9a9.7 9.7 0 1 0 6 15A10 10 0 0 1 4-9Z" fill="currentColor"/><path d="M14-10v6m-3-3h6M-14 3v4m-2-2h4"/></g>
+            <path d="M5 53h88m-75 4h60M32 61h32"/></svg>
+          <div>
+            <label class="time-display"><span id="digital">06:15</span><svg aria-hidden="true"><use href="#i-down"/></svg><select id="choose" aria-label="Choose a time of day"></select></label>
+            <div id="phase">First light</div>
+          </div>
+        </div>
+        <div class="presets" role="group" aria-label="Jump to a time"></div>
+        <div class="lamp">
+          <div class="row">
+            <h3><svg aria-hidden="true"><use href="#i-lamp"/></svg>Reading lamp</h3>
+            <button class="square lock" data-lock="lamp" title="Lock reading lamp" aria-label="Lock reading lamp" aria-pressed="false"><svg aria-hidden="true"><use href="#i-unlock"/></svg></button>
+          </div>
+          <div class="switch" aria-label="Reading lamp" role="group">
+            <button data-lamp="auto" aria-pressed="true">Auto</button>
+            <button data-lamp="off" aria-pressed="false">Off</button>
+            <button data-lamp="on" aria-pressed="false">On</button>
+          </div>
+          <p id="lamp-state"></p>
+        </div>
+        <dl class="meter">
+          <div><dt>Sun elevation</dt><dd id="altitude"></dd></div>
+          <div><dt>Direct sunlight</dt><dd id="temperature"></dd></div>
+        </dl>
+      </aside>
+    </div>
+    <div id="status" role="status" aria-live="polite"></div>
+  </section>
+  <section class="plates" aria-labelledby="plates-title">
+    <div class="row notes-head">
+      <h2 id="plates-title">From the paintings</h2>
+      <span>Compare a painting or the first model with the room</span>
+    </div>
+    <div class="plate-list">
+      <button data-plate="06:15" aria-pressed="false">
+        <img src="paintings/0615-off.webp" width="1671" height="941" loading="lazy" alt="">
+        <span><strong>First light</strong><small>06:15</small></span>
+      </button>
+      <button data-plate="19:45" aria-pressed="false">
+        <img src="paintings/1945-on.webp" width="1671" height="941" loading="lazy" alt="">
+        <span><strong>Afterglow</strong><small>19:45</small></span>
+      </button>
+      <button data-plate="00:00" aria-pressed="false">
+        <img src="paintings/0000-on.webp" width="1672" height="941" loading="lazy" alt="">
+        <span><strong>Midnight</strong><small>00:00</small></span>
+      </button>
+      <button id="first-model" hidden aria-pressed="false">
+        <img src="frames/0615-off.webp" width="1664" height="936" alt="" loading="lazy">
+        <span><strong>First model</strong><small>Same hour</small></span>
+      </button>
+    </div>
+  </section>
+  <section class="lessons" aria-labelledby="compare-title">
+    <div class="notes-head row">
+      <h2 id="compare-title">Light studies</h2>
+      <button id="method" aria-haspopup="dialog">About the scene<svg aria-hidden="true"><use href="#i-go"/></svg></button>
+    </div>
+    <div class="lesson-list">
+      <button data-study="lamp"><span class="eyebrow">01 · Atlas</span><strong>Isolate the lamp</strong><span>Keep midnight fixed and trace the warm pool of light across the paper.</span></button>
+      <button data-study="window"><span class="eyebrow">02 · Window</span><strong>Watch the sky turn</strong><span>Compare the first rays of sun with the cool light after sunset.</span></button>
+      <button data-study="glass"><span class="eyebrow">03 · Glass</span><strong>Follow a reflection</strong><span>Keep the lamp off. Catch the setting sun just above the two stars at 19:15.</span></button>
+    </div>
+  </section>
+</main>
+<footer class="page row">
+  <a data-register href="inventory/index.html">Scene objects</a>
+  <a href="../concepts/index.html#concept=lighting">Lighting</a>
+  <a href="../concepts/index.html#concept=specular">Specular reflection</a>
+  <a href="../concepts/index.html#concept=shadows">Soft shadows</a>
+  <a href="../../../../output/nocturne/bench-study/index.html">Cuff on oak</a>
+</footer>
+<dialog id="readings" aria-labelledby="readings-title">
+  <form method="dialog"><h2 id="readings-title">Light readings</h2><button class="square" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button></form>
+  <p id="reading-note"></p>
+  <table>
+    <caption class="sr-only">Mean relative luminance in the same five patches of the room</caption>
+    <thead><tr><th scope="col">Sample</th><th scope="col" id="reading-a"></th><th scope="col" id="reading-b"></th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="scale">Each number is the average brightness of the patch beside it. The scale runs from 0 for black to 100 for white, measured in linear sRGB in the final picture.</p>
+  <button id="see-light" class="framed">Compare in room</button>
+</dialog>
+<dialog id="save-menu" aria-labelledby="save-title">
+  <form method="dialog"><h2 id="save-title">Save the study</h2><button class="square" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button></form>
+  <p id="save-caption"></p>
+  <button class="choice" id="json"><svg aria-hidden="true"><use href="#i-download"/></svg><span>Save design<small>Time, reading lamp and locks · JSON</small></span></button>
+  <a class="choice" id="still" download><svg aria-hidden="true"><use href="#i-art"/></svg><span><span id="still-title">Save full image</span><small id="still-note">Current room · 1664 × 936 WebP</small></span></a>
+  <button class="choice" id="copy"><svg aria-hidden="true"><use href="#i-link"/></svg><span>Copy study view<small>Includes the comparison and crop at this local address</small></span></button>
+  <button class="choice" id="agent"><svg aria-hidden="true"><use href="#i-code"/></svg><span>Copy agent request<small id="agent-label">Inspect this room in Materials Explorer</small></span></button>
+  <input id="manual-link" aria-label="Select and copy this text" readonly hidden>
+  <p id="save-status" role="status"></p>
+</dialog>
+<dialog id="notes" aria-labelledby="notes-title">
+  <form method="dialog"><h2 id="notes-title">The Star Glass</h2><button class="square" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button></form>
+  <p>One observatory, seen from a fixed camera. The two stars inside the glass stay put. Watch how the room changes around them.</p>
+  <h3>Time and light</h3>
+  <p>The clock steps through 18 handpicked times, closer together at dawn and dusk. The hour sets the sun’s direction and colour, the sky, the light reflected into the room and the small lights on the shelves. In Auto the reading lamp switches off at 06:15 and on at 19:15.</p>
+  <h3>Comparing frames</h3>
+  <p>Compare keeps A on the left while you adjust B. Drag the divider or use its arrow keys. Choose a different reference from the A menu. Inspect light compares five samples from the rendered images. When a painting is pinned, it compares the current room with its lamp on and off. A lock protects both the setting and its effect.</p>
+  <h3>Paintings and the first model</h3>
+  <p>Painting pins an illustration in similar light on the left. It stays there as you change the hour. Drag the divider all the way right to study it. The lower gallery sets the matching hour and lamp where your locks allow. The rendered room is a separate 3D interpretation, so silhouettes can differ. First model follows your clock and lamp, so you can compare the two interpretations at the same hour.</p>
+  <h3>From glass to paper</h3>
+  <p>Blender traces the light through the room. A second pass uses the distance and angle of each surface to place the brushstrokes. Look for broad strokes in the vault, fine marks in the paper and the sun catching a chip in the enamel.</p>
+  <h3>What stays fixed</h3>
+  <p>Each version has 36 views from a single 3D room. The camera, geometry and exposure stay fixed through the day. Glass, Window and Atlas crop the same frame.</p>
+</dialog>
+</body>
+</html>

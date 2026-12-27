@@ -19,7 +19,7 @@ test('seed renders resume safely and stale frames cannot be published', async t 
   const dir = path.join(root, 'composer');
   fs.mkdirSync(dir);
   fs.mkdirSync(path.join(root, '.work'));
-  for (const file of ['bake.cjs', 'prepare.cjs', 'store.cjs'])
+  for (const file of ['bake.cjs', 'prepare.cjs', 'store.cjs', 'cycles.cjs'])
     fs.copyFileSync(path.resolve(__dirname, '..', file), path.join(dir, file));
   fs.writeFileSync(path.join(dir, 'design.js'),
     'module.exports = require(' + JSON.stringify(require.resolve('../design.js')) + ');');
@@ -27,12 +27,15 @@ test('seed renders resume safely and stale frames cannot be published', async t 
                       'hardware.py', 'alloy.py', 'chasing.py', 'dial.py'])
     fs.writeFileSync(path.join(root, file), 'fixture');
 
-  const {plan, pack, jobsFor} = require(path.join(dir, 'bake.cjs'));
+  const {plan: makePlan, pack, jobsFor} = require(path.join(dir, 'bake.cjs'));
+  const plan = () => makePlan('requests.jsonl', 'CPU');
   const {build} = require(path.join(dir, 'store.cjs'));
   const manifest = path.join(root, '.work/composer-seed/inputs.json');
   const queue = () => fs.readFileSync(path.join(path.dirname(manifest), 'requests.jsonl'),
     'utf8').trim().split('\n').filter(Boolean).map(line => JSON.parse(line));
   const original = jobsFor(build())[0];
+  assert.notEqual(original.key, jobsFor(build(null, 'CUDA'))[0].key);
+  assert.equal(jobsFor(build(null, 'CUDA'))[0].backend, 'CUDA');
   assert.equal(original.key, jobsFor(build(), settings())[0].key);
   assert.notEqual(original.key, jobsFor(build(), {...settings(), samples: 9})[0].key);
 

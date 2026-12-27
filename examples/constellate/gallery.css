@@ -41,6 +41,8 @@ a { width: fit-content; gap: 8px; font-size: .94rem; font-weight: 500 }
 nav { margin-top: 1rem; gap: 1.55rem; flex-wrap: wrap }
 nav a { color: var(--gold); border-bottom: 1px solid #af925967; font-size: .9rem }
 nav a:hover { color: var(--ink); border-color: var(--ink) }
+.concepts { gap: .5rem 1rem; margin-top: 1.3rem; padding-top: .9rem; border-top: 1px solid var(--line) }
+.concepts a { font-size: .865rem }
 article {
   border-top: 1px solid var(--line);
   padding: clamp(2rem, 3.75vw, 3.4rem) 0;

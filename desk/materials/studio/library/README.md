@@ -14,7 +14,7 @@ The [design library](browse.html) is shared by the cabinet and instrument editor
 | Adjust metal, leather, wear or roughness | Open [Instrument](index.html) and choose **Finish**. The gauge inherits shared metal settings until you override them. |
 | Change the signal lamp | Choose [Signal panel](index.html?host=station), then click the lens or select **Signal**. Set its colour and power or give the housing its own alloy, wear and roughness. |
 | Direct the main light or change the air | **Light** controls azimuth, elevation, power, source size, temperature, fill and medium density. Choose an environment below the image for a starting rig. |
-| See the panel in a physical setting | Open the [placement trial](../../../../output/nocturne/scene-trial/index.html). Compare the same assembly on a bench and a rail, or [render a saved Station design](trial/README.md) with the separate test runner. |
+| See an instrument in a setting | Choose **Place in scene** on a Station panel or wrist cuff, or [open a fitted example](#place-an-instrument). |
 | Reduce the detail while keeping the finish | **Detail** separates five construction levels, sparse or dense ornament, and physical or print shading. |
 | Turn the hand or inspect the wheels | **Dial** controls the reading and caption. Use **Live mechanism** for interactive 3D, an exploded view and GLB export. |
 | Frame the object or isolate the movement | Use the view buttons above the image or **Camera** for numeric angles. |
@@ -22,6 +22,16 @@ The [design library](browse.html) is shared by the cabinet and instrument editor
 | Find the earlier cabinet tools | Choose **Cabinet** in the header or open [Edit surfaces](../index.html?panel=surfaces) directly. [Light direction and wear](../../index.html#moving) and [Texture maps](../studies.html#textures) open the earlier studies. |
 
 The editor switch remembers the most recent design in each editor within the tab when session storage is available. Explicit links and imported files take priority. Save the JSON for a permanent copy. The instrument scene and the [original cabinet](../composer/README.md) have separate contracts. Choosing the cabinet *host* inside Instrument keeps the gauge scene open.
+
+## Place an instrument
+
+Open [Station on oak](index.html?place=station&support=bench), [Station on the railway](index.html?place=station&support=rail&light=platform) or [cuff on oak](index.html?place=cuff&support=bench). To use your own design, open it in the instrument editor and choose **Place in scene**.
+
+1. Choose a support, camera and light. The bench allows a slide of up to 8 mm either way. The rail fixes the panel to its brackets. For a cuff, use the high view to read the dial and the low view to inspect contact with the wood.
+2. Select **Save JSON** to keep both the placement and the instrument. Use **Open** to reload it, **Share** to copy a link, or **Back to instrument** to edit the original with its own camera and locks.
+3. Check the preview label. The editor uses a bundled render when the settings match. Other previews show an estimate or a diagram. Use the [local renderer](../composer/RENDERER.md) to generate a new WebP.
+
+The [agent commands](AGENTS-API.md#reusable-scene-placement) use the same file. The [original studies](trial/README.md) explain the fit tests and how to rebuild their comparison images.
 
 ## See what one edit changes
 

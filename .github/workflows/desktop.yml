@@ -47,7 +47,7 @@ jobs:
         env:
           REVIEWED: ${{ vars.LICENCES_REVIEWED }}
         run: |
-          [[ "$GITHUB_REF" == refs/heads/main && "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-preview\.[0-9]+$ ]]
+          [[ ( "$GITHUB_REF" == refs/heads/main || "$GITHUB_REF" == "refs/heads/preview/$TAG" ) && "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-preview\.[0-9]+$ ]]
           [[ "$GITHUB_SHA" == "$REVIEWED" ]] || { echo "Review the licences for this exact revision."; exit 1; }
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -127,6 +127,27 @@ jobs:
             & $sign.FullName sign /fd SHA256 /td SHA256 /tr http://timestamp.digicert.com /f $cert /p $env:PASSWORD ".work\release\dist\Materials-Explorer-$env:TARGET.exe"
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           } elseif ($env:GITHUB_REF_TYPE -eq 'tag') { throw 'Set the Windows signing secrets before tagging.' }
+      - name: Make the offline Windows ZIP with the full catalog and matching renderer
+        if: matrix.target == 'win32-x64' && inputs.preview != ''
+        shell: pwsh
+        run: |
+          $build = (Resolve-Path .work/release).Path
+          $dest = Join-Path $env:RUNNER_TEMP 'Materials Explorer'
+          $catalog = 'desk/materials/studio/catalog'
+          New-Item -ItemType Directory -Path "$dest/dist" | Out-Null
+          Copy-Item -LiteralPath "$build/app" -Destination $dest -Recurse
+          Copy-Item -LiteralPath "$build/Start Materials Explorer.cmd" -Destination $dest
+          Copy-Item -LiteralPath "$build/dist/renderer-win32-x64.tar.gz" -Destination "$dest/dist"
+          Copy-Item -Path "$catalog/library/*" -Destination "$dest/app/$catalog/library" -Recurse -Force
+          Copy-Item -LiteralPath "$catalog/index.html" -Destination "$dest/app/$catalog" -Force
+          & "$dest/Start Materials Explorer.cmd" --check
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Set-Location $env:RUNNER_TEMP
+          $zip = "$build/dist/Materials-Explorer-win32-x64.zip"
+          7z a -tzip -mx=1 -bso0 $zip 'Materials Explorer'
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          7z t -bso0 $zip
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
       - name: Build macOS application
         if: runner.os == 'macOS'
         env:
@@ -170,7 +191,7 @@ jobs:
     if: |
       !cancelled() && (
         (needs.build.result == 'success' && vars.LICENCES_REVIEWED == github.sha && (github.ref_type == 'tag' || inputs.preview != '')) ||
-        (needs.build.result == 'skipped' && github.ref == 'refs/heads/main' && inputs.attach_run != '' && inputs.preview != '')
+        (needs.build.result == 'skipped' && (github.ref == 'refs/heads/main' || github.ref_name == format('preview/{0}', inputs.preview)) && inputs.attach_run != '' && inputs.preview != '')
       )
     runs-on: ubuntu-24.04
     permissions:
@@ -193,7 +214,7 @@ jobs:
           api="repos/$GH_REPO"
           gh api "$api/actions/runs/$PREVIOUS" | jq -e '
             .path == ".github/workflows/desktop.yml" and .event == "workflow_dispatch" and
-            .head_branch == "main" and .head_sha == env.REVIEWED and .status == "completed"'
+            (.head_branch == "main" or .head_branch == ("preview/" + env.PREVIEW)) and .head_sha == env.REVIEWED and .status == "completed"'
           gh api "$api/actions/runs/$PREVIOUS/jobs" | jq -e '
             [.jobs[] | select(.name | startswith("build ("))] | length == 4 and all(.conclusion == "success")'
           gh api "$api/git/ref/tags/$PREVIEW" | jq -e '.object.sha == env.REVIEWED'
@@ -218,6 +239,7 @@ jobs:
         run: |
           cd downloads
           files=(Materials-Explorer-win32-{x64,arm64}.exe Materials-Explorer-darwin-arm64.dmg Materials-Explorer-linux-x64.AppImage renderer-{win32-x64,win32-arm64,linux-x64,darwin-arm64}.tar.gz materials-catalog.tar.gz blender-5.2.6.tar.gz LICENSE SOURCES.md THIRD_PARTY.md)
+          if [[ -n "$PREVIEW" ]]; then files+=(Materials-Explorer-win32-x64.zip); fi
           for file in "${files[@]}"; do
             test -s "$file" || { echo "Missing $file"; exit 1; }
           done
@@ -226,6 +248,12 @@ jobs:
           if [[ -n "$PREVIOUS" ]]; then
             gh release upload "$PREVIEW" "${files[@]}" SHA256SUMS
           elif [[ -n "$PREVIEW" ]]; then
+            drafts="$(gh api "repos/$GH_REPO/releases")"
+            if jq -e 'any(.[]; .tag_name == env.PREVIEW and .draft and .prerelease and
+              .target_commitish == env.GITHUB_SHA and (.assets | length == 0))' <<<"$drafts" >/dev/null; then
+              gh release upload "$PREVIEW" "${files[@]}" SHA256SUMS
+              exit 0
+            fi
             gh release create "$PREVIEW" --target "$GITHUB_SHA" --prerelease --draft --title "Materials Explorer $PREVIEW · Unsigned preview" --notes-file ../docs/preview.md "${files[@]}" SHA256SUMS
           else
             gh release create "$GITHUB_REF_NAME" --verify-tag --draft --title "Materials Explorer $GITHUB_REF_NAME" --notes "Choose the Materials Explorer file for your operating system. Open it and select Enable local rendering. The app downloads its matching renderer automatically. For source downloads and licence information see SOURCES.md." "${files[@]}" SHA256SUMS

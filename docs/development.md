@@ -19,6 +19,8 @@ For new images follow the [Python and Blender instructions](../desk/materials/st
 
 ## Automation
 
+The [Concepts library over MCP](../desk/materials/studio/concepts/README.md#design-briefs-over-mcp) lets an agent start with a design problem and combine techniques. After setup, run `node desk/materials/studio/composer/examples/mcp-config.cjs` for a local client entry. Reconnect existing clients to pick up the instructions, `catalog` options and resources.
+
 Use the [cabinet commands](../desk/materials/studio/composer/AGENT-API.md), [instrument and station commands](../desk/materials/studio/library/AGENTS-API.md) or [volume dial commands](../desk/materials/studio/patterns/README.md). The editors send validated designs to a local Node service. The command line and MCP use the same operations. A separate worker builds each type of scene. The workers share the Python environment, queue and image cache.
 
 ## Reference

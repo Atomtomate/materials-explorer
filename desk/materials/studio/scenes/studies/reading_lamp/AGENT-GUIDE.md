@@ -1,0 +1,23 @@
+# Articulated reading lamps · agent guide
+
+**Outcome** — The beam stays on the atlas. A shallow crown bends the window reflection across the blue enamel, and facets keep the stars legible. Test curvature before adding roughness.
+
+Use [the offline controls](index.html), [matched trials](form.html) and [experiment record](INVESTIGATION.md). For exact host calls and reproduction see [the handoff](README.md#integration). Dimensions below are in millimetres. These are working values for this lamp, not manufacturing standards.
+
+## Diagnose in this order
+
+1. **Room first.** Lock the camera, power, exposure, desk, book and cup. Check the original at dawn and midnight. Keep the lamp foot centre (526, 0, −54), Ø98 seat and Ø104 footprint. Check clearance across the whole motion. A visible end weight matters more at this distance than marks on the face.
+2. **Trace the load.** Follow the socket from the glass through both sides of the crown, then the tube, wheel, fibre washers, shaft and foot. Inspect the hidden seat by removing only the shade. Check that the counterweight, washer, tongue and screw heads meet a real supporting surface.
+3. **Prove the movement.** Start with `study.build(m)`. Set `angleDeg` from −12 to +12, `reachMm` from 70 to 82. Zero and 76 are the defaults. Test both stops and the four extreme combinations. A 5° half-width dog meets the 17° shoulders at 12°. After the room lights are built, bind the original panel with `study.aim_light(root, light)` for a posed lamp. Trace its ray to the curved book. The shade axis is a different line.
+4. **Inspect an unlit head.** Keep `m['bulb']` on the core and `m['lining']` on the inner crown. A warm emission colour can coexist with a pale reflector and a cooler frosted envelope. Switch off, half on and fully on while checking the actual two strengths. Preserve the panel and aim.
+5. **Sample where it shows.** For a 241 mm field, compare 8 to 64 sides around each bend and up to 193 stations along the long tube. Increase samples on the 24 ribs before adding more subdivisions to a circular edge. Use a continuous nominal 0.8 wall, an outward curl of radii 1.65 and 0.85 and a thicker clamped crown. Cut finite screw slots with a floor and walls. A dark stripe will fail the oblique test.
+6. **Tune one finish at a time.** Use local turning axes. Start around 0.43–0.67 anisotropy for exposed turned metal. Put the long scatter across the tooling. Use 0.08–0.39 field lengths for fine cuts. Break the coat reflection at 0.23–0.47 lengths with low amplitude. Keep the satin scale separate. Polish raised teeth, then darken protected seams selectively. A grain that reads everywhere can overpower the shape.
+
+7. **Trace the reflection.** Hold the dawn eye and compare [straight, rougher and formed](finish.html). Use a temporary 15 × 265 strip about 320 away for diagnosis only. Keep the 0.116 and 0.385 tool fields. Vary polishing on a 1–2 scale beneath an IOR 1.49 lacquer layer. Give the blue ground and its IOR 1.51 coat separate normals. Restrict deposits to the first 0.3 beside the metal. If a large white patch stays flat, try 0.15–0.26 of physical crown over a 6.42 field and run the gilding over the same profile. This die uses 0.255, border rise 0.072, star crest 0.226. Inspect the long tips for gaps. Halve the rise if the band looks padded.
+
+## Rerender and inspect
+
+- **Whole** — Compare [dawn](index.html#view=dawn&ref=original&frame=atlas) and [night](index.html#view=night&ref=original&frame=atlas) and reduce the complete lamp to 560, 360 and 240 px. Check the weight, rim, grip and beam. Expect the individual stars to disappear.
+- **Parts** — Hold the finish fixed in A/B. Hold the dense geometry fixed in B/C. Keep seed 23, lighting and AgX +1 EV unchanged. Check the neck, crank, teeth, red pointer and silver stops at 100%. Change only `shade` (bell, dome, cone) or `finish` (brass, ink, jade) when testing alternatives.
+- **Macro** — Inspect the [hem](review/hem-final.webp), [clutch](evidence/form/clutch-c.webp), [socket](evidence/form/seat-c.webp) and [small slot](review/bolt.webp). Watch for lifted stars, polished recesses, pebbling, grey dial glare and a false orange glow. Follow the [room eye from 2× to 18×](finish.html#sequence). Then view the 18× plate at 894 and 390 px. At the latter size a 0.1 mm mark spans only about 0.6 px. The broad highlight and star facets should survive.
+- **Verify** — Run the [reproduction commands](README.md#reproduction). Check anchors and poses, evaluated geometry, gilt seating, saved image contrasts and all three offline pages. Use `meter-finish.cjs` to compare the same blue and brass patches across scales. Keep failed trials. Assess torque, electrical safety and heat separately from this visual model.

@@ -37,6 +37,12 @@ Two additional Poly Haven CC0 panoramas light the [reflection studies](desk/mate
 
 The other catalog entries are ten project recipes and five AI-generated Constellate desk stocks (walnut, oak, grip, hide and steel). The workshop also uses generated joinery and salt studies. The [Station 3A comparison](output/nocturne/scene-trial/README.md) distinguishes AI edits from native renders. The seven private reference pictures are excluded.
 
+### The Star Glass
+
+The [painting gallery](desk/materials/studio/scenes/paintings/index.json) contains three Constellate concept illustrations made with OpenAI ImageGen. The first light and midnight illustrations inspired the observatory. The afterglow illustration extends that pair. The browser uses WebP copies for visual comparison. Each illustration has its own source and file hashes.
+
+The 3D room and lighting studies use Blender Cycles. The expressive version adds brushwork guided by surface normals and depth, with the project’s material maps and an engraved atlas that uses [Cinzel](assets/games/wow/fonts/OFL-Cinzel.txt). The comparison paintings are separate from the renderer. When moving the packed scenes, keep the accompanying notices with them.
+
 ## Software
 
 The [package manifest](desk/materials/studio/composer/package.json) and [lockfile](desk/materials/studio/composer/pnpm-lock.yaml) identify the Node dependencies. Direct packages include Sharp, the Model Context Protocol client and server, and Playwright (Apache-2.0), fontkit and Zod (MIT), and JSZip (MIT or GPL-3.0-or-later). The [renderer](desk/materials/studio/composer/RENDERER.md) uses Python, Blender’s Python module and NumPy. Desktop builds download a private copy on request. Each dependency retains its own licence and notices.

@@ -1,0 +1,702 @@
+{
+  "selected": "flinque",
+  "room": "06:15",
+  "lamp": "off",
+  "common": {
+    "backend": "CUDA",
+    "renderer": "5.2.6 LTS",
+    "seed": 23,
+    "transmission": 5,
+    "glossy": 3,
+    "bounces": 6,
+    "denoise": true,
+    "exposure": 1.0,
+    "look": "AgX - Medium High Contrast",
+    "transform": "AgX",
+    "clamp": 7.0,
+    "rig": "8afd1d522935fa8fc8786a1ba9541512ddf4220bc13b475d0c4e2d49d6cd8cfb"
+  },
+  "views": {
+    "patch": {
+      "samples": 32,
+      "resolution": [
+        960,
+        704
+      ],
+      "sensor": 1.1538461446762085,
+      "shift": [
+        -7.481250286102295,
+        -0.41649726033210754
+      ],
+      "focal": 37.67942428588867,
+      "guard": 32
+    },
+    "dial": {
+      "samples": 64,
+      "resolution": [
+        1648,
+        1216
+      ],
+      "sensor": 1.9807692766189575,
+      "shift": [
+        -4.368932247161865,
+        -0.3870372474193573
+      ],
+      "focal": 37.67942428588867,
+      "guard": 32
+    },
+    "joint": {
+      "samples": 32,
+      "resolution": [
+        1174,
+        1034
+      ],
+      "sensor": 5.079807758331299,
+      "shift": [
+        -1.6567291021347046,
+        0.057770829647779465
+      ],
+      "focal": 37.67942428588867,
+      "guard": 32
+    },
+    "intact": {
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 266.3999938964844,
+      "guard": 0
+    },
+    "macro": {
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 396.61016845703125,
+      "guard": 0
+    },
+    "rake": {
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 300.0,
+      "guard": 0
+    },
+    "room": {
+      "samples": 28,
+      "resolution": [
+        1664,
+        936
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        -0.10182416439056396
+      ],
+      "focal": 37.67942428588867,
+      "guard": 0
+    },
+    "rule": {
+      "samples": 32,
+      "resolution": [
+        960,
+        704
+      ],
+      "sensor": 1.1538461446762085,
+      "shift": [
+        -7.177083492279053,
+        -0.8060805797576904
+      ],
+      "focal": 37.67942428588867,
+      "guard": 32
+    },
+    "section": {
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 266.3999938964844,
+      "guard": 0
+    },
+    "whole": {
+      "samples": 40,
+      "resolution": [
+        1344,
+        1264
+      ],
+      "sensor": 14.538461685180664,
+      "shift": [
+        -0.711309552192688,
+        0.024649688974022865
+      ],
+      "focal": 37.67942428588867,
+      "guard": 32
+    }
+  },
+  "frames": {
+    "argent-azure": {
+      "trial": "argent-azure",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "b8de7f99e0d56361e671cc770a4553aabe2f1e23b06a198d3a401edc4d6398d0"
+    },
+    "argent-soft": {
+      "trial": "argent-soft",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "e3ff15cd79c189ed1728968c363981286ca66bd8c1aebe9669d6c7faaf65d0ef"
+    },
+    "argent": {
+      "trial": "argent",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "0a1bf585db136268fdd961f0a5426dff83be688fb642df1d493fd050360d6c2e"
+    },
+    "barley-dish-azure": {
+      "trial": "barley-dish-azure",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "743e0d0ae18d88e3cdb4050aa590afd627dee775dee8cc19493791aed4f5cfcd"
+    },
+    "barley-dish-bright": {
+      "trial": "barley-dish-bright",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "324d2a1f8349719291782d1022467983eae0af80e5c13a741f9c1a9e7e936520"
+    },
+    "barley-dish-polish": {
+      "trial": "barley-dish-polish",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "aa7ff37621f137c1d344aea01b53fa6140b6d8adb3f3efafbf64869fa90246c6"
+    },
+    "barley-dish-water": {
+      "trial": "barley-dish-water",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "4b1b0d30d3f4e4b206cbebe2b2021e8fb60fc3a804da2f340ca2feb303cb4036"
+    },
+    "barley-dish": {
+      "trial": "barley-dish",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "ce6b8c94fca5a255f6d44f712202f0473543445780c033abc81140b9e79b4214"
+    },
+    "barley-lo": {
+      "trial": "barley-lo",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1230470,
+      "lossless": true,
+      "sha256": "e56091caa102d9dee69be3af5579fa05b94cebada371e14907dd06a1b1d63489"
+    },
+    "barley": {
+      "trial": "barley",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1861766,
+      "lossless": true,
+      "sha256": "9cded4e2314ec19ca7d33fb50263ae59c8f9276ac7f6988ae65ee67a3050f370"
+    },
+    "chase": {
+      "trial": "chase",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1366190,
+      "lossless": true,
+      "sha256": "627b33bb2af1f7d196b8136b750e379687bac56b08d477ea353be12937365405"
+    },
+    "clear": {
+      "trial": "clear",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 854702,
+      "lossless": true,
+      "sha256": "90f7e614dd0c46edfa7baa98222c6972360d2ce3c616a62882875e79f190cfa9"
+    },
+    "coat-dial": {
+      "trial": "coat",
+      "view": "dial",
+      "dimensions": [
+        1584,
+        1152
+      ],
+      "equatorTriangles": 578222,
+      "lossless": true,
+      "sha256": "e2015dbba0450b606409af957a2788a7befe3858cc4998e201c8b22643ef66d7"
+    },
+    "coat-joint": {
+      "trial": "coat",
+      "view": "joint",
+      "dimensions": [
+        1110,
+        970
+      ],
+      "equatorTriangles": 578222,
+      "lossless": false,
+      "sha256": "ebf07e70cfc7fbae474b65ee51a510ab2c8d5546b68b8961105ac6a6dd940088"
+    },
+    "coat-phone": {
+      "trial": "coat",
+      "view": "dial",
+      "dimensions": [
+        390,
+        284
+      ],
+      "equatorTriangles": 578222,
+      "lossless": true,
+      "sha256": "82700bbd20a9c6e8589cabb33d351189f553d8c5cd485286542db82e26d615b3"
+    },
+    "coat": {
+      "trial": "coat",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 578222,
+      "lossless": true,
+      "sha256": "326a72c7a1cdbb818af5277bc21b6c7832d01bbad7c55ccf28da7caf0b8dd0c4"
+    },
+    "cross": {
+      "trial": "cross",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1386206,
+      "lossless": true,
+      "sha256": "6789d939efa51fa90bce9850f17bd7dac8b6b16f8e6a8b4caea073defed70ece"
+    },
+    "enamel-dial": {
+      "trial": "flinque",
+      "view": "dial",
+      "dimensions": [
+        1584,
+        1152
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "f19edba5141f8174203a7845d46c0faf5dd1a3ee99d58e8218c1c8899ddffa70"
+    },
+    "enamel-joint": {
+      "trial": "flinque",
+      "view": "joint",
+      "dimensions": [
+        1110,
+        970
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": false,
+      "sha256": "a7ec02d951086466816c397b63ba22272eadd7caa43861e303ab7aeaeb027633"
+    },
+    "enamel-phone": {
+      "trial": "flinque",
+      "view": "dial",
+      "dimensions": [
+        390,
+        284
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "bd006719d8fa328e3c1ece81fd499f15a1155f272b9a60413c59819b6b7d25f4"
+    },
+    "flinque-clear": {
+      "trial": "flinque-clear",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "a87bd207431d8d16eae880f989fddd88be5096cbda99c9af5eccd6f4e3fc3c05"
+    },
+    "flinque": {
+      "trial": "flinque",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "c568de286a23f3620676a20cb0da5f6e156f4b5f8a10ed756af8ba6fb80ca8b7"
+    },
+    "foil": {
+      "trial": "foil",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 854702,
+      "lossless": true,
+      "sha256": "c5cb8dbb808d86b6a480434e7956d519d87a9525cad49021dcfa419184f33131"
+    },
+    "fret": {
+      "trial": "fret",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1366190,
+      "lossless": true,
+      "sha256": "514e4727be750c2e32f0953489567e1d5c793e467bb51e73d8d65bae988bee4c"
+    },
+    "fused": {
+      "trial": "fused",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 854702,
+      "lossless": true,
+      "sha256": "800bc534ef46a88c68cbc299ede24a1139fb1db52c0726e2802fc40ad617a67d"
+    },
+    "grain-all": {
+      "trial": "grain-all",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1386206,
+      "lossless": true,
+      "sha256": "79dd1efd3f6800e3080236496ef3ff5ac52f07e1c15b373c573e276ac886bad5"
+    },
+    "hollow": {
+      "trial": "hollow",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1483910,
+      "lossless": true,
+      "sha256": "da667ebc5328b42fc1f8864de2b2fe7876b3f04ed111b9a2d0ee08f2fb6bcd62"
+    },
+    "inset-cross": {
+      "trial": "inset-cross",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1414790,
+      "lossless": true,
+      "sha256": "8fe0e505b4be9f64e4b27c6b831e4f350240c17ed50a8d108119f295dd2a3e7e"
+    },
+    "intact": {
+      "trial": "flinque",
+      "view": "intact",
+      "dimensions": [
+        1188,
+        792
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "9b70030ff65605806af64a44231210b697ef1901a9544d861aa525883431cfeb"
+    },
+    "level": {
+      "trial": "level",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "2e791baa2881cc40b85b781a6d47d4d1c52623de53c9f290d6d934c822f7fe60"
+    },
+    "macro": {
+      "trial": "flinque",
+      "view": "macro",
+      "dimensions": [
+        1188,
+        792
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "80b176db849c39e61f52fb730af6a33db889784a56162e8b6ca9f4ea8150a547"
+    },
+    "pale": {
+      "trial": "pale",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1366190,
+      "lossless": true,
+      "sha256": "24fa84bd4f3f313c5c42a79220e90265ffec697f43ba059c975bb51db21acfbf"
+    },
+    "plain": {
+      "trial": "plain",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 854702,
+      "lossless": true,
+      "sha256": "36668df310a23aeefb4d349e63eac546a67904c69ce5299e519b19f59a5fa287"
+    },
+    "rake": {
+      "trial": "flinque",
+      "view": "rake",
+      "dimensions": [
+        1188,
+        792
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "6b16df7b7f15fd51c5c0b724456728ae6a5ce28fec6e3e2acd1efd1904a7b352"
+    },
+    "reed-all": {
+      "trial": "reed-all",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1349342,
+      "lossless": true,
+      "sha256": "a74f3f898f8f728280d72d4a120ce84e985204a8d4f4c34d400c5c89cc68bb2a"
+    },
+    "room": {
+      "trial": "flinque",
+      "view": "room",
+      "dimensions": [
+        1664,
+        936
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": false,
+      "sha256": "e0fab75e202c7cb9be0497e2e820eadc99af01f510c0bc6799b469a4923e12d5"
+    },
+    "rule-inset-cross": {
+      "trial": "inset-cross",
+      "view": "rule",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1414790,
+      "lossless": true,
+      "sha256": "9a0469c26f26ed9cab19f997bf158c1d0626103cccfc632058028bed389a9fb0"
+    },
+    "rule-reading-ivory": {
+      "trial": "reading-ivory",
+      "view": "rule",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1414790,
+      "lossless": true,
+      "sha256": "5256fa43843f84e17f45c5b258d6e1b33501a93b8bec021b80cc18e8602e43d7"
+    },
+    "rule-reading-original": {
+      "trial": "reading-original",
+      "view": "rule",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1414790,
+      "lossless": true,
+      "sha256": "4fba261b9161fef97e2046623ef26f0eff2fc4fed6ad0372acd81bcd1543b711"
+    },
+    "rule-reading-silver": {
+      "trial": "reading-silver",
+      "view": "rule",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1414790,
+      "lossless": true,
+      "sha256": "d49198240bd7f4e34636481f7f323cd0441cdad6c58200083984f95cf7676d17"
+    },
+    "section": {
+      "trial": "flinque",
+      "view": "section",
+      "dimensions": [
+        1188,
+        792
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": true,
+      "sha256": "865c50b79df813994426463d7d67535a45deead94d9e8440e5c920af6d9f7678"
+    },
+    "silk": {
+      "trial": "silk",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1366190,
+      "lossless": true,
+      "sha256": "9dae8d9298630e98264d9dce18dd7ae767f15d9ccfc22a481d0338957fb5c234"
+    },
+    "soft-all": {
+      "trial": "soft-all",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1367774,
+      "lossless": true,
+      "sha256": "e3dcd819a4931db46c127b8ace6816325f81dadb580d851e09821ecc461616fb"
+    },
+    "soft": {
+      "trial": "soft",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1366190,
+      "lossless": true,
+      "sha256": "a5062ad3ed07dbe246d284273d4dc5cd5b72361c29027637ac24906efda7b24d"
+    },
+    "true-reed": {
+      "trial": "true-reed",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1349342,
+      "lossless": true,
+      "sha256": "e26349d265d813f496436607e7bc0339387275101cc4542a748b0d6992425f21"
+    },
+    "turn": {
+      "trial": "turn",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1366190,
+      "lossless": true,
+      "sha256": "862b38dc6586fa5493e0d112b586301607820a3b5a937ad0be9a2007dee64029"
+    },
+    "unity": {
+      "trial": "unity",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 854702,
+      "lossless": true,
+      "sha256": "f02002aacd1ca9b26d1cd8e19f99437bf29ec33aa264cf3fd6e37312923c152c"
+    },
+    "wave": {
+      "trial": "wave",
+      "view": "patch",
+      "dimensions": [
+        896,
+        640
+      ],
+      "equatorTriangles": 1349342,
+      "lossless": true,
+      "sha256": "aa24e1f5967861e58f77c03dc4ee00472c957987ae547a911ed6edbd7d27b264"
+    },
+    "whole": {
+      "trial": "flinque",
+      "view": "whole",
+      "dimensions": [
+        1280,
+        1200
+      ],
+      "equatorTriangles": 2000006,
+      "lossless": false,
+      "sha256": "6a0e409fc5752acd4f24f15ad71f3c5933cfafca99ff48121b645bcae5bad2f1"
+    }
+  }
+}

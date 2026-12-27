@@ -7,15 +7,25 @@ const C=require('./design.js');
 // Cabinet-only portable copies do not include the scene library. Resolve it
 // lazily so old commands, previews and exports continue to work in isolation.
 const sceneModel='nocturne.scene@1',stationModel='nocturne.station@1';
-const installed=file=>require('node:fs').existsSync(path.join(__dirname,'../library',file));
+const installed=(file,folder='library')=>require('node:fs').existsSync(path.join(__dirname,'..',folder,file));
 const loaders=new Map([[C.catalog.model,()=>C]]);
 if(installed('scenes/engine.js')){
   loaders.set(sceneModel,()=>require('../library/scenes/engine.js'));
   if(installed('station/engine.js'))loaders.set(stationModel,()=>require('../library/station/engine.js'));
 }
 const models=Object.freeze([...loaders.keys()]);
+// Placements contain an existing design. Keep the list of authoring models
+// stable and load placement support only in a checkout that includes it.
+const placementModel=loaders.has(stationModel)&&installed('placement/engine.js')?
+  'nocturne.placement@1':null;
 const hasLibrary=loaders.has(stationModel)&&installed('collection.js')&&installed('collection-stock.js');
+// The room study can be omitted from smaller standalone editors.
+const room=installed('commands.cjs','scenes')?require('../scenes/commands.cjs'):null;
+// Keep reduced portable editors usable when the optional collections are absent.
+const concepts=hasLibrary && ['agent.cjs','library.js','matcher.js','plan.cjs','comparisons.js'].every(file=>
+  installed(file,'concepts')) ? require('../concepts/agent.cjs') : null;
 function engine(model){
+  if(placementModel && model===placementModel)return require('../library/placement/engine.js');
   if(!loaders.has(model))fail('WRONG_MODEL','/model','Unsupported model or version.',models);
   return loaders.get(model)();
 }
@@ -55,6 +65,11 @@ function editorURL(spec,e) {
   return new URL(e.link(spec),pathToFileURL(path.resolve(__dirname,'..',editor))).href;
 }
 function catalog(p,e) {
+  if(own(p,'concepts')){
+    if(own(p,'model')||own(p,'library'))
+      fail('ARGUMENTS','/concepts','Use concepts alone. Supply concepts.host or concepts.spec for design controls.');
+    return concepts.query(p.concepts,engine);
+  }
   if(!own(p,'library'))return {...e.catalog,assets:assetList(e).map(asset=>assetInfo(e,asset))};
   if(own(p,'model'))fail('ARGUMENTS','/model','Use library.model to filter a Design library search.');
   const query=p.library;
@@ -114,9 +129,11 @@ function describe(p,engine) {
     hosts:engine.catalog.hosts.map(h=>h.id),environments:engine.catalog.environments.map(r=>r.id),
     matrix:engine.catalog.matrix
   };
-  return {model,models,components:components.map(c=>c.id),paths:engine.keys,
+  return {model,models,...(placementModel?{placementModel}:{}),components:components.map(c=>c.id),paths:engine.keys,
     recipes:recipes.map(r=>r.id),selectableAssets:Object.keys(assetChanges),
-    sweepLimit,methods:Object.keys(methods),...details};
+    sweepLimit,methods:Object.keys(methods),...details,...(room?{roomModel:room.model}:{}),
+    ...(concepts?{concepts:{...structuredClone(concepts.index),
+      use:'Start visual design tasks with catalog({concepts:{task:brief}}). Inspect one id or combine ids.'}}:{})};
 }
 function recipe(p,engine) {
   let item;
@@ -134,10 +151,17 @@ function define(signature,description,run) {
   return {params,description,run};
 }
 const methods={
-  new:define('model? values? locks?','Create a cabinet, instrument scene or signal panel from optional field values and locks. The cabinet is the default.',
+  new:define('model? values? locks?'+(placementModel?' design? example?':''),
+    'Create a cabinet, instrument scene or signal panel from optional field values and locks. The cabinet is the default.'+
+    (placementModel?' For nocturne.placement@1 pass a design or example (station or cuff) and placement values.':''),
     (p,e)=>e.create(p.values,p.locks)),
-  catalog:define(hasLibrary?'model? library?':'model?',
+  catalog:define('model?'+(hasLibrary?' library?':'')+(concepts?' concepts?':'')+(placementModel?' design?':'')+
+    (room?.inventory?' objects?':''),
+    (concepts?'Start visual design, critique and rendering tasks here. Pass concepts:{task:"desired visual effects"} to discover and combine techniques for materials, texture maps, lighting, reflections, scenes and readability, even when none are named. Use concepts:{} for the index, concepts:{id} to inspect or concepts:{ids:[...]} to combine a selection. ':'')+
     'List axes, components, facets, recipes, cameras and reviewed material assets.'+
+    (room?' Use model '+room.model+' for the Star Glass observatory, time and reading lamp.':'')+
+    (room?.inventory?' Add objects:{} to browse the room, objects:{q} to search or objects:{id} to inspect evidence and parts.':'')+
+    (placementModel?' For nocturne.placement@1 list fitted supports, cameras, lighting and offsets, optionally filtered by design.':'')+
     (hasLibrary?' Omit model and pass library:{} to search all designs by q, kind, host, model, tag, uses or usedBy. Pass library:{id} to inspect or library:{id,design:{host?,preset?,changes?}} for a new spec, changes, diff and editor URL.':''),catalog),
   describe:define('model? path? component? asset?','Discover fields and IDs or inspect one field, component or asset with provenance.',
     describe),
@@ -160,7 +184,7 @@ const methods={
     recipe),
   link:define('spec','Create a local editor link with the full specification and locks.',
     (p,e)=>({url:editorURL(p.spec,e)})),
-  render:define('spec options?','Start one labelled WebP render. Poll status with its job id.',
+  render:define('spec options?','Start one WebP render. Poll status with its job id.',
     p=>jobs().start('render',p.spec,p.options)),
   export:define('spec options?','Start a reproducible ZIP export. Poll status with its job id.',
     p=>jobs().start('export',p.spec,p.options)),
@@ -184,11 +208,17 @@ function execute(method,params={}) {
   const explicit=own(params,'model');
   const document=method==='diff'?params.a:params.spec;
   const selected=explicit?params.model:document?.model??C.catalog.model;
+  if(room&&selected===room.model)return room.execute(method,params,fail);
+  if(own(params,'objects'))fail('ARGUMENTS','/objects','Use the room model to inspect objects.',[room.model]);
   const chosen=engine(selected);
+  if(placementModel&&selected===placementModel)
+    return require('./placement-operations.cjs')(method,params,chosen,{engine,fail,run});
+  for(const name of ['design','example'])if(own(params,name))
+    fail('ARGUMENTS','/'+name,'This parameter requires the placement model.');
   if(explicit&&method==='recipe'&&own(params,'spec')&&document?.model!==selected)
     fail('WRONG_MODEL','/spec/model','The recipe and specification must use the same model.',[selected]);
   if(method==='diff'&&params.b?.model!==selected)
     fail('WRONG_MODEL','/b/model','Compare two specifications of the same model.',[selected]);
   return run(params,chosen);
 }
-module.exports={execute,issue,methods,models,engine,shutdown};
+module.exports={execute,issue,methods,models,placementModel,engine,shutdown,concepts,room};

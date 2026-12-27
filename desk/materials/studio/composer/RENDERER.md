@@ -10,7 +10,7 @@ The browser can display the bundled views without Blender. New combinations, lar
 
 ## Set up a fresh working copy
 
-Run the following PowerShell commands in `desk/materials/studio`. Use Node 22 or later, pnpm and a 64-bit Python 3.13 interpreter. The tested CPU setup uses Python 3.13.1, bpy 5.2.6, NumPy 2.5.5 and Sharp 0.35.6.
+Run the following PowerShell commands in `desk/materials/studio`. Use Node 22 or later, pnpm and a 64-bit Python 3.13 interpreter. The tested setup uses Python 3.13.1, bpy 5.2.6, NumPy 2.5.5 and Sharp 0.35.6.
 
 ~~~powershell
 pnpm --dir composer install --frozen-lockfile
@@ -21,7 +21,24 @@ $env:NOCTURNE_PYTHON = (Get-Command python).Source
 
 The pip step is for a fresh environment. Skip it if those modules are already installed in the selected interpreter or in `.work/blender`. The Node launcher includes this private directory in `PYTHONPATH`. It uses `NOCTURNE_PYTHON` when set, then `python` on Windows or `python3` elsewhere. Set the override in the shell that starts Studio.
 
-Use the default CPU path to match the bundled renders. Any nonempty `CABINET_CUDA` value requests CUDA. Leave that variable unset for CPU. Installation can require a network connection. Preparing stock and rendering use local files.
+Installation can require a network connection. Preparing stock and rendering use local files.
+
+## Render device
+
+New renders default to `AUTO`. [The device selector](../cycles_device.py) asks Cycles for a usable card, in order of CUDA, OptiX, HIP, Metal and oneAPI. It picks one card, preferring a non-display board. If no card is available it uses CPU. CUDA came first in the matched Star Glass test on this workstation. The selector makes no changes to saved Blender preferences. Denoising and compositing stay on the CPU.
+
+```powershell
+node composer/cycles.cjs
+node composer/qa/cycles-native.cjs
+```
+
+The first command reports the selection. The second runs a fresh cabinet, gauge, station and placement render in a separate cache, checks the adapter at render time and reads each image back. The normal Studio worker, plate bakers, scene trials and `.\run.ps1` use the shared policy. For a separate Python study with Studio and bpy on the import path, launch `python -B -u -m cycles_device -m scenes.studies.atlas.render …` or `python -B -u -m cycles_device path/to/study.py …`. The launcher reapplies the choice after a factory reset or opening a packed file and logs a `CYCLES_DEVICE` record. A frozen study run directly without a launcher can still use its historical settings.
+
+Set `$env:NOCTURNE_DEVICE='CPU'` for a CPU control, `'GPU'` to require acceleration or `'CUDA'`, `'OPTIX'`, `'HIP'`, `'METAL'` or `'ONEAPI'` to require a specific backend. Unavailable explicit requests fail. Reset with `Remove-Item Env:NOCTURNE_DEVICE`. For compatibility, a nonempty `CABINET_CUDA` requests CUDA when `NOCTURNE_DEVICE` is absent.
+
+Studio and study processes using the launcher share one GPU queue per user. Each frame takes a turn in arrival order, including between frames of a long batch. Scene preparation can overlap another exposure. Studio shows the wait and the CLI logs `CYCLES_SLOT`. Closing a running worker frees its slot through the operating system. Other workers skip cancelled tickets. CPU controls and device probes do not take a slot. Processes started before the change keep their original code.
+
+Keep one backend throughout a matched series. The render receipt records the backend. Cache keys and export verification include it. A published CPU preview remains usable offline with `AUTO`. A new native job resolves its device before rendering. If a render fails after selection, for example when out of memory, free resources or start a separate CPU series. Jobs never silently mix devices midway.
 
 The renderer records the bpy wheel version found under `.work/blender`. If no private wheel is present, it expects 5.2.6. Before accepting a job, [worker.py](worker.py) compares that exact version with the imported `bpy.app.version` tuple. A mismatch stops the worker with `BLENDER_VERSION` before it reads any requests. Check the private wheel first, then the interpreter selected by `NOCTURNE_PYTHON`. A system installation also has to match the expected version.
 
@@ -72,7 +89,7 @@ Use a new output name for each CLI probe. The [integration tests](qa/model_test.
 
 Run `node composer/qa/live.cjs` separately to test the real job queue with Blender. It starts independent CLI processes with a shared temporary cache under `composer/.work`. It cancels jobs while queued, while waiting for the renderer and during rendering. It also checks that two concurrent 720-pixel requests render once, that changing lettering reuses the same underlying pixels, and that artifact hashes and process exits are valid. The script removes its temporary cache. The normal Node test suite can run without Blender.
 
-Preview renders use five samples per pixel and final renders use 21. Both use seed 23, eight CPU threads on the default path, denoising and the AgX view transform. Fixed inputs make scene generation reproducible. Different Blender versions, devices and denoisers can change individual pixels. Compare rendered pixels within a tolerance and use the recorded content hashes to verify individual files.
+Preview renders use five samples per pixel and final renders use 21. Both use seed 23, eight threads when using the CPU, denoising and the AgX view transform. Fixed inputs make scene generation reproducible. Different Blender versions, devices and denoisers can change individual pixels. Compare rendered pixels within a tolerance and use the recorded content hashes to verify individual files.
 
 ## Refresh the bundled previews
 
@@ -83,7 +100,7 @@ node composer/bake.cjs plan
 if ($LASTEXITCODE -ne 0) { throw 'Preview plan failed' }
 $expected = node -p "require('./composer/store.cjs').build().bpy"
 if ($LASTEXITCODE -ne 0) { throw 'Could not identify the Blender build' }
-Get-Content .work/composer-seed/requests.jsonl | & $env:NOCTURNE_PYTHON -B -u composer/worker.py $expected
+Get-Content .work/composer-seed/requests.jsonl | & $env:NOCTURNE_PYTHON -B -u -m cycles_device composer/worker.py $expected
 if ($LASTEXITCODE -ne 0) { throw 'Preview rendering failed' }
 node composer/bake.cjs pack
 ~~~

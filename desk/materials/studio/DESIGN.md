@@ -28,7 +28,7 @@ The [reuse guide](catalog/README.md) explains the 42 assessments, map channels, 
 
 Open studies.html from disk. No server, shaders or remote files are needed in the browser. The module at 1,120 px costs about 358 KiB. Its 2,320 px source view costs about 1.1 MiB. All archived views and comparison plates together use about 32.3 MiB. The reusable source library occupies a separate 208 MiB, plus about 2.2 MiB of thumbnails. These are research costs. The catalog and alternative views can stay outside the working desk.
 
-The scene uses Blender’s Python module 5.2.6 under Python 3.13, Cycles, AgX, local Node and the project’s Sharp and Chrome tools. The PowerShell wrapper uses `$env:NOCTURNE_PYTHON` when set and otherwise finds `python` on PATH. It uses the studio’s local `.work` build folder. Set CABINET_CUDA to 1 for the tested CUDA path. Leave it unset for CPU. Run the following from the studio directory to regenerate the working stock and new views using the saved catalog.
+The scene uses Blender’s Python module 5.2.6 under Python 3.13, Cycles, AgX, local Node and the project’s Sharp and Chrome tools. The PowerShell wrapper uses `$env:NOCTURNE_PYTHON` when set and otherwise finds `python` on PATH. It uses the studio’s local `.work` build folder. New Cycles work uses a detected GPU by default and falls back to CPU if no supported GPU is available. Run `node composer/cycles.cjs` to see the selection. See [render device](composer/RENDERER.md#render-device) for exact replays and overrides. Run the following from the studio directory to regenerate the working stock and new views using the saved catalog.
 
 ~~~powershell
 node stock.cjs

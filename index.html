@@ -15,9 +15,12 @@
   <div class="brand"><svg aria-hidden="true" viewBox="0 0 42 42" width="38" height="38" fill="none" stroke="currentColor"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></svg>Materials Explorer</div>
   <nav aria-label="Quick links">
     <a href="desk/materials/studio/library/browse.html">Design library</a>
+    <a href="desk/materials/studio/concepts/index.html">Concepts</a>
+    <a href="desk/materials/studio/scenes/index.html">Scenes</a>
     <a href="examples/constellate/index.html">Examples</a>
+    <a href="#placements">Scene placement</a>
+    <a href="output/nocturne/bench-study/index.html">Cuff study</a>
     <a href="docs/getting-started.html">Guide</a>
-    <a href="output/nocturne/bench-study/index.html">Cuff on oak</a>
   </nav>
 </header>
 <main>
@@ -32,7 +35,7 @@
         <a href="desk/materials/studio/library/index.html">Create a design</a>
       </div>
     </div>
-    <a class="photo" href="output/nocturne/scene-trial/index.html"><img src="output/nocturne/scene-trial/native-window.png" width="1536" height="1024" alt="Station 3A on an oak workbench in cool daylight"></a>
+    <a class="photo" href="desk/materials/studio/library/index.html?place=station&amp;support=bench" aria-label="Edit Station 3A on the oak bench"><img src="output/nocturne/scene-trial/native-window.png" width="1536" height="1024" alt="Station 3A on an oak workbench in cool daylight"></a>
   </section>
   <section id="renderer" aria-label="Local rendering"><button type="button">Offline previews</button><small role="status">Explore and save designs offline.</small></section>
   <section class="tools" aria-labelledby="choose">
@@ -43,7 +46,41 @@
       <a href="desk/materials/studio/library/index.html">Instrument editor<small>Fit a gauge to a control or object</small></a>
       <a href="desk/materials/studio/patterns/index.html">Volume dial<small>Construction, detail and shading</small></a>
       <a href="desk/materials/studio/reflections/contact.html">Joints and shadows<small>Lift a pull and inspect its footing</small></a>
-      <a href="output/nocturne/scene-trial/index.html">Station 3A<small>Compare a workbench and a railway platform</small></a>
+      <a href="output/nocturne/scene-trial/index.html">Station 3A study<small>Compare a workbench and a railway platform</small></a>
+    </div>
+  </section>
+  <section class="room-study" aria-labelledby="room-heading">
+    <a class="room-view" href="desk/materials/studio/scenes/index.html#time=00:00&amp;ref=06:15,auto" aria-label="Compare the observatory at first light and midnight">
+      <img loading="lazy" src="desk/materials/studio/scenes/atelier/0615-off.webp" width="1664" height="936" alt="">
+      <img loading="lazy" src="desk/materials/studio/scenes/atelier/0000-on.webp" width="1664" height="936" alt="">
+    </a>
+    <div>
+      <p class="label">Scenes · Mood</p>
+      <h2 id="room-heading">The Star Glass</h2>
+      <p>Follow the light across an observatory from dawn to midnight. Hold the hour still and see what the reading lamp does to the paper, glass and brass.</p>
+      <div class="actions">
+        <a href="desk/materials/studio/scenes/index.html">Explore the room <span aria-hidden="true">→</span></a>
+        <a href="desk/materials/studio/scenes/index.html#time=00:00&amp;ref=00:00,off&amp;view=atlas">Isolate the lamp</a>
+        <a href="desk/materials/studio/scenes/inventory/index.html#item=star-glass" title="Inspect the globe, lamp and atlas in the study room">Object studies</a>
+      </div>
+    </div>
+  </section>
+  <section id="placements" aria-labelledby="placement-title">
+    <h2 id="placement-title">Place an instrument</h2>
+    <p>Open an example below or choose <strong>Place in scene</strong> on a wrist cuff or signal panel in the Instrument editor.</p>
+    <div class="placement-links">
+      <a href="desk/materials/studio/library/index.html?place=station&amp;support=bench">
+        <img loading="lazy" src="output/nocturne/scene-trial/native-window.png" width="1536" height="1024" alt="">
+        <span>Station 3A on oak</span><small>Slide the panel along the bench</small>
+      </a>
+      <a href="desk/materials/studio/library/index.html?place=station&amp;support=rail&amp;light=platform">
+        <img loading="lazy" src="output/nocturne/scene-trial/native-platform.png" width="1536" height="1024" alt="">
+        <span>Station 3A on the railing</span><small>Inspect the fixed brackets in warm backlight</small>
+      </a>
+      <a href="desk/materials/studio/library/index.html?place=cuff&amp;support=bench">
+        <img loading="lazy" src="output/nocturne/bench-study/high-left.png" width="1536" height="1024" alt="">
+        <span>Wrist cuff on oak</span><small>Lower the camera to see the gap beneath the leather</small>
+      </a>
     </div>
   </section>
 </main>

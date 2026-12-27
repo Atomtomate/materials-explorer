@@ -100,7 +100,12 @@ def projection(scene, point):
 
 def configure(scene, job):
     scene.render.engine = 'CYCLES'
-    scene.cycles.device = 'CPU'
+    from cycles_device import configure as choose_device, select
+    if job.get('checkOnly'):
+        selection = select(job.get('backend'))
+    else:
+        selection = choose_device(scene, job.get('backend'))
+    job['backend'] = selection['backend']
     scene.cycles.seed = job['seed']
     scene.cycles.use_animated_seed = False
     scene.cycles.samples = job['samples']
@@ -124,6 +129,7 @@ def configure(scene, job):
     scene.unit_settings.scale_length = .001
     scene.unit_settings.length_unit = 'MILLIMETERS'
     scene.render.filepath = '//' + Path(job['output']).name
+    return selection
 
 
 def verify_packed():
@@ -240,7 +246,11 @@ def render(job):
         assert bpy.data.objects[scene['sourceCamera']].data.ortho_scale == job['camera']['spanMm']
         verify_packed()
         result['blendReopened'] = True
+        if not job.get('checkOnly'):
+            from cycles_device import configure as choose_device
+            choose_device(scene, job['backend'])
     if not job.get('checkOnly'):
+        result['backend'] = job['backend']
         scene.render.filepath = str(Path(job['output']).resolve())
         bpy.ops.render.render(write_still=True)
     Path(job['report']).write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')

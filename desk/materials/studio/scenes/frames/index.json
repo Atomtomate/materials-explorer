@@ -1,0 +1,576 @@
+{
+  "version": "nocturne.room-frames@1",
+  "scene": "nocturne.star-glass@1",
+  "sourceSHA256": "f43377fd5e4f8cf6617968602d510f52629c43b709e08582e3db90a557c44b48",
+  "renderer": "5.2.6 LTS",
+  "width": 1664,
+  "height": 936,
+  "samples": 28,
+  "fixed": {
+    "pieces": 1844,
+    "vertices": 276516,
+    "geometrySHA256": "b93df1f1992d716afe93c5d373b144f5a9873226e2f69676cc4bf851b4a4e934",
+    "contacts": {
+      "Lamp foot": {
+        "points": 64,
+        "maxAbsGapMm": 2e-7
+      },
+      "Left board": {
+        "points": 4,
+        "maxAbsGapMm": 2e-7
+      },
+      "Magnifying glass": {
+        "points": 192,
+        "maxAbsGapMm": 2e-7
+      },
+      "Right board": {
+        "points": 4,
+        "maxAbsGapMm": 2e-7
+      },
+      "Saucer foot": {
+        "points": 84,
+        "maxAbsGapMm": 2e-7
+      },
+      "Spun foot": {
+        "points": 160,
+        "maxAbsGapMm": 2e-7
+      }
+    },
+    "lampSaucerClearanceMm": 22.7693,
+    "framing": {
+      "glass": [
+        0.241792,
+        0.274457
+      ],
+      "cup": [
+        0.863887,
+        0.739403
+      ],
+      "atlas": [
+        0.711801,
+        0.805337
+      ],
+      "bulb": [
+        0.859347,
+        0.432061
+      ]
+    },
+    "eyeMm": [
+      0,
+      310,
+      1200
+    ],
+    "lensMm": 37.679424,
+    "shiftY": -0.1018242,
+    "exposureEV": 1,
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "seed": 23
+  },
+  "frames": {
+    "0615-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "06:15",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "d2df4ab2716f2f8f6613115f45a86179717f3ce2a39688d2f855148eb3d973ee",
+      "rgbSHA256": "ea3b2d081c30613cbafca2736289de1cc1965814666ab867eb6e575fe52e530e",
+      "webpSHA256": "320c250aba97ec5c401cddd3b35db3311cd97d8df325ce5c61bfd7b305bdd158"
+    },
+    "0000-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "00:00",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "4e1d4b4b560b20bbbdd76e22725556e012bf8877a176d8cb5bc3d4c0228b20ed",
+      "rgbSHA256": "4bae5ff1d756ec56149be00a13f0654f49134a3fafef89c99feb44875436862c",
+      "webpSHA256": "96b372046e410e2d066d238369220424207bbadc35fc1593d3a07fad217ead40"
+    },
+    "0000-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "00:00",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "6bf9532892dc3852928866cd548f4eafbaa130d7efc3d6d13340efa479ddcf88",
+      "rgbSHA256": "cdfd9149af5caa4b1f9fd44e816b1b9a88e06421c831d8326283d4063e0f1451",
+      "webpSHA256": "1eaf1d2be1f1fb6fef3294e6af2df0fd76cf2830848d4a0c1803c8ac54ec7a68"
+    },
+    "1945-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "19:45",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "88cdbcaae3a9adc3639ed14d7f81c7d19f049dc441bdda7d69383fe0ee78626b",
+      "rgbSHA256": "1479954939e9ed2b20de53f1024c399867b640e3f6ab50e3d4ed00a0a361b23a",
+      "webpSHA256": "28720d6547930a73c5bac5c700544fc28710136eb24b5d0b24ff297179c1a530"
+    },
+    "1200-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "12:00",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "ac57dff18ade15c3582da105e2b754147bb48e109acd26b0b820e534b375e910",
+      "rgbSHA256": "5544f2ac5824c2d93d1a69c64ca0ee0db229b8912e36b9dd2d3fc3a0e76fd77f",
+      "webpSHA256": "cb799f4318647c8ef28f35f2d78c094a94e2b11344c47f7c5c08768c27bf5bfa"
+    },
+    "1745-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "17:45",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "9f1df95e87c773d3f9e5e44de4d91274aca156424f9ccefe3276da9c6c6b4adb",
+      "rgbSHA256": "4781a682aa2b58896e018c11928cbe56a3547a563656d48d105f557b42f9b1d9",
+      "webpSHA256": "3d6e7783c47b5df057667664350b6604230135b860e911870e746e6728beb9cb"
+    },
+    "0545-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "05:45",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "a0438bb28884ec694b9a93dfc001a5d1299aa8830667a3d5b3b359d22345567e",
+      "rgbSHA256": "0fc412d092503102e64a469033db1f7081b74bbc9540dff4adc03d3c00baf0aa",
+      "webpSHA256": "00daa2f87d1cfcb57adccd17bf92a4b3165babcfe557c7af2d6dcb8911471b97"
+    },
+    "0900-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "09:00",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "ca4b53868c9c31b0df386f3db134dd50a941f20ad667a3d6f9e4bef0301d64a6",
+      "rgbSHA256": "e23f9fd1cc9373bfafde0e779e7e81d53e17337c12ad97cf2536037206754af2",
+      "webpSHA256": "ab200b568d6492fa37ac5268e2f12f842caccc8aa1a368f328ec0af7fee5ea3f"
+    },
+    "2015-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "20:15",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "5f5815cfc3389a5ed335793c99cdbf4d89e918e22065cc84ac0f538c0ba5ae29",
+      "rgbSHA256": "5d085f9f71dc42afb1acc0d2e8d4d611da8743bcfd70f700762a79a265f9c6c0",
+      "webpSHA256": "ab8b8f1506802e6a558555f6189083990f6e71d497c2ebeb90d0e73151743327"
+    },
+    "0430-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "04:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "d3b0ca5f1122ef8066bacfddaaceb44004fed292d99e52a425518e915f56faac",
+      "rgbSHA256": "322093b62ffaaff67bb579ebac94a77dfc9f7e11ef1c1dea0dc0cbb1200cabce",
+      "webpSHA256": "ba00e8188ed64a81816266c4b6c9e7a1930c3f2832380ece1eda5dae82eee69f"
+    },
+    "0515-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "05:15",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "26fed0659c35389f51644e4e550b0c28a854c180015199adfafe5b7149439556",
+      "rgbSHA256": "9c31514667d6bd4108169a1bee96ac66e3a40bed8cf0f5c467efc02cab4cd47c",
+      "webpSHA256": "b33d4cfc578bcdccea646b6c5a40d9e014bc232bab394d915ff79853f2eb5ed3"
+    },
+    "0730-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "07:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "96198938b1e9068a73654fd5e9678ed19bcb36207d2e5f4dbd22c3fde9a3f435",
+      "rgbSHA256": "0e0962da2692b7bda63f9f96bd29fe8181f8ead62150ced5c8aaf82b005e633f",
+      "webpSHA256": "6645e0fe11d1dd10c20392d929bdedc6309fc409db77b015f864baac216d554d"
+    },
+    "1030-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "10:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "409d97842081fdf9c5a3b2d50d0990d6e0b6adb2ea52c2aab50ff7cf4c0538ca",
+      "rgbSHA256": "58193377790a3804de3de1b2ca0b765d3e28ee0b8b599d1aed2641fd5f80992d",
+      "webpSHA256": "123281ce0f82601e0cef5bedbd09c146a666a1b575d305471d26eadcf1cfd190"
+    },
+    "1430-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "14:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "0f9f22499e6de52ae2d49dbd462fb4af9336006c9cecbf5e2d6dd0732f5b30ff",
+      "rgbSHA256": "5943eaf0a7340c406c9c77e92620a5f29b6eb52ebe09bf29c2d78ff3305bb89e",
+      "webpSHA256": "fab50fefa2f75774759acf973067da6fc50247b9c3569515433381f87c3dd9fb"
+    },
+    "1630-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "16:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "8f46a868b7cd54d66abf3a4c9528e2eee8759d7fb381dc6d3aebfacb8f6ed464",
+      "rgbSHA256": "3f1136af60829af7c5821a057253f52bb4e64d8de85b562145fdf43fff2cdc41",
+      "webpSHA256": "1cdc29ef2ffc53ebd13f7ce9e11e3e74d3590ca0f516980c09ae1154e80de091"
+    },
+    "1830-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "18:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "17273b2ba9c28680cf0b1e72e669ad41bed1d45f9ea8159c9045ce73c679a004",
+      "rgbSHA256": "5ed60b515384e3dd347d5b3ac70dc76416fc80cd60212f9fcc2b9f801110fd5b",
+      "webpSHA256": "279775c2c6953cb91c4f07243a52146a2f2486cd3c9e98f2847c54ae59a990f7"
+    },
+    "1915-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "19:15",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "01fe3638491a1fc35d2119f50f5429df0107b8289540d597b4ad0a81f2d79bee",
+      "rgbSHA256": "91308ef45270843e209d0d1aa93f191513886c021141f2255c8f4055e877986c",
+      "webpSHA256": "1c7e853361ecb1b9585aa8ddccc20a134f04fc04334a35cc7d7134b3d1c019ef"
+    },
+    "2100-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "21:00",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "d25ad480ce589d081ca0816d354fe009028430a77b26be224aa254c3a55b7ee8",
+      "rgbSHA256": "2dbec5e69aa31191a1edf3a91016d1979e0de761161caf4dd3efaf00769eb546",
+      "webpSHA256": "852bb906374b47962e0edbd9c0fd6cd7b778f091b08b52f02a679da066e28cca"
+    },
+    "2230-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "22:30",
+          "lamp": "auto"
+        },
+        "locks": []
+      },
+      "rigSHA256": "e340765cc5eab149f2d7743c6ec0931166c755da55dc59509ffb037af6e7a932",
+      "rgbSHA256": "1667fd2e169d9bcd5c57b5c206bdc20f877688496736f2f29ee56dd0fbcfb305",
+      "webpSHA256": "0ae8f490aaf464720e51f59e9ec435aee5cabb7c890957b5d78d352bc7dcddb4"
+    },
+    "0615-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "06:15",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "90296ecf9e87b7471aa527905d9e7490f183f1ed257f8d6074e393461e5f6270",
+      "rgbSHA256": "c8fa57d5e5cb02c76ab14775f63aca6eec43c1482fa2fa358abd34f229c3e870",
+      "webpSHA256": "24b57ef1b4640d16a918a64495716a0641f57d933447980ca1c65394ec0de182"
+    },
+    "1945-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "19:45",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "eb608c6b4594cb2c58a3e5a78c183051e45b507ba9054412eb84eea0af384dfa",
+      "rgbSHA256": "c0377eae04b5934366586b294a15f918dc0b8ff2463b39d4b6188df971034c5a",
+      "webpSHA256": "2eda8c48eb902801fee79434b26f968bb9e289bd24aefa001aacc604a6236a08"
+    },
+    "1200-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "12:00",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "4adfabdb18849216797ecd7a2f54630aa641a313c25a0ea4e9953651f9149757",
+      "rgbSHA256": "578e1cbcfd212c432ef55436ebec67f0c511091312f811d051b709b71e69717e",
+      "webpSHA256": "728dc122657654f82767829e9edca038c98daef7a3715ccae4952efaf2f01c97"
+    },
+    "1745-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "17:45",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "0f04f2f8806ba8f0fdacccc35613a6db8af8d5c53f9720b9439b362756d4e493",
+      "rgbSHA256": "d020dbedaaa1e633b6c93bc4ee6082477b543cdfab3e8bec708e99be28df61d8",
+      "webpSHA256": "311b28b9bb5dcc7b5d4258b0744d2ac96886ec8a767efe1ab457f6e120de4785"
+    },
+    "0545-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "05:45",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "d414dd1aab19b1fda5d408a188bfddd3a3453a3357d596c2519da127aee884c5",
+      "rgbSHA256": "1ea1a54dad47e81555e02d1c165987c44267b361e7731a6cd0bb2be2730f7cd3",
+      "webpSHA256": "11e830befb89c5490a80d74622e74c0a9836cfbc466610a399f09fa97f3c6d31"
+    },
+    "0900-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "09:00",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "c1cd9b78ec351924698f5885e3010067d0fca4ceb2b5c6762345a019e9d3ab42",
+      "rgbSHA256": "dd839f81bc465189882cd762329162078a96caeb5060534efce1b090f27d3e6c",
+      "webpSHA256": "b20f3d442e60fb8a11fdfab4449178d8a331708f8bfb69a8b15c7451db309181"
+    },
+    "2015-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "20:15",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "ef5faf165d4ff9ea5504e066bd730b1898960ac87f52a29f54bb0242a0f887a4",
+      "rgbSHA256": "e3854fdefda5d5f8618870b7cf9a4d8efad21e2b382296d9b6ebd4383854d41d",
+      "webpSHA256": "c4064476553eda003bd0cef7b16639bb73fa159b9dcb5245ccfb913f6f9a303f"
+    },
+    "0430-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "04:30",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "66bea8eb5d38f4ca0066ff0619659ac0692ff22c6c1efc743ef3e82a3af571e1",
+      "rgbSHA256": "803f1840b4ae3fbc004871387a92027ea2f30cb444dc0b06770ea9753ba8885f",
+      "webpSHA256": "2a075364b5e6ce5d02c8529acfe227bad0d92e8aa968a0a8e007dc7590274935"
+    },
+    "0515-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "05:15",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "f5cf8ab0ec0ebf161ecbe5ed59d1569115fdc8a84e7bacf5f27e9d85b583954d",
+      "rgbSHA256": "68ca9f19943fb4d5c47aa57a3b17367e02ca412759b9a324daedb8a3d8a0c470",
+      "webpSHA256": "7808ab26b1193803bcdad1756871bdc1809d646d4dbdea01713b1f65b5f85a44"
+    },
+    "0730-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "07:30",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "b000994da82c9004ab0588c139351efa930bb3e4296d93c81b058d54f4b905c4",
+      "rgbSHA256": "d1c5c5c890e5c286ce5c8a1d7b2323476e6009a7aae03edbf46e0838ba8df81c",
+      "webpSHA256": "ba37fb34d004ad9468a6a2953e0bbe92571c19aea57fad6b69235ffd8bd0febd"
+    },
+    "1030-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "10:30",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "dca4e8f0bbb0c4cfdc343df65931063146e8c8155c2708e339f55e62ee1c412b",
+      "rgbSHA256": "c2083a18c0e7fa8d7910133f3219e6eb2eb6873f7f3c62e9f5cc0d47ac70aeae",
+      "webpSHA256": "96f4006269d0c16729a29c9fa61eefd0c3d2615e0722e582fab416f93536aad9"
+    },
+    "1430-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "14:30",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "9138938a51cf416c050fbfd68575d0dbceed159313d4d1c711083cdd5991be9f",
+      "rgbSHA256": "db9bcd5296e018f0a8ecef83c2e972c9b00660efaba66ee2994f2626f43b2206",
+      "webpSHA256": "b1899ff84989665003dd192ca9779720b803f15e5fa985eacf91e518a1992f8e"
+    },
+    "1630-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "16:30",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "311c33ccaa893759e0aa66bc61e3c66abb87b9a570d513b7e036435df0637e48",
+      "rgbSHA256": "829503a7090b4a606758943e4cfe440f1faff02cdb3525731aff88a18de5a08d",
+      "webpSHA256": "457e8a2ae1bb2eba7b336c16d8c54741b40dbfc12e8faa9d40164f7ba1657463"
+    },
+    "1830-on": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "18:30",
+          "lamp": "on"
+        },
+        "locks": []
+      },
+      "rigSHA256": "43cb3d524d80e63f6ae0abc0a96d8bd9b267eeb42db7de3281c963f0f2f2e0fa",
+      "rgbSHA256": "abdd01995c25c842b97d02475de8ca2853932ae3c25d1cfae561c6e741a7bf14",
+      "webpSHA256": "26c4db482689d20d995770591476f6c838a66e73bd763ac04b0cc74fbacea8d1"
+    },
+    "1915-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "19:15",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "d028916983f24d117475bd7b3877c4c159a15ef8739729a8b075142ef88b421d",
+      "rgbSHA256": "97ee9d55d7f00bd2c535121feb00a26b01e35303c021b9d15ea2d4a1fd69fb76",
+      "webpSHA256": "5b9c7f8396e3f00ca4c9954d4faccff3257a66b5b309ea4d587c58669b7fe606"
+    },
+    "2100-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "21:00",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "25e13aa51f3c3fce856cd2b583702be96499d25624f1bfef77829dfc24517a28",
+      "rgbSHA256": "ad75d164a6c542f4c86e37084fc3600d82323247a29624d515ce71fca4ae93ea",
+      "webpSHA256": "6c395bb3dcc4e3baf989800d47a74966839747e6d90f514f971a819b813c7c0e"
+    },
+    "2230-off": {
+      "document": {
+        "model": "nocturne.room@1",
+        "scene": "nocturne.star-glass@1",
+        "mood": {
+          "time": "22:30",
+          "lamp": "off"
+        },
+        "locks": []
+      },
+      "rigSHA256": "7ffe08d763bdfa66ebc7c9f6ca9e4d678acbc7ff5e69a52e002d3d4cf22a5b9e",
+      "rgbSHA256": "fab1ddc5e52cdcdf65e5651d7116782c3c01299e65cea4d0e48f180c19b65818",
+      "webpSHA256": "163306a140e6cb8362ff130dd82c409b1a3ac8f00c99f06cdab8b00b541c4239"
+    }
+  }
+}

@@ -132,7 +132,7 @@ def run(job):
             "lighting": lighting, "projection": projection, "reading": gauge["reading"],
             "width": scene.render.resolution_x, "height": scene.render.resolution_y,
             "samples": scene.cycles.samples, "seed": scene.cycles.seed,
-            "renderer": {"engine": scene.render.engine, "device": scene.cycles.device,
+            "renderer": {"engine": scene.render.engine, "device": job.get("backend", scene.cycles.device),
                          "blender": bpy.app.version_string, "viewTransform": scene.view_settings.view_transform,
                          "look": scene.view_settings.look, "denoise": scene.cycles.use_denoising}}
 

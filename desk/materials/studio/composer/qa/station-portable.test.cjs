@@ -56,6 +56,7 @@ test('a fresh three-model copy exports the exact four station views without work
   }
   const cli=(method,params,cwd=studio)=>run(cwd,['composer/cli.cjs',method,'-'],params);
   const discovery=cli('describe',{model});
+  assert.ok(!Object.hasOwn(discovery,'concepts'));
   assert.deepEqual(discovery.models,['nocturne.cabinet@1','nocturne.scene@1',model]);
   assert.deepEqual(discovery.hosts,['station']);
   assert.ok(discovery.components.includes('lamp'));

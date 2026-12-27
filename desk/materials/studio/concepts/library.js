@@ -1,0 +1,424 @@
+/* One vocabulary for the offline viewer, the gallery and Node callers. */
+(() => {
+  'use strict';
+  const groups = {
+    surface: 'Give surfaces detail',
+    light: 'Shape light and shadow',
+    reflection: 'Control reflections',
+    world: 'Build a landscape',
+    air: 'Show air and motion',
+    camera: 'Direct the eye'
+  };
+
+  // IDs follow the creators’ caption order. Different wording can name the same technique.
+  const sources = {
+    rally: {
+      title: 'Snow rally', author: '@holcdenis', url: 'https://www.instagram.com/reel/DhbFapateJF/',
+      terms: {
+        noise: 'Procedural noise', normals: 'Normal maps', roughness: 'Roughness',
+        occlusion: 'Ambient occlusion', hdri: 'HDRI sky', shadows: 'Soft shadows',
+        planar: 'Planar reflection', scattering: 'Subsurface scattering', particles: 'Particles',
+        volume: 'Volumetric light', blur: 'Motion blur', grade: 'Color grade'
+      }
+    },
+    jet: {
+      title: 'Jet flight', author: '@twentyai.xyz', url: 'https://www.instagram.com/reel/DhZoMfENj_c/',
+      terms: {
+        pbr: 'PBR materials', terrain: 'Ridged fractal terrain', foliage: 'Procedural foliage',
+        particles: 'Particle simulation', city: 'Procedural city', ssr: 'Screen-space reflections',
+        ocean: 'Ocean wave spectrum', vapor: 'Ray-marched vapor', clouds: 'Volumetric clouds',
+        rays: 'God rays', anamorphic: 'Anamorphic lens'
+      }
+    }
+  };
+
+  const examples = {
+    cabinet: { title: 'Music cabinet', concepts: ['lighting', 'specular', 'contact'] },
+    cuff: { title: 'Wrist cuff', concepts: ['pbr', 'roughness', 'wear'] },
+    dial: { title: 'Volume dial', concepts: ['shading', 'hierarchy', 'specular'] }
+  };
+
+  const concepts = [
+    {
+      id: 'roughness', title: 'Roughness', group: 'surface', aliases: 'gloss shiny matte too polished dull',
+      need: 'Soften a sharp glint',
+      cues: ['too shiny', 'too glossy', 'glossy', 'shiny', 'mirror finish', 'satin', 'dull', 'matte', 'polished', 'shine', 'harsh highlights', 'reflective', 'gloss', 'mirror smooth', 'glossy finish', 'muted reflections', 'glaze', 'satin finish', 'sheen'],
+      apply: 'Adjust reflection width with roughness, holding the material and light fixed. Use local overrides to separate polished and satin parts.',
+      verify: 'Does the highlight spread or tighten without recoloring the surface or changing adjacent parts?',
+      description: 'A tight glint makes brass look polished. Rougher brass spreads that light over a wider area.',
+      prompt: 'Vary only the roughness of the brass gauge housing from polished to satin. Keep the light, wear and buckles fixed.',
+      check: 'Watch the bright arc around the dial spread out. The two buckles should stay sharp.',
+      related: ['pbr', 'textures', 'shadows', 'specular'],
+      study: ['Edit gauge roughness', '../library/index.html?tool=finish&field=gauge.roughness']
+    },
+    {
+      id: 'pbr', title: 'PBR materials', group: 'surface', aliases: 'physically based rendering metallic metalness alloy plastic',
+      need: 'Make metal read as metal',
+      cues: ['plastic', 'plasticky', 'fake metal', 'realistic materials', 'metal', 'metallic', 'physically based', 'alloy', 'brass', 'copper', 'nickel', 'chrome', 'pbr', 'metalness', 'feels real', 'look real', 'feel real', 'realism', 'photorealistic', 'believable materials', 'ceramic', 'steel', 'iron', 'gold', 'silver'],
+      apply: 'Choose the material family and its response to light before tuning the finish. Separate exposed metal from paint, oxide and other coatings.',
+      verify: 'Under a second light, can you still distinguish metal from the surrounding nonmetal surfaces?',
+      description: 'Physically based rendering describes how a surface responds to light. Bare metal tints its reflections, while leather gets much of its color from scattered light.',
+      prompt: 'Use PBR materials for the gauge. Swap the brass case for nickel, keeping the leather, roughness, lighting and brass buckles unchanged.',
+      check: 'Compare the color of the case with the buckles. The nickel loses the warm tint while the buckles keep it.',
+      related: ['roughness', 'textures', 'specular', 'shading'],
+      study: ['Compare shared alloys', '../library/index.html?study=shared-alloy']
+    },
+    {
+      id: 'textures', title: 'Texture maps', group: 'surface', aliases: 'albedo base colour color UV grain wood channels packed maps',
+      need: 'Line up grain and gloss',
+      cues: ['texture', 'grain', 'timber', 'wood', 'wooden', 'leather', 'map channels', 'textured', 'albedo', 'uvs', 'surface maps', 'base color', 'base colour', 'uv', 'material maps', 'tactile', 'fabric', 'weave', 'embroidery', 'textile'],
+      apply: 'Align the scale, crop and orientation of the surface maps. Read base color as color data and physical property maps as linear data.',
+      verify: 'Do scratches and grain line up across channels, with no baked highlight that stays put under a moving light?',
+      description: 'Several images can describe the same patch of timber. One supplies its color, another tells the shader where a reflection should break up.',
+      prompt: 'Use aligned texture maps for the tabletop. Read base color as sRGB and roughness as linear data. Match the crop, grain direction and physical scale across channels.',
+      check: 'Trace a scratch from color to roughness. The marks should line up even where their brightness differs.',
+      related: ['height', 'normals', 'roughness', 'wear'],
+      study: ['Inspect wood and brass maps', '../studies.html#textures']
+    },
+    {
+      id: 'normals', title: 'Normal maps', group: 'surface', aliases: 'surface normals grain pores relief tangent space',
+      need: 'Catch light on fine scratches',
+      cues: ['pores', 'fine detail', 'fine scratches', 'tangent space', 'normal map', 'fine grooves', 'normals', 'scratch', 'scratches', 'hairline', 'fine lines', 'stitching', 'micro detail', 'catch the light'],
+      apply: 'Use fine changes in surface normals for detail that should catch light without changing the silhouette. Match tangent orientation to the surface.',
+      verify: 'Does a raking light reveal believable relief without flipped grooves or seams?',
+      description: 'A normal map tilts the direction used for shading at each point. Fine scratches catch moving light while the outline of the board stays straight.',
+      prompt: 'Add a subtle tangent-space normal map to the timber. Match its orientation to the grain and rake a light across it to check the grooves.',
+      check: 'The blue and purple map encodes directions. Check the ridges around the knot against the color map before turning or mirroring the board.',
+      related: ['height', 'textures', 'lighting'],
+      study: ['Inspect the Normal GL channel', '../catalog/index.html#Wood098']
+    },
+    {
+      id: 'height', title: 'Height maps', group: 'surface', aliases: 'bump displacement relief wood depth',
+      need: 'Give grain depth',
+      cues: ['embossed', 'engraved', 'carved', 'relief', 'displacement', 'bump', 'deep grooves', 'raised grain', 'embossing', 'engraving', 'height field', 'grooves', 'carving'],
+      apply: 'Use height for relief, choosing bump shading for shallow features and displacement only when the edge needs to move.',
+      verify: 'Are deep cuts recessed and raised edges proud at the intended scale?',
+      description: 'A grayscale map records relative height. A bump shader reads its slopes to shade fine relief. Displacement can move the surface itself.',
+      prompt: 'Drive a shallow bump from the timber height map. Keep the plank edge straight and reserve geometric displacement for deep chips.',
+      check: 'Compare the light and dark fibers with the colored grain. Confirm the height convention before treating a dark cut as a groove.',
+      related: ['normals', 'textures', 'noise'],
+      study: ['Compare height channels', '../studies.html#textures']
+    },
+    {
+      id: 'wear', title: 'Wear masks', group: 'surface', aliases: 'damage polish scratches dirt ageing aging patina',
+      need: 'Show where hands have rubbed',
+      cues: ['weathered', 'worn', 'handled', 'wear', 'patina', 'scratched', 'aged', 'ageing', 'tarnished', 'grimy', 'scuffed', 'distressed', 'damaged', 'vintage', 'antique', 'oxidized', 'dirty', 'erosion', 'chipped', 'scrapes'],
+      apply: 'Place polish, scratches and deposits according to handling and exposure. Keep protected regions distinct from contact areas.',
+      verify: 'Does the wear pattern explain how someone uses the object?',
+      description: 'A mask limits wear to places where hands rub or deposits collect. This gives neighboring parts different histories under the same light.',
+      prompt: 'Use a wear mask to polish the raised brass rim and retain dark deposits in protected seams. Leave the straps and buckles alone.',
+      check: 'Look for variation along the rim and in the grooves. An even coat of grime would hide the difference.',
+      related: ['roughness', 'noise', 'textures'],
+      study: ['Edit gauge wear', '../library/index.html?tool=finish&field=gauge.wear']
+    },
+    {
+      id: 'scattering', title: 'Subsurface scattering', group: 'surface', aliases: 'SSS translucent snow wax skin glow',
+      need: 'Pass light through thin edges',
+      cues: ['sss', 'waxy', 'wax', 'translucent', 'thin edges', 'backlit snow', 'skin', 'light through wax', 'subsurface', 'milky', 'translucency'],
+      apply: 'Let a small amount of light diffuse through the material. Tie the scattering distance to its thickness and the scale of the object.',
+      verify: 'Do thin backlit edges soften while deep recesses retain shadow?',
+      description: 'Light can enter a material, scatter and leave nearby. This softens shadow edges inside wax, snow or skin, especially near thin backlit edges.',
+      prompt: 'Give the snow a short subsurface scattering distance. Let warm light through thin ridges and preserve the cool shadows in deep tracks.',
+      check: 'Look for light spreading just inside the shadowed edge. A halo outside the silhouette would suggest bloom.',
+      related: ['volume', 'shadows', 'pbr']
+    },
+    {
+      id: 'lighting', title: 'Lighting', group: 'light', aliases: 'key fill direction window lamp illumination cabinet highlights',
+      need: 'Bring out a flat shape',
+      cues: ['looks flat', 'feels flat', 'flat lighting', 'flat shape', 'key light', 'fill light', 'relight', 'daylight', 'backlight', 'backlit', 'light direction', 'window light', 'lamplight', 'illumination', 'too dark', 'lighting', 'light', 'side light', 'from the side', 'rim light', 'sunlight', 'dusk', 'sunset', 'sunrise', 'flat looking', 'too bright', 'overexposed', 'underexposed', 'too dim', 'bright lights', 'lamp light', 'studio light', 'add depth', 'relighting'],
+      apply: 'Establish the main light direction first. Use fill to reveal the shadow side while keeping a readable difference between planes.',
+      verify: 'Can you read the form and locate the light without relying on surface decoration?',
+      description: 'The angle, size and color of a light shape what stands out. Try another lighting rig before changing a finish that looks flat.',
+      prompt: 'Show the same music cabinet in cool window light and warm lamplight. Lock the camera, glass and brass finish between views.',
+      check: 'Follow the window across the dial glass and the shadows beneath the drawer pulls. The cabinet stays in place.',
+      related: ['shadows', 'hdri', 'specular', 'grade'],
+      study: ['Edit cabinet lighting', '../index.html?part=scene&field=scene.lighting']
+    },
+    {
+      id: 'shadows', title: 'Soft shadows', group: 'light', aliases: 'hard penumbra area light source size',
+      need: 'Soften hard shadow edges',
+      cues: ['soft shadow', 'hard shadow', 'harsh shadow', 'sharp shadow', 'shadow edge', 'penumbra', 'source size', 'area light', 'soft light', 'shadows', 'cast shadows', 'shadow softness', 'harsh shadows', 'diffuse shadows', 'blurred shadows'],
+      apply: 'Change the apparent size of the light to tune the shadow edge. Let it soften with distance from the caster.',
+      verify: 'Is the edge tighter at the point of contact than farther from it?',
+      description: 'A wider light can reach around an edge from more directions. The transition from light to shade grows softer as the shadow falls farther from the object.',
+      prompt: 'Increase the key light’s width at a fixed distance and power. Soften the cast shadow while keeping a narrow dark seam where the strap meets the surface.',
+      check: 'Compare the edges under the cuff. The larger light also widens the reflection in the glass.',
+      related: ['contact', 'lighting', 'roughness'],
+      study: ['Change the source size', '../library/index.html?tool=light&field=light.sizeMm']
+    },
+    {
+      id: 'contact', title: 'Contact shadows', group: 'light', aliases: 'floating ground weight gap joint seat cast shadow',
+      need: 'Ground a floating object',
+      cues: ['floating', 'floats', 'hovering', 'detached', 'grounded', 'grounding', 'weightless', 'pasted on', 'sits on', 'sit on', 'contact', 'gap underneath', 'float', 'hover', 'sit convincingly', 'sit flush', 'feel heavy', 'weight', 'on the ground', 'anchored', 'attach', 'unattached', 'attached', 'hovering above', 'anchor'],
+      apply: 'Check the physical fit against the supporting surface. Place a short shadow at the contact and let the rest of the cast shadow follow the light.',
+      verify: 'When the object moves, does the dark seam stay only where the surfaces meet?',
+      description: 'A tight shadow at the point of contact helps a fitting feel attached. As the handle lifts, the gap grows and the cast shadow moves away.',
+      prompt: 'Seat the brass feet against the drawer. Cast a close shadow at each foot and let the swinging grip cast a separate shadow that moves as it lifts.',
+      check: 'Track the mounting feet as the grip rises. A painted outline would follow the grip everywhere.',
+      related: ['occlusion', 'shadows', 'camera'],
+      study: ['Lift the drawer pull', '../reflections/contact.html']
+    },
+    {
+      id: 'occlusion', title: 'Ambient occlusion', group: 'light', aliases: 'AO SSAO ORM corners crevices seams depth',
+      need: 'Darken sheltered corners',
+      cues: ['ao', 'ssao', 'cavity', 'crevices', 'dark corners', 'recesses', 'joints', 'seams', 'indirect light', 'occlusion', 'cracks', 'nooks', 'corner shading', 'contact darkening', 'ambient shadows'],
+      apply: 'Reduce indirect light in sheltered corners over a short distance. Preserve exposed surfaces and direct highlights.',
+      verify: 'Are recesses clearer without a dirty outline or a second layer of the same shadow?',
+      description: 'A recess sees less of the surrounding light than an open face. An occlusion map estimates that loss of indirect light.',
+      prompt: 'Use restrained ambient occlusion in the joints. Keep the open faces clear and avoid darkening the direct highlight or counting the same shadow twice.',
+      check: 'Look between the spheres and along the wall. For a counterexample, the amber burl map stores occlusion in solid white across its red channel. It adds no shading.',
+      related: ['contact', 'textures', 'lighting'],
+      study: ['Inspect the amber burl ORM map', '../catalog/index.html#amber']
+    },
+    {
+      id: 'hdri', title: 'HDRI sky', group: 'light', aliases: 'panorama environment map image based lighting HDR IBL',
+      need: 'Light an object from its surroundings',
+      cues: ['hdri', 'ibl', 'sky lighting', 'panorama', 'environment lighting', 'environment map', 'surroundings'],
+      apply: 'Use a directional environment to illuminate the scene and supply reflections. Rotate it to place bright and dark regions deliberately.',
+      verify: 'Do the reflections and light direction agree on glossy and diffuse objects?',
+      description: 'A high dynamic range panorama surrounds the object with directional light. The sky outdoors and bright windows indoors both give polished metal something to reflect.',
+      prompt: 'Light the brass with an HDRI sky. Rotate the panorama until the bright band describes the curve without crossing the lettering. Keep exposure fixed.',
+      check: 'These indoor panoramas use the same principle. Compare the room in the mirror sphere, its softer reflection in brass and the broad light on matte gray.',
+      related: ['specular', 'lighting', 'roughness'],
+      study: ['Inspect the room lighting', '../reflections/index.html#sources']
+    },
+    {
+      id: 'specular', title: 'Specular reflection', group: 'reflection', aliases: 'glare highlights glass metal shiny hot spot',
+      need: 'Shape glare on a curve',
+      cues: ['glare', 'glint', 'glints', 'highlight', 'highlights', 'hot spot', 'hotspot', 'reflections', 'reflection', 'glossy', 'gloss', 'sparkle', 'specular', 'reflecting', 'reflected', 'reflect', 'neon', 'catch light', 'dazzling'],
+      apply: 'Position a bright or dark reflection to describe the contour. Shift the light or viewpoint to move glare away from important details.',
+      verify: 'Does the contour read without a hot spot hiding the focal detail at a second angle?',
+      description: 'A bright strip on a curve is often an image of its surroundings. A light card adds a bright band and a dark flag cuts one out.',
+      prompt: 'Shape the specular reflection on the pull with a tall light card and a dark flag. Preserve the alloy and keep the handle distinct from its backplate.',
+      check: 'Trace the curved grip under the two lighting setups. A clean change from light to dark makes its round section easier to read.',
+      related: ['roughness', 'hdri', 'pbr', 'planar'],
+      study: ['Compare the lighting setups', '../reflections/index.html#cards/handle/control']
+    },
+    {
+      id: 'planar', title: 'Planar reflection', group: 'reflection', aliases: 'lake mirror flat water wet road',
+      need: 'Mirror a scene on a lake',
+      cues: ['mirror', 'mirrored', 'calm water', 'still water', 'lake', 'puddle', 'wet road', 'mirror like', 'flat reflection', 'planar', 'wet asphalt', 'wet pavement', 'wet street', 'reflective floor'],
+      apply: 'For a broad flat reflector, use a view mirrored about its plane and clip the hidden side. Add surface distortion only where needed.',
+      verify: 'Does the reflection meet the object at the surface and survive camera movement?',
+      description: 'A mirrored camera can render a second view across a flat plane. A still lake can then show scenery beyond the main camera’s frame.',
+      prompt: 'Use a planar reflection for the still lake. Mirror the camera across the waterline, clip geometry below the plane and disturb the reflection only with small ripples.',
+      check: 'Check the base of the reflected ridge against the shore. Large waves break the assumption of a single flat mirror.',
+      related: ['ssr', 'ocean', 'specular']
+    },
+    {
+      id: 'ssr', title: 'Screen-space reflections', group: 'reflection', aliases: 'SSR water wet missing edge screen space',
+      need: 'Reflect nearby objects in real time',
+      cues: ['ssr', 'screen space', 'off screen', 'missing reflection', 'real time reflections', 'screen edge', 'screen space reflection', 'reflection cuts off'],
+      apply: 'Use visible depth and color for local reflections. Fade unreliable samples into another reflection source at screen edges and occlusions.',
+      verify: 'Do reflected objects persist or fade plausibly as they leave the frame?',
+      description: 'A screen-space reflection searches the visible depth and color buffers. It can pick up nearby detail but loses objects hidden from the camera.',
+      prompt: 'Add screen-space reflections to the water. Fade uncertain hits near the frame edge into an environment reflection, then pan past the shoreline to test the transition.',
+      check: 'The sun leaves the frame in the second view. Its reflection vanishes without another source of color to fill the gap.',
+      related: ['planar', 'hdri', 'ocean']
+    },
+    {
+      id: 'noise', title: 'Procedural noise', group: 'world', aliases: 'repetition random variation texture breakup seed fractal',
+      need: 'Break up a repeating pattern',
+      cues: ['repetitive', 'repeating', 'tiled', 'tiling', 'repeats', 'too uniform', 'too smooth', 'variation', 'irregular', 'noise', 'snowdrifts', 'less regular', 'repeated', 'break up', 'procedural variation'],
+      apply: 'Break up repetition with seeded variation at the scale of the subject. Layer weaker fine detail over the larger pattern.',
+      verify: 'Does the variation stay attached as the view changes, with the main shapes still legible?',
+      description: 'A repeatable function can vary height, color or density across space. Broad changes set the shape and finer layers break up regular edges.',
+      prompt: 'Layer seeded procedural noise at two scales. Use broad rolls for the snowdrifts and weaker fine detail for the crust. Keep the track smooth.',
+      check: 'Follow the skyline. The smaller variations should preserve the main hills and stay fixed when the camera moves.',
+      related: ['terrain', 'height', 'wear', 'clouds']
+    },
+    {
+      id: 'terrain', title: 'Ridged fractal terrain', group: 'world', aliases: 'mountains ridge valley landscape heightfield',
+      need: 'Form sharp mountain crests',
+      cues: ['ridgelines', 'mountains', 'mountain', 'landscape', 'terrain', 'valley', 'ridges', 'hills', 'peaks', 'mountainous', 'cliffs', 'coastline', 'landforms'],
+      apply: 'Establish the landform and route, then layer progressively finer ridges. Control height around places that need a usable surface.',
+      verify: 'Is the silhouette recognizable at a distance, with plausible slopes near the route?',
+      description: 'Folding noise around a center value creates sharp crests. Combining several scales produces smaller spurs along the larger mountain ranges.',
+      prompt: 'Build ridged fractal terrain with a few broad peaks and progressively weaker ridges. Flatten the valley floor along the route.',
+      check: 'Look for crests that branch at several sizes. Uniform sawteeth will make the mountain range look like a fence.',
+      related: ['noise', 'height', 'foliage']
+    },
+    {
+      id: 'foliage', title: 'Procedural foliage', group: 'world', aliases: 'trees forest vegetation grass scatter instancing',
+      need: 'Scatter trees in clusters',
+      cues: ['trees', 'pine', 'pines', 'forest', 'vegetation', 'grass', 'woodland', 'plants', 'foliage', 'canopy', 'bushes', 'leaves', 'jungle'],
+      apply: 'Group vegetation by slope and exposure. Vary scale within groups and leave clearings along important sightlines.',
+      verify: 'Are there convincing gaps, clusters and changes in density without a visible grid?',
+      description: 'Placement rules can scatter related plants in clusters. Slope, altitude and moisture help decide where a forest opens into a clearing.',
+      prompt: 'Scatter instanced pines in irregular groups on gentle slopes. Vary their size, keep the shoreline clear and thin the forest above the tree line.',
+      check: 'Check the empty spaces between trees. There should be clearings as well as clumps, with no regular rows.',
+      related: ['terrain', 'noise', 'city']
+    },
+    {
+      id: 'city', title: 'Procedural city', group: 'world', aliases: 'buildings streets blocks skyline urban',
+      need: 'Vary a skyline by district',
+      cues: ['city', 'skyline', 'urban', 'buildings', 'streets', 'town', 'cityscape', 'skyscrapers'],
+      apply: 'Set the street and block layout first. Cluster heights by district and reserve a few distinct landmarks.',
+      verify: 'Can you identify districts and follow the route at the intended viewing distance?',
+      description: 'Rules for streets, lots and building heights turn a small set of parts into districts with distinct silhouettes.',
+      prompt: 'Lay out a procedural waterfront city in blocks. Keep a low quay, cluster taller towers near the station and leave streets open to the water.',
+      check: 'Look for a few recognizable landmarks and gaps between blocks. Random height alone makes every district look alike.',
+      related: ['foliage', 'noise', 'hierarchy']
+    },
+    {
+      id: 'ocean', title: 'Ocean wave spectrum', group: 'world', aliases: 'sea water waves wind ripples swell',
+      need: 'Layer ripples over swells',
+      cues: ['ocean', 'sea', 'swells', 'waves', 'ripples', 'choppy water', 'surf', 'stormy sea', 'choppy ocean', 'coastal water'],
+      apply: 'Distribute wind energy across long swells and short ripples. Use the large waves for shape and fine chop to break up reflections.',
+      verify: 'Is there a coherent wind direction without a single repeating wave?',
+      description: 'A wave spectrum distributes energy across wavelengths and directions. Long swells move the silhouette while short ripples break the sun into glints.',
+      prompt: 'Build a wind-driven ocean wave spectrum with long swells and smaller directional chop. Keep the distant horizon steady and break up the reflection in the foreground.',
+      check: 'Look for several scales moving in a consistent wind direction. A single repeated sine wave reads as a pattern.',
+      related: ['planar', 'ssr', 'normals']
+    },
+    {
+      id: 'volume', title: 'Volumetric light', group: 'air', aliases: 'fog steam haze mist atmosphere scattering lighting',
+      need: 'Reveal depth with mist',
+      cues: ['steam', 'mist', 'misty', 'haze', 'hazy', 'fog', 'foggy', 'atmosphere', 'atmospheric', 'volumetric lighting', 'light in the air', 'atmospheric depth', 'volumetric', 'smoke', 'diffuse mist', 'light through fog', 'suspended in the air'],
+      apply: 'Use directional light through a restrained scattering medium to separate depth layers. Keep the line of sight to the subject clear.',
+      verify: 'Does the air reveal depth without washing out the subject?',
+      description: 'Light scattered by mist makes the space between objects visible. Backlight can separate a silhouette from the background even when its front stays dark.',
+      prompt: 'Backlight a thin volume of steam behind the signal panel. Keep the air in front of the pointer clear and hold lens power and camera position fixed.',
+      check: 'The station changes its whole environment, including light and air. To isolate steam, hold the light fixed and vary medium density.',
+      related: ['rays', 'vapor', 'clouds', 'lighting'],
+      study: ['Compare light and steam', '../library/index.html?study=station-light']
+    },
+    {
+      id: 'rays', title: 'God rays', group: 'air', aliases: 'crepuscular shafts sunbeams light beams',
+      need: 'Send shafts through gaps',
+      cues: ['sunbeams', 'sun rays', 'light shafts', 'sun shafts', 'beams', 'rays', 'shafts of light', 'crepuscular', 'light rays', 'shafts', 'sun streaks'],
+      apply: 'Send directional light through a few openings into scattering air. Anchor each visible shaft to a gap and a common light direction.',
+      verify: 'Can you trace the shafts back to plausible openings with shadow between them?',
+      description: 'Gaps in clouds or trees let sunlight through in shafts. Scattering in the intervening air makes the lit paths stand out against neighboring shadows.',
+      prompt: 'Let a low sun break through cloud gaps into light haze. Align the god rays with those gaps and soften their edges as they cross the valley.',
+      check: 'Trace each shaft toward the light. The dark spaces between beams give the bright paths their shape.',
+      related: ['volume', 'clouds', 'foliage']
+    },
+    {
+      id: 'clouds', title: 'Volumetric clouds', group: 'air', aliases: 'sky cloud cover billows weather',
+      need: 'Give clouds depth',
+      cues: ['clouds', 'cloudy', 'overcast', 'storm clouds', 'cloud cover', 'stormy sky', 'cloud layer', 'billowing'],
+      apply: 'Build broad cloud masses with shaded interiors, thinner sunlit edges and openings that support the composition.',
+      verify: 'Do overlapping masses retain depth from another viewpoint?',
+      description: 'A three-dimensional density field gives clouds depth. Sunlit edges, shaded interiors and gaps change as a camera flies alongside them.',
+      prompt: 'Build a broken layer of volumetric clouds with broad shaded cores, soft sunlit edges and a clear corridor above the valley.',
+      check: 'Look for a few connected masses with open sky between them. Check for depth from a second viewpoint.',
+      related: ['noise', 'vapor', 'rays']
+    },
+    {
+      id: 'vapor', title: 'Ray-marched vapor', group: 'air', aliases: 'raymarching vapour fog mist wisps condensation',
+      need: 'Build wisps of fog',
+      cues: ['vapor', 'vapour', 'wisps', 'wisp', 'wispy', 'condensation', 'ray marching', 'ray marched', 'fog bank', 'low fog'],
+      apply: 'Sample a varying density along view rays, accumulating light and attenuation up to the nearest opaque surface.',
+      verify: 'Do wisps obscure distant detail smoothly, without bands or leaking through the foreground?',
+      description: 'A ray marcher samples air at intervals along the view ray. Accumulated scattering and absorption give even a thin trail of vapor a sense of thickness.',
+      prompt: 'Ray-march a low bank of vapor across the lake. Vary its density along the shore, stop at opaque surfaces and keep the foreground clear.',
+      check: 'Thicker wisps should hide more of the far bank. Check for stripes where the sample steps are too large.',
+      related: ['volume', 'noise', 'clouds']
+    },
+    {
+      id: 'particles', title: 'Particle simulation', group: 'air', aliases: 'particles spray dust snow sparks emitter',
+      need: 'Throw up spray or dust',
+      cues: ['spray', 'sparks', 'dust', 'debris', 'snowfall', 'snowflakes', 'particle', 'particles', 'splash', 'snow rally', 'snow spray', 'rain', 'raindrops', 'flecks', 'embers', 'flurries'],
+      apply: 'Emit small elements from a visible source. Tie velocity, spread, drag and lifetime to the force that releases them.',
+      verify: 'Can you identify the origin and direction of the motion from the distribution of particles?',
+      description: 'Small points with position, velocity and lifetime can describe snow, dust or spray. Their paths show the direction and speed of the force that released them.',
+      prompt: 'Emit a short burst of particles where the runner strikes the snow. Carry them downwind, let gravity bend their paths and fade them before they disappear.',
+      check: 'The spray should start at a clear point of contact. Larger flecks settle while finer ones travel farther.',
+      related: ['blur', 'vapor', 'noise']
+    },
+    {
+      id: 'blur', title: 'Motion blur', group: 'air', aliases: 'speed shutter streaks velocity panning',
+      need: 'Suggest speed',
+      cues: ['fast', 'speed', 'motion', 'moving', 'streaks', 'shutter', 'panning', 'velocity', 'blur', 'high speed', 'sense of speed', 'action shot'],
+      apply: 'Use exposure time and relative screen motion to control streaks. Keep the tracked subject and any fixed overlay readable.',
+      verify: 'Do the streaks follow motion and respect depth boundaries?',
+      description: 'Movement during an exposure leaves a streak. When the camera tracks a subject, nearby scenery can streak past while the subject stays sharp.',
+      prompt: 'Track the moving subject and add directional motion blur to the passing foreground. Keep the distant ridgeline legible and the interface sharp.',
+      check: 'Compare the near trees with the distant hills. Blur should follow screen motion and grow with distance traveled during the exposure.',
+      related: ['particles', 'camera', 'hierarchy']
+    },
+    {
+      id: 'camera', title: 'Camera angle', group: 'camera', aliases: 'view tilt perspective composition framing glare readability zoom close-up macro magnification',
+      need: 'Choose a view that shows the fit',
+      cues: ['angle', 'framing', 'perspective', 'viewpoint', 'camera', 'low view', 'high view', 'composition', 'cropped', 'foreshortening', 'view', 'viewing angle', 'crop', 'view angle', 'product shot', 'silhouette', 'zoom', 'zooming', 'zoomed', 'close-up', 'closeup', 'macro', 'magnification', 'viewing distance'],
+      apply: 'Choose the camera angle for the information that matters most. Inspect a second view to check fit, occlusion and reflections.',
+      verify: 'Can you see the critical feature at the final size without a misleading overlap?',
+      description: 'A high view makes the reading easier to see. Lowering the camera reveals the curve of the leather and the gap under the gauge.',
+      prompt: 'Show the cuff from a high view for the pointer and a low view for the fit. Keep the leather, light and reading fixed.',
+      check: 'Compare the reflection over the pointer, then inspect the space between the leather and the oak.',
+      related: ['hierarchy', 'contact', 'specular'],
+      study: ['Compare the cuff on oak', '../../../../output/nocturne/bench-study/index.html?compare=camera']
+    },
+    {
+      id: 'shading', title: 'Shading styles', group: 'camera', aliases: 'print flat physical illustration stylized rendering style',
+      need: 'Simplify a complex image',
+      cues: ['stylized', 'stylised', 'flat colors', 'flat shading', 'illustration', 'graphic style', 'cartoon', 'printed', 'cel shading', 'shading', 'comic', 'toon', 'flat colours', 'illustrated', 'line art'],
+      apply: 'Choose a consistent shading convention for the purpose of the image. Compare flat and physical treatments on the same geometry.',
+      verify: 'Are important edges clear and material differences intentional in the chosen style?',
+      description: 'Flat bands of color simplify a mechanism into a graphic. Physical shading brings reflections and changes of depth back into view.',
+      prompt: 'Compare print and physical shading on the volume dial. Keep the copper trim, window light and number of gears fixed.',
+      check: 'Look at the separation between the teeth of the gears and the copper rim. Check the scale in both versions.',
+      related: ['pbr', 'hierarchy', 'specular']
+    },
+    {
+      id: 'hierarchy', title: 'Visual hierarchy', group: 'camera', aliases: 'legibility readability contrast clutter small detail scale focal point',
+      need: 'Keep small controls legible',
+      cues: ['readable', 'readability', 'hard to read', 'legible', 'legibility', 'tiny', 'small', 'cluttered', 'busy', 'contrast', 'focal point', 'stand out', 'interface', 'icon', 'thumbnail', 'px', 'unreadable', 'hierarchy', 'lost in', 'gets lost', 'focal', 'clutter', 'disappears', 'hard to see', 'hard to tell', 'at a glance', 'clear reading', 'too much detail', 'draw attention', 'emphasis', 'visually clear', 'easy to read'],
+      apply: 'Set the primary reading at the final display size first. Use contrast, scale and reduced secondary detail to protect it.',
+      verify: 'At a glance, is the intended feature the first thing you see, even at the smallest size?',
+      description: 'Contrast and detail compete for attention. At the size of an interface control, a clear pointer can matter more than an intricate mechanism.',
+      prompt: 'Keep the pointer and endpoints legible at 96 × 48 pixels. Compare a simple housing with an exposed movement at the same reading and light.',
+      check: 'These enlarged views show the construction. Use the actual-size comparison to see which details compete with the pointer.',
+      related: ['shading', 'camera', 'grade'],
+      study: ['Check at actual size', '../library/comparison.html?host=control&size=actual']
+    },
+    {
+      id: 'grade', title: 'Color grading', group: 'camera', aliases: 'colour grading color grade palette cinematic post processing mood tone',
+      need: 'Shift the mood of a shot',
+      cues: ['color grading', 'colour grading', 'color grade', 'colour grade', 'color palette', 'palette', 'mood', 'tonal', 'warmer', 'cooler', 'washed out', 'cinematic', 'grading', 'moody', 'warmth', 'cool tones', 'warm tones', 'colour palette', 'tone', 'desaturated'],
+      apply: 'After setting the lighting, shape contrast and the color relationship between highlights and shadows across the whole image.',
+      verify: 'Are key colors still distinct and both shadows and highlights free of clipping?',
+      description: 'A grade adjusts the rendered image as a whole. Separating cool shadows from warm highlights can bring a subject forward without moving a light.',
+      prompt: 'Apply a restrained color grade with cool shadows and warm highlights. Preserve the pale sky and leave enough separation between the dark hills.',
+      check: 'The palette changes across the frame. The direction of each shadow and the position of each reflection should stay fixed.',
+      related: ['lighting', 'hierarchy', 'anamorphic']
+    },
+    {
+      id: 'anamorphic', title: 'Anamorphic lens', group: 'camera', aliases: 'optics widescreen flare oval bokeh cinematic',
+      need: 'Stretch out-of-focus lights',
+      cues: ['anamorphic', 'widescreen', 'lens flare', 'oval bokeh', 'bokeh', 'horizontal flare', 'flares', 'lens streaks'],
+      apply: 'Choose a wide composition, then use restrained oval defocus and horizontal flare around intense light sources.',
+      verify: 'Are in-focus shapes undistorted and the optical accents confined to plausible sources?',
+      description: 'An anamorphic lens compresses the horizontal field when recording. After desqueezing, oval defocus and horizontal flares can give the shot a distinctive look.',
+      prompt: 'Frame a wide anamorphic shot. Keep the horizon level, let distant out-of-focus points form vertical ovals and limit the horizontal flare to the brightest light.',
+      check: 'Compare the distant lights and the flare across the sun. The in-focus sun should remain round in the finished image.',
+      related: ['camera', 'grade', 'blur']
+    }
+  ];
+
+  const byId = new Map(concepts.map(c => [c.id, c]));
+  const examplesFor = id => Object.keys(examples).filter(key => examples[key].concepts.includes(id));
+  const hasStudy = c => Boolean(c.study || examplesFor(c.id).length);
+  const normalize = value => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+  function find(query = '', collection = 'all') {
+    const source = Object.hasOwn(sources, collection) && sources[collection];
+    const pool = source ? Object.keys(source.terms).map(id => byId.get(id))
+      : collection === 'studies' ? concepts.filter(hasStudy) : concepts;
+    const search = normalize(query);
+    if (!search && query.trim()) return [];
+    if (!search) return pool.slice();
+    const words = search.split(' ');
+    return pool.filter(c => {
+      const text = normalize([c.title, c.id, c.need, groups[c.group], c.aliases, ...c.cues, c.description, c.prompt,
+        c.study?.[0], c.study?.[1].split('field=')[1], ...examplesFor(c.id).map(key => examples[key].title),
+        ...Object.values(sources).filter(s => s.terms[c.id]).map(s => s.terms[c.id])].join(' '));
+      return words.every(word => text.includes(word));
+    });
+  }
+
+  const library = { groups, concepts, byId, examples, examplesFor, sources, hasStudy, find };
+  if (typeof module === 'object' && module.exports) module.exports = library;
+  else globalThis.DesignConcepts = library;
+})();

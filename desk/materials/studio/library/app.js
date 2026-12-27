@@ -43,6 +43,14 @@
   const options = doc => custom.get(S.identity(doc)) || defaults;
   const modal = byId('panel');
   let switchingFields=false, redrawPending=false;
+  const P=NocturnePlacement;
+  const placement=PlacementEditor.create({dialog,notice,report,back:()=>{
+    address();
+    paint();
+    schedule();
+    byId('place').focus({preventScroll:true});
+    byId('stage').scrollIntoView({block:'nearest'});
+  }});
 
   function notice(message) {
     const target = byId(modal.open ? 'panel-alert' : 'toast');
@@ -62,9 +70,10 @@
     host:value('scene.host'),case:I.matrixId(spec),returnSpec:JSON.stringify(spec)
   });
   function address() {
-    const hash = I.link(spec).slice('index.html'.length);
+    const source = I.link(spec).slice('index.html'.length);
+    const hash = placement.active ? P.link(placement.record).slice('index.html'.length) : source;
     if (location.hash !== hash) history.replaceState(null, '', hash);
-    document.querySelectorAll('[data-shelf]').forEach(a=>a.href='references.html'+hash);
+    document.querySelectorAll('[data-shelf]').forEach(a=>a.href='references.html'+source);
     document.querySelector('[data-mechanism]').href='mechanism/'+I.link(spec);
     document.querySelector('[data-matrix]').href=matrixLink();
   }
@@ -97,10 +106,37 @@
     to.push(spec);
     commit(from.pop(), false);
   }
+  function entry() {
+    if (location.hash) return location.hash.startsWith('#placement=') ? P.fromHash(location.hash) : I.fromHash(location.hash);
+    if (!params.has('place')) return initial();
+    const {place,...choices}=Object.fromEntries(['place','support','camera','light','lateralMm']
+      .filter(key=>params.has(key)).map(key=>{
+        const values=params.getAll(key);
+        if(values.length!==1)throw new Error('Use a single value for '+key+'.');
+        return [key,values[0]];
+      }));
+    if ('lateralMm' in choices) {
+      if (!/^-?\d+$/.test(choices.lateralMm)) throw new Error('Position must be a whole number in millimetres.');
+      choices.lateralMm=Number(choices.lateralMm);
+    }
+    return P.create(P.example(place),choices);
+  }
+  function place(record) {
+    // Keep an ordinary, independently editable design behind the scene.
+    cancel(false);
+    flushFields();
+    commit(record.design);
+    clearTimeout(timer);
+    live.current.hide();
+    live.baseline.hide();
+    placement.open(record);
+    address();
+  }
   function restoreHash() {
     try {
-      const next = location.hash ? I.fromHash(location.hash) : initial();
-      commit(next);
+      const next=entry();
+      if (next.model===P.model) place(next);
+      else {placement.hide(); commit(next); paint(); schedule();}
       previousPanel=null;
     } catch (e) { report(e); }
     address();
@@ -299,6 +335,7 @@
   }
 
   function selectors() {
+    byId('place').hidden=!P.list(spec).length;
     const hostIcons = {control:'dial',cuff:'cuff-icon',cabinet:'cabinet-icon',station:'panel-icon'};
     byId('hosts').innerHTML = Object.keys(hostIcons).map(h=>
       option('scene.host',h,icon(hostIcons[h])+label('scene.host',h))).join('') + lock('scene.host');
@@ -421,6 +458,7 @@
         <span>Control size<small>96 × 48 px</small></span>`;
   }
   function showStage() {
+    if (placement.active) return;
     // When either side lacks an exact image, show both through the same
     // renderer. Each keeps its own fallback and the exact image when available.
     const useLive=!!draftScene||!available(spec)||!!(pinned&&!available(pinned.doc,pinned.options));
@@ -455,7 +493,7 @@
   }
   function schedule() {
     clearTimeout(timer);
-    if (!Rendering.ready || available(spec)) return;
+    if (placement.active || !Rendering.ready || available(spec)) return;
     timer=setTimeout(()=>{if (!job && !available(spec)) start('render',defaults,true);},430);
   }
 
@@ -528,29 +566,30 @@
     byId('panel-body').replaceChildren();
     lastFocus?.focus({preventScroll:true});
   });
-  const docText=()=>JSON.stringify(spec,null,2);
-  const designUrl=()=>new URL(I.link(spec),location.href).href;
+  const docText=()=>JSON.stringify(placement.record||spec,null,2);
+  const designUrl=()=>new URL(placement.active?P.link(placement.record):I.link(spec),location.href).href;
   const localHelp=()=>'<button type="button" data-action="service">Enable local rendering</button>';
-  function service(){close();Rendering.show(()=>S.launchURL(spec))}
+  function service(){close();Rendering.show(()=>placement.active?placement.launchURL():S.launchURL(spec))}
   function openDesign() {
-    dialog('Open design',`<label class="upload">Choose a design, recipe or Studio package
+    dialog('Open design',`<label class="upload">Choose a design, scene placement, recipe or Studio package
       <input type="file" id="file" accept=".json,.zip,application/json,application/zip"></label>
       <form id="open-form"><label>Or paste JSON<textarea id="json" rows="7" required spellcheck="false"
-        placeholder="Paste an instrument design or recipe…"></textarea></label>
+        placeholder="Paste an instrument design, scene placement or recipe…"></textarea></label>
         <div class="actions"><button class="primary" type="submit">Open JSON</button></div></form>`);
   }
   function share() {
-    dialog('Share design',`<label>Link to this design<input id="share-url" type="text" readonly value="${esc(designUrl())}"></label>
+    const name=placement.active?'placement':'design';
+    dialog('Share '+name,`<label>Link to this ${name}<input id="share-url" type="text" readonly value="${esc(designUrl())}"></label>
       <div class="actions"><button class="primary" data-action="copy" data-target="share-url">${icon('link')}Copy link</button></div>
-      <p>Links open in the same Studio workspace. Save the JSON to take this design to another computer.</p>
-      <label>Design JSON<textarea id="design-json" readonly spellcheck="false" rows="7">${esc(docText())}</textarea></label>
+      <p>Links open in the same Studio workspace. Save the JSON to take this ${name} to another computer.</p>
+      <label>${placement.active?'Placement':'Design'} JSON<textarea id="design-json" readonly spellcheck="false" rows="7">${esc(docText())}</textarea></label>
       <div class="actions"><button class="outline" data-action="copy" data-target="design-json">${icon('copy')}Copy JSON</button>
       <button class="outline" data-action="download">${icon('export')}Save JSON</button></div>`);
   }
   function download() {
     const link=document.createElement('a');
     link.href=URL.createObjectURL(new Blob([docText()+'\n'],{type:'application/json'}));
-    link.download='nocturne-'+value('scene.host')+'.json';
+    link.download='nocturne-'+value('scene.host')+(placement.active?'-'+placement.record.support+'-placement':'')+'.json';
     (modal.open?modal:document.body).append(link);
     link.click(); link.remove();
     setTimeout(()=>URL.revokeObjectURL(link.href),3000);
@@ -616,16 +655,19 @@
     byId('render-help').textContent=message;
     form.querySelector('button').disabled=empty||(!ready&&!Rendering.ready);
   }
-  function load(next) {
+  function load(data, archive=false) {
+    // Validate before dismissing the dialog or changing either editor.
+    const next=data?.model===P.model?P.validate(data):S.readDesign(data,archive?undefined:spec);
     close();
-    commit(next);
+    if(next.model===P.model) place(next);
+    else {placement.hide(); commit(next); address(); paint(); schedule();}
     previousPanel=null;
-    notice('Design opened.');
+    notice(next.model===P.model?'Placement opened.':'Design opened.');
   }
   document.addEventListener('submit',e=>{
     e.preventDefault();
     try {
-      if (e.target.id==='open-form') load(S.readDesign(I.parse(byId('json').value),spec));
+      if (e.target.id==='open-form') load(I.parse(byId('json').value));
       if (e.target.id==='render-form') {
         const opts=renderOptions(e.target);
         S.settings(opts,spec);
@@ -676,8 +718,8 @@
     try {
       if (input.closest('#render-form')) renderHint();
       else if (input.id==='file' && input.files[0]) {
-        const next=await S.importFile(input.files[0],spec);
-        if (input.isConnected && modal.open) load(next);
+        const {data,archive}=await InstrumentStudio.parseFile(input.files[0]);
+        if (input.isConnected && modal.open) load(data,archive);
       } else if (input.matches('input[data-key]')) finishInput(input);
     } catch (error) { if (input.type==='file') input.value=''; report(error); }
   });
@@ -728,7 +770,7 @@
   });
   window.addEventListener('blur',()=>{discardDraft();flushFields()});
   document.addEventListener('keydown',e=>{
-    if (modal.open || e.isComposing) return;
+    if (placement.active || modal.open || e.isComposing) return;
     const target=e.target;
     if (target.matches('input[data-key]')) {
       if (e.key==='Tab') { switchingFields=true; setTimeout(flushFields,0); }
@@ -805,11 +847,14 @@
         case 'preview': start('render',defaults); break;
         case 'service': service(); break;
         case 'open': openDesign(); break;
+        case 'place': place(placement.resume(spec)); break;
         case 'close': close(); break;
         case 'download': download(); break;
         case 'copy': copy(target); break;
         case 'share': share(); break;
-        case 'render': case 'export': renderForm(action); break;
+        case 'render': case 'export':
+          if (placement.active) download(); else renderForm(action);
+          break;
       }
     } catch (error) { report(error); }
   });
@@ -818,15 +863,23 @@
   addEventListener('hashchange',restoreHash);
   addEventListener('pagehide',e=>{
     cancel(false);
+    placement.suspend(e.persisted);
     if(!e.persisted){live.current.close();live.baseline.close()}
   });
-  if (location.hash) {
-    try { spec=I.fromHash(location.hash); resolved=I.resolve(spec); }
+  let placed;
+  if (location.hash || params.has('place')) {
+    try {
+      const next=entry();
+      if (next.model===P.model) placed=next;
+      spec=placed?.design||next;
+      resolved=I.resolve(spec);
+    }
     catch (error) { report(error); }
   }
+  if (placed) placement.open(placed);
   address();
   paint();
-  if(Explorer.model(spec).keys.includes(requestedField)){
+  if(!placed&&Explorer.model(spec).keys.includes(requestedField)){
     const anchor={'scene.host':'hosts','scene.view':'views','environment.id':'environments'}[requestedField];
     const target=anchor?byId(anchor):byId('label-'+requestedField)?.closest('.field');
     target?.scrollIntoView({block:'center'});

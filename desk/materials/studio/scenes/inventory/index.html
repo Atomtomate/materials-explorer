@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Inside the Star Glass · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../fonts.css">
+  <link rel="stylesheet" href="inventory.css">
+  <link rel="stylesheet" href="zoom.css">
+  <script defer src="../model.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="register.js"></script>
+  <script defer src="picking.js"></script>
+  <script defer src="revised.js"></script>
+  <script defer src="map.js"></script>
+  <script defer src="staged/room.js"></script>
+  <script defer src="staged/layer.js"></script>
+  <script defer src="methods.js"></script>
+  <script defer src="zoom.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" focusable="false">
+    <symbol id="rose" viewBox="0 0 42 42"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></symbol>
+    <symbol id="locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="chain" viewBox="0 0 24 24"><path d="m8 16 8-8M9 5l2-2a6 6 0 0 1 8 8l-3 3m-8-4-3 3a6 6 0 0 0 8 8l2-2"/></symbol>
+    <symbol id="light" viewBox="0 0 24 24"><path d="m6 4 6 6-7 1-2-2Zm3 1 3-3 5 5v13m-6 0h10M4 14l-2 2m6-2v3"/><circle cx="17" cy="7" r="2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  </svg>
+  <header>
+    <div class="page mast">
+      <a class="brand" href="../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
+      <nav aria-label="Scenes"><a id="mood" href="../index.html">Mood</a><a href="#inventory" id="browse">Objects</a><a href="../../concepts/index.html">Concepts</a></nav>
+      <a href="objects.csv" download class="outline full-csv"><svg aria-hidden="true"><use href="#save"/></svg>Object table</a>
+    </div>
+  </header>
+  <main class="page">
+    <noscript>Open the <a href="README.md">complete table</a> or download <a href="parts.csv">all original parts</a> without JavaScript.</noscript>
+    <div class="intro">
+      <div>
+        <p class="eyebrow">Observatory &nbsp;/&nbsp; Scene 01</p>
+        <h1>Inside the Star Glass</h1>
+      </div>
+      <div class="mood-controls">
+        <div class="edition" id="edition" hidden>
+          <span>Room design</span>
+          <div class="mode" role="group" aria-label="Room design">
+            <button type="button" data-edition="atelier" hidden>Atelier</button>
+            <button type="button" data-edition="original">Original</button>
+            <button type="button" data-edition="studies">Revised</button>
+            <button type="button" data-edition="split">Compare</button>
+          </div>
+        </div>
+        <label><span>Time</span><select id="time" aria-label="Time of day"></select></label>
+        <label><span>Reading lamp</span><select id="lamp" aria-label="Reading lamp"><option value="auto">Auto</option><option value="on">On</option><option value="off">Off</option></select></label>
+      </div>
+    </div>
+    <p id="atelier-note" hidden>Atelier scores are provisional. Painted edges can differ from the surfaces you select.</p>
+    <section class="study" aria-label="Inspect the observatory">
+      <div class="inspect">
+        <div id="image" class="image">
+          <img id="scene" width="1664" height="936" src="../frames/0615-off.webp" alt="The observatory with a star glass on a cobalt recording press, an open sky atlas and an articulated reading lamp.">
+          <img id="revised-frame" width="1664" height="936" alt="The revised instrument, lamp and atlas in the same room and lighting." hidden>
+          <canvas id="mask" aria-hidden="true" width="832" height="468"></canvas>
+          <div class="markers" id="markers" aria-label="Study markers">
+            <button type="button" class="pin" data-item="star-glass" style="--x:30%;--y:20%" aria-label="Inspect the Star Glass">01</button>
+            <button type="button" class="pin" data-item="reading-lamp" style="--x:86%;--y:39%" aria-label="Inspect the reading lamp">02</button>
+            <button type="button" class="pin" data-item="atlas" style="--x:63%;--y:78%" aria-label="Inspect the open atlas">03</button>
+          </div>
+          <span id="tooltip" hidden></span>
+          <div class="split" id="compare" hidden>
+            <span>Original</span><span>Revised</span>
+            <div class="rule"></div>
+            <input id="divider" type="range" min="0" max="100" step="1" value="50" aria-label="Width of original scene in percent">
+          </div>
+        </div>
+        <div class="image-bar">
+          <span id="hint">Select a surface or choose an item in the table.</span>
+          <button type="button" id="pins" aria-pressed="true" aria-controls="markers"><svg aria-hidden="true"><use href="#locate"/></svg>Markers</button>
+          <button type="button" id="expand">Enlarge ↗</button>
+        </div>
+      </div>
+      <aside id="focus" aria-label="Selected object">
+        <div class="switcher" role="group" aria-label="Design investigations">
+          <button data-item="star-glass"><span>01</span> Glass</button>
+          <button data-item="reading-lamp"><span>02</span> Lamp</button>
+          <button data-item="atlas"><span>03</span> Atlas</button>
+        </div>
+        <div class="selection">
+          <div class="overline"><span id="group-label" class="eyebrow"></span><button id="copy" aria-label="Copy link to selection" title="Copy link to selection"><svg aria-hidden="true"><use href="#chain"/></svg></button></div>
+          <h2 id="item-name"></h2>
+          <p id="role"></p>
+          <div id="metrics"></div>
+          <div id="verdict"></div>
+          <div id="visual-score" hidden></div>
+          <div class="item-actions">
+            <button type="button" id="inspect-detail" class="gold" aria-haspopup="dialog" aria-controls="zoom" hidden><svg aria-hidden="true"><use href="#find"/></svg>Inspect detail</button>
+            <a class="gold" id="study-link" hidden>Open study →</a>
+            <button type="button" id="study-room" class="gold" hidden>Switch to study room →</button>
+            <button type="button" id="more" class="outline">Inspect parts</button>
+            <button type="button" id="row-link">Find in table ↓</button>
+          </div>
+          <p id="status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+    <details id="methods" hidden>
+      <summary><span id="method-title">Design methods</span><span id="method-count"></span></summary>
+      <button id="method-copy" type="button" aria-label="Copy comparison link" hidden><svg aria-hidden="true"><use href="#chain"/></svg><span aria-live="polite">Copy link</span></button>
+      <div class="method-tools">
+        <button id="method-back" type="button" aria-controls="focus"><span aria-hidden="true">↑</span><span id="method-return"></span></button>
+        <div role="group" aria-label="Study references">
+          <a id="method-guide">Agent guide</a>
+          <a id="method-investigation">Investigation</a>
+        </div>
+      </div>
+      <p id="method-brief"></p>
+      <fieldset id="method-choices" hidden>
+        <legend class="sr">Choose a comparison</legend>
+      </fieldset>
+      <div id="method-pair" class="method-pair" role="group" aria-labelledby="method-title method-light" hidden>
+        <figure>
+          <figcaption>Original</figcaption>
+          <div class="method-crop"><img id="method-original" width="1664" height="936" alt=""></div>
+        </figure>
+        <figure>
+          <figcaption>Revised</figcaption>
+          <div class="method-crop"><img id="method-revised" width="1664" height="936" alt=""></div>
+        </figure>
+        <p id="method-light"></p>
+      </div>
+      <div id="method-proof" class="method-pair" role="group" aria-labelledby="method-title" aria-describedby="method-note" hidden>
+        <figure>
+          <figcaption></figcaption>
+          <a target="_blank" rel="noopener"><img alt=""></a>
+        </figure>
+        <figure>
+          <figcaption></figcaption>
+          <a target="_blank" rel="noopener"><img alt=""></a>
+        </figure>
+        <button type="button" class="outline" id="proof-open" aria-haspopup="dialog" aria-controls="proof-dialog" hidden><svg aria-hidden="true"><use href="#find"/></svg>Compare at full size</button>
+        <p id="method-note"></p>
+        <p>Fixed study images · Each image opens in a new tab</p>
+      </div>
+      <dialog id="proof-dialog" aria-labelledby="proof-title">
+        <div class="proof-tools">
+          <strong id="proof-title"></strong>
+          <div class="mode" role="group" aria-label="Image size">
+            <button type="button" id="proof-fit" aria-controls="proof-stage">Fit</button>
+            <button type="button" id="proof-size" aria-controls="proof-stage" aria-label="1:1 actual size">1:1</button>
+          </div>
+          <button type="button" id="proof-close" aria-label="Close comparison" title="Close (Esc)"><svg aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+        <div id="proof-stage" tabindex="0" role="region" aria-label="Study image. Scroll to pan at actual size."></div>
+        <div class="mode" id="proof-sides" role="group" aria-label="Choose a study image">
+          <button type="button" aria-controls="proof-stage"></button>
+          <button type="button" aria-controls="proof-stage"></button>
+        </div>
+      </dialog>
+      <p id="method-missing" role="status" hidden>Both room images are needed to compare this light.</p>
+      <ol id="method-list"></ol>
+    </details>
+    <section id="inventory" aria-labelledby="inv-title">
+      <div class="subhead">
+        <div><h2 id="inv-title">Scene inventory</h2><p id="counts"></p></div>
+        <div class="tools">
+          <button type="button" id="scores">How to read the scores</button>
+          <button type="button" class="outline" id="download"><svg aria-hidden="true"><use href="#save"/></svg>Export rows</button>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="mode" aria-label="Choose level of inspection" role="group">
+          <button type="button" data-mode="objects" aria-pressed="true">Objects</button>
+          <button type="button" data-mode="parts" aria-pressed="false">Every part</button>
+        </div>
+        <label class="search"><svg aria-hidden="true"><use href="#find"/></svg><input id="query" type="search" aria-label="Search objects or parts" placeholder="Find an object, part or material"></label>
+        <select id="section" aria-label="Group"><option value="">All groups</option></select>
+        <select id="filter" aria-label="Review filter"><option value="">All entries</option><option value="focal">Focal objects</option><option value="study">Three studies</option><option value="gap">Below target</option><option value="accepted">Reviewed</option><option value="visible">Visible surfaces</option><option value="hidden">No visible surface</option></select>
+        <button type="button" id="reset">Clear</button>
+      </div>
+      <div id="filtered" role="status"></div>
+      <table>
+        <caption class="sr">Select an entry to inspect it. Scores range from one to five. Choose a heading to sort.</caption>
+        <thead><tr>
+          <th scope="col"><button data-sort="name">Object</button></th>
+          <th scope="col"><button data-sort="group">Group</button></th>
+          <th scope="col"><button data-sort="quantity">Quantity</button></th>
+          <th scope="col"><button data-sort="importance">Importance</button></th>
+          <th scope="col"><button data-sort="detail">Original</button></th>
+          <th scope="col"><button data-sort="verified">Verified</button></th>
+          <th scope="col"><button data-sort="target">Target</button></th>
+          <th scope="col"><button data-sort="status">Review</button></th>
+        </tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+      <p class="empty" id="none" hidden>No matches. Change the group or clear your filters.</p>
+      <div class="pagination"><span id="range"></span><button type="button" id="previous" class="outline">← Previous</button><button type="button" id="next" class="outline">Next →</button></div>
+    </section>
+    <footer><span>The Star Glass</span><a id="parts-csv" href="parts.csv" download>Original parts · CSV</a><a id="verified-csv" hidden download>Revised parts · CSV</a><a id="room-log" href="README.md">Review log</a><a href="AGENTS-API.md">Agent commands</a><a href="../index.html" id="room">Explore Mood →</a></footer>
+  </main>
+  <dialog id="detail" aria-labelledby="dialog-title">
+    <form method="dialog"><h2 id="dialog-title"></h2><button aria-label="Close dialog"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div id="body"></div>
+  </dialog>
+  <dialog id="zoom" aria-label="Inspect detail" aria-describedby="zoom-help">
+    <span id="zoom-help" class="sr">Use the left and right arrow keys to change magnification. Each step renders more pixels across the same feature. The outlined area opens the next view. Study lights leave Mood unchanged.</span>
+    <div class="zoom-tools">
+      <label class="zoom-study">Subject<select id="zoom-subject"></select></label>
+      <div class="mode" id="zoom-levels" role="group" aria-label="Magnification">
+        <button type="button" data-factor="1" title="Whole room at its original resolution">1×</button>
+        <button type="button" data-factor="2" title="Whole object · 2 native pixels per room pixel along each axis">2×</button>
+        <button type="button" data-factor="6" title="Construction · 6 native pixels per room pixel along each axis">6×</button>
+        <button type="button" data-factor="18" title="Surface · 18 native pixels per room pixel along each axis">18×</button>
+      </div>
+      <div class="zoom-light">
+        <span id="zoom-light-label">Study light</span>
+        <div class="mode" id="zoom-light" role="group" aria-labelledby="zoom-light-label">
+          <button type="button" data-light="0615-off" title="06:15 · Reading lamp off">First light</button>
+          <button type="button" data-light="0000-on" title="00:00 · Reading lamp on">Midnight</button>
+        </div>
+      </div>
+      <button id="zoom-close" type="button" aria-label="Close detail viewer" title="Close (Esc)"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="zoom-stage">
+      <div id="zoom-frame" hidden>
+        <img id="zoom-image" alt="">
+        <button type="button" id="zoom-guide" hidden><span aria-hidden="true"></span></button>
+      </div>
+      <p id="zoom-progress" role="status"></p>
+    </div>
+    <div id="zoom-scale" role="img" hidden>
+      <span id="zoom-bar"></span><span id="zoom-unit"></span><span id="zoom-extent"></span>
+    </div>
+    <div class="zoom-caption">
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="zoom-name"></h2>
+        <p id="zoom-check"></p>
+        <p id="zoom-comparison" hidden><strong id="zoom-visible"></strong> <span id="zoom-conditions"></span></p>
+      </div>
+      <div class="zoom-actions">
+        <button type="button" id="zoom-toggle" aria-pressed="true" aria-controls="zoom-guide"><svg aria-hidden="true"><use href="#locate"/></svg>Guide</button>
+        <div class="mode" id="zoom-version" role="group" aria-label="Compare 18× renders" aria-describedby="zoom-comparison" hidden>
+          <button type="button" data-version="earlier" aria-controls="zoom-image">Earlier <small></small></button>
+          <button type="button" data-version="revised" aria-controls="zoom-image">Revised <small></small></button>
+        </div>
+        <button type="button" id="zoom-copy"><svg aria-hidden="true"><use href="#chain"/></svg><span aria-live="polite">Copy link</span></button>
+        <a id="zoom-full" target="_blank" rel="noopener">Full size ↗</a>
+      </div>
+      <input id="zoom-url" aria-label="Inspection link" readonly hidden>
+    </div>
+  </dialog>
+  <dialog id="large" aria-label="Inspect at full size">
+    <form method="dialog"><strong id="large-label" aria-live="polite"></strong><button aria-label="Close enlarged view"><svg aria-hidden="true"><use href="#close"/></svg></button></form>
+    <div id="large-viewport" role="region" aria-label="Enlarged observatory">
+      <div id="large-image">
+        <img id="large-original" width="1664" height="936" alt="Original room">
+        <img id="large-revised" width="1664" height="936" alt="Revised room" hidden>
+        <canvas id="large-mask" aria-hidden="true" width="832" height="468"></canvas>
+        <div class="rule" hidden></div>
+      </div>
+    </div>
+    <div class="large-controls">
+      <button type="button" class="outline" id="actual" aria-pressed="false" aria-controls="large-viewport">Actual size</button>
+      <label id="large-split" hidden>Original<input aria-label="Original width in enlarged comparison" type="range" min="0" max="100" id="large-divider" value="50">Revised</label>
+      <a id="full-frame" target="_blank" rel="noopener">Open WebP ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

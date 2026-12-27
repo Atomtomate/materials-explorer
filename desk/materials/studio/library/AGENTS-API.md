@@ -6,6 +6,10 @@ Use `nocturne.scene@1` for the shared instrument. The Studio CLI, local HTTP end
 
 For a gauge and signal lamp together, choose `nocturne.station@1`. The [station commands](station/AGENTS-API.md) show how to change both metal housings, protect the lens, override one finish and export four views.
 
+## Start with the desired effect
+
+For a visual brief, use `catalog` with `{"concepts":{"task":"Keep a tiny gauge readable despite glare","host":"cuff"}}` before choosing values. The [Concepts library](../concepts/README.md#design-briefs-over-mcp) suggests techniques, combinations and visual checks. Swap `host` for `spec` to check against saved locks. Use `concepts.id` to inspect an example and `concepts.ids` to refine the combination. This discovery step creates no design or job.
+
 ## Find a design before choosing a model
 
 The [browser library](browse.html) uses the same IDs and values. Expand **Agent request** on a result for a complete `catalog` request. Each field lists its accepted options for the default host. Use `control.hostOptions?.[host] ?? control.options` to account for other hosts. For example, the lamp close-up is available on the signal panel. Numeric fields specify a minimum, maximum, step and unit where applicable.
@@ -44,6 +48,49 @@ console.log(result.changes, result.diff.effective, execute('link', {spec}).url)
 Use the same parameters for the MCP `catalog` tool or send `{"method":"catalog","params":{"library":{"q":"lamp"}}}` to `POST /api/studio`. On portable copies, look for the `library` key under `methods.catalog.params` in CLI help. A value of `false` means the parameter is optional. Copies without the library omit the key and their CLI returns `UNKNOWN_FIELD` at `/library` if asked for it.
 
 Inspection works for fixed items. Requesting a design from one returns `NOT_EDITABLE`. An unknown ID returns `UNKNOWN_ID` and an incompatible preset returns `INCOMPATIBLE_PRESET`. A failed edit returns no partial design. Continue on an existing document with `patch` to respect its locks.
+
+## Inspect the observatory
+
+The [Star Glass room](../scenes/index.html) has a fixed camera. Use [Mood](../scenes/README.md#agent-handoff) to set an exact time and lamp state. Use [the object register](../scenes/inventory/AGENTS-API.md) to find a particular object or part, its role, the verified level of detail and any remaining gap.
+
+~~~json
+{"method":"catalog","params":{"model":"nocturne.room@1","objects":{"minImportance":4,"underTarget":true}}}
+~~~
+
+## Reusable scene placement
+
+Use `nocturne.placement@1` to fit a complete instrument to one support. The saved `design` retains its model, inputs, seed, camera and locks. Each placement adds a support, a fitted transform, a scene camera and a light. The editor, CLI, HTTP and MCP use this same record.
+
+| Design | Support | Camera | Light |
+| --- | --- | --- | --- |
+| Station 3A | [`bench`](index.html?place=station&support=bench) or [`rail`](index.html?place=station&support=rail&light=platform) | `front`, `raised` | `design`, `parlour`, `platform` |
+| Wrist cuff | [`bench`](index.html?place=cuff&support=bench) | `high`, `low` | `left`, `right` |
+
+Run this example in PowerShell from `desk/materials/studio`. Replace the first file with a saved instrument to discover its choices. Use new output filenames each time.
+
+~~~powershell
+node composer/cli.cjs catalog --design library/scenes/examples/cuff.json
+node composer/cli.cjs new --design library/scenes/examples/cuff.json --out cuff-oak.json
+'{"camera":"low","light":"right"}' | node composer/cli.cjs patch cuff-oak.json - --out cuff-low.json
+node composer/cli.cjs diff cuff-oak.json cuff-low.json
+node composer/cli.cjs link cuff-low.json
+node composer/cli.cjs render cuff-low.json --out cuff-low.webp
+~~~
+
+For Node, run from the same directory. Send the same method names and parameter objects over HTTP or MCP.
+
+~~~js
+const {execute, placementModel: model} = require('./composer/operations.cjs')
+const choices = execute('catalog', {model}).choices
+const oak = execute('new', {model, example:'station', values:{support:'bench'}})
+const rail = execute('patch', {spec:oak, changes:{support:'rail', lateralMm:0}})
+const frame = execute('resolve', {spec:rail})
+const comparison = execute('diff', {a:oak, b:rail})
+~~~
+
+Pass `{model, design}` to `catalog` to filter by the saved design. In `new`, supply either `design` or `example`. Patch `lateralMm` in 1 mm steps from −8 to +8 on the bench. Set it to zero when moving a shifted panel to the fixed brackets. Patching the camera alone preserves the support and lighting. Original fields such as `gauge.reading` can be edited in the same request. A locked field rejects the whole edit.
+
+`resolve` returns the fitted transform, camera and lighting plans, original assembly and matching preview path, if any. `diff` separates placement and design changes. Save the JSON and render a separate 3∶2 WebP. Choose `width` of 720, 900, 1200 or 1536 pixels in the render options. A matching `preview` can use a bundled frame. New settings and `final` quality require the [local renderer](../composer/RENDERER.md). For an instrument recipe, sweep or ZIP export, use the embedded `design`. See the [JavaScript contract](placement/README.md) for validation, defaults and links.
 
 ## First replay
 
@@ -133,7 +180,7 @@ A question mark marks an optional parameter. `spec`, `a` and `b` are complete sa
 | Command | Parameters | Result |
 | --- | --- | --- |
 | `describe` | `model?` and at most one of `path`, `component`, `asset` | Model and command index, field samples, component definition or material record. |
-| `catalog` | Either `model?` or `library` | Model catalog or cross-model search, inspection and editable designs. |
+| `catalog` | `model?`, `library` or `concepts` | Model catalog, cross-model designs or techniques and combinations by need. |
 | `schema` | `model?` | JSON Schema for complete specifications. |
 | `references` | `model?` | Seven rendered examples with Studio-relative WebP paths and recipe IDs. |
 | `new` | `model?`, `values?`, `locks?` | New document using explicit inputs and defaults. |

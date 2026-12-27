@@ -1,0 +1,30 @@
+{
+  "kind": "Constellate concept paintings",
+  "generator": "ImageGen",
+  "pictures": {
+    "0615-off": {
+      "title": "First light",
+      "width": 1671,
+      "height": 941,
+      "original": "09-First-Light.png",
+      "originalSHA256": "22c811c71362a7bc94e42ff686cda3c69c2d6c04f327df82faf62a50b77e5add",
+      "webpSHA256": "0c153e943d0c18b33ce03a2c0a0df22e936b8f5be0b00db05580640478bf96b7"
+    },
+    "1945-on": {
+      "title": "Afterglow",
+      "width": 1671,
+      "height": 941,
+      "original": "Painted-Afterglow.png",
+      "originalSHA256": "564a28a19708d88f5d241935b2b3bc822ba55cfab31ceeb53dfc4545f4dd3b60",
+      "webpSHA256": "6da311e059713de07a55bcdafe84e98b665372d67f32b2c3df133df2b7b03812"
+    },
+    "0000-on": {
+      "title": "Midnight",
+      "width": 1672,
+      "height": 941,
+      "original": "The-Star-Glass.png",
+      "originalSHA256": "7d24fc1d31e1b0ad944022f9de8ef16feb5fe68bbaaaed7a60813b3caef031d6",
+      "webpSHA256": "a0ca62b08fff91f1ebd63c90a09d77f117ea58c0aa3a04fc07c2321efe8f8eba"
+    }
+  }
+}

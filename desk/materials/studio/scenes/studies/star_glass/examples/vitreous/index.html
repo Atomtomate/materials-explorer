@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Star glass · Cobalt over silver</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../../../fonts.css">
+  <link rel="stylesheet" href="study.css">
+  <script defer src="study.js"></script>
+</head>
+<body>
+  <header>
+    <div class="page row">
+      <a class="brand" href="../../index.html#finish">
+        <svg viewBox="0 0 42 42" width="32" height="32" aria-hidden="true"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></svg>
+        Star glass
+      </a>
+      <nav aria-label="On this page">
+        <a href="#section">Section</a>
+        <a href="#lightpath">Glass</a>
+        <a href="#trials">Trials</a>
+        <a href="#room">Room</a>
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    <div class="lead">
+      <div>
+        <p class="label">02 &nbsp; / &nbsp; Material study</p>
+        <h1>Cobalt over silver</h1>
+      </div>
+      <p>Follow the reflected light above 40. Look through the blue to the cuts in the silver, then find the sixth division of the moving scale. It lines up with 40 for a reading of 34.6°.</p>
+    </div>
+    <section aria-label="Before and after">
+      <div class="controls row">
+        <div class="modes" role="group" aria-label="Compare at">
+          <button data-mode="fit" aria-pressed="true">18×</button>
+          <button data-mode="one" aria-pressed="false">Actual pixels</button>
+          <button data-mode="phone" aria-pressed="false">Phone</button>
+          <button data-mode="joint" aria-pressed="false">5×</button>
+        </div>
+        <div class="modes" role="group" aria-label="Left image">
+          <button data-baseline="early" aria-pressed="false">First dial</button>
+          <button data-baseline="coat" aria-pressed="true">Earlier coat</button>
+        </div>
+        <p class="technical" id="size">1,584 × 1,152 each</p>
+      </div>
+      <div id="pair" class="pair">
+        <figure>
+          <figcaption class="row"><b>Earlier coat</b><a href="plates/coat-dial.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <div class="pane" aria-label="Earlier finish"><img src="plates/coat-dial.webp" width="1584" height="1152" alt="The earlier blue surface coating around 40 degrees." draggable="false"></div>
+        </figure>
+        <figure>
+          <figcaption class="row"><b>Vitreous enamel</b><a href="plates/enamel-dial.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <div class="pane" aria-label="Physical finish"><img src="plates/enamel-dial.webp" width="1584" height="1152" alt="Blue glass, patterned silver and the 34.6 degree reading." draggable="false"></div>
+        </figure>
+      </div>
+      <div class="row help">
+        <p id="help" role="status">Choose Actual pixels and drag either image to pan both.</p>
+        <p class="technical" id="light">06:15 · Lamp off · 64 samples</p>
+      </div>
+    </section>
+    <section class="section" id="section">
+      <div class="lead">
+        <div>
+          <p class="label">Construction</p>
+          <h2>Under the glass</h2>
+        </div>
+        <p>The cut exposes the silver just past 42½°. Follow an engraved line across the edge to see the same silver under the blue.</p>
+      </div>
+      <div class="reveal" id="reveal">
+        <a href="plates/section.webp" target="_blank" rel="noopener"><img src="plates/section.webp" width="1188" height="792" loading="lazy" alt="A cut through the enamel over the silver, between two graduations."></a>
+        <div class="spec">
+          <h3>The order of the layers</h3>
+          <div class="modes" role="group" aria-label="Inspect the same dial before and after the section cut">
+            <button data-section="intact" aria-pressed="false">Intact</button>
+            <button data-section="section" aria-pressed="true">Expose silver</button>
+          </div>
+          <dl>
+            <dt>01 &nbsp; Ivory fill</dt><dd>Recessed figures sit in the outer face. The pointer clears the black zero by 0.25 mm.</dd>
+            <dt>02 &nbsp; Cobalt enamel</dt><dd>Light passes through about 0.43–0.69 mm of glass to reach the silver. It crosses the colour again on the way out.</dd>
+            <dt>03 &nbsp; Machined silver</dt><dd>Eleven rows of alternating cuts sit behind the numbers. A shallow hollow carries a broader reflection under the short marks.</dd>
+          </dl>
+          <div class="detail-links">
+            <a class="link" href="plates/macro.webp" target="_blank" rel="noopener">Inspect 40 ↗</a>
+            <a class="link" href="plates/rake.webp" target="_blank" rel="noopener">Glare test ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="lightpath" aria-label="Absorption test">
+      <div class="lead">
+        <div>
+          <p class="label">Optical test &nbsp; / &nbsp; 18×</p>
+          <h2>Where does the blue come from?</h2>
+        </div>
+        <p>Move the divider over the final dial. Only the glass absorption changes. Watch the silver come into view on the left. The highlights and the positions of the cuts stay fixed.</p>
+      </div>
+      <figure class="optical">
+        <div class="wipe" id="wipe">
+          <img src="plates/flinque.webp" width="896" height="640" loading="lazy" alt="The silver seen through blue enamel.">
+          <img class="clear" src="plates/flinque-clear.webp" width="896" height="640" loading="lazy" alt="The same metal seen through colourless glass.">
+          <div class="hairline" aria-hidden="true"><span>‹&nbsp; ›</span></div>
+          <input type="range" min="0" max="100" step="1" value="44" aria-label="Proportion of clear glass" aria-valuetext="44% clear glass">
+        </div>
+        <figcaption class="row"><a href="plates/flinque-clear.webp" target="_blank" rel="noopener">Clear glass ↗</a><a href="plates/flinque.webp" target="_blank" rel="noopener">Blue glass ↗</a></figcaption>
+      </figure>
+    </section>
+    <section class="section" id="trials">
+      <div class="lead">
+        <div>
+          <p class="label">Fixed room camera &nbsp; / &nbsp; 18×</p>
+          <h2>What changed the blue?</h2>
+        </div>
+        <p>Every plate below uses the same 896 × 640 pixel crop, room lights and exposure. Compare the dark space inside the zero and the bright edge below the brass.</p>
+      </div>
+      <div id="steps" class="trials">
+        <figure>
+          <a href="plates/coat.webp" target="_blank" rel="noopener">
+            <img src="plates/coat.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for earlier coat.">
+          </a>
+          <figcaption><b>Earlier coat</b>One shader combined a tinted coat and silver. At phone size much of the fine turning disappeared.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/plain.webp" target="_blank" rel="noopener">
+            <img src="plates/plain.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for first separate glass.">
+          </a>
+          <figcaption><b>First separate glass</b>The area beside 40 went almost black. Removing the dye brought the silver back into view.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/fused.webp" target="_blank" rel="noopener">
+            <img src="plates/fused.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for direct reflection.">
+          </a>
+          <figcaption><b>Direct reflection</b>Let the ray reach the silver before the back of the glass. The blue returned with the original absorption.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/fret.webp" target="_blank" rel="noopener">
+            <img src="plates/fret.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for exaggerated slopes.">
+          </a>
+          <figcaption><b>Exaggerated slopes</b>The early shading made the slopes look six times steeper. Bright lines run through the zero and compete with the ticks.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/true-reed.webp" target="_blank" rel="noopener">
+            <img src="plates/true-reed.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for too shallow.">
+          </a>
+          <figcaption><b>Too shallow</b>With the correct slopes, the 3.2 µm tool pass almost disappeared through the glass.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/inset-cross.webp" target="_blank" rel="noopener">
+            <img src="plates/inset-cross.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for opposed cuts.">
+          </a>
+          <figcaption><b>Opposed cuts</b>Sixteen alternating rows put short flashes under the 40. The track behind the small divisions still looks flat.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/hollow.webp" target="_blank" rel="noopener">
+            <img src="plates/hollow.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for turned hollow.">
+          </a>
+          <figcaption><b>Turned hollow</b>A 0.145 mm hollow behind the short graduations gives them a separate reflection. The glass over them stays cylindrical.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/barley-dish.webp" target="_blank" rel="noopener">
+            <img src="plates/barley-dish.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for wider courses.">
+          </a>
+          <figcaption><b>Wider courses</b>Eleven rows of shorter, wider cuts separate the reflections. The tool lifts as each cell narrows.</figcaption>
+        </figure>
+        <figure>
+          <a href="plates/argent-azure.webp" target="_blank" rel="noopener">
+            <img src="plates/argent-azure.webp" width="896" height="640" loading="lazy" alt="Open the 18× detail for constant depth.">
+          </a>
+          <figcaption><b>Constant depth</b>A 20 µm cut gives each narrow tip a steeper face. These small flashes survive at phone size.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section" id="register" aria-label="The moving scale">
+      <div class="lead">
+        <div>
+          <p class="label">Vernier &nbsp; / &nbsp; 18×</p>
+          <h2>The moving scale</h2>
+        </div>
+        <p>Look at the turning around the screw and the band of light between 5 and 10. Both views use the same earlier version of the engraved dial.</p>
+      </div>
+      <div class="pair">
+        <figure>
+          <figcaption class="row"><b>Earlier carriage</b><a href="plates/rule-inset-cross.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <img src="plates/rule-inset-cross.webp" width="896" height="640" loading="lazy" alt="The earlier pale insert and broad ring around the screw.">
+        </figure>
+        <figure>
+          <figcaption class="row"><b>Satin silver</b><a href="plates/rule-reading-silver.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <img src="plates/rule-reading-silver.webp" width="896" height="640" loading="lazy" alt="A satin silver insert over brushed brass with a turned seat under the blued screw.">
+        </figure>
+      </div>
+    </section>
+    <section class="section" id="room">
+      <div class="lead">
+        <div>
+          <p class="label">Observatory &nbsp; / &nbsp; 06:15</p>
+          <h2>Back in the room</h2>
+        </div>
+        <p>The original press, lamp and book stay in place. Check the two stars first. The blue strip should support the instrument’s outline at this distance.</p>
+      </div>
+      <div class="controls row">
+        <div class="modes" role="group" aria-label="View of the room">
+          <button data-room="whole" aria-pressed="true">Whole globe</button>
+          <button data-room="room" aria-pressed="false">Room</button>
+        </div>
+        <p class="technical" id="room-info">2× · 40 samples</p>
+      </div>
+      <a id="wide" class="whole" href="plates/whole.webp" target="_blank" rel="noopener"><img src="plates/whole.webp" width="1280" height="1200" loading="lazy" alt="The full instrument with its ruby bearing and twin stars above the press."></a>
+    </section>
+    <footer class="row">
+      <a href="../../index.html#finish">← Return to the instrument</a>
+      <a href="README.md">Measurements and reproduction</a>
+      <a href="../../../../inventory/index.html">Object inventory</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,118 @@
+/* Shared stage geometry and type come from form.css. */
+:root { --aspect: 1.3333333333; --rail: clamp(312px, 26vw, 370px) }
+.page { width: min(94%, 1490px, max(935px, calc(133svh - 280px + var(--rail)))) }
+.controls { grid-template-columns: minmax(0,1fr) auto auto }
+#heading span { font: 400 .48em/1 var(--mono); color: var(--gold); letter-spacing: 0; vertical-align: middle }
+#axis span { margin-right: 10px; font-size: 14px; color: var(--muted) }
+#axis [aria-pressed=true] { color: var(--gold); box-shadow: inset 0 0 0 1px #94794e; background: #e6b96412 }
+.inspection { display: grid; grid-template-columns: minmax(0,1fr) var(--rail); background: var(--panel); box-shadow: 0 16px 42px #03060a4d }
+.canvas { display: grid; grid-template-rows: minmax(0,1fr) auto; min-width: 0; background: #060a10 }
+#well { box-shadow: none; align-self: center }
+#rule span { top: 34% }
+.conditions { display: flex; flex-direction: column; justify-content: center; padding: 8px clamp(16px,1.9vw,28px); border: 1px solid var(--rule) }
+.conditions>div { padding: clamp(13px,1.65svh,25px) 0 }
+.held { display: flex; flex-direction: column; gap: 9px }
+#fixed { flex-wrap: wrap }
+#fixed button { flex: 1; padding-inline: 5px }
+.explanation { color: var(--muted); line-height: 1.47; font-size: 14px; overflow-wrap: anywhere }
+.variation { border-top: 1px solid var(--rule) }
+.variation label { display: flex; align-items: center; gap: 10px; width: 100% }
+.variation select { margin: 0; min-width: 0; cursor: pointer; font-size: 15px }
+.variation select:disabled { opacity: 1; cursor: default; appearance: none; background: none; border-color: transparent; padding-left: 0 }
+.variation p { margin-top: 8px }
+.variation a, #other a { font: 12px/1.5 var(--mono); margin-top: 8px; color: var(--gold) }
+.variation a:hover, #other a:hover, #tiles a:hover { color: var(--bright) }
+#instruction { margin-top: 10px }
+#screen #viewer { grid-template-rows: auto minmax(0,1fr) auto }
+#screen .inspection { grid-template-columns: minmax(0,1fr) clamp(270px,22%,330px) }
+#screen .conditions { overflow: auto; justify-content: safe center }
+#capture { display: grid; font-size: 14px }
+#capture dd { margin: 0; text-align: left; font-family: inherit }
+#capture dd.context { display:none }
+#native { border-top: 1px solid var(--rule); padding-top: 26px }
+#native>p { margin: 9px 0 20px; color: var(--muted); max-width: 77ch }
+#tiles { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px 18px }
+#tiles a { display: block; min-width: 0; color: var(--gold); font-size: 14px }
+#tiles a:hover .detail { outline: 1px solid var(--gold); outline-offset: -1px }
+#tiles .detail { display: block; width: 100%; height: clamp(200px,17vw,270px); position: relative; overflow: hidden; margin-bottom: 7px }
+#tiles .detail img { position: absolute; max-width: none; width: auto; height: auto; left: var(--crop-x); top: var(--crop-y) }
+#bench { grid-column:span 2 }
+#bench img { display:block; width:100%; height:clamp(200px,17vw,270px); object-fit:cover; margin-bottom:7px }
+#bench:hover img { outline:1px solid var(--gold); outline-offset:-1px }
+#tiles small { display: block; color: var(--muted); font: 12px/1.55 var(--mono) }
+#other { margin-top: 12px }
+#other a { margin-right: 16px }
+#sequence { border-top: 1px solid var(--rule); padding: 26px 0 34px }
+#sequence p { margin: 9px 0 20px; color: var(--muted); line-height: 1.5 }
+#sequence>div { display: grid; grid-template-columns: .754386fr 1.410526fr 1.333333fr; gap: 18px }
+#sequence a { display: block; min-width: 0; color: var(--gold); font-size: 14px }
+#sequence span { display: block; position: relative; margin-bottom: 7px }
+#sequence img { display: block; width: 100%; height: auto }
+#sequence a:not(:last-child) span::after { content: ''; position: absolute; border: 1px solid #fff4d8; box-shadow: 0 0 0 1px #12151a88 }
+#sequence a:first-child span::after { inset: 7.7193% 13.9535% 58.9474% 23.7209% }
+#sequence a:nth-child(2) span::after { inset: 47.3684% 51.4925% 17.8947% 15.6716% }
+#sequence a:hover span { outline: 1px solid var(--gold) }
+@media (min-width: 961px) and (max-height: 760px) {
+  .controls { padding: 11px 0 }
+  .under { padding: 4px 8px }
+  .conditions { padding-block: 4px }
+  .conditions>div { padding: 10px 0 }
+}
+@media (max-width: 960px) {
+  .page { width: min(94%,790px) }
+  .inspection, #screen .inspection { grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr) auto; background: none }
+  .conditions, #screen .conditions { display: contents }
+  .held { grid-row: 1; flex-direction: row; align-items: center; justify-content: space-between; padding-right: 10px }
+  .conditions .held { padding: 0 0 10px }
+  #fixed { flex: 0 1 320px }
+  .canvas { grid-row: 2 }
+  .variation { grid-row: 3; min-width: 0; border-top: 0 }
+  .inspection, #screen .inspection { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 18px; box-shadow: none }
+  .canvas, .held { grid-column: 1/-1 }
+  .conditions .variation { padding-bottom: 0 }
+  #held-note, #screen .explanation, #screen .variation a { display: none }
+  #screen .inspection { padding: 0 12px 7px }
+  #screen .conditions .variation { padding-top: 6px }
+  #screen .conditions .held { padding-bottom: 5px }
+  #capture { grid-template-columns: auto 1fr; gap: 6px 16px }
+  #capture dd.context { display:block; grid-column:1/-1; color:var(--muted); line-height:1.55 }
+}
+@media (max-width: 680px) {
+  #sequence>div { grid-template-columns: 1fr 1fr }
+  #sequence a:first-child { grid-row: span 2 }
+  #sequence a { font-size: 12px }
+  .controls { gap: 7px; grid-template-columns: minmax(0,1fr) auto; padding: 11px 0 7px }
+  #axis { grid-area: 2/1/3/-1 }
+  #axis button, #fixed button { flex: 1; min-height: 33px }
+  #axis span { width: 28%; margin: 0; font-size: 13px }
+  #held-title { font-size: 10px; width: 28%; letter-spacing: .06em }
+  #fixed { flex: 1 }
+  #fixed button { font-size: 13px }
+  .held { gap: 3px }
+  .inspection, #screen .inspection { column-gap: 12px }
+  .variation label { gap: 6px }
+  .variation select { padding: 5px 3px; min-height: 34px; font-size: 14px }
+  .variation p { font-size: 13px }
+  .variation a { font-size: 11px }
+  #tiles { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 17px 12px }
+  #tiles a { font-size: 13px }
+  #tiles small { font-size: 11px }
+}
+@media (max-width: 425px) {
+  #fixed[data-axis="finish"] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media (max-height: 520px) {
+  #screen h1, #screen #instruction { display: none }
+  #screen .controls { grid-template-columns: minmax(0,1fr) auto; padding-block: 3px }
+  #screen #axis { grid-area: auto }
+  #screen #axis button { flex: none }
+  #screen .conditions .held { padding: 0 }
+  #screen .under { flex-wrap: nowrap; padding-block: 0 }
+  #screen .sides, #screen #scales { width: auto; border: 0 }
+  #screen #scales button { padding-inline: 6px }
+}
+@media (max-width: 500px) and (max-height: 520px) {
+  #screen .sides button { font-size: 0; gap: 0 }
+  #screen .sides .letter { font-size: 12px }
+  #screen #axis span { display: none }
+}

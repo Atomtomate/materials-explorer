@@ -63,6 +63,10 @@ async function drain(){
   }finally{processing=false}
 }
 function pipeline(spec){
+  if(spec?.model==='nocturne.placement@1'){
+    const R=require('./placement-renderer.cjs');
+    return {I:require('../library/placement/engine.js'),S:R,R};
+  }
   if(spec?.model==='nocturne.station@1')return require('./station.cjs');
   if(spec?.model==='nocturne.scene@1')return {
     I:require('../library/scenes/engine.js'),S:require('../library/runtime.js'),
@@ -72,6 +76,8 @@ function pipeline(spec){
 }
 function start(method,spec,options={}){
   if(!['render','export'].includes(method))fail('COMMAND','Choose render or export.','/method');
+  if(spec?.model==='nocturne.placement@1'&&method!=='render')
+    fail('COMMAND','Save the placement JSON and render the image separately.','/method');
   const {I:model,S:runtime}=pipeline(spec);
   spec=model.canonical(spec);
   const settings=runtime.settings(options,spec);
@@ -80,7 +86,9 @@ function start(method,spec,options={}){
     for(const view of settings.views)if(spec.values['scene.view']!==view)model.patch(spec,{'scene.view':view});
   }
   if(clients.size>=128)fail('QUEUE_FULL','Wait for the current jobs to finish.');
-  const key=digest([method,spec.model,method==='render'?model.resolve(spec).values:spec,settings]);
+  // Distinct supports, poses or scene cameras must not share a render receipt.
+  const sharePixels=method==='render'&&spec.model!=='nocturne.placement@1';
+  const key=digest([method,spec.model,sharePixels?model.resolve(spec).values:spec,settings]);
   const duplicate=groups.has(key);
   const group=groups.get(key)||{key,method,spec,settings,controller:new AbortController(),
     members:new Set(),progress:0,stage:'Queued'};

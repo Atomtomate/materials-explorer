@@ -1,0 +1,82 @@
+{
+  "frame": "0615-off",
+  "sourceSHA256": "515c7fc04a8d508223cd65254bc8afe40838f8ad2479a2cf916cfc35f6357127",
+  "geometrySHA256": "49f70fce746def35156665a2f11497de3f58ab84f0088482c5d3b58f444c2483",
+  "targetsSHA256": "4e510e8a7b07dfe5aa663f568709734e12371826956cd8b449db9c7b212b2ef1",
+  "workerSHA256": "f8b1ee49dc63da2fe88e568b9596d7cb62063bcf282c3037550b1da16fce4a80",
+  "renderer": "5.2.6 LTS",
+  "buildHash": "7ff2de0bb2c1",
+  "settings": {
+    "engine": "CYCLES",
+    "samples": 28,
+    "threads": 6,
+    "seed": 23,
+    "denoise": true,
+    "adaptive": false,
+    "maxBounces": 6,
+    "glossyBounces": 3,
+    "diffuseBounces": 2,
+    "transmissionBounces": 5,
+    "clampIndirect": 7,
+    "skySize": [
+      1536,
+      1536
+    ],
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposureEV": 1,
+    "lensMm": 37.67942428588867,
+    "eyeMm": [
+      0,
+      310,
+      1200
+    ]
+  },
+  "images": {
+    "glass-scale-matched.webp": {
+      "subject": "star-glass",
+      "factor": 18,
+      "rect": [
+        388,
+        302,
+        88,
+        64
+      ],
+      "width": 1584,
+      "height": 1152,
+      "maxErrorPx": 0.0017694794102061043,
+      "webpSHA256": "5d197b4d894f3da06b33f0f697cddccf78f206269449ea603fdedf0b9fa1bcf3",
+      "rgbSHA256": "548637777e020a63509e7fcfd740b29c1274354f47f1be7eb69f01bc456e101f"
+    },
+    "lamp-hem-matched.webp": {
+      "subject": "reading-lamp",
+      "factor": 18,
+      "rect": [
+        1378,
+        356,
+        88,
+        66
+      ],
+      "width": 1584,
+      "height": 1188,
+      "maxErrorPx": 0.002309364414383795,
+      "webpSHA256": "274e442855383fea22e8e9121e532a9ea1496e25ae60d87565399c1464a06c49",
+      "rgbSHA256": "88c3dbee0056756eec0815ec662010a9888c600de04e6e156df44487f6cff387"
+    },
+    "atlas-tips-matched.webp": {
+      "subject": "atlas",
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "width": 1656,
+      "height": 1152,
+      "maxErrorPx": 0.0018469683534912862,
+      "webpSHA256": "3b71addd300b65cebe0a450431c815794989502e915b4888315dd0c7522ae858",
+      "rgbSHA256": "b80a309203c8d1e5451347a8bfaf1400af5ddb216fa75dc6cf0d9f7df88b32f6"
+    }
+  }
+}

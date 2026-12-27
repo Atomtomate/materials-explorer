@@ -1,0 +1,12 @@
+[
+  {"task":"The lamp’s blue star band looks flat","subjects":["reading-lamp"]},
+  {"task":"The globe’s numbered scale looks flat and artificial","subjects":["star-glass"]},
+  {"task":"The lamp’s blue star band and the globe’s numbered scale both look like flat textures","subjects":["reading-lamp","star-glass"]},
+  {"task":"flat blue star band","subjects":["reading-lamp"]},
+  {"task":"The blue band on my lamp looks a bit flat","subjects":["reading-lamp"]},
+  {"task":"The star band on this reading lamp appears artificial.","subjects":["reading-lamp"]},
+  {"task":"The numbered scale on the globe looks artificial","subjects":["star-glass"]},
+  {"task":"The globe's scale still looks like a flat texture","subjects":["star-glass"]},
+  {"task":"Look at the blue band on the lamp. It looks flat.","subjects":["reading-lamp"]},
+  {"task":"The globe’s numbered scale. It looks flat.","subjects":["star-glass"]}
+]

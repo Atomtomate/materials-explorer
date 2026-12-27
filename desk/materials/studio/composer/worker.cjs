@@ -6,6 +6,7 @@ const {spawn}=require('node:child_process');
 const readline=require('node:readline');
 const {setTimeout:delay}=require('node:timers/promises');
 const {dir,work,sha,nonce,address,fail,runtime,blenderVersion}=require('./store.cjs');
+const cycles=require('./cycles.cjs');
 const running=new Set();
 process.once('exit',()=>{for(const child of running)child.kill()});
 
@@ -48,9 +49,12 @@ async function render(worker,job,signal,notify,installation=runtime(),version=bl
     const id=nonce();
     fs.mkdirSync(dir,{recursive:true});
     const output=address(id+'.png');
-    const env=environment(installation);
+    const backend=job.backend??(await cycles.resolve({signal,installation})).backend;
+    const env=cycles.environment(environment(installation),backend);
+    const device=cycles.watch(backend,notify);
     signal.throwIfAborted();
-    const child=spawn(python,['-B','-u',worker,version],{cwd,env,windowsHide:true});
+    const flags=worker==='composer/worker.py'?['-B','-u']:cycles.launch;
+    const child=spawn(python,[...flags,worker,version],{cwd,env,windowsHide:true});
     const stop=()=>child.kill();
     running.add(child);
     signal.addEventListener('abort',stop,{once:true});
@@ -60,7 +64,7 @@ async function render(worker,job,signal,notify,installation=runtime(),version=bl
       child.stdin.on('error',()=>{});
       child.stderr.setEncoding('utf8').on('data',s=>{tail=(tail+s).slice(-2000)});
       readline.createInterface({input:child.stdout}).on('line',line=>{
-        if(!line.startsWith('NOCTURNE '))return;
+        if(device.accept(line)||!line.startsWith('NOCTURNE '))return;
         try{
           const event=JSON.parse(line.slice(9));
           if(event.id===id)notify(Math.min(event.progress,92),event.stage);
@@ -76,6 +80,7 @@ async function render(worker,job,signal,notify,installation=runtime(),version=bl
         fail('BLENDER_UNAVAILABLE','Open renderer settings to check the installation. See composer/RENDERER.md.');
       if(exit!==0||!fs.existsSync(output))
         fail('RENDER_FAILED','Cycles could not render this view. '+(tail.trim().split('\n').pop()||'Check the Blender environment.'));
+      device.finish();
       notify(94,'Encoding WebP');
       const cabinet=worker==='composer/worker.py';
       const {data,info}=await require('sharp')(output).webp({quality:cabinet?92:94,effort:5,smartSubsample:true}).toBuffer({resolveWithObject:true});

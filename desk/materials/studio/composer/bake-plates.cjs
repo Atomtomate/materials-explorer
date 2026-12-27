@@ -40,7 +40,9 @@ async function bakePlates(config,{cachedOnly=false}={}){
   const {I,S,R,folder='',generator,global,checkpoint}=config;
   const list=casesFor(config);
   const settings=S.settings();
-  const build=R.build();
+  const backend=cachedOnly?require(path.join(root,'library',folder,'previews.js')).build.device:
+    (await require('./cycles.cjs').resolve()).backend;
+  const build=R.build(null,backend);
   const signature=digest(build);
   const controller=new AbortController();
   process.once('SIGINT',()=>controller.abort());
@@ -62,7 +64,7 @@ async function bakePlates(config,{cachedOnly=false}={}){
       const entry=json(address('cache/'+key+'.json'));
       if(entry?.key!==key||!artifact(entry.sha256+'.webp'))continue;
     }
-    const frame=await R.frame(spec,settings,controller.signal);
+    const frame=await R.frame(spec,settings,controller.signal,undefined,backend);
     if(digest(frame.renderer)!==signature)throw new Error('Inputs changed. Resume the batch from a fresh process.');
     const {sha256,renderKey,cached}=frame.receipt;
     const file=folder+'plates/'+changes['scene.host']+'-'+sha256.slice(0,20)+'.webp';

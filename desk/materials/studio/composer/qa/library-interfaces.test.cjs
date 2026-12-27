@@ -12,6 +12,8 @@ const lamp='nocturne.lamp@1',gauge='nocturne.gauge@1';
 let server,client;
 before(async()=>{
   server=await require('../server.cjs').listen({port:0});
+  // Each synchronous CLI check may outlive a loopback keep-alive under load.
+  server.maxRequestsPerSocket=1;
   client=new Client({name:'nocturne-library-tests',version:'1.0.0'});
   await client.connect(new StdioClientTransport({command:process.execPath,args:[require.resolve('../mcp.mjs')]}));
 });
@@ -29,8 +31,11 @@ function cli(params,failed=false) {
   assert.equal(failed?run.stdout:run.stderr,'');
   return failed?JSON.parse(run.stderr).error:JSON.parse(run.stdout);
 }
-async function parity(library,code,path) {
-  const params={library},failed=!!code;
+function parity(library,code,path) {
+  return catalogParity({library},code,path);
+}
+async function catalogParity(params,code,path) {
+  const failed=!!code;
   let expected;
   if(failed)assert.throws(()=>execute('catalog',params),error=>{
     expected=api.issue(error);
@@ -47,8 +52,84 @@ async function parity(library,code,path) {
   assert.equal(!!mcp.isError,failed,JSON.stringify(mcp.content).slice(0,200));
   assert.deepEqual(JSON.parse(mcp.content[0].text),mcp.structuredContent);
   assert.deepEqual(mcp.structuredContent,failed?{error:expected}:expected);
+  if(params.concepts?.id&&!failed) {
+    assert.equal(mcp.content[1].type,'resource_link');
+    assert.equal(mcp.content[1].uri,expected.comparison.uri);
+    assert.equal(mcp.content[1].mimeType,'image/webp');
+  }
   return expected;
 }
+
+test('MCP advertises a proactive design workflow and exposes the same index and details as resources',async()=>{
+  assert.match(client.getInstructions(),/proactively call catalog.*concepts.*task/);
+  const {tools}=await client.listTools();
+  const catalog=tools.find(t=>t.name==='catalog');
+  assert.equal(catalog.annotations.readOnlyHint,true);
+  assert.match(catalog.description,/discover and combine/);
+  for(const name of ['new','patch'])assert.match(tools.find(t=>t.name===name).description,/concepts\.task/);
+  assert.equal(cli().methods.catalog.params.concepts,false);
+  const fields=catalog.inputSchema.properties.concepts.properties;
+  for(const key of ['task','ids','id','q','host','spec','group','collection','limit'])assert.ok(fields[key],key);
+  const index=await catalogParity({concepts:{}});
+  const {resources}=await client.listResources();
+  assert.deepEqual(resources.map(r=>r.uri),[index.uri,...index.items.map(c=>c.uri)]);
+  for(const {uri,mimeType} of resources) {
+    const {contents}=await client.readResource({uri});
+    assert.equal(mimeType,'application/json');
+    assert.equal(contents.length,1);
+    assert.equal(contents[0].uri,uri);
+    assert.equal(contents[0].mimeType,mimeType);
+    const expected=uri===index.uri?index:execute('catalog',{concepts:{id:index.items.find(i=>i.uri===uri).id}});
+    assert.deepEqual(JSON.parse(contents[0].text),expected);
+  }
+  await assert.rejects(client.readResource({uri:'materials://concepts/unknown'}));
+});
+
+test('a model can read each labelled comparison on demand through one resource template',async()=>{
+  const {resourceTemplates}=await client.listResourceTemplates();
+  const template=resourceTemplates.find(t=>t.name==='concept-comparison');
+  assert.equal(template.uriTemplate,'materials://concepts/{id}/comparison');
+  assert.equal(template.mimeType,'image/webp');
+  const previews=require('../../concepts/previews/manifest.json');
+  const {digest}=require('../bake-concepts.cjs');
+  for(const {id} of execute('catalog',{concepts:{}}).items) {
+    const {comparison}=execute('catalog',{concepts:{id}});
+    const uri=template.uriTemplate.replace('{id}',id);
+    assert.equal(comparison.uri,uri);
+    const {contents}=await client.readResource({uri});
+    assert.equal(contents.length,1);
+    assert.equal(contents[0].uri,uri);
+    assert.equal(contents[0].mimeType,template.mimeType);
+    assert.equal(digest(Buffer.from(contents[0].blob,'base64')),previews[id].sha256,id);
+  }
+  for(const id of ['index','missing','constructor'])
+    await assert.rejects(client.readResource({uri:template.uriTemplate.replace('{id}',id)}));
+});
+
+test('a visual brief, selection and protected spec round-trip over CLI, HTTP and MCP',async()=>{
+  const ask=(concepts,...args)=>catalogParity({concepts},...args);
+  const match=await ask({task:'The dial is hard to read at 48px because of glare.',host:'cuff'});
+  assert.deepEqual(match.items.map(c=>c.id),['hierarchy','specular']);
+  assert.ok(match.together.length);
+  assert.equal((await ask({id:'roughness'})).examples[0].id,'cuff');
+  assert.equal((await ask({group:'air',q:'particles',collection:'rally'})).items[0].id,'particles');
+  const call=async(name,args)=>{
+    const response=await client.callTool({name,arguments:args});
+    assert.ok(!response.isError,JSON.stringify(response.content).slice(0,200));
+    return response.structuredContent;
+  };
+  const spec=await call('new',{model:'nocturne.station@1',locks:['gauge.roughness']});
+  const selection=await ask({ids:['roughness','shadows'],spec});
+  assert.ok(selection.items[0].testWith.includes('lamp.roughness'));
+  assert.deepEqual(selection.design.controls['materials.roughness'].protects,['gauge.roughness']);
+  const b=await call('patch',{spec,changes:{'lamp.roughness':0.65}});
+  const {effective}=await call('diff',{a:spec,b});
+  assert.deepEqual(effective.map(c=>c.path),['lamp.roughness']);
+  await ask({ids:['pbr','unknown']},'UNKNOWN_ID','/concepts/ids/1');
+  await ask({id:'lighting',task:'label'},'ARGUMENTS','/concepts');
+  await ask({ids:['pbr','pbr']},'DUPLICATE_ID','/concepts/ids');
+  await ask({host:'nowhere'},'INVALID_VALUE','/concepts/host');
+});
 
 test('library search and inspection stay inside the 17-command interface',async()=>{
   const {tools}=await client.listTools(),help=cli();

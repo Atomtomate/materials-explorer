@@ -82,6 +82,8 @@ async function rejected(name,params,code,path) {
 }
 before(async()=>{
   server=await require('../server.cjs').listen({port:0});
+  // Synchronous CLI runs can block both ends of a reused socket past its idle timeout.
+  server.maxRequestsPerSocket=1;
   origin='http://127.0.0.1:'+server.address().port;
   client=new Client({name:'nocturne-instrument-tests',version:'1.0.0'});
   const transport=new StdioClientTransport({

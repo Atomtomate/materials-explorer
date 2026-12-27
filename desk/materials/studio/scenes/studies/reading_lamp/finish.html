@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Compare the blue star band and the brass above it in matched 18× views of the reading lamp. Change the finish or the illumination independently.">
+  <title>The star band · Reading lamp · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="form.css">
+  <link rel="stylesheet" href="finish.css">
+  <script defer src="finish-data.js"></script>
+  <script defer src="finish.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" focusable="false"><defs>
+  <symbol id="rose" viewBox="0 0 42 42"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="expand-icon" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="close-icon" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="swap-icon" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></symbol>
+  <symbol id="drag-icon" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4m8-8 4 4-4 4"/></symbol>
+</defs></svg>
+<header>
+  <div class="page row">
+    <div class="brand row">
+      <a href="../../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
+      <a class="room" href="../../index.html">The Star Glass</a>
+    </div>
+    <a class="return" href="index.html"><svg aria-hidden="true"><use href="#back"/></svg>Reading lamp</a>
+  </div>
+</header>
+<main class="page">
+  <noscript>Enable JavaScript to compare the saved images.</noscript>
+  <div id="dock">
+    <section id="viewer" aria-labelledby="heading">
+      <div class="controls">
+        <h1 id="heading">The star band <span title="18× room camera">18×</span></h1>
+        <div class="choices" id="axis" role="group" aria-label="Compare">
+          <span>Compare</span>
+          <button data-fixed="light">Finishes</button>
+          <button data-fixed="finish">Lighting</button>
+        </div>
+        <button id="enlarge" class="square bordered" aria-haspopup="dialog" aria-label="Expand comparison" title="Expand comparison">
+          <svg aria-hidden="true"><use href="#expand-icon"/></svg>
+        </button>
+      </div>
+      <div class="inspection">
+        <div class="canvas">
+          <div id="well">
+            <div id="window" hidden>
+              <img id="after" alt="" draggable="false">
+              <div id="curtain"><img id="before" alt="" draggable="false"></div>
+              <div id="move" role="group" aria-label="Pan both images with the arrow keys"></div>
+              <div id="rule"><span><svg aria-hidden="true"><use href="#drag-icon"/></svg></span></div>
+              <input type="range" min="0" max="100" step="1" value="50" id="cut" aria-label="Reveal left image">
+            </div>
+            <p id="message" role="status">Loading the room views…</p>
+          </div>
+          <div class="under">
+            <div class="sides" role="group" aria-label="Show either image in full">
+              <button id="left-plate" title="Show the left image in full"><span class="letter">A</span></button>
+              <button id="reverse" class="square" title="Swap sides" aria-label="Swap sides"><svg aria-hidden="true"><use href="#swap-icon"/></svg></button>
+              <button id="right-plate" title="Show the right image in full"><span class="letter">B</span></button>
+            </div>
+            <div class="choices" id="scales" role="group" aria-label="Image scale">
+              <button data-scale="0">Fit</button>
+              <button data-scale="1" title="One source pixel per CSS pixel">100%</button>
+              <button data-scale="2" title="Magnify the saved pixels in the browser">200%</button>
+            </div>
+          </div>
+        </div>
+        <div class="conditions">
+          <div class="held">
+            <p id="held-title" class="eyebrow"></p>
+            <div class="choices" id="fixed" role="group" aria-labelledby="held-title"></div>
+            <p id="held-note" class="explanation"></p>
+          </div>
+          <div class="variation">
+            <label for="left"><span class="letter">A</span><select id="left" aria-label="Left image"></select></label>
+            <p id="left-note" class="explanation"></p>
+            <a id="left-open" target="_blank" rel="noopener"></a>
+          </div>
+          <div class="variation">
+            <label for="right"><span class="letter">B</span><select id="right" aria-label="Right image"></select></label>
+            <p id="right-note" class="explanation"></p>
+            <a id="right-open" target="_blank" rel="noopener"></a>
+          </div>
+        </div>
+      </div>
+      <p id="instruction" role="status"></p>
+    </section>
+  </div>
+  <section id="result" aria-labelledby="question">
+    <div>
+      <p class="eyebrow">Brass and blue enamel</p>
+      <h2 id="question">What gives the band depth?</h2>
+      <p id="summary"></p>
+      <p id="observation">Compare a star point with the brass just above the band. Switch to Lighting to see how each surface catches the extra raking light. Only the inspection renders use that light.</p>
+    </div>
+    <dl id="capture"></dl>
+  </section>
+  <section id="sequence" aria-labelledby="register-title">
+    <h2 id="register-title">From the room to the rim</h2>
+    <p>One eye position at dawn. The thin outlines show where the next camera looks. Open any view at its native size.</p>
+    <div>
+      <a href="evidence/finish/whole-dawn-production.webp" target="_blank" rel="noopener">
+        <span><img src="evidence/finish/whole-dawn-production.webp" alt="The reading lamp on the desk from the foot to the counterweight" width="860" height="1140"></span>
+        2× · Balance and reach ↗
+      </a>
+      <a href="evidence/finish/part-dawn-production.webp" target="_blank" rel="noopener">
+        <span><img src="evidence/finish/part-dawn-production.webp" alt="The bell, neck and joint against the window" width="1608" height="1140"></span>
+        6× · Spun bell and clutch ↗
+      </a>
+      <a href="evidence/finish/dawn-coined.webp" target="_blank" rel="noopener">
+        <span><img src="evidence/finish/dawn-coined.webp" alt="The struck stars in the blue enamel field above the rolled edge" width="1584" height="1188"></span>
+        18× · Star band ↗
+      </a>
+    </div>
+  </section>
+  <section id="native" aria-labelledby="native-title">
+    <h2 id="native-title">Matched details</h2>
+    <p>These crops show the same area at 100%. Pan the comparison at 100% or 200% to move them together. Open a crop for the full image.</p>
+    <div id="tiles">
+      <a id="bench" href="review/hem-final.webp" target="_blank" rel="noopener">
+        <img src="review/hem-final.webp" alt="The faceted stars catching a warmer reflection beside the rolled lip on the inspection bench" width="1320" height="880">
+        A different angle · Inspection bench ↗
+        <small>42 mm field · 32 samples</small>
+      </a>
+    </div>
+    <nav id="other" aria-label="Other reference views" hidden></nav>
+  </section>
+</main>
+<footer class="page row">
+  <a href="index.html">Reading lamp</a>
+  <a href="form.html">Form and finish</a>
+  <a href="../../inventory/index.html">Inventory</a>
+  <span>Blender Cycles</span>
+</footer>
+<dialog id="screen" aria-label="Expanded comparison"></dialog>
+</body>
+</html>

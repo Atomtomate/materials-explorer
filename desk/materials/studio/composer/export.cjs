@@ -74,11 +74,13 @@ async function bundle(input,settings,signal,notify=()=>{}) {
   const recipe=add('recipe.json',json(C.recipe('Cabinet materials',changes)));
   const views=[];
   let renderer,cached=true;
+  const R=require('./renderer.cjs');
+  const backend=await R.backendFor(specs,frameSettings,signal);
   for(const [index,view] of names.entries()) {
     signal.throwIfAborted();
     const update=(progress,stage)=>notify(Math.round(95*(index+progress/100)/names.length),
       (index+1)+'/'+names.length+' '+view+' · '+stage);
-    const frame=await require('./renderer.cjs').frame(specs[index],frameSettings,signal,update);
+    const frame=await R.frame(specs[index],frameSettings,signal,update,backend);
     signal.throwIfAborted();
     if(renderer&&digest(renderer)!==digest(frame.renderer))
       fail('INPUT_CHANGED','Renderer inputs changed between views. Retry the export.');

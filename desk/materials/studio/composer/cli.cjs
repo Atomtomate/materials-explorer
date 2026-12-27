@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const C=require('./design.js');
-const {execute,issue,methods,models,shutdown}=require('./operations.cjs');
+const {execute,issue,methods,models,placementModel,room,shutdown}=require('./operations.cjs');
 const [command='help',...args]=process.argv.slice(2);
 const fail=(code,message)=>{throw new C.InputError(code,'',message);};
 
@@ -17,7 +17,9 @@ function parameters(inputs) {
   if(inputs.length===1) {
     // Commands consuming one design also accept a bare specification from "new".
     const acceptsSpec=Object.hasOwn(methods[command].params,'spec');
-    if(acceptsSpec&&data&&Object.hasOwn(data,'values')&&!Object.hasOwn(data,'spec')) return {spec:data};
+    if(acceptsSpec&&data&&!Object.hasOwn(data,'spec')&&(Object.hasOwn(data,'values')||
+      (room&&data.model===room.model&&Object.hasOwn(data,'mood'))||
+      (placementModel&&data.model===placementModel&&Object.hasOwn(data,'transform'))))return {spec:data};
     return data;
   }
   const second={patch:'changes',lock:'locks',sweep:'axes',diff:'b',render:'options',export:'options'}[command];
@@ -44,28 +46,44 @@ async function main() {
     if(args.length) fail('ARGUMENTS','Use help without arguments.');
     return {usage:'node cli.cjs METHOD [PARAMS] [--job-id] [--out FILE] or node cli.cjs serve [--port N]',
       inputs:'Use an inline JSON object, a file or - for stdin. True marks a required parameter. Include model for new designs. Saved specifications already identify their model.',
-      models,defaultModel:C.catalog.model,
-      guides:['AGENT-API.md',...(models.length>1?['../library/AGENTS-API.md']:[]),
+      models,...(placementModel?{placementModel,
+        placementUsage:'catalog --design FILE.json or new --design FILE.json [VALUES] [--out SCENE.json]. Use patch SCENE.json CHANGES to adjust the scene or instrument.'}:{}),defaultModel:C.catalog.model,
+      ...(room?{roomModel:room.model}:{}),
+      guides:['AGENT-API.md',...(room?['../scenes/README.md']:[]),...(models.length>1?['../library/AGENTS-API.md']:[]),
         ...(models.includes('nocturne.station@1')?['../library/station/AGENTS-API.md']:[])],methods};
   }
   if(command==='serve') return serve();
   if(!Object.hasOwn(methods,command)) fail('COMMAND','Unknown command. Run help for usage.');
   const producesFile=command==='render'||command==='export';
+  const savesRecord=(placementModel||room)&&['new','patch','lock','validate'].includes(command);
   const reportId=producesFile&&args.includes('--job-id');
   if(reportId) args.splice(args.indexOf('--job-id'),1);
   let output;
   const index=args.indexOf('--out');
   if(index!==-1) {
-    if(!producesFile||index!==args.length-2||!args[index+1]) fail('ARGUMENTS','Only render and export support a final --out FILE.');
+    if((!producesFile&&!savesRecord)||index!==args.length-2||!args[index+1])
+      fail('ARGUMENTS','Use a final --out FILE with render, export, a room or a placement record.');
     output=path.resolve(args[index+1]);
     args.splice(index);
-    const extension=command==='render'?'.webp':'.zip';
+    const extension=command==='render'?'.webp':command==='export'?'.zip':'.json';
     if(path.extname(output).toLowerCase()!==extension) fail('OUTPUT_FORMAT','Choose a new '+extension+' file.');
     if(fs.existsSync(output)) throw Object.assign(new Error('Output already exists.'),{code:'EEXIST',path:output});
   }
+  const fromDesign=placementModel&&args[0]==='--design';
+  if(fromDesign)args.shift();
   if(args.some(arg=>arg.startsWith('--'))) fail('ARGUMENTS','Unknown option. Run help for usage.');
-  const result=await execute(command,parameters(args));
-  if(!producesFile) return result;
+  if(fromDesign&&!(command==='catalog'&&args.length===1||command==='new'&&[1,2].includes(args.length)))
+    fail('ARGUMENTS','Use catalog --design FILE or new --design FILE [VALUES].');
+  if(fromDesign&&args.length===2&&args.every(arg=>arg==='-'))fail('STDIN_REUSED','Only one argument may use stdin.');
+  const params=fromDesign?{model:placementModel,design:read(args[0]),...(args.length===2?{values:read(args[1])}:{})}:parameters(args);
+  const result=await execute(command,params);
+  if(!producesFile) {
+    if(output){
+      if(result.model!==placementModel&&result.model!==room?.model)fail('ARGUMENTS','JSON output requires a placement or room record.');
+      fs.writeFileSync(output,JSON.stringify(result,null,2)+'\n',{flag:'wx'});
+    }
+    return result;
+  }
   if(reportId) process.stderr.write(JSON.stringify({id:result.id,status:result.status})+'\n');
   const jobs=require('./jobs.cjs');
   const stop=()=>jobs.cancel(result.id);

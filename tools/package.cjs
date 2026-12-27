@@ -29,7 +29,14 @@ function copy(name,target){
 }
 function inputFiles(){
   const files=execFileSync('git',['ls-files','-z','--cached'],{cwd:root,encoding:'utf8'}).split('\0');
-  return files.filter(file=>/^(?:index\.html$|home\.css$|THIRD_PARTY\.md$|docs\/getting-started\.html$|assets\/|desk\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/)/.test(file)
+  // The fitted scene worker reuses the measured supports and their contact
+  // checks. Ship only these runtime modules from the experimental renderers.
+  const placement=new Set([
+    'components/test_gauge.py','station/test_station.py',
+    ...['bench','bench_light','check_cuff','placement','railway','render','window'].map(name=>'trial/'+name+'.py')
+  ].map(file=>studio+'library/'+file));
+  for(const name of placement)if(!files.includes(name))throw Error('Missing placement module '+name);
+  return files.filter(file=>file===studio+'scenes/trial/instrument.py'||placement.has(file)||/^(?:index\.html$|home\.css$|THIRD_PARTY\.md$|docs\/getting-started\.html$|assets\/|desk\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/)/.test(file)
     &&!/(?:^|\/)(?:\.|node_modules\/|qa\/|workstreams\/|trial\/|__pycache__\/)|(?:\.test\.|\/test_|\/AGENTS\.md|\/ROADMAP\.md)|\.(?:ps1|cmd|log|zip|blend|pyc)$/.test(file)
     &&!/(?:\/(?:bench-trial|scene-trial|bake[^/]*|compile|audit|pack|boards)\.(?:cjs|js|py))$/.test(file));
 }
@@ -63,6 +70,10 @@ async function packageApp(){
   }
   const index=path.join(app,catalog,'index.html');
   fs.writeFileSync(index,fs.readFileSync(index,'utf8').replace('<head>','<head>\n<meta name="originals" content="'+url+original+'">'));
+  for (const [dir,file] of [[runtime,'cycles_device.py'],[app,'composer/cycles.cjs'],[runtime,'composer/worker.py'],[app,'composer/worker.cjs']]) {
+    const source=fs.readFileSync(path.join(root,studio,file));
+    if(!source.equals(fs.readFileSync(path.join(dir,studio,file))))throw Error('Missing or outdated renderer module '+file);
+  }
   const fingerprints={};
   for(const name of maps){
     copy(studio+name,runtime);

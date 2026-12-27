@@ -79,11 +79,13 @@ function blenderVersion(){
   const version=fs.existsSync(wheel)&&fs.readdirSync(wheel).find(v=>/^bpy-[\d.]+\.dist-info$/.test(v));
   return version?version.slice(4,-10):'5.2.6';
 }
-function build(bundled=null){
+// Reconstruct existing receipts without probing Python. New jobs pass the
+// resolved device explicitly before looking up or writing a cache entry.
+function build(bundled=null,device=bundled?.device||'CPU'){
   const {sharp,webp,vips}=require('sharp').versions;
   const bpy=blenderVersion();
   const files=Object.fromEntries([...code,...maps].map(p=>[p,source(p,!!bundled)??bundled?.files[p]]));
-  return {engine:'Blender Cycles',bpy,device:!release&&process.env.CABINET_CUDA?'CUDA':'CPU',threads:8,
+  return {engine:'Blender Cycles',bpy,device,threads:8,
     output:{sharp,webp,vips,encoding:'webp-92-5-smart-subsample'},files};
 }
 module.exports={release,current,runtime,sha,digest,nonce,root,work,dir,address,write,json,artifact,save,fail,source,build,blenderVersion};

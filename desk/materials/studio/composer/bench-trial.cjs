@@ -83,7 +83,8 @@ async function shot(id,source,options){
   const {values,instances,camera,seed}=replay?I.resolve(replay.document):scene;
   const inputs=replay?Object.fromEntries(Object.keys(plan).map(k=>[k,replay.contextCamera[k]])):plan;
   const measured=build({values,instances,camera,seed,placement:replay?.placement??base.placement,plan:inputs,
-    view,light,bare,output,checkOnly,...profile});
+    view,light,bare,output,checkOnly,...profile,
+    ...(!checkOnly||replay?{backend:replay?.renderer?.device??require('./cycles.cjs').direct().backend}:{})});
   const report={...base,...measured};
   assert.equal(report.width,profile.width);
   assert.equal(report.height,profile.width*2/3);

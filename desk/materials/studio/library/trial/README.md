@@ -1,5 +1,7 @@
 # Native placement tests
 
+To edit a placement, start with [Station on the bench](../index.html?place=station&support=bench), [Station on the rail](../index.html?place=station&support=rail&light=platform) or [cuff on the bench](../index.html?place=cuff&support=bench). The [placement commands](../AGENTS-API.md#reusable-scene-placement) take the same saved JSON. The procedures below reproduce the original studies and their measurements.
+
 Compare [Station 3A on two supports](../../../../../output/nocturne/scene-trial/index.html) or the [wrist cuff on the same oak bench](../../../../../output/nocturne/bench-study/index.html) offline. Both use native geometry and lighting. The Station runner takes a versioned panel design and a named setting. The [cuff test](#cuff-on-oak) replays one fixed design under controlled conditions.
 
 ## Try a design

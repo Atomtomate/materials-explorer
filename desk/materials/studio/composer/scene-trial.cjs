@@ -73,6 +73,7 @@ function worker(job,script='library.trial.render'){
   const env={...process.env,PYTHONPATH:[root,path.join(work,'blender'),process.env.PYTHONPATH].filter(Boolean).join(path.delimiter),
     PYTHONDONTWRITEBYTECODE:'1',PYTHONIOENCODING:'utf-8',TEMP:work,TMP:work,
     BLENDER_USER_RESOURCES:path.join(work,'user'),CUDA_CACHE_PATH:path.join(work,'cuda'),OPTIX_CACHE_PATH:path.join(work,'optix')};
+  if(!job.checkOnly&&script==='library.trial.render')job.backend=require('./cycles.cjs').direct().backend;
   const r=spawnSync(python,['-B','-u','-m',script],{
     cwd:root,env,input:json(job),encoding:'utf8',maxBuffer:24*1024*1024,windowsHide:true
   });

@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
   <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="placement/editor.css">
   <script defer src="scenes/data.js"></script>
   <script defer src="scenes/engine.js"></script>
   <script defer src="previews.js"></script>
@@ -20,6 +21,9 @@
   <script defer src="editor.js"></script>
   <script defer src="live.js"></script>
   <script defer src="../composer/rendering.js"></script>
+  <script defer src="placement/engine.js"></script>
+  <script defer src="placement/preview.js"></script>
+  <script defer src="placement/editor.js"></script>
   <script defer src="app.js"></script>
   <script defer src="../workspace.js"></script>
   <link rel="stylesheet" href="../composer/rendering.css">
@@ -67,6 +71,9 @@
  <symbol id="camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4"/></symbol>
  <symbol id="cuff-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M7 8H2v8h5m10 0h5V8h-5M9 12h6m-3 3V9"/></symbol>
  <symbol id="panel-icon" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="2"/><circle cx="8.5" cy="12" r="4"/><path d="m8.5 12 1-2"/><circle cx="17.5" cy="12" r="2.3"/></symbol>
+ <symbol id="place-icon" viewBox="0 0 24 24"><path d="M7 11 2 14l10 6 10-6-5-3M7 7l5-3 5 3v6l-5 3-5-3ZM7 7l5 3 5-3m-5 3v6"/></symbol>
+ <symbol id="oak-icon" viewBox="0 0 24 24"><path d="M2 7h20v4H2ZM5 11v9h2l1-9m11 0v9h-2l-1-9M8 16h8M2 7l3-3h14l3 3"/></symbol>
+ <symbol id="rail-icon" viewBox="0 0 24 24"><path d="M2 8h20M4 20h16M5 8v12m7-12v12m7-12v12M3 5V3m18 2V3M2 5h20"/><circle cx="8.5" cy="14" r="2"/><circle cx="15.5" cy="14" r="2"/></symbol>
  <symbol id="signal-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.6"/><path d="M9.5 12a2.5 2.5 0 0 1 2.5-2.5"/></symbol>
  <symbol id="cabinet-icon" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM2 15h20M6 5v10M18 5v10m-7 2h2"/><circle cx="12" cy="10" r="3"/></symbol>
  <symbol id="render-icon" viewBox="0 0 24 24"><path d="m13 4 2.4 6.6L22 13l-6.6 2.4L13 22l-2.4-6.6L4 13l6.6-2.4ZM5 2v6m-3-3h6"/></symbol>
@@ -94,7 +101,7 @@
   </div>
 </header>
 <noscript>This editor needs JavaScript. <a href="../studies.html">Open the material studies</a>.</noscript>
-<main class="shell workspace">
+<main class="shell workspace" id="instrument">
   <section class="canvas" aria-labelledby="title">
     <div class="bar heading">
       <h1 id="title">Instrument explorer</h1>
@@ -115,6 +122,7 @@
     <div class="bar under">
       <button data-action="service" id="status" aria-live="polite" title="Preview and local renderer information"></button>
       <div class="tools">
+        <button id="place" class="outline" data-action="place" hidden><svg aria-hidden="true"><use href="#place-icon"/></svg>Place in scene</button>
         <a href="mechanism/index.html" data-mechanism aria-label="Inspect the live mechanism in 3D" title="Turn the hand, inspect parts or save the gauge as a GLB"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7ZM3 7l9 5 9-5M12 12v10m-5-8v-2"/></svg><span>Inspect in 3D</span><span class="short">3D</span></a>
         <button data-action="render" title="Choose image size and quality"><svg aria-hidden="true"><use href="#render-icon"/></svg>Render</button>
         <button data-action="expand" class="icon" title="Enlarge preview" aria-label="Enlarge preview"><svg aria-hidden="true"><use href="#expand"/></svg></button>
@@ -141,6 +149,7 @@
     <section id="fields" role="tabpanel"></section>
   </aside>
 </main>
+<main class="shell" id="placement" aria-labelledby="placement-title" hidden></main>
 <footer class="shell">
   <a href="comparison.html" data-matrix>Compare all 20 variations<svg aria-hidden="true"><use href="#arrow"/></svg></a>
   <a href="references.html" data-shelf>Recipe shelf<svg aria-hidden="true"><use href="#out"/></svg></a>
