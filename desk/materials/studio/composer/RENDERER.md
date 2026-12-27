@@ -36,6 +36,8 @@ The first command reports the selection. The second runs a fresh cabinet, gauge,
 
 Set `$env:NOCTURNE_DEVICE='CPU'` for a CPU control, `'GPU'` to require acceleration or `'CUDA'`, `'OPTIX'`, `'HIP'`, `'METAL'` or `'ONEAPI'` to require a specific backend. Unavailable explicit requests fail. Reset with `Remove-Item Env:NOCTURNE_DEVICE`. For compatibility, a nonempty `CABINET_CUDA` requests CUDA when `NOCTURNE_DEVICE` is absent.
 
+On a virtual Mac, automatic selection uses the CPU. A virtual display adapter can advertise Metal and still time out while compiling a Cycles render. Physical Macs can use Metal as before.
+
 Studio and study processes using the launcher share one GPU queue per user. Each frame takes a turn in arrival order, including between frames of a long batch. Scene preparation can overlap another exposure. Studio shows the wait and the CLI logs `CYCLES_SLOT`. Closing a running worker frees its slot through the operating system. Other workers skip cancelled tickets. CPU controls and device probes do not take a slot. Processes started before the change keep their original code.
 
 Keep one backend throughout a matched series. The render receipt records the backend. Cache keys and export verification include it. A published CPU preview remains usable offline with `AUTO`. A new native job resolves its device before rendering. If a render fails after selection, for example when out of memory, free resources or start a separate CPU series. Jobs never silently mix devices midway.

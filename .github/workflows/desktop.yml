@@ -96,7 +96,9 @@ jobs:
           "$app/node" "$app/desk/materials/studio/composer/open.cjs" --check
       - name: Test local rendering, offline restart, repair and removal
         timeout-minutes: 15
-        run: .work/release/app/node tools/packaged-check.cjs
+        run: |
+          if [[ "$TARGET" == darwin-arm64 ]]; then sysctl -n hw.model; fi
+          .work/release/app/node tools/packaged-check.cjs
       - name: Test installation and cancellation in the browser
         if: runner.os == 'Linux'
         run: CHROME_PATH="$(command -v google-chrome)" node tools/desktop/smoke.cjs

@@ -37,6 +37,8 @@ def choose(prefs, value=None):
             prefs.compute_device_type = backend
             options = prefs.get_devices_for_type(backend)
             matching = [d for d in options if d.type == backend]
+            if mode == 'AUTO' and backend == 'METAL':
+                matching = [d for d in matching if 'paravirtual' not in d.name.lower()]
             if not matching:
                 continue
             # One GPU, no CPU co-rendering. Prefer a non-display board if present.
@@ -54,7 +56,26 @@ def choose(prefs, value=None):
                        ' '.join(failures))
 
 
+def virtual_mac():
+    if sys.platform != 'darwin':
+        return False
+    import subprocess
+    try:
+        model = subprocess.check_output(['/usr/sbin/sysctl', '-n', 'hw.model'],
+                                        text=True, timeout=3).strip()
+    except (OSError, subprocess.SubprocessError):
+        return False
+    return model.startswith('VirtualMac')
+
+
 def select(value=None):
+    mode = requested(value)
+    if mode == 'CPU':
+        return dict(backend='CPU', device='CPU')
+    # A virtual Mac can expose Metal for display without a usable Cycles GPU.
+    # Avoid compiling kernels on it. Explicit backend requests stay explicit.
+    if mode == 'AUTO' and virtual_mac():
+        return dict(backend='CPU', device='CPU', reason='Virtual Mac')
     import bpy
     return choose(bpy.context.preferences.addons['cycles'].preferences, value)
 

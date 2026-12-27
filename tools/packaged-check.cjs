@@ -12,6 +12,14 @@ const {pack}=load('./release.json');
 process.env.MATERIALS_DATA=fs.mkdtempSync(path.join(build,'Acceptance test '));
 for(const key of ['NOCTURNE_PYTHON','NOCTURNE_CACHE','PYTHONPATH','PYTHONHOME','CABINET_CUDA','MATERIALS_RENDERER_ARCHIVE'])delete process.env[key];
 const setup=load('./setup.cjs').manager();
+// Report the real installation device even if the first test image times out.
+const cycles=load('./cycles.cjs');
+const resolve=cycles.resolve;
+cycles.resolve=async options=>{
+  const selected=await resolve(options);
+  console.log('Packaged Cycles selection',selected);
+  return selected;
+};
 const file=path.join(build,'dist',path.basename(pack.url));
 async function exercise(){
   assert.equal(setup.status().stage,'idle');
