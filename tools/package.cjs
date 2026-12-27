@@ -11,6 +11,8 @@ const sharp=resolve('sharp');
 const {maps}=resolve('./prepare.cjs');
 const {sha}=resolve('./store.cjs');
 const platform=process.platform+'-'+process.arch;
+// Git Bash's GNU tar interprets Windows drive letters as remote host names.
+const tar=process.platform==='win32'?path.join(process.env.SystemRoot,'System32','tar.exe'):'tar';
 const tag=process.argv[2];
 if(!/^v\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?$/.test(tag||''))throw Error('Use node tools/package.cjs v1.2.3');
 const build=path.join(root,'.work','release'),app=path.join(build,'app'),runtime=path.join(build,'runtime');
@@ -62,7 +64,7 @@ async function packageApp(){
   }
   for(const name of ['THIRD_PARTY.md','tools/renderer-requirements.txt'])copy(name,runtime);
   const filename='renderer-'+platform+'.tar.gz',archive=path.join(dist,filename);
-  run('tar',['-czf',archive,'-C',runtime,'.']);
+  run(tar,['-czf',archive,'-C',runtime,'.']);
   const digest=crypto.createHash('sha256');
   for await(const buf of fs.createReadStream(archive))digest.update(buf);
   const bytes=fs.statSync(archive).size;

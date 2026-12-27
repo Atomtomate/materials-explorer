@@ -78,7 +78,8 @@ async function install(signal,report){
     report('Unpacking renderer',78);
     fs.mkdirSync(base);
     // Only the archive whose exact hash was embedded at build time can reach tar.
-    await exec('tar',['-xzf',archive,'-C',base],{windowsHide:true,signal,timeout:600000});
+    const tar=process.platform==='win32'?path.join(process.env.SystemRoot,'System32','tar.exe'):'tar';
+    await exec(tar,['-xzf',archive,'-C',base],{windowsHide:true,signal,timeout:600000});
     report('Waiting for current renders',85);
     unlock=await worker.lease(signal);
     report('Testing a new image',90);

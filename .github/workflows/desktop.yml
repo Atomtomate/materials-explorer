@@ -81,6 +81,12 @@ jobs:
           }
           & $compiler "/DVersion=$($env:TAG.Substring(1))" "/DTarget=$env:TARGET" tools\desktop\windows.iss
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $installer = (Resolve-Path -LiteralPath ".work\release\dist\Materials-Explorer-$env:TARGET.exe").Path
+          $destination = Join-Path $env:RUNNER_TEMP 'Materials Explorer test'
+          $process = Start-Process -FilePath $installer -WindowStyle Hidden -Wait -PassThru -ArgumentList @('/VERYSILENT','/NORESTART','/SUPPRESSMSGBOXES',"/DIR=`"$destination`"")
+          if ($process.ExitCode) { throw "Installer failed with exit code $($process.ExitCode)" }
+          & "$destination\node.exe" "$destination\desk\materials\studio\composer\open.cjs" --check
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
           if ($env:PFX) {
             $cert = Join-Path $env:RUNNER_TEMP signing.pfx
             [IO.File]::WriteAllBytes($cert,[Convert]::FromBase64String($env:PFX))
