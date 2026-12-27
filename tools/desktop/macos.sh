@@ -33,7 +33,17 @@ fi
 "$bundle/Contents/MacOS/MaterialsExplorer" --check
 ln -s /Applications image/Applications
 dmg=dist/Materials-Explorer-darwin-arm64.dmg
-hdiutil create -quiet -volname "Materials Explorer" -srcfolder image -format UDZO "$dmg"
+for attempt in 1 2 3; do
+  # A hosted runner can briefly hold the disk device after creation.
+  candidate="candidate-$attempt.dmg"
+  if hdiutil create -volname "Materials Explorer" -srcfolder image -format UDZO "$candidate" &&
+      hdiutil verify "$candidate"; then
+    cp "$candidate" "$dmg"
+    break
+  fi
+  sleep "$((attempt * 5))"
+done
+test -s "$dmg"
 if [[ -n "${APPLE_IDENTITY:-}" ]]; then
   codesign --timestamp -s "$APPLE_IDENTITY" "$dmg"
   xcrun notarytool submit "$dmg" --apple-id "$APPLE_ID" --password "$APPLE_PASSWORD" --team-id "$APPLE_TEAM" --wait

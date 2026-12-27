@@ -1,6 +1,7 @@
 {
   "name": "materials-explorer",
   "private": true,
+  "license": "GPL-3.0-only",
   "engines": { "node": ">=22" },
   "scripts": {
     "setup": "pnpm --dir desk/materials/studio/composer install --frozen-lockfile",

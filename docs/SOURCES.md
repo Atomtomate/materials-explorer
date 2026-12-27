@@ -1,0 +1,17 @@
+# Materials Explorer source and notices
+
+Copyright © 2026 Materials Explorer contributors. The project's own code is distributed under the [GNU General Public License, version 3 only](../LICENSE), without warranty. This covers the application, Python scripts, tests and build tools. Artwork, material maps, photographs, fonts, rendered images and third-party software retain their existing terms. See [Third-party materials and credits](../THIRD_PARTY.md).
+
+## Getting the source
+
+Use the source ZIP or tarball on the [same GitHub release](https://github.com/Atomtomate/materials-explorer/releases) as your installer. It includes the source, build workflow, dependency pins, texture recipes, editable examples and checks. Follow [the development guide](development.md) to work from source and [the desktop build guide](release.md) to reproduce an installer.
+
+The following links provide the matching upstream source for the separately distributed runtimes and native libraries. The application uses the upstream binaries without source modifications.
+
+- **Blender 5.2.6 and Cycles** use the [Blender source archive](https://download.blender.org/source/blender-5.2.6.tar.xz) and [Python module build files](https://github.com/blender/blender/tree/v5.2.6/release/pypi). The renderer archive includes Blender’s licence directory and the Python module from [PyPI](https://pypi.org/project/bpy/5.2.6/). Blender is licensed under the GNU GPL. Its bundled libraries have their own notices.
+- **Python 3.13.11** comes from [Python Build Standalone](https://github.com/astral-sh/python-build-standalone), built from [CPython source](https://www.python.org/ftp/python/3.13.11/Python-3.13.11.tar.xz). The private interpreter retains its notices. The [module list](../tools/renderer-requirements.txt) specifies exact versions. Each package’s source is available under its version on [PyPI](https://pypi.org/), including [NumPy 2.5.5](https://pypi.org/project/numpy/2.5.5/#files) and [Zstandard 0.26.0](https://pypi.org/project/zstandard/0.26.0/#files).
+- **Node.js 24.24.0** includes its own third-party notices in NODE-LICENSE.txt. See the [matching Node.js source](https://nodejs.org/dist/v24.24.0/node-v24.24.0.tar.xz). Production JavaScript packages retain their upstream notices and the [lockfile](../desk/materials/studio/composer/pnpm-lock.yaml) lists their versions.
+- **Sharp 0.35.6** uses [Sharp source](https://github.com/lovell/sharp/tree/v0.35.6) and [libvips 8.18.8](https://github.com/libvips/libvips/tree/v8.18.8). The [libvips build scripts](https://github.com/lovell/sharp-libvips/tree/v1.3.5) give the source URLs, patches and build options for the bundled libraries. Their [versions](https://github.com/lovell/sharp-libvips/blob/v1.3.5/versions.properties) and [notices](https://github.com/lovell/sharp-libvips/blob/v1.3.5/THIRD-PARTY-NOTICES.md) accompany the build. The [LGPL](LGPL-3.0.txt) applies to libvips and other libraries identified by the upstream notices. The libraries can be replaced in the unpacked application's native module directory with compatible builds.
+- Windows packages use [Inno Setup](https://jrsoftware.org/isinfo.php). The Linux image uses [AppImage tooling](https://github.com/AppImage/appimagetool) and the [Type 2 runtime](https://github.com/AppImage/type2-runtime). The macOS disk image contains the shell launcher included in this repository.
+
+If a source link stops working, [open an issue](https://github.com/Atomtomate/materials-explorer/issues) with the release tag and platform so the matching files can be restored.

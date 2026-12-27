@@ -2,7 +2,7 @@
 
 Try finishes on a cabinet, wrist gauge or signal panel. Change the light, compare two versions and save a design you can edit later.
 
-**[Download the source ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip)** · [Desktop releases](https://github.com/Atomtomate/materials-explorer/releases) · [Getting started](docs/getting-started.html)
+**[Desktop downloads](https://github.com/Atomtomate/materials-explorer/releases)** · [Source ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip) · [Getting started](docs/getting-started.html)
 
 ![Brass gauge and signal lamp on the Station 3A panel](output/nocturne/Station-panel.webp)
 
@@ -18,7 +18,7 @@ The previews work offline. For interactive 3D, use a browser with WebGL 2.
 
 In a desktop release, open **Materials Explorer**, choose **Enable local rendering** and confirm the download. When the test image finishes, you can render offline. No separate Blender installation is needed.
 
-Installer builds target Windows x64 and ARM64, Apple silicon Macs and x64 Linux. Until a reviewed release is published, use the [source setup](docs/development.md).
+Installer builds target Windows x64 and ARM64, Apple silicon Macs and x64 Linux. Preview installers are unsigned. Windows may show a SmartScreen warning and macOS may block the app. Check the release checksums before opening a file, or use the [source setup](docs/development.md).
 
 ## Explore further
 
@@ -28,4 +28,4 @@ Installer builds target Windows x64 and ARM64, Apple silicon Macs and x64 Linux.
 
 [Development and automation](docs/development.md) · [Sources and licences](THIRD_PARTY.md)
 
-Third-party assets retain their recorded terms. No project-wide licence has been selected.
+Materials Explorer code is licensed under the [GNU GPL version 3 only](LICENSE). Artwork, fonts and other third-party materials retain their existing terms. [Source and redistribution notices](docs/SOURCES.md)

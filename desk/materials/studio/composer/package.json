@@ -2,6 +2,7 @@
   "name": "nocturne-cabinet",
   "version": "1.0.0",
   "private": true,
+  "license": "GPL-3.0-only",
   "description": "Nocturne materials editor, CLI and local agent tools",
   "engines": {
     "node": ">=22"

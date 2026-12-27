@@ -1,6 +1,6 @@
 # Third-party materials and credits
 
-These notices document the sources used by Materials Explorer. They grant no licence to the project code or to project-created artwork.
+The [GNU GPL version 3](LICENSE) covers the project code only. Project artwork and all third-party materials keep their existing terms. [Software sources and notices](docs/SOURCES.md) accompany the desktop packages.
 
 ## Fonts
 
@@ -33,4 +33,4 @@ The other catalog entries are ten project recipes and five AI-generated Constell
 
 ## Software
 
-The [package manifest](desk/materials/studio/composer/package.json) and [lockfile](desk/materials/studio/composer/pnpm-lock.yaml) identify the Node dependencies. Direct packages include Sharp, the Model Context Protocol client and server, and Playwright (Apache-2.0), fontkit and Zod (MIT), and JSZip (MIT or GPL-3.0-or-later). The [renderer](desk/materials/studio/composer/RENDERER.md) uses separately installed Python, Blender’s `bpy` and NumPy. Each dependency retains its own licence and notices.
+The [package manifest](desk/materials/studio/composer/package.json) and [lockfile](desk/materials/studio/composer/pnpm-lock.yaml) identify the Node dependencies. Direct packages include Sharp, the Model Context Protocol client and server, and Playwright (Apache-2.0), fontkit and Zod (MIT), and JSZip (MIT or GPL-3.0-or-later). The [renderer](desk/materials/studio/composer/RENDERER.md) uses Python, Blender’s Python module and NumPy. Desktop builds download a private copy on request. Each dependency retains its own licence and notices.

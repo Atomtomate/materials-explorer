@@ -2,6 +2,11 @@ name: Build desktop downloads
 
 on:
   workflow_dispatch:
+    inputs:
+      preview:
+        description: Optional unsigned prerelease version, e.g. v0.1.0-preview.1
+        type: string
+        required: false
   push:
     tags: ['v*']
 
@@ -26,11 +31,18 @@ jobs:
     timeout-minutes: 90
     env:
       TARGET: ${{ matrix.target }}
-      TAG: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'v0.0.0-test' }}
+      TAG: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || inputs.preview || 'v0.0.0-test' }}
     defaults:
       run:
         shell: bash
     steps:
+      - name: Require an exact, reviewed version for preview downloads
+        if: inputs.preview != ''
+        env:
+          REVIEWED: ${{ vars.LICENCES_REVIEWED }}
+        run: |
+          [[ "$GITHUB_REF" == refs/heads/main && "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-preview\.[0-9]+$ ]]
+          [[ "$GITHUB_SHA" == "$REVIEWED" ]] || { echo "Review the licences for this exact revision."; exit 1; }
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
         with:
@@ -57,7 +69,15 @@ jobs:
           uv pip install --no-deps --only-binary=:all: --python "$interpreter" --target "$stage/modules" -r tools/renderer-requirements.txt
       - name: Assemble offline editor and separate renderer
         run: |
+          notices=.work/release/notices
+          mkdir -p "$notices"
+          curl --retry 3 -fsSL https://codeload.github.com/blender/blender/tar.gz/refs/tags/v5.2.6 -o .work/blender-5.2.6.tar.gz
+          tar -xzf .work/blender-5.2.6.tar.gz -C "$notices" blender-5.2.6/COPYING blender-5.2.6/release/license
+          curl --retry 3 -fsSL https://raw.githubusercontent.com/lovell/sharp-libvips/v1.3.5/THIRD-PARTY-NOTICES.md -o "$notices/libvips.md"
           node tools/package.cjs "$TAG"
+          if [[ "$TARGET" == linux-x64 ]]; then
+            cp .work/blender-5.2.6.tar.gz LICENSE THIRD_PARTY.md docs/SOURCES.md .work/release/dist/
+          fi
           node tools/check-release.cjs --packaged
           app=.work/release/app
           curl -fsSL "https://raw.githubusercontent.com/nodejs/node/$(node -v)/LICENSE" -o "$app/NODE-LICENSE.txt"
@@ -87,7 +107,7 @@ jobs:
           if ($process.ExitCode) { throw "Installer failed with exit code $($process.ExitCode)" }
           & "$destination\node.exe" "$destination\desk\materials\studio\composer\open.cjs" --check
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          if ($env:PFX) {
+          if ($env:PFX -and $env:GITHUB_REF_TYPE -eq 'tag') {
             $cert = Join-Path $env:RUNNER_TEMP signing.pfx
             [IO.File]::WriteAllBytes($cert,[Convert]::FromBase64String($env:PFX))
             $sign = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\*\x64\signtool.exe' | Sort-Object FullName -Descending | Select-Object -First 1
@@ -104,7 +124,9 @@ jobs:
           APPLE_TEAM: ${{ secrets.APPLE_TEAM }}
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
         run: |
-          if [[ -n "$APPLE_IDENTITY" ]]; then
+          if [[ "$GITHUB_REF_TYPE" != tag ]]; then
+            unset APPLE_IDENTITY
+          elif [[ -n "$APPLE_IDENTITY" ]]; then
             keychain="$RUNNER_TEMP/build.keychain-db"
             password=$(openssl rand -hex 32)
             security create-keychain -p "$password" "$keychain"
@@ -123,7 +145,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash tools/desktop/linux.sh
       - uses: actions/upload-artifact@v4
-        if: vars.LICENCES_REVIEWED == 'true'
+        if: vars.LICENCES_REVIEWED == github.sha && (github.ref_type == 'tag' || inputs.preview != '')
         with:
           name: desktop-${{ matrix.target }}
           path: .work/release/dist/*
@@ -132,11 +154,15 @@ jobs:
 
   draft:
     needs: build
-    if: github.ref_type == 'tag' && vars.LICENCES_REVIEWED == 'true'
+    if: vars.LICENCES_REVIEWED == github.sha && (github.ref_type == 'tag' || inputs.preview != '')
     runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: docs
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
           pattern: desktop-*
@@ -146,7 +172,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          PREVIEW: ${{ inputs.preview }}
         run: |
           cd downloads
+          for file in Materials-Explorer-win32-{x64,arm64}.exe Materials-Explorer-darwin-arm64.dmg Materials-Explorer-linux-x64.AppImage renderer-{win32-x64,win32-arm64,linux-x64,darwin-arm64}.tar.gz materials-catalog.tar.gz blender-5.2.6.tar.gz LICENSE SOURCES.md THIRD_PARTY.md; do
+            test -s "$file" || { echo "Missing $file"; exit 1; }
+          done
           sha256sum * > SHA256SUMS
-          gh release create "$GITHUB_REF_NAME" --verify-tag --draft --title "Materials Explorer $GITHUB_REF_NAME" --notes "Choose the Materials Explorer file for your operating system. Open it and select Enable local rendering. The app downloads its matching renderer automatically." *
+          sha256sum --check SHA256SUMS
+          if [[ -n "$PREVIEW" ]]; then
+            gh release create "$PREVIEW" --target "$GITHUB_SHA" --prerelease --draft --title "Materials Explorer $PREVIEW · Unsigned preview" --notes-file ../docs/preview.md *
+          else
+            gh release create "$GITHUB_REF_NAME" --verify-tag --draft --title "Materials Explorer $GITHUB_REF_NAME" --notes "Choose the Materials Explorer file for your operating system. Open it and select Enable local rendering. The app downloads its matching renderer automatically. For source downloads and licence information see SOURCES.md." *
+          fi

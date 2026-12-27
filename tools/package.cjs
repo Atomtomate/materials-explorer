@@ -39,6 +39,12 @@ async function packageApp(){
   if(fs.existsSync(app)||fs.existsSync(dist))throw Error('Use a clean release staging directory.');
   fs.mkdirSync(dist,{recursive:true});
   const catalog=studio+'catalog/';
+  for(const name of ['LICENSE','docs/SOURCES.md','docs/LGPL-3.0.txt']){
+    copy(name,app);
+    copy(name,runtime);
+  }
+  fs.cpSync(path.join(build,'notices'),path.join(app,'notices'),{recursive:true});
+  fs.cpSync(path.join(build,'notices'),path.join(runtime,'notices'),{recursive:true});
   for(const name of inputFiles()){
     if(!fs.lstatSync(path.join(root,name)).isFile())throw Error('Unexpected non-file '+name);
     if(name.startsWith(catalog+'library/')){
@@ -53,7 +59,7 @@ async function packageApp(){
   if(fs.existsSync(path.join(root,studio,'library/trial/README.md')))copy(studio+'library/trial/README.md',app);
   if(platform==='win32-x64')fs.copyFileSync(path.join(__dirname,'desktop/Start Materials Explorer.cmd'),path.join(build,'Start Materials Explorer.cmd'));
   if(platform==='linux-x64'){
-    run('tar',['-czf',path.join(dist,original),catalog+'library',catalog+'manifest.json',catalog+'reviewed.json','THIRD_PARTY.md']);
+    run('tar',['-czf',path.join(dist,original),catalog+'library',catalog+'manifest.json',catalog+'reviewed.json','THIRD_PARTY.md','LICENSE','docs/SOURCES.md']);
   }
   const index=path.join(app,catalog,'index.html');
   fs.writeFileSync(index,fs.readFileSync(index,'utf8').replace('<head>','<head>\n<meta name="originals" content="'+url+original+'">'));
