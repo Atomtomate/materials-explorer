@@ -17,7 +17,8 @@ const catalog=objects=>api.execute('catalog',{model,objects});
 // A portable copy allows an in-progress publication without touching the actual
 // studies. The deliberately incorrect path in reviews must never select a file.
 function fixture(t,room){
-  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'room-guides-'));
+  // Resolve the system temp alias just as the guide loader resolves its root on macOS.
+  const dir=fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(),'room-guides-')));
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
   const inventory=path.join(dir,'inventory'),atlas=path.join(dir,'studies','atlas');
   fs.mkdirSync(inventory);
