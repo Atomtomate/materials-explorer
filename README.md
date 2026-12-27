@@ -2,32 +2,40 @@
 
 Explore the Star Glass observatory, try finishes on a cabinet or wrist gauge and save a design you can edit later. The editor runs in your browser.
 
-**[Download the latest project ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip)** · [Desktop installers](#desktop-installers) · [Six editable examples](examples/constellate/README.md)
+**[Windows x64 offline ZIP](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Materials-Explorer-win32-x64.zip)** · [All installers](#desktop-installers) · [Star Glass art and Blender scenes](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Star-Glass.zip) · [Project ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip)
 
 ![Morning light on the Star Glass, brass lamp and open atlas](desk/materials/studio/scenes/atelier/0615-off.webp)
 
+**On Windows x64**, extract the 1.05 GB offline ZIP to a short path, open **Start Materials Explorer.cmd** and choose **Enable local rendering**. It includes the renderer and full-resolution catalog. Windows may show a SmartScreen warning for this unsigned preview. [Check the download](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/SHA256SUMS) before opening it.
+
 ## Try it without installing
 
-1. Extract the **project ZIP** and open **index.html**. Keep the folders together.
-2. Choose **Scenes** and move the clock from first light to midnight. Choose **Compare** and drag the divider to see what the lamp changes.
+1. Extract the [project ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip) and open **index.html**. Keep the folders together.
+2. Choose **Scenes** and move the clock from first light to midnight. Choose **Compare** and drag the divider to see how the light changes.
 3. Return home and choose **Open an example**. Switch the wrist gauge from brass to nickel, then choose **Open in editor**. Use **Export → Save JSON** to keep your version.
 
 The previews work offline. For interactive 3D views, use a browser with WebGL 2.
 
 ## Desktop installers
 
-**[Preview 2 is being tested on GitHub Actions](https://github.com/Atomtomate/materials-explorer/actions/runs/52182851238).** Use the project ZIP above for the new scenes. The installers below are from [Preview 1](https://github.com/Atomtomate/materials-explorer/releases/tag/v0.1.0-preview.1).
+[Preview 2](https://github.com/Atomtomate/materials-explorer/releases/tag/v0.1.0-preview.2) · [Build and test results](https://github.com/Atomtomate/materials-explorer/actions/runs/52182851238)
 
 | Computer | Download |
 | --- | --- |
-| Windows with an Intel or AMD processor | [Windows x64 installer](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.1/Materials-Explorer-win32-x64.exe) |
-| Windows on Arm | [Windows ARM64 installer](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.1/Materials-Explorer-win32-arm64.exe) |
-| Mac with Apple silicon | [Mac disk image](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.1/Materials-Explorer-darwin-arm64.dmg) |
-| Linux x64 | [AppImage](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.1/Materials-Explorer-linux-x64.AppImage) |
+| Windows with an Intel or AMD processor | [Windows x64 installer](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Materials-Explorer-win32-x64.exe) |
+| Windows on Arm | [Windows ARM64 installer](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Materials-Explorer-win32-arm64.exe) |
+| Mac with Apple silicon | [Mac disk image](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Materials-Explorer-darwin-arm64.dmg) |
+| Linux x64 | [AppImage](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Materials-Explorer-linux-x64.AppImage) |
 
-**Unsigned preview.** Windows may show a SmartScreen warning and macOS may block the app. Check the [SHA-256 checksums](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.1/SHA256SUMS) before opening a download.
+**Unsigned preview.** Windows may show a SmartScreen warning and macOS may block the app. Check the [SHA-256 checksums](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/SHA256SUMS) before opening a download.
 
-Open the installer or app. On macOS, drag the app into Applications. On Linux, mark the AppImage as executable. Choose **Enable local rendering** and confirm the one-time download. The app checks the renderer and makes a test image. You can then render offline without installing Blender separately.
+Open the installer or app. On macOS, drag the app into Applications. On Linux, mark the AppImage as executable. Choose **Enable local rendering** and confirm the one-time download. The app checks the renderer and makes a test image. You can then render offline without installing Blender separately. The renderer uses a compatible GPU when available and falls back to the CPU.
+
+## Star Glass artwork
+
+[Download Star-Glass.zip (580 MB)](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Star-Glass.zip) · [SHA-256 checksum](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Star-Glass.zip.sha256)
+
+Extract the folder and open **Start here.html** for the standalone room viewer, twelve paintings, the art book, full-size renders and three packed Blender scenes. The [six Constellate examples](examples/constellate/README.md) are also included in the editor.
 
 ## Explore the project
 
