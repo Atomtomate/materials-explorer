@@ -15,6 +15,8 @@ The workflow packages a private Node runtime with the editor and production libr
 
 On the reviewed main commit, dispatch the build with a new preview version such as `v0.1.0-preview.1`. This builds a clearly labelled unsigned prerelease, independent of signed production tags. The workflow tests all four targets, verifies the asset list, generates checksums and opens a draft for review. Check the draft before publishing. The exact tag is embedded in the renderer URLs. Keep it unchanged.
 
+If GitHub denies draft creation after all four builds pass, keep their artifacts. Create the preview tag on the reviewed commit and save an empty prerelease draft targeting that commit, using [the preview notes](preview.md). Run **Build desktop downloads** on main with the same preview version and the original run ID in **attach_run**. It checks the tag, draft, reviewed commit and build results, then attaches the files and checksums without rebuilding or publishing.
+
 ## Runtime files
 
 The app stores per-version data under Materials Explorer in the user's local application data directory on Windows, Application Support on macOS and XDG data home on Linux. Installation verifies the fixed release archive before unpacking it. Only a successful test render activates a new copy. Repair leaves the previous installation active if the test fails. Removal targets the active renderer directory. Saved designs, exports and caches are independent.

@@ -7,6 +7,10 @@ on:
         description: Optional unsigned prerelease version, e.g. v0.1.0-preview.1
         type: string
         required: false
+      attach_run:
+        description: Optional previous build run ID to attach to an empty preview draft
+        type: string
+        required: false
   push:
     # Preview assets were built by workflow_dispatch before the tag was published.
     tags: ['v*', '!v*-preview.*']
@@ -16,6 +20,7 @@ permissions:
 
 jobs:
   build:
+    if: inputs.attach_run == ''
     strategy:
       fail-fast: false
       matrix:
@@ -162,34 +167,66 @@ jobs:
 
   draft:
     needs: build
-    if: vars.LICENCES_REVIEWED == github.sha && (github.ref_type == 'tag' || inputs.preview != '')
+    if: |
+      !cancelled() && (
+        (needs.build.result == 'success' && vars.LICENCES_REVIEWED == github.sha && (github.ref_type == 'tag' || inputs.preview != '')) ||
+        (needs.build.result == 'skipped' && github.ref == 'refs/heads/main' && inputs.attach_run != '' && inputs.preview != '')
+      )
     runs-on: ubuntu-24.04
     permissions:
+      actions: read
       contents: write
+    env:
+      GH_REPO: ${{ github.repository }}
+      PREVIEW: ${{ inputs.preview }}
+      PREVIOUS: ${{ inputs.attach_run }}
     steps:
+      - name: Verify the original build and empty draft
+        if: inputs.attach_run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVIEWED: ${{ vars.LICENCES_REVIEWED }}
+        run: |
+          set -euo pipefail
+          [[ "$PREVIOUS" =~ ^[0-9]+$ && "$PREVIEW" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-preview\.[0-9]+$ ]]
+          [[ "$REVIEWED" =~ ^[a-f0-9]{40}$ ]]
+          api="repos/$GH_REPO"
+          gh api "$api/actions/runs/$PREVIOUS" | jq -e '
+            .path == ".github/workflows/desktop.yml" and .event == "workflow_dispatch" and
+            .head_branch == "main" and .head_sha == env.REVIEWED and .status == "completed"'
+          gh api "$api/actions/runs/$PREVIOUS/jobs" | jq -e '
+            [.jobs[] | select(.name | startswith("build ("))] | length == 4 and all(.conclusion == "success")'
+          gh api "$api/git/ref/tags/$PREVIEW" | jq -e '.object.sha == env.REVIEWED'
+          gh api "$api/releases" | jq -e '
+            any(.[]; .tag_name == env.PREVIEW and .draft and .prerelease and
+              .target_commitish == env.REVIEWED and (.assets | length == 0))'
       - uses: actions/checkout@v4
+        if: inputs.attach_run == ''
         with:
           sparse-checkout: docs
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.attach_run || github.run_id }}
           pattern: desktop-*
           merge-multiple: true
           path: downloads
-      - name: Create a draft for final review
+      - name: Verify downloads and prepare draft for review
         env:
           GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          PREVIEW: ${{ inputs.preview }}
         run: |
           cd downloads
-          for file in Materials-Explorer-win32-{x64,arm64}.exe Materials-Explorer-darwin-arm64.dmg Materials-Explorer-linux-x64.AppImage renderer-{win32-x64,win32-arm64,linux-x64,darwin-arm64}.tar.gz materials-catalog.tar.gz blender-5.2.6.tar.gz LICENSE SOURCES.md THIRD_PARTY.md; do
+          files=(Materials-Explorer-win32-{x64,arm64}.exe Materials-Explorer-darwin-arm64.dmg Materials-Explorer-linux-x64.AppImage renderer-{win32-x64,win32-arm64,linux-x64,darwin-arm64}.tar.gz materials-catalog.tar.gz blender-5.2.6.tar.gz LICENSE SOURCES.md THIRD_PARTY.md)
+          for file in "${files[@]}"; do
             test -s "$file" || { echo "Missing $file"; exit 1; }
           done
-          sha256sum * > SHA256SUMS
+          sha256sum "${files[@]}" > SHA256SUMS
           sha256sum --check SHA256SUMS
-          if [[ -n "$PREVIEW" ]]; then
-            gh release create "$PREVIEW" --target "$GITHUB_SHA" --prerelease --draft --title "Materials Explorer $PREVIEW · Unsigned preview" --notes-file ../docs/preview.md *
+          if [[ -n "$PREVIOUS" ]]; then
+            gh release upload "$PREVIEW" "${files[@]}" SHA256SUMS
+          elif [[ -n "$PREVIEW" ]]; then
+            gh release create "$PREVIEW" --target "$GITHUB_SHA" --prerelease --draft --title "Materials Explorer $PREVIEW · Unsigned preview" --notes-file ../docs/preview.md "${files[@]}" SHA256SUMS
           else
-            gh release create "$GITHUB_REF_NAME" --verify-tag --draft --title "Materials Explorer $GITHUB_REF_NAME" --notes "Choose the Materials Explorer file for your operating system. Open it and select Enable local rendering. The app downloads its matching renderer automatically. For source downloads and licence information see SOURCES.md." *
+            gh release create "$GITHUB_REF_NAME" --verify-tag --draft --title "Materials Explorer $GITHUB_REF_NAME" --notes "Choose the Materials Explorer file for your operating system. Open it and select Enable local rendering. The app downloads its matching renderer automatically. For source downloads and licence information see SOURCES.md." "${files[@]}" SHA256SUMS
           fi
