@@ -16,7 +16,7 @@ The previews work offline. For interactive 3D views, use a browser with WebGL 2.
 
 ## Desktop installers
 
-**[Preview 2 is being tested on GitHub Actions](https://github.com/Atomtomate/materials-explorer/actions/runs/52181636841).** Use the project ZIP above for the new scenes. The installers below are from [Preview 1](https://github.com/Atomtomate/materials-explorer/releases/tag/v0.1.0-preview.1).
+**[Preview 2 is being tested on GitHub Actions](https://github.com/Atomtomate/materials-explorer/actions/runs/52182851238).** Use the project ZIP above for the new scenes. The installers below are from [Preview 1](https://github.com/Atomtomate/materials-explorer/releases/tag/v0.1.0-preview.1).
 
 | Computer | Download |
 | --- | --- |
