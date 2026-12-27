@@ -1,8 +1,8 @@
-# Nocturne instrument explorer
+# Instrument editor
 
 [Open the editor](index.html) · [Inspect the mechanism](mechanism/index.html) · [Compare designs](comparison.html) · [Recipe shelf](references.html) · [Agent commands](AGENTS-API.md)
 
-One gauge fits a small control, a curved wrist cuff, a music cabinet and a [station signal panel](index.html?host=station). Choose a host above the image. Select a part or inspector tab to edit it directly. The default cuff shows the open movement at 65%.
+One gauge fits a small control, a curved wrist cuff, a music cabinet and a [station signal panel](index.html?host=station). Choose an object above the image. Select a part or inspector tab to edit it directly. The default cuff shows the open movement at 65%.
 
 ## Start where you need to work
 
@@ -51,7 +51,7 @@ The station’s **Detail** tab varies the construction and ornament of the gauge
 
 While a slider or dial moves, or when an exact image is missing, **Live 3D** shows an estimate using the same settings. The editor loads only the geometry needed for the current host. In a pinned comparison, both sides use live shading if either lacks a render. Releasing the control commits one change. The original settings remain intact if a lock blocks the edit. The service replaces the estimate with an exact view once rendered. Without WebGL 2 the editor keeps the controls and any available rendered images. It never silently substitutes a nearby view.
 
-On Windows after setup, double-click [Open Instrument.cmd](../Open%20Instrument.cmd) to start or reuse the local Studio service. From an offline edit, follow **Open in Studio** after starting the service to carry the full design over. Leave the service window open while rendering. [Open Studio.cmd](../Open%20Studio.cmd) starts the same service with the original cabinet selected. See [setup and dependencies](../composer/RENDERER.md) for a fresh checkout.
+For a new image, [enable local rendering](../../../../docs/getting-started.html#render). To move an offline design into the app, select **Continue with this design** in the rendering settings.
 
 The live editor and inspector use WebGL 2 and compact meshes extracted from the Blender builders. Their lighting, glass, grain, wear and steam are approximations. The cabinet uses simplified ornament and fixed enamel colours. Printable ASCII labels are available as geometry. Other labels stay in the design, with a notice when absent from the model. The inspector can still save a GLB without WebGL 2. Use the Cycles render to judge the finish. Image and ZIP exports always use rendered views.
 

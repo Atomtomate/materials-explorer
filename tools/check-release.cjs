@@ -5,7 +5,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
-const root = path.resolve(__dirname, '..');
+const packaged = process.argv.includes('--packaged');
+const root = path.resolve(__dirname, '..', packaged ? '.work/release/app' : '.');
+const project = require('node:module').createRequire(path.join(root, 'index.js'));
 const hidden = new Set(['.git', '.work', '.qa', '.cache', '.pnpm-store', 'node_modules',
   '__pycache__', '.reference', '.ssh', '.aws', '.agents', '.codex']);
 const privateFiles = /(?:^|\/)patterns\/references\/|^output\/nocturne\/(?:reference-review\.html|[^/]*comparison[^/]*\.png|Surface-lighting\.png)$|(?:^|\/)(?:\.env(?:\.(?!example$)[^/]*)?|\.DS_Store|Thumbs\.db)$|\.(?:py[co]|log|blend\d?|zip|glb|pdf|pem|pfx|p12|key)$/i;
@@ -29,7 +31,10 @@ function walk(directory = '') {
 }
 
 function releaseFiles() {
-  const git = spawnSync('git', ['ls-files', '-z', '--stage'], { cwd: root, encoding: 'utf8' });
+  if (packaged) return walk();
+  // Check new local files before staging. Release builds explicitly check the Git index.
+  const flags = process.argv.includes('--index') ? [] : ['--others', '--exclude-standard'];
+  const git = spawnSync('git', ['ls-files', '-z', '--stage', ...flags], { cwd: root, encoding: 'utf8' });
   if (git.status !== 0 || !git.stdout || !fs.existsSync(path.join(root, '.git'))) return walk();
   return git.stdout.split('\0').filter(Boolean).map(entry => {
     const tab = entry.indexOf('\t');
@@ -81,10 +86,10 @@ function checkLink(file, url, files, directories) {
 }
 
 function checkExamples(files) {
-  const cabinet = require('../desk/materials/studio/composer/design.js');
-  const instrument = require('../desk/materials/studio/library/scenes/engine.js');
-  const dial = require('../desk/materials/studio/patterns/engine.js');
-  const examples = require('../examples/constellate/gallery.js')(cabinet, instrument, dial);
+  const cabinet = project('./desk/materials/studio/composer/design.js');
+  const instrument = project('./desk/materials/studio/library/scenes/engine.js');
+  const dial = project('./desk/materials/studio/patterns/engine.js');
+  const examples = project('./examples/constellate/gallery.js')(cabinet, instrument, dial);
   const expected = new Set();
   for (const { id, field, variants } of examples) {
     assert.equal(variants.length, 2, `${id} must have two variants`);
@@ -130,7 +135,10 @@ for (const file of files) {
   if (!/^(?:\.md|\.html|\.css|\.json|\.[cm]?js|\.py|\.ps1|\.cmd|\.txt|\.ya?ml)$/.test(ext)) continue;
   const content = fs.readFileSync(absolute, 'utf8');
   if (machinePath.test(content)) errors.push(`${file}: machine-specific absolute path`);
-  for (const url of links(ext, content)) checkLink(file, url, files, directories);
+  // Packaged Markdown is displayed as plain text. Its developer links refer to the source repository.
+  if (!packaged || ext !== '.md') {
+    for (const url of links(ext, content)) checkLink(file, url, files, directories);
+  }
 }
 
 try {

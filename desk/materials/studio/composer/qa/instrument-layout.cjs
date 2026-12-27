@@ -199,9 +199,9 @@ async function offline(browser,faults) {
     assert.match(await p.locator('#status').textContent(),/Live estimate/);
     assert.equal(await p.locator('#current [data-action=service]').count(),0);
     await action(p,'service');
-    const liveLink=await p.locator('#panel a').getAttribute('href');
+    const liveLink=await p.getByRole('link',{name:'Continue with this design'}).getAttribute('href');
     assert.deepEqual(I.fromHash(new URL(liveLink).hash),custom);
-    await action(p,'close');
+    await p.locator('#renderer-setup').getByRole('button',{name:'Close'}).click();
     await action(p,'share');
     assert.deepEqual(I.fromHash(new URL(await p.inputValue('#share-url')).hash),custom);
     assert.deepEqual(JSON.parse(await p.inputValue('#design-json')),custom);

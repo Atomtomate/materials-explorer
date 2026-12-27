@@ -27,14 +27,18 @@ function cards(){
 }
 function map(i){
  const f=active.maps[i];
+ const originals=document.querySelector('meta[name=originals]')?.content;
  q('#image').src=f.file;q('#image').alt=active.title+' · '+f.label;
  q('#image').style.objectPosition=active.position==='south'?'50% 100%':active.position==='west'?'7% center':'center';
  q('#control').style.objectPosition=active.id==='service'?'50% 12%':'center';
  q('#open').href=q('#save').href=f.file;
+ if(originals&&f.file.startsWith('library/')){
+   q('#save').href=originals;q('#save').textContent='Get original files ↓';
+ }else q('#save').textContent=active.id==='service'?'Save view ↓':'Save map ↓';
  q('#check').textContent=f.file.split('/').pop()+' · '+f.width+' × '+f.height+' · SHA-256 at review';
  q('#digest').textContent=f.sha256;
  q('#open span').textContent=f.label+' ↗';
- q('#dimensions').textContent=f.width+' × '+f.height+'  ·  '+size(f.bytes)+'  ·  '+f.file.split('.').pop().toUpperCase();
+ q('#dimensions').textContent=(originals&&f.file.startsWith('library/')?'Original · ':'')+f.width+' × '+f.height+'  ·  '+size(f.bytes)+'  ·  '+f.file.split('.').pop().toUpperCase();
  all('#channels button').forEach((el,k)=>el.setAttribute('aria-pressed',String(i===k)))
 }
 function select(id,scroll=false){

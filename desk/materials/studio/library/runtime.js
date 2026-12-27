@@ -53,12 +53,12 @@
     return (online?location.origin:'http://127.0.0.1:47321')+'/desk/materials/studio/library/'+I.link(spec);
   }
   async function rpc(method,params={}){
-    check(online,'OFFLINE','','Start Open Studio.cmd to render a custom view or export a package.');
+    check(online,'OFFLINE','','Open Materials Explorer to render a custom view or export a package.');
     let body;
     try{
       const response=await fetch('/api/studio',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({method,params})});
       body=await response.json();
-    }catch{throw new Error('The local renderer is unreachable. Start Open Studio.cmd and retry.')}
+    }catch{throw new Error('The local renderer is unreachable. Open Materials Explorer and retry.')}
     if(body.error)throw Object.assign(new Error(body.error.message),{issue:body.error});
     return body.result;
   }

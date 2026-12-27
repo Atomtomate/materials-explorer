@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>Music cabinet · Nocturne materials studio</title>
+  <title>Cabinet · Materials Explorer</title>
   <script>
     // Keep links from the catalog, research notes and previous editions working.
     function forwardStudy() {
@@ -25,8 +25,10 @@
   <script defer src="patterns/references.js"></script>
   <script defer src="composer/previews.js"></script>
   <script defer src="composer/runtime.js"></script>
+  <script defer src="composer/rendering.js"></script>
   <script defer src="composer/app.js"></script>
   <script defer src="workspace.js"></script>
+  <link rel="stylesheet" href="composer/rendering.css">
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -76,7 +78,7 @@
 </svg>
 <header>
   <div class="shell mast">
-    <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
+    <a class="brand" href="../../../index.html" aria-label="Materials Explorer home"><svg aria-hidden="true"><use href="#mark"/></svg>Explorer</a>
     <div class="workspace-switch" role="navigation" aria-label="Materials editors">
       <a href="library/browse.html" data-browse title="Find a design, inspect its controls and open a variant">Library</a>
       <span aria-current="page">Cabinet</span>

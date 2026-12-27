@@ -24,3 +24,5 @@ small{display:block;color:#bbc6bf;font:400 15px/1.45 "IBM Plex Sans",system-ui,s
 footer{margin-top:28px;padding:22px 0 34px;border-top:1px solid var(--line);color:var(--gold)}
 @media(max-width:900px){.links{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:1fr 1fr}.actions{margin-top:14px}}
 @media(max-width:680px){nav{gap:18px}.feature{grid-template-columns:1fr;gap:22px}.photo{grid-row:1}.photo img{aspect-ratio:2.1;object-fit:cover}.links{grid-template-columns:1fr}.links a{padding:14px 0}.brand{font-size:25px}h1{font-size:clamp(40px,10.6vw,54px);margin:12px 0}h1+p{margin:12px 0}footer{gap:14px}}
+
+#renderer{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;border-block:1px solid var(--line);padding:16px 0;margin-bottom:32px}#renderer small{margin:0}.actions a{white-space:nowrap}

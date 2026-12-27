@@ -1,31 +1,8 @@
-# Nocturne materials studio
+# Cabinet editor
 
-Open the [design library](../library/browse.html) to find components, assemblies, presets, materials and environments across the editors. **Original cabinet** has adjustable handles, plaque and dial. **Gauge cabinet** mounts the same gauge as the cuff, control and signal panel. **Materials** in the cabinet header opens the source studies. **All recipes** includes your local saves.
+[Open the cabinet](../index.html) · [Surface controls](../index.html?panel=surfaces) · [Illustrated guide](guide.html) · [Getting started](../../../../docs/getting-started.html) · [Developer setup](../../../../docs/development.md)
 
-[Open the cabinet](../index.html) · [Instrument editor](../library/index.html) · [Illustrated guide](guide.html) · [Agent API](AGENT-API.md) · [Renderer](RENDERER.md) · [Study archive](../studies.html) · [Volume dial](../patterns/index.html)
-
-For surface work, open [Edit surfaces](../index.html?panel=surfaces) to see all 19 cabinet settings in one place. [Light direction and wear](../../index.html#moving) opens the two-dial lamp comparison. [Texture maps](../studies.html#textures) opens the colour, height and roughness studies. The last two also have shortcuts below the cabinet image.
-
-Choose **Instrument** in the header to work on the [shared gauge](../library/README.md). Select **Light** for the main light, **Signal** for the lamp on the [station panel](../library/index.html?host=station), or **3D** under the image for [the moving mechanism](../library/mechanism/index.html). The header switch remembers each editor's design in the current tab when session storage is available. Use `nocturne.scene@1` for [single-gauge designs](../library/AGENTS-API.md) and `nocturne.station@1` for [the two-component panel](../library/station/AGENTS-API.md). The original cabinet remains the default.
-
-The music cabinet is the first editable assembly. Its 27 fields describe one physical design in a shared room. Every change has an exact value, and each finish can be traced to the part or shared setting that supplies it. The editor, JavaScript API, CLI and MCP tools use the same [versioned model](catalog.json) and [input schema](schema.json).
-
-The [development roadmap](../ROADMAP.md) links to the four parallel workstreams, their current status and the [shared acceptance test](../workstreams/INTEGRATION.md).
-
-## Open Studio
-
-- **On Windows after setup**, double-click [Open Studio.cmd](../Open%20Studio.cmd). Leave that window open for new render jobs and ZIP exports. A second launch opens the same service. Press Ctrl+C in the original window to stop it.
-- **For the gauge or signal panel**, start [Open Instrument.cmd](../Open%20Instrument.cmd) to open the instrument editor using that service. The [offline editor](../library/index.html) includes [seven before-and-after recipes](../library/references.html) and [20 comparisons per host](../library/comparison.html). Gauge GLB export works offline.
-- **From disk**, open [index.html](../index.html). You can inspect and edit the design, see 76 bundled previews, compare available variants, save JSON, reopen packages and copy links. A combination without an exact preview offers a link that carries the current design to the renderer. Start the launcher before following it.
-- **In a fresh copy**, use the [renderer setup](RENDERER.md) for Node, the locked packages, working maps and Blender. The browser has no third-party runtime dependency. The CLI and MCP server run locally.
-
-For a terminal launch, run the following in `desk/materials/studio`.
-
-~~~powershell
-node composer/cli.cjs serve
-~~~
-
-Open [Studio on this computer](http://127.0.0.1:47321/desk/materials/studio/index.html). Use `serve --port 0` for another available port and open the printed URL. The service listens on IPv4 loopback. Studio needs no API key or remote image service. Run `node composer/open.cjs --check` to test startup and preview hashes without opening a browser.
+Adjust the handles, plaque and dial on the music cabinet. Choose **Instrument** to put a gauge on a cabinet or a different object. The header remembers your last design in each editor for this tab.
 
 ## Compare the handles
 

@@ -6,8 +6,26 @@ const crypto=require('node:crypto');
 const {pathToFileURL}=require('node:url');
 const C=require('./design.js');
 const root=path.dirname(__dirname);
-const work=path.join(root,'.work');
-const dir=path.resolve(process.env.NOCTURNE_CACHE||path.join(work,'composer'));
+// Release resources are read-only (including on mounted AppImages).
+// Developers can keep using their own Python, maps and cache in the checkout.
+const release=json(path.join(__dirname,'release.json'));
+const os=require('node:os');
+const userHome=process.platform==='win32'?process.env.LOCALAPPDATA||path.join(os.homedir(),'AppData','Local'):
+  process.platform==='darwin'?path.join(os.homedir(),'Library','Application Support'):
+  process.env.XDG_DATA_HOME||path.join(os.homedir(),'.local','share');
+const work=release?path.resolve(process.env.MATERIALS_DATA||path.join(userHome,'Materials Explorer'),release.id):path.join(root,'.work');
+function current(){
+  if(!release)return null;
+  const name=json(path.join(work,'active.json'))?.name;
+  return /^runtime-[a-f0-9]{32}$/.test(name)?path.join(work,name):null;
+}
+function runtime(base=current()){
+  const cwd=base?path.join(base,'desk/materials/studio'):root;
+  const python=base?path.join(base,'python',process.platform==='win32'?'python.exe':'bin/python3.13'):
+    process.env.NOCTURNE_PYTHON||(process.platform==='win32'?'python':'python3');
+  return {cwd,python,base};
+}
+const dir=path.resolve((!release&&process.env.NOCTURNE_CACHE)||path.join(work,'composer'));
 const sha=data=>crypto.createHash('sha256').update(data).digest('hex');
 const digest=value=>sha(JSON.stringify(value));
 const nonce=()=>crypto.randomBytes(16).toString('hex');
@@ -45,7 +63,7 @@ const code=['composer/model.py','studio.py','cabinet.py','hardware.py','alloy.py
 const {maps}=require('./prepare.cjs');
 const hashCache=new Map();
 function source(relative,optional=false){
-  const file=path.join(root,relative);
+  const file=path.join(release&&relative.startsWith('.work/')?runtime().cwd:root,relative);
   const stat=fs.statSync(file,{throwIfNoEntry:false});
   if(!stat&&optional)return null;
   if(!stat)fail('MISSING_STOCK','Missing '+relative+'. Rebuild the working maps as described in composer/RENDERER.md.');
@@ -56,6 +74,7 @@ function source(relative,optional=false){
 // Each build has a fixed input manifest. A portable copy can reuse the bundled plates
 // without the large original maps. The hashes still describe the original build.
 function blenderVersion(){
+  if(release)return release.bpy;
   const wheel=path.join(work,'blender');
   const version=fs.existsSync(wheel)&&fs.readdirSync(wheel).find(v=>/^bpy-[\d.]+\.dist-info$/.test(v));
   return version?version.slice(4,-10):'5.2.6';
@@ -64,7 +83,7 @@ function build(bundled=null){
   const {sharp,webp,vips}=require('sharp').versions;
   const bpy=blenderVersion();
   const files=Object.fromEntries([...code,...maps].map(p=>[p,source(p,!!bundled)??bundled?.files[p]]));
-  return {engine:'Blender Cycles',bpy,device:process.env.CABINET_CUDA?'CUDA':'CPU',threads:8,
+  return {engine:'Blender Cycles',bpy,device:!release&&process.env.CABINET_CUDA?'CUDA':'CPU',threads:8,
     output:{sharp,webp,vips,encoding:'webp-92-5-smart-subsample'},files};
 }
-module.exports={sha,digest,nonce,root,work,dir,address,write,json,artifact,save,fail,source,build,blenderVersion};
+module.exports={release,current,runtime,sha,digest,nonce,root,work,dir,address,write,json,artifact,save,fail,source,build,blenderVersion};

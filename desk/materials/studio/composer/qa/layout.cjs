@@ -180,9 +180,9 @@ async function offline(browser,faults) {
   await screen(p,mobile,'missing');
   await screen(p,desktop,'missing');
   await click('.missing [data-action=service]');
-  const u=new URL(await p.locator('#panel a.outlined').getAttribute('href'));
+  const u=new URL(await p.getByRole('link',{name:'Continue with this design'}).getAttribute('href'));
   assert.deepEqual(C.fromHash(u.hash),doc(p));
-  await action('close');
+  await p.locator('#renderer-setup').getByRole('button',{name:'Close'}).click();
   await click('footer [href="composer/guide.html"]');
   await screen(p,mobile,'guide');
   await screen(p,desktop,'guide');

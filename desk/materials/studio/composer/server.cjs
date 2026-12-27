@@ -4,19 +4,22 @@ const http=require('node:http');
 const fs=require('node:fs');
 const path=require('node:path');
 const C=require('./design.js');
+const setup=require('./setup.cjs').manager();
+const {release,sha}=require('./store.cjs');
+const instance=sha(release?.id||__dirname);
 const {artifact,root}=require('./store.cjs');
 const project=fs.realpathSync(path.resolve(root,'../../..'));
 const entrance='/desk/materials/studio/index.html';
 const editors={cabinet:entrance};
 if(fs.existsSync(path.join(root,'library/index.html')))editors.instrument='/desk/materials/studio/library/index.html';
 const types={
-  html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',
+  hdr:'application/octet-stream',html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',
   json:'application/json; charset=utf-8',md:'text/plain; charset=utf-8',txt:'text/plain; charset=utf-8',
   py:'text/plain; charset=utf-8',svg:'image/svg+xml',ico:'image/x-icon',woff2:'font/woff2',
   webp:'image/webp',png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',gif:'image/gif',avif:'image/avif'
 };
 function publicFile(url){
-  if(!/^\/(?:desk\/|assets\/fonts\/)/.test(url)||/[\\:\u0000-\u001f]/.test(url))return null;
+  if(!/^\/(?:desk\/|assets\/fonts\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/|docs\/|(?:index\.html|home\.css)$)/.test(url)||/[\\:\u0000-\u001f]/.test(url))return null;
   if(url.endsWith('/'))url+='index.html';
   if(url.slice(1).split('/').some(s=>!s||/^(?:\.|node_modules$|qa$)|[. ]$/i.test(s)))return null;
   // The original catalog has six public recipe links. Keep general Node sources private.
@@ -49,6 +52,27 @@ async function handle(req,res){
   let url;
   try{url=decodeURIComponent(req.url.split('?')[0])}
   catch{return error(res,400,'PATH','Invalid URL.')}
+  if(url==='/api/studio/renderer'||url==='/api/studio/quit'){
+    if(req.method!=='POST'||origin!=='http://'+host||req.headers['content-type']!=='application/json')
+      return error(res,403,'ORIGIN','Open Materials Explorer on this computer.');
+    let body='';
+    for await(const chunk of req){
+      body+=chunk;
+      if(body.length>80)return error(res,413,'SIZE','Unexpected setup request.');
+    }
+    try{
+      if(url==='/api/studio/quit'){
+        if(!release||body!=='{}')return error(res,403,'SETUP','Use the desktop app.');
+        const server=req.socket.server;
+        setup.stop();require('./operations.cjs').shutdown();
+        res.on('finish',()=>server.close());
+        return json(res,200,{closed:true});
+      }
+      const data=JSON.parse(body);
+      if(!data||Object.keys(data).length!==1||typeof data.action!=='string')throw Error('Expected one action.');
+      return json(res,202,setup.start(data.action));
+    }catch(e){return error(res,400,'SETUP',e.message)}
+  }
   if(url==='/api/studio'){
     if(req.method!=='POST'||!/^application\/json(?:\s*;|$)/i.test(req.headers['content-type']||'')){
       return error(res,415,'JSON','Use POST and application/json.');
@@ -72,7 +96,7 @@ async function handle(req,res){
   }
   if(!['GET','HEAD'].includes(req.method))return error(res,405,'METHOD','Use GET or HEAD.');
   if(url==='/'){res.writeHead(302,{Location:entrance});return res.end()}
-  if(url==='/api/studio/health')return json(res,200,{model:C.catalog.model,entrance,editors});
+  if(url==='/api/studio/health')return json(res,200,{model:C.catalog.model,entrance,editors,instance,renderer:setup.status()});
   if(url==='/favicon.ico'){res.writeHead(204);return res.end()}
   if(url.startsWith('/artifact/')){
     const name=url.slice(10),data=artifact(name);
@@ -106,4 +130,4 @@ function listen({port=47321}={}){
     server.listen(port,'127.0.0.1',()=>resolve(server));
   });
 }
-module.exports={listen,entrance,editors};
+module.exports={listen,entrance,editors,instance,setup};

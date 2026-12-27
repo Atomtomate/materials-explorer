@@ -1,43 +1,31 @@
 # Materials Explorer
 
-Design a material, fit it to an object and compare the result under different lights. A person or an agent can save the same editable design as JSON and reproduce its settings later. Native renders work on their own.
+Try finishes on a cabinet, wrist gauge or signal panel. Change the light, compare two versions and save a design you can edit later.
 
-![A gauge and signal lamp mounted on the Station 3A panel](output/nocturne/Station-panel.webp)
+**[Download the source ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip)** · [Desktop releases](https://github.com/Atomtomate/materials-explorer/releases) · [Getting started](docs/getting-started.html)
 
-## Try it offline
+![Brass gauge and signal lamp on the Station 3A panel](output/nocturne/Station-panel.webp)
 
-Download or clone this repository, extract it if needed and open **[index.html](index.html)** in a modern browser. Keep the directory structure intact. The local previews, design editors and examples work without installing anything. For the interactive 3D views, use a browser with WebGL 2.
+## Try it now
 
-| What you want to do | Where to start |
-| --- | --- |
-| Change one setting and see the difference | [Six editable Constellate examples](examples/constellate/README.md) |
-| Find a finish, component, recipe or control | [Design library](desk/materials/studio/library/browse.html) |
-| Change wood, metal, roughness and wear | [Cabinet surfaces](desk/materials/studio/index.html?panel=surfaces) |
-| Move a light or inspect a contact shadow | [Lighting workshop](desk/materials/index.html#moving) · [Moving drawer pull](desk/materials/studio/reflections/contact.html) |
-| Reuse one gauge on different objects | [Instrument editor](desk/materials/studio/library/index.html) · [3D mechanism](desk/materials/studio/library/mechanism/index.html) |
-| Compare the same panel on a bench and a railing | [Station 3A study](output/nocturne/scene-trial/README.md) |
+1. Extract the ZIP and open **index.html**. Keep the folders together.
+2. Choose **Open an example** and switch the wrist gauge from brass to nickel.
+3. Choose **Open in editor** to adjust the finish, then **Export → Save JSON** to keep your design.
 
-The [Constellate examples](examples/constellate/) include a music cabinet, wrist cuff and volume dial. For example, switch the cuff to nickel. Only the gauge changes, while the buckles retain their locked brass finish. The gallery opens that design in its editor and offers the same JSON for download.
+The previews work offline. For interactive 3D, use a browser with WebGL 2.
 
-## Use the command line
+## Render a new image
 
-With Node.js 22 or newer and pnpm, run these commands from the repository root.
+In a desktop release, open **Materials Explorer**, choose **Enable local rendering** and confirm the download. When the test image finishes, you can render offline. No separate Blender installation is needed.
 
-```sh
-cd desk/materials/studio
-pnpm --dir composer install --frozen-lockfile
-node composer/cli.cjs validate ../../../examples/constellate/cuff-nickel.json
-node composer/cli.cjs resolve ../../../examples/constellate/cuff-nickel.json
-```
+Installer builds target Windows x64 and ARM64, Apple silicon Macs and x64 Linux. Until a reviewed release is published, use the [source setup](docs/development.md).
 
-[Instrument and station commands](desk/materials/studio/library/AGENTS-API.md) · [Cabinet commands](desk/materials/studio/composer/AGENT-API.md) · [Volume dial commands](desk/materials/studio/patterns/README.md)
+## Explore further
 
-The CLI, local HTTP service and MCP server share the same validation, overrides and locks. The earlier volume dial has its own CLI. To render combinations beyond the bundled views, follow the [Blender setup](desk/materials/studio/composer/RENDERER.md). The [placement study](desk/materials/studio/library/trial/README.md) is a separate experiment. It shows two authored settings and includes an optional comparison with external image editing.
+[Design library](desk/materials/studio/library/browse.html) · [Cabinet guide](desk/materials/studio/composer/guide.html) · [Instrument guide](desk/materials/studio/library/README.md) · [Six examples](examples/constellate/README.md)
 
-## Development
+[Station 3A study](output/nocturne/scene-trial/README.md)
 
-Run `node tools/check-release.cjs` from the repository root for offline file and example checks. After installing the dependencies, run `pnpm --dir desk/materials/studio/composer test` for the regression suite. The [verification guide](desk/materials/studio/composer/README.md#verification) also covers the browser and renderer checks.
-
-[Roadmap](desk/materials/studio/ROADMAP.md) · [Workstreams](desk/materials/studio/workstreams/README.md) · [Third-party sources and licences](THIRD_PARTY.md)
+[Development and automation](docs/development.md) · [Sources and licences](THIRD_PARTY.md)
 
 Third-party assets retain their recorded terms. No project-wide licence has been selected.

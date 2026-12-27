@@ -1,0 +1,9 @@
+#renderer-setup{width:min(440px,92vw);max-height:90vh;overflow:auto;box-sizing:border-box;padding:28px;background:#162122;color:#f5ecda;border:1px solid #736247;border-radius:4px;font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+#renderer-setup::backdrop{background:#050a0bc4}
+#renderer-setup h2{margin:0 0 12px;font:400 32px/1.15 "EB Garamond",Georgia,serif;color:#f5ecda}
+#renderer-setup p{white-space:normal;overflow-wrap:anywhere;line-height:1.55}
+#renderer-setup small{color:#c3ccc4;font-size:14px}
+#renderer-setup progress{width:100%;accent-color:#efca8a}
+#renderer-setup div{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+#renderer-setup button,#renderer-setup a,#renderer button{font:500 14px/1.35 "IBM Plex Sans",system-ui,sans-serif;padding:10px 14px;border:1px solid #78694d;color:#efca8a;background:transparent;cursor:pointer;height:auto;white-space:normal}
+#renderer-setup div>:first-child,#renderer-setup button:hover,#renderer button:hover{color:#10191a;background:#efca8a}

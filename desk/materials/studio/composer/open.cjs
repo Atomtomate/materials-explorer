@@ -1,42 +1,54 @@
-// Entry point for the Windows shortcut. CLI, MCP and tests never open a browser.
+// Desktop launcher. CLI, MCP and tests never open a browser.
 'use strict';
 const {spawn}=require('node:child_process');
-const {listen,entrance,editors}=require('./server.cjs');
+const {listen,entrance,editors,instance,setup}=require('./server.cjs');
+const {work,json,write}=require('./store.cjs');
+const path=require('node:path');
+const portFile=path.join(work,'service.json');
+const pages={...editors,home:'/index.html'};
 const C=require('./design.js');
 async function openStudio({port=47321,launch=true,editor='cabinet'}={}){
-  if(!Object.hasOwn(editors,editor))throw Error('Missing Studio editor. Check that the library folder is present.');
+  if(!Object.hasOwn(pages,editor))throw Error('Missing Studio editor. Check that the library folder is present.');
   for(const name of ['sharp','jszip','fontkit']){
     try{require.resolve(name)}catch{
-      throw Error('Run pnpm --dir composer install --frozen-lockfile from the studio directory first.');
+      throw Error('Run pnpm run setup from the project root first.');
     }
   }
   let server;
+  const preferred=port;
   try{
     server=await listen({port});
     port=server.address().port;
   }catch(e){
     if(e.code!=='EADDRINUSE')throw e;
-    let service;
-    try{
-      const response=await fetch('http://127.0.0.1:'+port+'/api/studio/health',
-        {redirect:'error',signal:AbortSignal.timeout(2000)});
-      service=await response.json();
-    }catch{}
-    if(service?.model!==C.catalog.model||service.entrance!==entrance)
-      throw Error('Port '+port+' is in use. Run node composer/cli.cjs serve --port 0 and open the printed URL.');
-    if(editor!=='cabinet'&&service.editors?.[editor]!==editors[editor])
-      throw Error('An older Studio is running. Stop it with Ctrl+C in its window and reopen the instrument.');
+    const saved=json(portFile)?.port;
+    let found=false;
+    for(const candidate of new Set([port,saved])){
+      if(!Number.isInteger(candidate)||candidate<1||candidate>65535)continue;
+      try{
+        const response=await fetch('http://127.0.0.1:'+candidate+'/api/studio/health',
+          {redirect:'error',signal:AbortSignal.timeout(1500)});
+        const service=await response.json();
+        if(service.instance===instance&&service.model===C.catalog.model&&service.entrance===entrance){
+          port=candidate;found=true;break;
+        }
+      }catch{}
+    }
+    if(!found){server=await listen({port:0});port=server.address().port}
   }
-  const url='http://127.0.0.1:'+port+editors[editor];
+  if(server&&preferred===47321)write(portFile,JSON.stringify({port}));
+  const url='http://127.0.0.1:'+port+pages[editor];
   if(launch){
-    console.log('\n  Nocturne materials studio\n  '+url+'\n');
+    console.log('\n  Materials Explorer\n  '+url+'\n');
     if(server){
       console.log('  Keep this window open while rendering. Press Ctrl+C to stop.\n');
-      const stop=()=>{require('./operations.cjs').shutdown();server.close()};
+      const stop=()=>{setup.stop();require('./operations.cjs').shutdown();server.close()};
       process.once('SIGINT',stop);
       process.once('SIGTERM',stop);
     }
-    const browser=spawn('rundll32.exe',['url.dll,FileProtocolHandler',url],
+    const [command,...args]=process.platform==='win32'?['rundll32.exe','url.dll,FileProtocolHandler',url]:
+      [process.platform==='darwin'?'open':'xdg-open',url];
+    const browser=spawn(command,args,
       {windowsHide:true,stdio:'ignore',detached:true});
     browser.on('error',()=>console.error('Open the address above in your browser.'));
     browser.unref();
@@ -68,8 +80,9 @@ async function checkStudio(){
   }finally{server.close()}
 }
 if(require.main===module){
-  const run=process.argv.includes('--check')?checkStudio:
-    ()=>openStudio({editor:process.argv.includes('--instrument')?'instrument':'cabinet'});
+  const run=process.argv.includes('--check')?checkStudio:process.argv.includes('--check-renderer')?
+    ()=>require('./setup.cjs').probe(require('./store.cjs').runtime(),new AbortController().signal,true).then(()=>console.log('Verified a new local render.')):
+    ()=>openStudio({editor:process.argv.includes('--instrument')?'instrument':process.argv.includes('--home')?'home':'cabinet'});
   run().catch(e=>{console.error(e.message);process.exitCode=1});
 }
 module.exports={openStudio};

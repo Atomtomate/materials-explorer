@@ -336,7 +336,7 @@
     const node=byId(id), active=id==='current';
     const src=active&&draftScene ? null : available(doc,opts);
     const message = !active ? 'No saved preview' : job?.kind === 'render' ? 'Rendering this view…' :
-      S.online ? 'Custom view' : 'No bundled preview for this view';
+      Rendering.ready ? 'Custom view' : 'No included preview for this view';
     const hitArea=doc.values['scene.view']==='lamp'?'lamp-only':
       doc.values['scene.host']==='control'||doc.values['scene.view']!=='full'
       ?'gauge-only':doc.values['scene.host'];
@@ -395,14 +395,14 @@
         if(!action){
           const button=document.createElement('button');
           button.className='outline';
-          button.dataset.action=S.online?'preview':'service';
-          button.textContent=S.online?'Render preview':'Use local renderer';
+          button.dataset.action=Rendering.ready?'preview':'service';
+          button.textContent=Rendering.ready?'Render preview':'Use local renderer';
           blank.append(button);
         }
       }else action?.remove();
     }
     const name=ready?'Live estimate':src?
-      (S.bundled(spec,opts)?'Bundled preview':opts.quality==='final'?'Final render':'Rendered preview'):
+      (S.bundled(spec,opts)?'Included preview':opts.quality==='final'?'Final render':'Rendered preview'):
       mode==='loading'?'Preparing 3D':rendering?'Rendering':'Render needed';
     const status=byId('status');
     status.classList.toggle('empty', ready||!src);
@@ -455,7 +455,7 @@
   }
   function schedule() {
     clearTimeout(timer);
-    if (!S.online || available(spec)) return;
+    if (!Rendering.ready || available(spec)) return;
     timer=setTimeout(()=>{if (!job && !available(spec)) start('render',defaults,true);},430);
   }
 
@@ -470,7 +470,7 @@
     showStage();
   }
   async function start(kind,opts,automatic=false) {
-    if (!S.online && (kind==='export' || !available(spec,opts))) return service();
+    if(!Rendering.ready&&!included(opts))return service();
     cancel(false);
     close();
     const snapshot=spec, identity=S.identity(snapshot), startTime=Date.now();
@@ -530,15 +530,8 @@
   });
   const docText=()=>JSON.stringify(spec,null,2);
   const designUrl=()=>new URL(I.link(spec),location.href).href;
-  const localHelp=()=>`<div class="help"><p>Start <strong>Open Instrument.cmd</strong> in the studio folder. Once the service is running, follow this link to keep your current design.</p>
-    <a class="quiet" href="${esc(S.launchURL(spec))}">Open in Studio ${icon('out')}</a></div>`;
-  function service() {
-    dialog('Preview & rendering',`<p>${S.online?'Studio can render custom images and export packages.':'Bundled previews work offline. Custom renders and ZIP exports use the local Studio service.'}</p>
-      <p>Live 3D estimates show how the scene changes while you edit. Shading, lettering, glass and fine detail can differ from a Cycles render. Only rendered images are used for downloads.</p>
-      ${S.online?'':localHelp()}<p>JSON files preserve the camera, environment, material assignments, overrides and locks.</p>
-      <div class="actions"><button class="outline" data-action="download">${icon('export')}Save JSON</button>
-      ${S.online?'<button class="primary" data-action="render">Render image</button>':''}</div>`);
-  }
+  const localHelp=()=>'<button type="button" data-action="service">Enable local rendering</button>';
+  function service(){close();Rendering.show(()=>S.launchURL(spec))}
   function openDesign() {
     dialog('Open design',`<label class="upload">Choose a design, recipe or Studio package
       <input type="file" id="file" accept=".json,.zip,application/json,application/zip"></label>
@@ -599,7 +592,7 @@
         ${zip?`<fieldset><legend>Views</legend>${views}</fieldset>`:''}
         <p id="render-help"></p>
         <div class="actions"><button class="primary" type="submit">${icon(zip?'export':'render-icon')}${zip?'Export ZIP':'Render'}</button></div>
-      </form>${S.online?'':localHelp()}`);
+      </form>${Rendering.ready?'':localHelp()}`);
     renderHint();
   }
   function renderOptions(form) {
@@ -608,15 +601,20 @@
     if (form.dataset.kind==='export') opts.views=data.getAll('view');
     return opts;
   }
+  function included(opts){
+    if(!opts.views)return available(spec,opts);
+    return S.online&&opts.views.every(view=>
+      S.bundled(I.patch(spec,{'scene.view':view}),{width:opts.width,quality:opts.quality}));
+  }
   function renderHint() {
     const form=byId('render-form'), opts=renderOptions(form);
-    const ready=!opts.views && available(spec,opts);
+    const ready=included(opts);
     const empty=opts.views && !opts.views.length;
     const message=empty?'Choose at least one view.':ready?'This exact image is already available.':
-      S.online ? opts.views?'The package includes the design, selected views and render settings.':'The new image will appear in the preview.' :
+      Rendering.ready ? opts.views?'The package includes the design, selected views and render settings.':'The new image will appear in the preview.' :
       'This output needs the local renderer.';
     byId('render-help').textContent=message;
-    form.querySelector('button').disabled=empty||(!ready&&!S.online);
+    form.querySelector('button').disabled=empty||(!ready&&!Rendering.ready);
   }
   function load(next) {
     close();
@@ -815,7 +813,8 @@
       }
     } catch (error) { report(error); }
   });
-  byId('connection').innerHTML=`<span class="led"></span>${S.online?'Local renderer':'Offline previews'}`;
+  byId('connection').textContent=Rendering.label();
+  addEventListener('rendererchange',()=>{if(!job){stageStatus();schedule()}});
   addEventListener('hashchange',restoreHash);
   addEventListener('pagehide',e=>{
     cancel(false);

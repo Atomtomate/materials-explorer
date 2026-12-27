@@ -1,0 +1,146 @@
+name: Build desktop downloads
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-2025
+            target: win32-x64
+          - os: windows-11-arm
+            target: win32-arm64
+          - os: macos-15
+            target: darwin-arm64
+          - os: ubuntu-24.04
+            target: linux-x64
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    env:
+      TARGET: ${{ matrix.target }}
+      TAG: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'v0.0.0-test' }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.28.2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.24.0'
+      - uses: astral-sh/setup-uv@v7
+      - name: Check source and browser service
+        run: |
+          test "$(node -p "process.platform+'-'+process.arch")" = "$TARGET"
+          pnpm run setup
+          node tools/check-release.cjs --index
+          pnpm run check
+          pnpm test
+          pnpm run prepare:maps
+      - name: Prepare private Python and locked modules
+        run: |
+          stage=.work/release/runtime
+          mkdir -p "$stage"
+          uv python install 3.13.11
+          interpreter="$(uv python find --managed-python 3.13.11)"
+          "$interpreter" -c 'import shutil,sys; shutil.copytree(sys.base_prefix, ".work/release/runtime/python", symlinks=True)'
+          uv pip install --no-deps --only-binary=:all: --python "$interpreter" --target "$stage/modules" -r tools/renderer-requirements.txt
+      - name: Assemble offline editor and separate renderer
+        run: |
+          node tools/package.cjs "$TAG"
+          node tools/check-release.cjs --packaged
+          app=.work/release/app
+          curl -fsSL "https://raw.githubusercontent.com/nodejs/node/$(node -v)/LICENSE" -o "$app/NODE-LICENSE.txt"
+          pnpm --dir "$app/desk/materials/studio/composer" install --prod --frozen-lockfile --node-linker=hoisted --ignore-scripts
+          "$app/node" "$app/desk/materials/studio/composer/open.cjs" --check
+          "$app/node" tools/packaged-check.cjs
+      - name: Test installation and cancellation in the browser
+        if: runner.os == 'Linux'
+        run: CHROME_PATH="$(command -v google-chrome)" node tools/desktop/smoke.cjs
+      - name: Build Windows installer
+        if: runner.os == 'Windows'
+        shell: pwsh
+        env:
+          PFX: ${{ secrets.WINDOWS_SIGNING_PFX }}
+          PASSWORD: ${{ secrets.WINDOWS_SIGNING_PASSWORD }}
+        run: |
+          $compiler = 'C:\Program Files (x86)\Inno Setup 6\ISCC.exe'
+          if (!(Test-Path -LiteralPath $compiler)) {
+            choco install innosetup -y --no-progress
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+          & $compiler "/DVersion=$($env:TAG.Substring(1))" "/DTarget=$env:TARGET" tools\desktop\windows.iss
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ($env:PFX) {
+            $cert = Join-Path $env:RUNNER_TEMP signing.pfx
+            [IO.File]::WriteAllBytes($cert,[Convert]::FromBase64String($env:PFX))
+            $sign = Get-ChildItem 'C:\Program Files (x86)\Windows Kits\10\bin\*\x64\signtool.exe' | Sort-Object FullName -Descending | Select-Object -First 1
+            & $sign.FullName sign /fd SHA256 /td SHA256 /tr http://timestamp.digicert.com /f $cert /p $env:PASSWORD ".work\release\dist\Materials-Explorer-$env:TARGET.exe"
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          } elseif ($env:GITHUB_REF_TYPE -eq 'tag') { throw 'Set the Windows signing secrets before tagging.' }
+      - name: Build macOS application
+        if: runner.os == 'macOS'
+        env:
+          P12: ${{ secrets.APPLE_P12 }}
+          P12_PASSWORD: ${{ secrets.APPLE_P12_PASSWORD }}
+          APPLE_IDENTITY: ${{ secrets.APPLE_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM: ${{ secrets.APPLE_TEAM }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+        run: |
+          if [[ -n "$APPLE_IDENTITY" ]]; then
+            keychain="$RUNNER_TEMP/build.keychain-db"
+            password=$(openssl rand -hex 32)
+            security create-keychain -p "$password" "$keychain"
+            security unlock-keychain -p "$password" "$keychain"
+            echo "$P12" | base64 -D > "$RUNNER_TEMP/cert.p12"
+            security import "$RUNNER_TEMP/cert.p12" -k "$keychain" -P "$P12_PASSWORD" -T /usr/bin/codesign
+            security set-key-partition-list -S apple-tool:,apple: -s -k "$password" "$keychain"
+            security list-keychains -d user -s "$keychain" login.keychain-db
+          elif [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            echo "Configure signing and notarization before tagging." >&2; exit 1
+          fi
+          bash tools/desktop/macos.sh
+      - name: Build Linux AppImage
+        if: runner.os == 'Linux'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/desktop/linux.sh
+      - uses: actions/upload-artifact@v4
+        if: vars.LICENCES_REVIEWED == 'true'
+        with:
+          name: desktop-${{ matrix.target }}
+          path: .work/release/dist/*
+          if-no-files-found: error
+          compression-level: 0
+
+  draft:
+    needs: build
+    if: github.ref_type == 'tag' && vars.LICENCES_REVIEWED == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: desktop-*
+          merge-multiple: true
+          path: downloads
+      - name: Create a draft for final review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd downloads
+          sha256sum * > SHA256SUMS
+          gh release create "$GITHUB_REF_NAME" --verify-tag --draft --title "Materials Explorer $GITHUB_REF_NAME" --notes "Choose the Materials Explorer file for your operating system. Open it and select Enable local rendering. The app downloads its matching renderer automatically." *

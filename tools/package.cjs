@@ -1,0 +1,78 @@
+// Assemble a fresh release from Git files and a private, relocatable Python distribution.
+'use strict';
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const {execFileSync}=require('node:child_process');
+const root=path.resolve(__dirname,'..');
+const studio='desk/materials/studio/',composer=studio+'composer/';
+const resolve=require('node:module').createRequire(path.join(root,composer,'package.json'));
+const sharp=resolve('sharp');
+const {maps}=resolve('./prepare.cjs');
+const {sha}=resolve('./store.cjs');
+const platform=process.platform+'-'+process.arch;
+const tag=process.argv[2];
+if(!/^v\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?$/.test(tag||''))throw Error('Use node tools/package.cjs v1.2.3');
+const build=path.join(root,'.work','release'),app=path.join(build,'app'),runtime=path.join(build,'runtime');
+const dist=path.join(build,'dist');
+const original='materials-catalog.tar.gz';
+const url='https://github.com/Atomtomate/materials-explorer/releases/download/'+tag+'/';
+const modules=path.join(runtime,'modules');
+const run=(file,args,opts={})=>execFileSync(file,args,{cwd:root,stdio:'inherit',...opts});
+
+function copy(name,target){
+  const dest=path.join(target,name);
+  fs.mkdirSync(path.dirname(dest),{recursive:true});
+  fs.copyFileSync(path.join(root,name),dest);
+}
+function inputFiles(){
+  const files=execFileSync('git',['ls-files','-z','--cached'],{cwd:root,encoding:'utf8'}).split('\0');
+  return files.filter(file=>/^(?:index\.html$|home\.css$|THIRD_PARTY\.md$|docs\/getting-started\.html$|assets\/|desk\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/)/.test(file)
+    &&!/(?:^|\/)(?:\.|node_modules\/|qa\/|workstreams\/|trial\/|__pycache__\/)|(?:\.test\.|\/test_|\/AGENTS\.md|\/ROADMAP\.md)|\.(?:ps1|cmd|log|zip|blend|pyc)$/.test(file)
+    &&!/(?:\/(?:bench-trial|scene-trial|bake[^/]*|compile|audit|pack|boards)\.(?:cjs|js|py))$/.test(file));
+}
+async function packageApp(){
+  if(!fs.existsSync(modules)||!fs.existsSync(path.join(runtime,'python',process.platform==='win32'?'python.exe':'bin/python3.13')))
+    throw Error('Stage the private Python distribution and modules first.');
+  if(fs.existsSync(app)||fs.existsSync(dist))throw Error('Use a clean release staging directory.');
+  fs.mkdirSync(dist,{recursive:true});
+  const catalog=studio+'catalog/';
+  for(const name of inputFiles()){
+    if(!fs.lstatSync(path.join(root,name)).isFile())throw Error('Unexpected non-file '+name);
+    if(name.startsWith(catalog+'library/')){
+      const target=path.join(app,name);
+      fs.mkdirSync(path.dirname(target),{recursive:true});
+      await sharp(path.join(root,name)).resize(800,800,{fit:'inside',withoutEnlargement:true}).toFile(target);
+    }else copy(name,app);
+    // Keep the worker's existing relative asset paths and renderer fingerprints.
+    if((name.startsWith(studio)&&/\.(?:py|json)$/.test(name))||name.startsWith('assets/games/wow/fonts/'))
+      copy(name,runtime);
+  }
+  if(fs.existsSync(path.join(root,studio,'library/trial/README.md')))copy(studio+'library/trial/README.md',app);
+  if(platform==='win32-x64')fs.copyFileSync(path.join(__dirname,'desktop/Start Materials Explorer.cmd'),path.join(build,'Start Materials Explorer.cmd'));
+  if(platform==='linux-x64'){
+    run('tar',['-czf',path.join(dist,original),catalog+'library',catalog+'manifest.json',catalog+'reviewed.json','THIRD_PARTY.md']);
+  }
+  const index=path.join(app,catalog,'index.html');
+  fs.writeFileSync(index,fs.readFileSync(index,'utf8').replace('<head>','<head>\n<meta name="originals" content="'+url+original+'">'));
+  const fingerprints={};
+  for(const name of maps){
+    copy(studio+name,runtime);
+    fingerprints[name]=sha(fs.readFileSync(path.join(runtime,studio,name)));
+  }
+  for(const name of ['THIRD_PARTY.md','tools/renderer-requirements.txt'])copy(name,runtime);
+  const filename='renderer-'+platform+'.tar.gz',archive=path.join(dist,filename);
+  run('tar',['-czf',archive,'-C',runtime,'.']);
+  const digest=crypto.createHash('sha256');
+  for await(const buf of fs.createReadStream(archive))digest.update(buf);
+  const bytes=fs.statSync(archive).size;
+  let expanded=0;
+  for(const file of fs.readdirSync(runtime,{recursive:true,withFileTypes:true}))
+    if(file.isFile())expanded+=fs.statSync(path.join(file.parentPath,file.name)).size;
+  const pack={url:url+filename,bytes,required:bytes+expanded+256*1024*1024,sha256:digest.digest('hex')};
+  const manifest={id:tag+'-'+platform,platform,bpy:'5.2.6',pack,maps:fingerprints};
+  fs.writeFileSync(path.join(app,composer,'release.json'),JSON.stringify(manifest,null,2));
+  fs.copyFileSync(process.execPath,path.join(app,process.platform==='win32'?'node.exe':'node'));
+  console.log('Prepared',manifest.id,pack);
+}
+packageApp().catch(e=>{console.error(e);process.exitCode=1});

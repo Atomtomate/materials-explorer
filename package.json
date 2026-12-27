@@ -1,0 +1,13 @@
+{
+  "name": "materials-explorer",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "pnpm --dir desk/materials/studio/composer install --frozen-lockfile",
+    "start": "node desk/materials/studio/composer/open.cjs --home",
+    "check": "node tools/check-release.cjs && node desk/materials/studio/composer/open.cjs --check",
+    "check:renderer": "node desk/materials/studio/composer/open.cjs --check-renderer",
+    "prepare:maps": "node desk/materials/studio/composer/prepare.cjs",
+    "test": "pnpm --dir desk/materials/studio/composer test"
+  }
+}

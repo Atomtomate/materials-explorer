@@ -68,12 +68,12 @@
     return prefix+'/desk/materials/studio/'+C.link(spec);
   }
   async function rpc(method,params={}){
-    check(online,'OFFLINE','','Open the local renderer with Open Studio.cmd to render or export a new view.');
+    check(online,'OFFLINE','','Open Materials Explorer to render or export a new view.');
     let body;
     try{
       const response=await fetch('/api/studio',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({method,params})});
       body=await response.json();
-    }catch{throw new Error('Could not reach the local renderer. Start Open Studio.cmd and retry.')}
+    }catch{throw new Error('Could not reach the local renderer. Open Materials Explorer and retry.')}
     if(body.error){
       const e=new Error(body.error.message);e.issue=body.error;throw e;
     }

@@ -310,7 +310,7 @@
     const changes=delta.values.length+delta.locks.length;
     const label=changes?count(changes,'change'):'Pinned · Edit a property to compare';
     difference.innerHTML=`<button class="text-button" data-action="diff">${icon('pin')}${label}</button>
-      ${!baseline&&S.online?'<button class="text-button" data-action="render-pin">Render pinned</button>':''}
+      ${!baseline&&Rendering.ready?'<button class="text-button" data-action="render-pin">Render pinned</button>':''}
       ${changes?'<button class="text-button" data-action="restore">Restore pinned</button>':''}`;
     if(ready)$('#baseline').innerHTML=photograph(pinned,baseline,'Pinned design');
   }
@@ -338,18 +338,18 @@
       main.innerHTML=photograph(spec,url,'Music cabinet in '+format('scene.lighting',resolved.values['scene.lighting']).toLowerCase());
       if(!activeJob){
         const final=quality.quality==='final',bundled=!!S.bundled(spec,quality);
-        const description=final?'Final render':bundled?'Bundled preview':'Rendered preview';
-        status(`${description} · ${S.settings(quality).width} px`,true,S.online?(final?'Export final':'Render final'):'Render locally');
+        const description=final?'Final render':bundled?'Included preview':'Rendered preview';
+        status(`${description} · ${S.settings(quality).width} px`,true,Rendering.ready?(final?'Export final':'Render final'):'Render locally');
       }
     } else {
       main.innerHTML=`<div class="missing">
           ${icon('mark')}
-          <h2>${S.online?'Preview pending':'Custom design'}</h2>
-          <p>${S.online?'The renderer will use your exact settings.':'Start Open Studio.cmd to render this combination.'}</p>
-          <button data-action="${S.online?'render':'service'}" class="outlined">${S.online?'Render preview':'Open in local studio'}</button>
+          <h2>${Rendering.ready?'Preview pending':'Custom design'}</h2>
+          <p>${Rendering.ready?'The renderer will use your exact settings.':'Enable local rendering to see this combination.'}</p>
+          <button data-action="${Rendering.ready?'render':'service'}" class="outlined">${Rendering.ready?'Render preview':'Enable local rendering'}</button>
         </div>`;
-      if(!activeJob)status(S.online?'Preview needed':'Offline · No matching preview',false,'');
-      if(auto&&S.online&&!activeJob)renderTimer=setTimeout(()=>start('preview'),480);
+      if(!activeJob)status(Rendering.ready?'Preview needed':'Offline · No matching preview',false,'');
+      if(auto&&Rendering.ready&&!activeJob)renderTimer=setTimeout(()=>start('preview'),480);
     }
     showDifference();
     fitLabels();
@@ -373,7 +373,11 @@
     }
   }
   async function start(kind,options={}) {
-    if(!S.online){service();return}
+    if(!Rendering.ready){
+      const included=S.online&&kind==='package'&&(options.views||[spec.values['scene.view']]).every(view=>
+        S.bundled(C.patch(spec,{'scene.view':view}),{width:options.width,quality:options.quality}));
+      if(!included)return service();
+    }
     if(activeJob){notify('Finish or cancel the current render first.');return}
     clearTimeout(renderTimer);
     const job=activeJob={kind,start:performance.now(),abort:new AbortController()};
@@ -478,7 +482,7 @@
     area.innerHTML=grid;
     const missing=new Set(choices.filter(d=>!S.preview(d)).map(S.rawIdentity)).size;
     info.innerHTML=`<p>${esc(axes[axis].description.replace('Use null to inherit from shared hardware.','Choose Shared to follow both handles.'))}</p>`
-      +(missing?`<button data-action="${S.online?'render-variants':'service'}" class="text-button">${S.online?'Render '+count(missing,'preview'):'Render locally'} ${icon('arrow')}</button>`:'');
+      +(missing?`<button data-action="${Rendering.ready?'render-variants':'service'}" class="text-button">${Rendering.ready?'Render '+count(missing,'preview'):'Render locally'} ${icon('arrow')}</button>`:'');
     fitLabels();
   }
   function draw() {
@@ -626,18 +630,11 @@
   }
 
   function openStudio() {
-    return `<p>Run <strong>Open Studio.cmd</strong> in the studio folder. Once the renderer starts, follow this link to open the current settings.</p>
-      <a class="outlined" href="${esc(S.launchURL(spec))}" target="_blank" rel="noopener">Continue in local studio ${icon('out')}</a>`;
+    return '<button class="outlined" data-action="service">Enable local rendering</button>';
   }
   function service() {
-    const {width,height,samples}=S.settings(quality);
-    show('Rendering',`<p>Click a part on the cabinet or choose it in the assembly. Select a property name to compare its variants. A lock keeps the current value through later edits, including changes to shared hardware.</p>
-      <h3>${S.online?'Local renderer':'Offline previews'}</h3>
-      ${S.online?`<p>A new combination starts a preview when you finish editing. The variants grid renders extra combinations only on request.</p>
-        <p>${width} × ${height} px · ${count(samples,'sample')} per pixel</p>
-        <button class="outlined" data-action="render">${!S.preview(spec,quality)?'Render preview':quality.quality==='final'?'Export final':'Render final'}</button>`:
-        '<p>The bundled views are available offline. You can edit and export the complete design as JSON even when a preview is unavailable.</p>'+openStudio()}
-      <p><a class="text-button" href="composer/guide.html" target="_blank" rel="noopener">Read the studio guide ${icon('out')}</a></p>`);
+    panel.close();
+    Rendering.show(()=>S.launchURL(spec));
   }
   function downloadJSON(data=spec,name='design.json') {
     const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'}));
@@ -761,7 +758,7 @@
         case 'render-variants':start('variants');break;
         case 'render':
           panel.close();
-          if(!S.online)service();
+          if(!Rendering.ready)service();
           else if(!S.preview(spec,quality))start('preview');
           else if(quality.quality==='final')exportPanel();
           else start('final');
@@ -850,6 +847,7 @@
       checkout(cursor+(event.shiftKey||key==='y'?1:-1));
     }
   });
+  addEventListener('rendererchange',()=>{if(!activeJob){renderCanvas(Rendering.ready);renderVariants()}});
   renderRecipes();
   draw();
   if(params.get('field')===axis)$('.field.active')?.scrollIntoView({block:'center'});

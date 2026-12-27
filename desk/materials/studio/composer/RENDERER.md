@@ -1,6 +1,8 @@
-# Nocturne Studio renderer
+# Renderer setup for developers
 
-The [cabinet](../index.html) and [instrument](../library/index.html) share a loopback service and job manager. The two editors use separate scene definitions, workers and renderer fingerprints. Start [Open Studio.cmd](../Open%20Studio.cmd) or [Open Instrument.cmd](../Open%20Instrument.cmd) to choose the first editor. Either can reuse an existing service.
+[Desktop app instructions](../../../../docs/getting-started.html#render) · [Development overview](../../../../docs/development.md)
+
+These instructions apply to a source checkout. The cabinet, instrument and station share a local service and queue. Each uses its own scene and rendering code.
 
 ## Cabinet
 
@@ -8,7 +10,7 @@ The browser can display the bundled views without Blender. New combinations, lar
 
 ## Set up a fresh working copy
 
-Run the following PowerShell commands in `desk/materials/studio`. Keep `desk/art`, `tools/browser.cjs` and `catalog/library` with the project. Use Node 22 or later, pnpm and a 64-bit Python 3.13 interpreter. The tested CPU setup uses Python 3.13.1, bpy 5.2.6, NumPy 2.5.5 and Sharp 0.35.6.
+Run the following PowerShell commands in `desk/materials/studio`. Use Node 22 or later, pnpm and a 64-bit Python 3.13 interpreter. The tested CPU setup uses Python 3.13.1, bpy 5.2.6, NumPy 2.5.5 and Sharp 0.35.6.
 
 ~~~powershell
 pnpm --dir composer install --frozen-lockfile
@@ -22,6 +24,17 @@ The pip step is for a fresh environment. Skip it if those modules are already in
 Use the default CPU path to match the bundled renders. Any nonempty `CABINET_CUDA` value requests CUDA. Leave that variable unset for CPU. Installation can require a network connection. Preparing stock and rendering use local files.
 
 The renderer records the bpy wheel version found under `.work/blender`. If no private wheel is present, it expects 5.2.6. Before accepting a job, [worker.py](worker.py) compares that exact version with the imported `bpy.app.version` tuple. A mismatch stops the worker with `BLENDER_VERSION` before it reads any requests. Check the private wheel first, then the interpreter selected by `NOCTURNE_PYTHON`. A system installation also has to match the expected version.
+
+On macOS or Linux, use the same first two commands, then run the following in a shell with Python 3.13 installed.
+
+~~~sh
+export NOCTURNE_PYTHON="$(command -v python3.13)"
+"$NOCTURNE_PYTHON" -m pip install --target .work/blender "bpy==5.2.6" "numpy==2.5.5"
+node composer/open.cjs --check-renderer
+node composer/open.cjs --home
+~~~
+
+On Windows, run the same final two Node commands after the PowerShell steps. The first makes a new image and checks the result. The second opens the app.
 
 ## Rebuild or check the working maps
 

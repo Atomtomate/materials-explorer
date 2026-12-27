@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting started · Materials Explorer</title>
+  <link rel="stylesheet" href="../desk/fonts.css">
+  <link rel="stylesheet" href="../home.css">
+  <style>main{max-width:740px;margin:50px auto}h1{font-size:clamp(38px,6vw,60px)}h2{font-size:32px;margin-top:36px}main a{color:var(--gold);text-decoration:underline}details{padding:14px 0;border-top:1px solid var(--line)}summary{cursor:pointer}p,li{color:#d2ddd5}li+li{margin-top:12px}</style>
+</head>
+<body>
+<header><a class="brand" href="../index.html">Materials Explorer</a><nav><a href="../examples/constellate/index.html">Examples</a><a href="../desk/materials/studio/composer/guide.html">Cabinet guide</a></nav></header>
+<main>
+<p class="label">Getting started</p>
+<h1>Make your first design</h1>
+<p>Open an example, change one setting and see what happens. You can edit and save a design offline. A local renderer makes new images when there’s no matching preview.</p>
+<h2>Try a finish</h2>
+<ol>
+<li>Open the <a href="../examples/constellate/index.html#cuff">wrist cuff</a>. Switch between brass and nickel. The buckles stay brass.</li>
+<li>Choose <strong>Open in editor</strong>. Select the gauge and change its finish. Use the lock beside a setting to keep it fixed.</li>
+<li>Choose <strong>Export → Save JSON</strong> to keep the editable design. Use <strong>Open</strong> to load it again.</li>
+</ol>
+<h2 id="render">Make a new image</h2>
+<ol>
+<li>Open the installed Materials Explorer app. If you only have the website files, look for your operating system under <a href="https://github.com/Atomtomate/materials-explorer/releases">GitHub Releases</a>. A source archive provides offline previews. Installers appear there after release approval.</li>
+<li>On the <a href="../index.html#renderer">home page</a> choose <strong>Enable local rendering</strong>. Check the size and confirm the download. You can keep editing while it installs.</li>
+<li>Wait for <strong>Local renderer ready</strong>. Open the <a href="../desk/materials/studio/index.html">cabinet</a> and choose <strong>Render final</strong>. Use <strong>Export</strong> to save the image and design together.</li>
+</ol>
+<p>Rendering happens on your computer. Once setup finishes you can disconnect. The volume dial uses its own included images.</p>
+<h2 id="help">Troubleshooting</h2>
+<details><summary>I see “Offline previews”</summary><p>Open the installed app first. In the offline editor, click the rendering status and choose <strong>Continue with this design</strong>. If the address has changed, save your design as JSON and open it in the app.</p></details>
+<details><summary>The download stopped</summary><p>Check your connection and free space, then reopen the renderer settings and choose <strong>Retry download</strong>. If you cancelled, choose <strong>Enable local rendering</strong> again.</p></details>
+<details><summary>A new image won’t render</summary><p>Open the renderer status and choose <strong>Check again</strong>. If that fails, choose <strong>Repair renderer</strong>. This downloads a fresh copy. <strong>Remove renderer</strong> keeps your saved designs.</p></details>
+<details><summary>I built from source</summary><p>Follow the <a href="../desk/materials/studio/composer/RENDERER.md">manual setup guide</a>. The source launcher checks your own Python environment. Only release builds provide the managed download.</p></details>
+</main>
+</body></html>
