@@ -1,6 +1,6 @@
-# Station 3A placement test
+# Native placement tests
 
-Open the [comparison](../../../../../output/nocturne/scene-trial/index.html) to review both settings offline. The native path takes a versioned Station design and a named setting. It makes no calls to an image model, service or LLM.
+Compare [Station 3A on two supports](../../../../../output/nocturne/scene-trial/index.html) or the [wrist cuff on the same oak bench](../../../../../output/nocturne/bench-study/index.html) offline. Both use native geometry and lighting. The Station runner takes a versioned panel design and a named setting. The [cuff test](#cuff-on-oak) replays one fixed design under controlled conditions.
 
 ## Try a design
 
@@ -35,8 +35,40 @@ node composer/qa/scene-review.cjs --pack
 
 The [geometry check](render.py) compares evaluated vertex positions, transforms and material slots before and after placement. Each support has contact probes with a 0.005 mm tolerance. The [packed file check](check_packed.py) reopens both generated scenes and verifies the dependencies, visibility and original design bytes. Compare decoded RGB hashes on the same renderer build.
 
+The archive includes font notices. A standalone `.blend` also contains Cinzel. If you send the Blender file separately, include [Cinzel’s copyright and licence](../../../../../assets/games/wow/fonts/OFL-Cinzel.txt) with it. The [OFL FAQ](https://openfontlicense.org/ofl-faq/) covers images rendered with a font.
+
 The [optional image edits](../../../../../output/nocturne/scene-trial/index.html#detail) have separate [appearance measurements](../../composer/qa/scene-fidelity.cjs). The [saved JSON](../../../../../output/nocturne/scene-trial/window.json) supplies the exact state. Changes made in Blender stay in the Blender file.
 
-## Next test · cuff support
+## Cuff on oak
 
-`.\run.ps1 -m library.trial.check_cuff` checks the four ends of the [wrist cuff](../scenes/examples/cuff.json) against the original oak bench. It only builds geometry in memory. The Station command still accepts Station designs only. The [next trial](../../workstreams/README.md#reusing-the-bench) describes the separate light, visibility and replay checks.
+Open [Cuff on oak](../../../../../output/nocturne/bench-study/index.html) and choose **Light direction**, **Camera angle** or **Cast shadow**. Compare either light against the empty bench. **Dial detail** enlarges the original render. **Actual size** shows crops at 560, 360 and 240 CSS pixels across the entire cuff. **Open cuff in editor** restores the [instrument](../scenes/examples/cuff.json) and its three locks.
+
+The [test setup](bench.json) rotates the whole cuff onto the original [Station bench](window.py). It leaves the instrument camera alone. A separate perspective camera frames the scene. The [key light](bench_light.py) moves between two positions, with power adjusted to match an 18% grey card. The [measurements](../../../../../output/nocturne/bench-study/readings.json) include the sampled oak patches, frame projections, reflected brightness and projected size of the lettering.
+
+### Replay one frame
+
+After [renderer setup](../../composer/RENDERER.md#set-up-a-fresh-working-copy), run these commands from `desk/materials/studio`. Use a frame record from the study for `--replay`. The original design alone has no placement or second camera.
+
+~~~powershell
+node composer/bench-trial.cjs --replay ../../../output/nocturne/bench-study/high-left.json --check
+node composer/bench-trial.cjs --replay ../../../output/nocturne/bench-study/high-left.json
+~~~
+
+The first command checks fit, visibility, camera, light and saved settings without rendering. The second writes a new PNG and record in `.work/bench/replay` and reports whether the PNG bytes match. Both expect the recorded design, fixture and renderer build. Use the same Cycles CPU setup for image comparisons. Different builds or machines can produce different pixels.
+
+### Rebuild the comparison
+
+~~~powershell
+.\run.ps1 -m library.trial.check_cuff
+.\run.ps1 -m library.trial.bench_meter
+node composer/bench-trial.cjs
+node composer/qa/bench-readings.cjs
+node composer/qa/bench-readings.test.cjs --local
+node composer/qa/bench-study.cjs --publish
+node composer/qa/bench-study.cjs
+node composer/qa/bench-ui.cjs
+~~~
+
+The first two commands independently check contact and light calibration. The [runner](../../composer/bench-trial.cjs) writes four cuff frames and two bare controls in `.work/bench`. The measurement step prepares twelve actual-size crops and two extra crops for the 240 px glare test. `--publish` replaces only local study assets in `output/nocturne/bench-study`. The last two commands check the bundled evidence and the offline viewer in a local browser.
+
+For a quick preview, add `--draft` to the runner and readings commands. Use `--draft` in place of `--local` and `--publish` for the measurement test and study builder. Open `.qa/nocturne/bench-study/index.html` at the repository root or run `node composer/qa/bench-ui.cjs --draft`. Drafts use 900 px and six samples. Final frames use 1,536 px and 40 samples.

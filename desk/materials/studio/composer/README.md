@@ -83,11 +83,13 @@ node composer/qa/station-layout.cjs --live --complete
 node composer/qa/live.cjs
 node composer/qa/scene-handoff.cjs
 node composer/qa/scene-review-ui.cjs
+node composer/qa/bench-study.cjs
+node composer/qa/bench-ui.cjs
 & '.\Open Studio.cmd' --check
 & '.\Open Instrument.cmd' --check
 ~~~
 
-To check a ZIP you generated in the editor, pass its path to `node composer/verify.cjs`. Generated archives stay outside version control.
+To check a ZIP you generated in the editor, pass its path to `node composer/verify.cjs`. Generated archives stay outside version control. The [bench study guide](../library/trial/README.md#cuff-on-oak) covers replaying a single frame and rebuilding the image comparisons.
 
 The following checks use the Python interpreter selected by `NOCTURNE_PYTHON` or the system Python. Run each from the same Studio directory after setting up the renderer.
 

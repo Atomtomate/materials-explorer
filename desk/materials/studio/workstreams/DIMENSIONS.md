@@ -2,11 +2,11 @@
 
 [Roadmap](../ROADMAP.md) · [Integration](INTEGRATION.md)
 
-**Status** Ready
+**Status** Complete
 
-**Owner** Unassigned
+**Owner** Codex · finish_measurements
 
-**Updated** 2026-12-26
+**Updated** 2026-12-27
 
 **Blocked by** None
 
@@ -24,15 +24,45 @@ D owns control meanings, overrides and comparisons. Preserve both version 1 mode
 - [x] D5 Compose a signal panel with a reusable gauge and lamp. Verify shared stock, independent finish overrides, lamp state, lock protection and agreement across the editor and agent interfaces.
 - [x] D6 Search and inspect the shared Design library through Node, CLI, HTTP and MCP. Return an editable design and exact changes without requiring the caller to identify its model. Check invalid requests, locks and compatibility with earlier copies.
 - [x] D7 Measure visual drift in two AI scene edits. Compare registered panel features and distinguish appearance from exact state.
-- [ ] D8 Compare moving shadows, reflections and gauge readability on the cuff. Probe fixed wood patches across lights and inspect two cameras at the target sizes.
+- [x] D8 Compare moving shadows, reflections and gauge readability on the cuff. Probe fixed wood patches across lights and inspect two cameras at the target sizes.
 
 ## Acceptance
 
 Two runs yield the same 20 unique cases in the same order. In paired comparisons, engraving preserves functional parts and shading preserves geometry. At 48 px high the pointer direction and scale endpoints remain clear without numerals. Flag wheels that compete with the pointer. Never simplify a saved design silently.
 
-## Evidence · 2026-12-26
+## Evidence · 2026-12-27
 
-### D8 · Starting evidence for the next trial · 2026-12-26
+### D8 · Wrist cuff on oak · 2026-12-27
+
+Open [Cuff on oak](../../../../output/nocturne/bench-study/index.html) or inspect the [measurements](../../../../output/nocturne/bench-study/readings.json). From Studio, the [measurement script](../composer/qa/bench-readings.cjs) ran as `node composer/qa/bench-readings.cjs`. It measured six 1,536 × 1,024 PNGs from the [native runner](../composer/bench-trial.cjs) and produced twelve crops at three display widths and two glare checks. All five tests passed with `node composer/qa/bench-readings.test.cjs --local`. Use `--draft` on both commands in place of `--local` for the six 900 px drafts.
+
+The first probes at X = ±35 mm and Z = 48 mm sat in the shadow of the raised saddle under both lights. We kept both probes and moved a second pair 20 mm farther out along the oak. The final comparison uses those fixed locations and a clear patch at (83, −35, −48) mm. In the high view, all five locations reached the wood or its worn varnish in the ray check. Each measurement averages an image box around a projected 8 × 7 mm rectangle and compares the cuff with the bare bench **under the same light**.
+
+| Wood patch | Brightness loss with light from left | Brightness loss with light from right |
+|---|---:|---:|
+| Left, X = −55 mm | 0.51% | 49.00% |
+| Right, X = +55 mm | 49.99% | 1.16% |
+| Inner left, X = −35 mm | 54.28% | 55.49% |
+| Inner right, X = +35 mm | 58.06% | 60.00% |
+| Distant control | 2.28% | 0.37% |
+
+The shadow moved across the grain. An independent check moved each box centre by −1, 0 or +1 mm along both X and Z. Across all nine positions, the shaded outer patch lost at least 47% of its brightness. The illuminated outer patch lost at most 1.6%. These figures describe relative image luminance after decoding sRGB.
+
+**Reflection.** Moving the light shifts the brass highlights across the gauge. Mean absolute change on the bezel was 45.4 display levels from above and 51.0 from the lower camera. Through the glass, those changes measured 9.1 and 26.3. Holding the left key fixed and lowering the camera raised the 95th percentile of glass-region brightness from 177.7 to 216.2. These scores include the dial visible through the glass and the lighting on it.
+
+**Direction.** The [size checks](../composer/qa/bench-readings.test.cjs) use the projected bounds of the whole assembly. Each sample is a direct reduction of that crop. The search compares 360 rays on the projected hand plane, excluding the central jewel and numeral track. Contrast compares the authored 40.5° ray with the median ray. Margin compares it with the brightest competitor over 25° away. Both use display luma on a 0–255 scale.
+
+**Display size.** In all twelve original crops the brightest ray fell between 40° and 42°. From above, the hand and scale marks stay distinct even at 240 px. The lower camera shows the space beneath the leather but compresses the dial. Projected VOLUME letter heights below one pixel make the label especially difficult to read. Use a larger detail view for lettering and the design for an exact value.
+
+| Cuff width | Dial at 63° | Dial at 27° | Letter height, high / low |
+|---|---|---|---|
+| 560 px | 113 × 100 px | 109 × 49 px | 2.79 / 1.44 px |
+| 360 px | 73 × 64 px | 70 × 32 px | 1.79 / 0.93 px |
+| 240 px | 48 × 43 px | 47 × 21 px | 1.19 / 0.62 px |
+
+**Glare.** At 240 px with the low camera and light from the left, the hand exceeded the strongest competing ray by only 0.88 display levels. Extending the source crop by one row above or below the cuff produced two images of the same size, 240 × 74 px. The brightest ray shifted from 40° to −120° as the reflection overtook the pointer. The other three views stayed within 1° of their original peaks. This measures the detector’s sensitivity to resampling. The design retained its 65% reading and all three material locks.
+
+### D8 · Cabinet controls · 2026-12-26
 
 `node --test reflections/evidence.test.cjs` checks the [lighting](../reflections/measurements.json) and [joint](../reflections/contact-readings.json) records, grey cards, both HDR sources, 53 WebPs and two browser data files. Raising the grip 52° under the lamp brightened the exposed strip by 5.72×, darkened the upper moulding by 83.6% and left the control effectively unchanged. The [recorded figures](../reflections/shadow.json) come from PNGs before WebP encoding. The offline test separately checks the direction of change and control stability in the delivered views. These measurements describe the cabinet. Check the [cuff](README.md#reusing-the-bench) independently.
 

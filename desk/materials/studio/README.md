@@ -7,7 +7,7 @@ Materials Explorer lets a designer or agent define a visual language once, then 
 - **Interfaces.** Test which details keep a 48 px volume control readable.
 - **Objects and props.** Fit the same steampunk gauge to a leather cuff, a music cabinet or a [signal panel](library/index.html?host=station).
 - **Scenes.** Compare [light and air](library/index.html?study=station-light) on one assembly. In the [Station 3A trial](../../../output/nocturne/scene-trial/index.html), move it between an oak bench and a railway railing, then change the light or the design independently.
-- **Fit and visibility.** Check [reflections on brass](reflections/index.html) from two angles. [Lift a drawer pull](reflections/contact.html) to see how its shadow moves while the feet stay seated. Both are measured cabinet studies.
+- **Fit and visibility.** Check [reflections on brass](reflections/index.html), [lift a drawer pull](reflections/contact.html) or [move the light over a wrist cuff](../../../output/nocturne/bench-study/index.html). Compare the dial at 560, 360 and 240 px across the cuff.
 - **Production.** Generate variants and hand off editable settings, images or an animated 3D gauge.
 
 ## How it works

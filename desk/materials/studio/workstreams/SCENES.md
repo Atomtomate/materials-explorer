@@ -2,11 +2,11 @@
 
 [Roadmap](../ROADMAP.md) · [Integration record](INTEGRATION.md)
 
-**Status** Ready
+**Status** In progress
 
-**Owner** Unassigned
+**Owner** Codex · Star Glass
 
-**Updated** 2026-12-26
+**Updated** 2026-12-27
 
 **Blocked by** None
 
@@ -24,17 +24,43 @@ S owns hosts, placement, bindings, serialization and replay. Preserve dial and c
 - [x] S5 Mount the gauge and signal lamp on one station panel. Expose both through the existing editor, live preview, render service and packages. Preserve locks, camera and the separate lens while comparing shared and local finishes. Recheck v1 documents.
 - [x] S6 Connect both editors to a single design library. Find a part by name, inspect its controls and compatible designs, then open a variant without changing the original. Check navigation on desktop and phone, offline and through Studio.
 - [x] S7 Render the two placements with native geometry independently of AI. Compare both routes and verify the source master, contacts and replay.
-- [ ] S8 Replay the cuff and Station 3A on the same bench with independent placement, lighting and context cameras. Preserve the source documents and verify the original trial.
+- [x] S8 Replay the cuff and Station 3A on the same bench with independent placement, lighting and context cameras. Preserve the source documents and verify the original trial.
+- [ ] S9 Establish a single observatory with a fixed perspective camera. Resolve Mood into time of day, window light and a reading lamp. Compare and replay the same room in daylight and at night with a lamp-only control.
 
 ## Acceptance
 
 All three paths produce identical resolved settings and diffs per host. Switching hosts preserves gauge identity, the 65% reading and locked material versions. Verify pointer legibility at 48 px and flush contact without clipping on both physical hosts.
 
-## Evidence · 2026-12-26
+## Evidence
 
-### S8 · Starting evidence for the next trial · 2026-12-26
+### S8 · Reuse the window bench · 2026-12-27
 
-The [support check](../library/trial/check_cuff.py) can place the cuff in memory. The [Station runner](../library/trial/README.md) remains limited to the full front view of Station 3A. A second assembly needs its own contact probes and an elevated context camera. Record those outside the source design. Test the [combined result](README.md#reusing-the-bench) before exposing any placement control.
+The [six-frame comparison](../../../../output/nocturne/bench-study/index.html) passed at 1,536 × 1,024 and 40 samples per pixel. Four views of the cuff and two empty-bench controls had distinct PNG digests. Each report matched its geometry-only check, including the original assembly, contact measurements and camera. Each pair kept either the light or the camera fixed.
+
+The [cuff runner](../composer/bench-trial.cjs) places the [saved cuff](../library/scenes/examples/cuff.json) on the same [oak bench](../library/trial/window.py) as Station 3A. The [trial fixture](../library/trial/bench.json) supplies one rigid parent and two perspective cameras. The [light rig](../library/trial/bench_light.py) moves the key independently. The editor document retains its 65% reading, three locks, seed 23, inherited finishes and original orthographic camera.
+
+The [support check](../library/trial/check_cuff.py) seats 453 gauge vertices against the leather. It compares 223 local transforms and the evaluated geometry, topology and material assignments of all 196 pieces before and after placement. The four strap probes lie at local X = −86 or 100, Y = ±10.4, Z = −29 mm. Turning the parent −90° about X and moving it to [0, −6, 0] mm puts those points at the oak surface. The largest measured gap was 0.000026 mm. All 360,762 vertices cleared the bench within the 0.005 mm tolerance.
+
+From Studio after [renderer setup](../composer/RENDERER.md#set-up-a-fresh-working-copy), run the following commands.
+
+~~~powershell
+node composer/bench-trial.cjs --check
+node composer/bench-trial.cjs --draft
+node composer/bench-trial.cjs --replay .work/bench/draft/high-left.json
+node composer/bench-trial.cjs
+node composer/bench-trial.cjs --replay .work/bench/high-left.json
+node composer/scene-trial.cjs --check --cross
+~~~
+
+The six shots are `high-left`, `high-right`, `low-left`, `low-right`, `high-left-bare` and `high-right-bare`. Append a name to select just that shot. Each bare reference measures the mounted assembly first, then hides it for the render. Results go in `.work/bench`, with separate `draft`, `check` and `replay` folders. A report contains the editable document, its source digest, measured seat distances, camera, resolved lighting and PNG digest. Use `--replay REPORT.json --check` to validate the saved setup without rendering.
+
+The [camera checks](../library/trial/bench.py) project every evaluated vertex and sample 1,410 lines of sight per view for obstructions. An additional in-memory check traced all 721,524 sightlines across the two views against 86,552 room and prop triangles. None blocked the cuff within the 0.005 mm tolerance.
+
+The high camera also checks that the centre and four corners of each 8 × 7 mm wood patch are in frame and visible. All 25 rays reached the oak. The [measurements](../composer/qa/bench-readings.cjs) include the two outer patches at X = ±55 mm alongside the inner pair and the control. Replaying `high-right.json` with `--check` preserved the original three landmark records and the full check report byte for byte.
+
+Pixel coordinates start at the upper left. Multiply `projection.worldToPixel` by [X, Y, Z, 1] in world millimetres and divide the first two results by the third. The nominal face, glass, bezel and hand coordinates describe geometry before refraction. Use the images for [legibility and moving-shadow tests](README.md#reusing-the-bench).
+
+The high-left frame and its JSON reproduced byte for byte at both 900 × 600 and 1,536 × 1,024 on the same CPU with Blender 5.2.6 LTS. Different machines or renderer builds may produce different pixels. All four Station setting and light combinations reproduced the 21 checked fields in the [original measurements](../../../../output/nocturne/scene-trial/native.json).
 
 ### S7 · Native placement and optional image review · 2026-12-26
 

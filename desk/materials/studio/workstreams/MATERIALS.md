@@ -2,9 +2,9 @@
 
 [Roadmap](../ROADMAP.md) · [Integration](INTEGRATION.md)
 
-**Status** Ready
+**Status** Complete
 
-**Owner** Unassigned
+**Owner** Codex · stock_rig
 
 **Updated** 2026-12-26
 
@@ -20,7 +20,7 @@
 - [x] M5 Add the station panel and signal optic. Check lens colour at zero and full power, coloured spill, independent housing overrides and live inspection under all three lighting rigs.
 - [x] M6 Index selectable finishes, fixed stock and lighting from the versioned editors. Verify every binding, inherited default and source link in the Design library.
 - [x] M7 Build the window workbench and test both lighting settings with the original panel materials.
-- [ ] M8 Test the cuff on the oak bench under two measured light directions. Hold the finish, camera and placement fixed, record grey-card gains and keep a bare reference for each light.
+- [x] M8 Test the cuff on the oak bench under two measured light directions. Hold the finish, camera and placement fixed, record grey-card gains and keep a bare reference for each light.
 
 ## Acceptance
 
@@ -30,9 +30,20 @@ After the instrument proof, extend coverage to scaled brick and mortar, reflecti
 
 ## Evidence · 2026-12-26
 
-### M8 · Starting evidence for the next trial · 2026-12-26
+### M8 · Measured keys on the oak bench · 2026-12-26
 
-The [six lighting setups](../reflections/README.md) use the same Brass in use finish. With grey-card levels matched, the workshop gave the strongest median plaque background contrast at 9.57 front and 6.47 angled. The [contact test](../reflections/contact.md) uses a low lamp to move the grip shadow across exposed wood. These studies measure different properties. Use the existing [surface definitions](../library/materials/manifest.json) and save any light calibration explicitly. The cuff lighting comparison is pending.
+The [cabinet lighting study](../reflections/README.md) matched grey cards before comparing plaque contrast. The [contact test](../reflections/contact.md) compared a moving shadow against exposed wood. For the cuff, the [bench lights](../library/trial/bench_light.py) use the same methods on the [original oak bench](../library/trial/window.py). A 51.5 × 33.5 mm rectangle at 5100 K moves between two positions, both aimed at the cuff mount `[0, −6, 0]` mm. Azimuth runs from −Z toward +X. Elevation stays at 37.934°. The three fills, sky, exposure of +1.35 EV and seed 23 stay fixed.
+
+| Key position in mm | Azimuth | Nominal Y | Key gain | Matched Y | Estimated bounce Y |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Left `[−84, 105, −115]` | −36.146° | 0.07073625 | 1 | 0.07073625 | 0.00083672 |
+| Right `[84, 105, −115]` | +36.146° | 0.07079535 | 0.99874495 | 0.07073644 | 0.00089777 |
+
+Run `.\run.ps1 -m library.trial.bench_meter` from Studio. The [meter](../library/trial/bench_meter.py) checks all four light rectangles against the room geometry and places a horizontal 32 mm square 18% Lambert card at the mount with the cuff removed. It averages the central 48 × 48 pixels of each 64 × 64 scene-linear EXR at 96 samples without denoising. The muted key gave 0.02370563 Y. Subtract that from both nominal readings, then divide left by right to obtain the right key gain. A separate zero-bounce pass estimates the direct contribution. The difference between the two matched cards was 0.0003% on Blender 5.2.6 LTS, Cycles CPU. The replay tolerance is 0.5%. The saved powers are Blender light settings for a millimetre-scale model.
+
+The six [bench trial](../composer/bench-trial.cjs) drafts from `node composer/bench-trial.cjs --draft` retained the same cuff, contacts, finish and placement. Each camera stayed fixed across lights. The `high-left-bare` and `high-right-bare` images in `.work/bench/draft/` record the exposed oak under the matching lights. The brass highlight changed sides. The pointer remained visible from both views.
+
+The initial wood probes at X ±35, Z 48 mm stayed in shadow under both keys. At X ±55, Z 45 mm, the left and right patches switched from 0.99 and 0.45 of their bare luminance to 0.47 and 0.99. The control at X 83, Z −48 stayed within 2.1% of its bare value. These preliminary measurements use 9 px radius disks in 900 × 600 drafts, mean luminance after decoding sRGB. They helped select the exposed patches for [D8](DIMENSIONS.md).
 
 ### M7 · Workbench under both rigs · 2026-12-26
 

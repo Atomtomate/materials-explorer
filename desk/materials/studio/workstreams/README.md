@@ -51,7 +51,9 @@ The [offline comparison](../../../../output/nocturne/scene-trial/index.html) inc
 
 ## Reusing the bench
 
-**One question for the next trial.** Can the [wrist cuff](../library/scenes/examples/cuff.json) sit on the same [oak bench](../library/trial/window.py) as Station 3A, keep its physical scale and remain readable after a light or camera change? Use the existing gauge and its 65% reading. Keep this in the placement trial until [I11](INTEGRATION.md#checkpoints) passes.
+The [wrist cuff study](../../../../output/nocturne/bench-study/index.html) uses the [same oak bench](../library/trial/window.py) as Station 3A. The [saved cuff](../library/scenes/examples/cuff.json) retains its physical scale, three locks, seed, camera and 65% reading. The [trial runners](../library/trial/README.md#cuff-on-oak) supply placement and framing.
+
+Use the [high view](../../../../output/nocturne/bench-study/index.html?view=high&width=240#size) to judge the pointer and the [low view](../../../../output/nocturne/bench-study/index.html?compare=camera&light=left&width=240#size) to judge clearance. At 240 px the low view with light from the left can confuse a reflection with the hand. The [roadmap](../ROADMAP.md) proposes how to make tested placements available in the editor and agent tools.
 
 ### What the cabinet studies contribute
 

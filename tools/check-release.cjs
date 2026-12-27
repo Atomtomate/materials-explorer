@@ -1,6 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const { createHash } = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
@@ -13,6 +14,29 @@ const hidden = new Set(['.git', '.work', '.qa', '.cache', '.pnpm-store', 'node_m
 const privateFiles = /(?:^|\/)patterns\/references\/|^output\/nocturne\/(?:reference-review\.html|[^/]*comparison[^/]*\.png|Surface-lighting\.png)$|(?:^|\/)(?:\.env(?:\.(?!example$)[^/]*)?|\.DS_Store|Thumbs\.db)$|\.(?:py[co]|log|blend\d?|zip|glb|pdf|pem|pfx|p12|key)$/i;
 const machinePath = /(?:\b[a-z]:[\\/](?:Users|Documents and Settings|Temp|Workspace)[\\/][\w.-]+|\bfile:\/\/{2,}(?:[a-z]:[\\/]|(?:home|Users|mnt|tmp)\/)[\w.-]+|(?:^|[^\w:/])\/(?:home|Users|mnt\/[a-z]|private\/var\/folders)\/[\w.-]+)/im;
 const errors = [];
+
+// Hash the verified upstream notices with LF line endings, including copyright and all OFL terms.
+const plexNotice = '37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d';
+const cinzelNotice = 'f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83';
+const fontNotices = [
+  [/^eb-garamond-.+\.woff2$/, 'eb-garamond.LICENSE.txt',
+    '0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7'],
+  [/^ibm-plex-mono-.+\.woff2$/, 'ibm-plex-mono.LICENSE.txt', plexNotice],
+  [/^ibm-plex-sans-.+\.woff2$/, 'ibm-plex-sans.LICENSE.txt', plexNotice],
+  [/^Cinzel\.ttf$/, 'OFL-Cinzel.txt', cinzelNotice]
+];
+
+function checkFontNotice(file, files, notice, expected) {
+  const absolute = path.join(root, notice);
+  if (!files.has(notice) || !fs.lstatSync(absolute, { throwIfNoEntry: false })?.isFile()) {
+    errors.push(`${file}: missing font notice ${notice}`);
+    return;
+  }
+  const content = fs.readFileSync(absolute, 'utf8').replace(/\r\n/g, '\n');
+  if (createHash('sha256').update(content).digest('hex') !== expected) {
+    errors.push(`${notice}: expected the complete upstream copyright and OFL notice`);
+  }
+}
 
 function excluded(file) {
   return file.split('/').some(part => hidden.has(part)) || privateFiles.test(file);
@@ -131,6 +155,11 @@ for (const file of files) {
     errors.push(`Expected a regular release file: ${file}`);
     continue;
   }
+  const font = fontNotices.find(([pattern]) => pattern.test(path.posix.basename(file)));
+  if (font) {
+    const [, name, expected] = font;
+    checkFontNotice(file, files, path.posix.join(path.posix.dirname(file), name), expected);
+  }
   const ext = path.extname(file).toLowerCase();
   if (!/^(?:\.md|\.html|\.css|\.json|\.[cm]?js|\.py|\.ps1|\.cmd|\.txt|\.ya?ml)$/.test(ext)) continue;
   const content = fs.readFileSync(absolute, 'utf8');
@@ -139,6 +168,12 @@ for (const file of files) {
   if (!packaged || ext !== '.md') {
     for (const url of links(ext, content)) checkLink(file, url, files, directories);
   }
+}
+
+// The optional portable trial packs Cinzel inside its editable Blender scenes.
+const sceneTrial = 'output/nocturne/scene-trial';
+if (files.has(`${sceneTrial}/index.html`)) {
+  checkFontNotice(`${sceneTrial}/index.html`, files, `${sceneTrial}/fonts/OFL-Cinzel.txt`, cinzelNotice);
 }
 
 try {

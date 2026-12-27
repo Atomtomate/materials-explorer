@@ -18,7 +18,7 @@ The [product purpose](../README.md) and [implementation plan](README.md) guide t
 
 - [x] I9 Evaluate the optional AI refinement of the window and platform studies. Check both source designs and record differences in the resulting images. Needs C7, D7.
 - [x] I10 Place the same panel in two native 3D settings and verify the independently editable masters without any generative step. Needs C7, M7, D7, S7.
-- [ ] I11 Demonstrate native bench reuse with Station 3A and the cuff. Verify fit, light-dependent shadows, legibility from two views and replay with the original settings intact. Needs C8, M8, D8, S8.
+- [x] I11 Demonstrate native bench reuse with Station 3A and the cuff. Verify fit, light-dependent shadows, legibility from two views and replay with the original settings intact. Needs C8, M8, D8, S8.
 
 ## Agreed interfaces
 
@@ -47,7 +47,11 @@ The [implementation notes](BUILD.md) describe the separate instrument contract. 
 
 ## Decision and handoff log
 
-- **2026-12-26 · I11 proposed.** Use the [lighting](../reflections/index.html) and [contact](../reflections/contact.html) studies as tests of physical placement. The [four cuff contacts](COMPONENTS.md) pass in memory. The [rendered comparison](README.md#reusing-the-bench) remains open. Keep the existing editor and agent contracts stable during the test.
+- **2026-12-27 · I11 accepted for the oak bench.** The [wrist cuff](../../../../output/nocturne/bench-study/index.html) reuses the unchanged [Station 3A bench](../../../../output/nocturne/scene-trial/index.html). All four strap ends meet the oak within 0.000027 mm. The three locks, 65% reading, seed, original camera and 453 gauge contacts survived placement. Two cameras and two light positions produced four views and two bare controls. The 18% grey card differed by less than 0.0003% between lights. The shadow moved to the opposite side, darkening the sampled wood by 49–50% while the distant control changed by at most 2.28%.
+
+  **Reading limit.** The high views retained pointer direction at 240 px across the cuff. In the low view with light from the left, adding one source row before resizing changed the detector from 41° to −120°. The [glare test](../../../../output/nocturne/bench-study/index.html?compare=camera&light=left&width=240#size) shows the competing reflection. Even at 560 px the lettering projects to less than three pixels in height. Preserve an explicit value for exact readings. See the [measurements](../../../../output/nocturne/bench-study/readings.json) and [D8](DIMENSIONS.md).
+
+  **Replay.** The [high-left frame](../../../../output/nocturne/bench-study/high-left.json) and its record reproduced byte for byte with Blender 5.2.6 LTS on the same CPU setup. Station checks retained all 21 recorded fields for each of four combinations. The [offline study test](../composer/qa/bench-ui.cjs) exercised four display widths and reopened the downloaded design in a fresh editor. The [build guide](../library/trial/README.md#cuff-on-oak) includes all commands. Placement remains a separate trial. The [roadmap](../ROADMAP.md) proposes named placements for the three tested assembly and support combinations.
 
   A joint describes which surfaces meet, what remains raised and what can move. Material wear belongs to a surface. The lighting setup determines reflections and projected shadows for a particular view. The cabinet study’s measured brightness changes are evidence for that fixture, never a global shadow strength or a required ratio for another product.
 

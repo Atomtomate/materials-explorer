@@ -15,6 +15,12 @@ The bundled fonts use the SIL Open Font License 1.1. Keep their copyright and li
 
 The mechanical gauge uses Cinzel lettering, including triangulated glyphs for WebGL. The older volume-dial build uses a locally installed Georgia font. Georgia is not distributed here.
 
+The bundled `Cinzel.ttf` matches the [Google Fonts variable font](https://github.com/google/fonts/tree/main/ofl/cinzel) byte for byte (Git blob `d218a0b9c8879fd5a708872cc0ef357e507b35ca`). Its legacy directory name is retained for compatibility with saved render fingerprints. The 14 distinct WOFF2 files and their notices match the Fontsource 6.0.0 packages identified above. Each source record includes the package URL and SHA-512 integrity value.
+
+Keep the [OFL notices](https://openfontlicense.org/open-font-license-official-text/) with the fonts in a new distribution. Before modifying a font, including subsetting it, check the [reserved name and webfont rules](https://openfontlicense.org/ofl-faq/).
+
+The optional [Station 3A archive](desk/materials/studio/library/trial/README.md#generate-editable-scenes-and-archives) carries its own notices. If you share a packed Blender scene on its own, include [Cinzel’s notice](assets/games/wow/fonts/OFL-Cinzel.txt) alongside it.
+
 ## Material and lighting sources
 
 The [catalog manifest](desk/materials/studio/catalog/manifest.json) records the source pages, credits, inputs and file hashes. It identifies **27 source records** as [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The [reviewed file list](desk/materials/studio/catalog/reviewed.json) covers the maps and comparison images. Catalog thumbnails are local crops and resizes.

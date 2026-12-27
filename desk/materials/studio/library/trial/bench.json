@@ -1,0 +1,17 @@
+{
+  "source": "library/scenes/examples/cuff.json",
+  "setting": "window",
+  "placement": { "translationMm": [0, -6, 0], "rotationDeg": [-90, 0, 0], "scale": 1 },
+  "views": {
+    "high": {
+      "targetMm": [11.5, -17, 0], "yawDeg": -12, "elevationDeg": 63, "distanceMm": 500,
+      "spanAtTargetMm": 232, "sensorWidthMm": 100, "focusDistanceMm": 482, "apertureFStop": 0.12
+    },
+    "low": {
+      "targetMm": [17, -15, 0], "yawDeg": 11, "elevationDeg": 27, "distanceMm": 500,
+      "spanAtTargetMm": 242, "sensorWidthMm": 100, "focusDistanceMm": 495, "apertureFStop": 0.12
+    }
+  },
+  "draft": { "width": 900, "samples": 6 },
+  "final": { "width": 1536, "samples": 40 }
+}

@@ -1,0 +1,756 @@
+{
+  "version": 1,
+  "draft": false,
+  "widths": [
+    560,
+    360,
+    240
+  ],
+  "reading": 65,
+  "expectedAngleDeg": 40.5,
+  "method": {
+    "coordinates": "Native PNG pixels from top left. Rectangles are x, y, width, height. Samples use the assembly crop and Lanczos3.",
+    "size": "Projected lengths in sample pixels. The dial includes its outer bezel. Letter height uses the centre of the VOLUME mesh, before glass refraction or occlusion.",
+    "shadow": "Mean relative luminance after decoding sRGB. dropPct = 100 × (1 − withCuff / bare) under the same light.",
+    "reflection": "Display luma 0–255. The glass at radii 3–15.4 mm includes the underlying scale. Bezel radii span 17.35–19.1 mm. changedPct counts changes above 8 levels. halfDeltas give left key minus right key in the left and right halves of the gauge.",
+    "pointer": "Brightest ray clockwise from twelve in the dial plane. contrast compares the authored ray with the median ray, margin with the brightest ray over 25° away. Both in display luma 0–255.",
+    "sensitivity": "Top and bottom each extend the crop by one source pixel at that edge before resizing to 240 px wide."
+  },
+  "shots": {
+    "high-left": {
+      "size": [
+        1536,
+        1024
+      ],
+      "rgbSHA256": "03d6ad2e603392af965d16953f3bfa8b0b482dae1c5ce878a2dd271d4e0cd617",
+      "crop": [
+        102,
+        322,
+        1345,
+        466
+      ],
+      "dial": [
+        555,
+        342,
+        271,
+        240
+      ],
+      "pivot": [
+        690.5992625381821,
+        464.1819817853581
+      ],
+      "tip": [
+        738.273009484362,
+        386.3790927056605
+      ],
+      "marks": {
+        "0": [
+          634.0101684795023,
+          542.9705969596811
+        ],
+        "25": [
+          591.6017687418145,
+          450.6531928643797
+        ],
+        "50": [
+          670.9864908630952,
+          380.4728951623172
+        ],
+        "65": [
+          739.3898883630832,
+          389.1477466943576
+        ],
+        "75": [
+          774.127359494644,
+          416.58638670862825
+        ],
+        "100": [
+          775.7066463512294,
+          516.1117838602678
+        ]
+      },
+      "samples": [
+        {
+          "width": 560,
+          "height": 194,
+          "dialWidth": 112.83,
+          "dialHeight": 99.91,
+          "handLength": 37.99,
+          "labelHeight": 2.79,
+          "angleDeg": 42,
+          "rivalAngleDeg": -90,
+          "hand": 209.35,
+          "field": 48.29,
+          "contrast": 161.06,
+          "margin": 97.87,
+          "file": "samples/high-left-560.png",
+          "rgbSHA256": "763895e89fb449d3abd74228ba6adc09b38ad72fbeb15b000c2bc8756a3d467d",
+          "fileSHA256": "8c9f24e7548496fa698e651dfd43e2e1a00f73d05c503b92daeffc24b3324d7e"
+        },
+        {
+          "width": 360,
+          "height": 125,
+          "dialWidth": 72.54,
+          "dialHeight": 64.38,
+          "handLength": 24.46,
+          "labelHeight": 1.79,
+          "angleDeg": 40,
+          "rivalAngleDeg": -90,
+          "hand": 210.29,
+          "field": 48.17,
+          "contrast": 162.12,
+          "margin": 100.76,
+          "file": "samples/high-left-360.png",
+          "rgbSHA256": "b208cdf03f2f9bea3631bf400c61e2b7e4629be454e08c03a45de481efc494c7",
+          "fileSHA256": "e58a19f62ff13481051974b4b0615eb3b9664f61a05a67d6ded747cd5922c181"
+        },
+        {
+          "width": 240,
+          "height": 83,
+          "dialWidth": 48.36,
+          "dialHeight": 42.75,
+          "handLength": 16.26,
+          "labelHeight": 1.19,
+          "angleDeg": 40,
+          "rivalAngleDeg": -93,
+          "hand": 208.71,
+          "field": 48.95,
+          "contrast": 159.76,
+          "margin": 98.3,
+          "file": "samples/high-left-240.png",
+          "rgbSHA256": "7f53b4dbccc516ea97c857878195ae368411aedd42c2ca1db2a09ba78428de6b",
+          "fileSHA256": "3d82d50dfc4af803a1dd7800a241b0d510e61596ae872259e84e89b9a15fb1ea"
+        }
+      ],
+      "sensitivity": {
+        "width": 240,
+        "top": {
+          "height": 83,
+          "angleDeg": 40,
+          "margin": 97.15
+        },
+        "bottom": {
+          "height": 83,
+          "angleDeg": 40,
+          "margin": 98.01
+        }
+      }
+    },
+    "high-right": {
+      "size": [
+        1536,
+        1024
+      ],
+      "rgbSHA256": "0b1957df56dfcb7a3d1d5d2a54ad9136b35b28fb7f2e3cb581c5dd6438f24736",
+      "crop": [
+        102,
+        322,
+        1345,
+        466
+      ],
+      "dial": [
+        555,
+        342,
+        271,
+        240
+      ],
+      "pivot": [
+        690.5992625381821,
+        464.1819817853581
+      ],
+      "tip": [
+        738.273009484362,
+        386.3790927056605
+      ],
+      "marks": {
+        "0": [
+          634.0101684795023,
+          542.9705969596811
+        ],
+        "25": [
+          591.6017687418145,
+          450.6531928643797
+        ],
+        "50": [
+          670.9864908630952,
+          380.4728951623172
+        ],
+        "65": [
+          739.3898883630832,
+          389.1477466943576
+        ],
+        "75": [
+          774.127359494644,
+          416.58638670862825
+        ],
+        "100": [
+          775.7066463512294,
+          516.1117838602678
+        ]
+      },
+      "samples": [
+        {
+          "width": 560,
+          "height": 194,
+          "dialWidth": 112.83,
+          "dialHeight": 99.91,
+          "handLength": 37.99,
+          "labelHeight": 2.79,
+          "angleDeg": 42,
+          "rivalAngleDeg": -89,
+          "hand": 211.51,
+          "field": 53.97,
+          "contrast": 157.54,
+          "margin": 98.58,
+          "file": "samples/high-right-560.png",
+          "rgbSHA256": "1807c88017826ca0613313801bc7d50bc2cb051be950f10e3fbc1c7fad7e6b1f",
+          "fileSHA256": "f2706a856101470ce83ceaa6b644de8f4b858b97d1f2bab5f217265e22200dd3"
+        },
+        {
+          "width": 360,
+          "height": 125,
+          "dialWidth": 72.54,
+          "dialHeight": 64.38,
+          "handLength": 24.46,
+          "labelHeight": 1.79,
+          "angleDeg": 40,
+          "rivalAngleDeg": -90,
+          "hand": 212.73,
+          "field": 54.11,
+          "contrast": 158.62,
+          "margin": 101.38,
+          "file": "samples/high-right-360.png",
+          "rgbSHA256": "8c1d03fafc1c697bdc2cf990402b4cd983c426718bbed1e8a1f7759dc87e68bf",
+          "fileSHA256": "5b87419b542861a7611b196dc979baa8a429bf887985b7eb8488b731e3077c68"
+        },
+        {
+          "width": 240,
+          "height": 83,
+          "dialWidth": 48.36,
+          "dialHeight": 42.75,
+          "handLength": 16.26,
+          "labelHeight": 1.19,
+          "angleDeg": 40,
+          "rivalAngleDeg": -92,
+          "hand": 211.44,
+          "field": 54.84,
+          "contrast": 156.6,
+          "margin": 99.87,
+          "file": "samples/high-right-240.png",
+          "rgbSHA256": "b806b0d0afc636342cacb099be961e2e1cce3996843fcfa7da4134b4bf99346e",
+          "fileSHA256": "52b9ab9cded74e2ca19b1656aa21d7656e6a2e8446e29e3aa22dd6d36dabf24b"
+        }
+      ],
+      "sensitivity": {
+        "width": 240,
+        "top": {
+          "height": 83,
+          "angleDeg": 40,
+          "margin": 99.23
+        },
+        "bottom": {
+          "height": 83,
+          "angleDeg": 40,
+          "margin": 99.95
+        }
+      }
+    },
+    "low-left": {
+      "size": [
+        1536,
+        1024
+      ],
+      "rgbSHA256": "fe4e0d628d80e4a868f9b613cf2083191052729ab52f9c7a9b719f704587e111",
+      "crop": [
+        96,
+        335,
+        1303,
+        402
+      ],
+      "dial": [
+        534,
+        335,
+        253,
+        115
+      ],
+      "pivot": [
+        660.9508146380675,
+        399.6707730233004
+      ],
+      "tip": [
+        733.8805465570902,
+        372.9710849788097
+      ],
+      "marks": {
+        "0": [
+          579.9173588221424,
+          427.4017263255649
+        ],
+        "25": [
+          584.9295020507468,
+          382.88689696417885
+        ],
+        "50": [
+          681.320038675107,
+          366.35810436768094
+        ],
+        "65": [
+          735.5129855066555,
+          380.1465611014233
+        ],
+        "75": [
+          753.6947689974575,
+          396.72902858315547
+        ],
+        "100": [
+          712.6509176336218,
+          438.6173469656721
+        ]
+      },
+      "samples": [
+        {
+          "width": 560,
+          "height": 173,
+          "dialWidth": 108.73,
+          "dialHeight": 49.49,
+          "handLength": 33.38,
+          "labelHeight": 1.44,
+          "angleDeg": 41,
+          "rivalAngleDeg": -120,
+          "hand": 168.67,
+          "field": 56.81,
+          "contrast": 111.85,
+          "margin": 40.96,
+          "file": "samples/low-left-560.png",
+          "rgbSHA256": "8ee6cbc1bdb62e51fb22db511eba2c5bc0853a62bf1b32560162fc35ba4cc12f",
+          "fileSHA256": "84452dcea1d639ec0f4ccd49f69c1f1eb00e8fd5e4d59f6aed4acc2a83f9180c"
+        },
+        {
+          "width": 360,
+          "height": 111,
+          "dialWidth": 69.9,
+          "dialHeight": 31.75,
+          "handLength": 21.46,
+          "labelHeight": 0.93,
+          "angleDeg": 41,
+          "rivalAngleDeg": -124,
+          "hand": 154.04,
+          "field": 57.33,
+          "contrast": 96.71,
+          "margin": 24.72,
+          "file": "samples/low-left-360.png",
+          "rgbSHA256": "249cf2f079238d17c6bbee22909efe1c5e7a26b822549f567a72355087d8dec8",
+          "fileSHA256": "4d45f85f2474d8acdf070c10ea391e6a1934527b0cb938d4f9b70f10aa5a5b13"
+        },
+        {
+          "width": 240,
+          "height": 74,
+          "dialWidth": 46.6,
+          "dialHeight": 21.17,
+          "handLength": 14.3,
+          "labelHeight": 0.62,
+          "angleDeg": 41,
+          "rivalAngleDeg": -119,
+          "hand": 131.24,
+          "field": 58.98,
+          "contrast": 72.26,
+          "margin": 0.88,
+          "file": "samples/low-left-240.png",
+          "rgbSHA256": "aafe73ca17da5f001d5aaab7eaa853352960c05a7a61c3930775d9b375c16643",
+          "fileSHA256": "2394266cf03995c4fcd97689ce36ffb500f2a0f8d113f2a5c75895dfef1ce77f"
+        }
+      ],
+      "sensitivity": {
+        "width": 240,
+        "top": {
+          "height": 74,
+          "angleDeg": 40,
+          "margin": 0.44,
+          "file": "samples/low-left-240-top.png",
+          "rgbSHA256": "4fa00fbff4522b1b78eaa94efc46d2047f5e7a6f6f4765c385e7a7060c5bc1ad",
+          "fileSHA256": "22905021f698f86517000b7e223cde8fc8e160151a84193b0346e6b178c4b3db"
+        },
+        "bottom": {
+          "height": 74,
+          "angleDeg": -120,
+          "margin": -0.34,
+          "file": "samples/low-left-240-bottom.png",
+          "rgbSHA256": "dffa80f78315f7c989efc5e16a1b51a6025bb87aaa67928af4e8bac090838d89",
+          "fileSHA256": "ee399487b9bee695141a074f32d39f9d7dff248179e8e9419ea653912f5f0d00"
+        }
+      }
+    },
+    "low-right": {
+      "size": [
+        1536,
+        1024
+      ],
+      "rgbSHA256": "101ef23a3e0e9b349806d1e76051dbd470d10b244bd0c22c5909416d034fddde",
+      "crop": [
+        96,
+        335,
+        1303,
+        402
+      ],
+      "dial": [
+        534,
+        335,
+        253,
+        115
+      ],
+      "pivot": [
+        660.9508146380675,
+        399.6707730233004
+      ],
+      "tip": [
+        733.8805465570902,
+        372.9710849788097
+      ],
+      "marks": {
+        "0": [
+          579.9173588221424,
+          427.4017263255649
+        ],
+        "25": [
+          584.9295020507468,
+          382.88689696417885
+        ],
+        "50": [
+          681.320038675107,
+          366.35810436768094
+        ],
+        "65": [
+          735.5129855066555,
+          380.1465611014233
+        ],
+        "75": [
+          753.6947689974575,
+          396.72902858315547
+        ],
+        "100": [
+          712.6509176336218,
+          438.6173469656721
+        ]
+      },
+      "samples": [
+        {
+          "width": 560,
+          "height": 173,
+          "dialWidth": 108.73,
+          "dialHeight": 49.49,
+          "handLength": 33.38,
+          "labelHeight": 1.44,
+          "angleDeg": 42,
+          "rivalAngleDeg": 138,
+          "hand": 167.66,
+          "field": 39.63,
+          "contrast": 128.03,
+          "margin": 103.63,
+          "file": "samples/low-right-560.png",
+          "rgbSHA256": "93d71fc97f3d8e6979e4d71ee784acbca4ab4b43eb7ddcaee64359381a858207",
+          "fileSHA256": "cb73f2dab5682bba4a53b3b00440ca50d1d06dbff99f627861d414a634fea003"
+        },
+        {
+          "width": 360,
+          "height": 111,
+          "dialWidth": 69.9,
+          "dialHeight": 31.75,
+          "handLength": 21.46,
+          "labelHeight": 0.93,
+          "angleDeg": 42,
+          "rivalAngleDeg": 140,
+          "hand": 153.52,
+          "field": 40.22,
+          "contrast": 113.3,
+          "margin": 91.37,
+          "file": "samples/low-right-360.png",
+          "rgbSHA256": "134a43ff09ff0c1243f3f3fda3a82ce2a3a9a62855a2fabfbcd7d313ba4ed2c5",
+          "fileSHA256": "ca6aa20f2c3d14a478e0449af08ddd9d4bfe5397b65b1a6c979b0e707ceb15ec"
+        },
+        {
+          "width": 240,
+          "height": 74,
+          "dialWidth": 46.6,
+          "dialHeight": 21.17,
+          "handLength": 14.3,
+          "labelHeight": 0.62,
+          "angleDeg": 42,
+          "rivalAngleDeg": -170,
+          "hand": 131.22,
+          "field": 42.21,
+          "contrast": 89.01,
+          "margin": 71.37,
+          "file": "samples/low-right-240.png",
+          "rgbSHA256": "31cb0787f99386921a645fe43b305fa4d43fda452a1f7f8529c47a1ab4b0f80d",
+          "fileSHA256": "e4f1070913e52dbfdd021ae6068f3c0eeab11e0a2e4d9395e8d83d7ba938159a"
+        }
+      ],
+      "sensitivity": {
+        "width": 240,
+        "top": {
+          "height": 74,
+          "angleDeg": 41,
+          "margin": 72.11
+        },
+        "bottom": {
+          "height": 74,
+          "angleDeg": 41,
+          "margin": 71.16
+        }
+      }
+    }
+  },
+  "bare": {
+    "high-left-bare": {
+      "size": [
+        1536,
+        1024
+      ],
+      "rgbSHA256": "bf912bd609d244933cc00c7f6db74251a916157408c0c6c554a7d0d82f05500a"
+    },
+    "high-right-bare": {
+      "size": [
+        1536,
+        1024
+      ],
+      "rgbSHA256": "32e354de6b2502b71344ec88ce8d6e331ba581cfb23c5e81d2dec2da2a6efb37"
+    }
+  },
+  "matrices": {
+    "high": [
+      [
+        3310.4974422454834,
+        -684.2929440860098,
+        347.2137908935547,
+        334296.2783203125
+      ],
+      [
+        -564.9160118103027,
+        -1959.0604248046875,
+        2657.7203063964844,
+        229192.505859375
+      ],
+      [
+        0.09438992291688919,
+        -0.8910064697265625,
+        -0.44406968355178833,
+        483.7673645019531
+      ]
+    ],
+    "low": [
+      [
+        2984.6773223876953,
+        -348.6647186279297,
+        -1277.26318359375,
+        328030.51171875
+      ],
+      [
+        187.86441040039062,
+        -3060.100128173828,
+        966.4786071777344,
+        206904.77734375
+      ],
+      [
+        -0.17001205682754517,
+        -0.45399051904678345,
+        -0.8746362328529358,
+        496.0803527832031
+      ]
+    ]
+  },
+  "reflection": {
+    "high": {
+      "glass": {
+        "count": 30395,
+        "left": {
+          "mean": 55.17,
+          "p95": 177.74
+        },
+        "right": {
+          "mean": 60.66,
+          "p95": 176.79
+        },
+        "halfDeltas": [
+          -4.47,
+          -6.51
+        ],
+        "mae": 9.12,
+        "changedPct": 46.11
+      },
+      "bezel": {
+        "count": 8425,
+        "left": {
+          "mean": 129.29,
+          "p95": 221.16
+        },
+        "right": {
+          "mean": 143.49,
+          "p95": 244.4
+        },
+        "halfDeltas": [
+          26.53,
+          -54.62
+        ],
+        "mae": 45.43,
+        "changedPct": 75.34
+      }
+    },
+    "low": {
+      "glass": {
+        "count": 12391,
+        "left": {
+          "mean": 75.8,
+          "p95": 216.21
+        },
+        "right": {
+          "mean": 58.55,
+          "p95": 131.96
+        },
+        "halfDeltas": [
+          31.81,
+          2.53
+        ],
+        "mae": 26.25,
+        "changedPct": 56.25
+      },
+      "bezel": {
+        "count": 3487,
+        "left": {
+          "mean": 140.08,
+          "p95": 251.06
+        },
+        "right": {
+          "mean": 123.75,
+          "p95": 186.24
+        },
+        "halfDeltas": [
+          51.75,
+          -19.53
+        ],
+        "mae": 51.04,
+        "changedPct": 83.34
+      }
+    }
+  },
+  "shadow": {
+    "patches": {
+      "left": {
+        "pointMm": [
+          -55,
+          -35,
+          48
+        ],
+        "rect": [
+          364,
+          907,
+          62,
+          55
+        ],
+        "left": {
+          "bare": 0.114184,
+          "withCuff": 0.1136,
+          "dropPct": 0.51
+        },
+        "right": {
+          "bare": 0.065199,
+          "withCuff": 0.033254,
+          "dropPct": 49
+        }
+      },
+      "right": {
+        "pointMm": [
+          55,
+          -35,
+          48
+        ],
+        "rect": [
+          1085,
+          764,
+          64,
+          53
+        ],
+        "left": {
+          "bare": 0.034802,
+          "withCuff": 0.017406,
+          "dropPct": 49.99
+        },
+        "right": {
+          "bare": 0.079633,
+          "withCuff": 0.07871,
+          "dropPct": 1.16
+        }
+      },
+      "control": {
+        "pointMm": [
+          83,
+          -35,
+          -48
+        ],
+        "rect": [
+          1103,
+          204,
+          59,
+          45
+        ],
+        "left": {
+          "bare": 0.027116,
+          "withCuff": 0.026499,
+          "dropPct": 2.28
+        },
+        "right": {
+          "bare": 0.199006,
+          "withCuff": 0.198265,
+          "dropPct": 0.37
+        }
+      }
+    },
+    "inner": {
+      "left": {
+        "pointMm": [
+          -35,
+          -35,
+          48
+        ],
+        "rect": [
+          497,
+          880,
+          63,
+          56
+        ],
+        "left": {
+          "bare": 0.07436,
+          "withCuff": 0.033998,
+          "dropPct": 54.28
+        },
+        "right": {
+          "bare": 0.048601,
+          "withCuff": 0.021632,
+          "dropPct": 55.49
+        }
+      },
+      "right": {
+        "pointMm": [
+          35,
+          -35,
+          48
+        ],
+        "rect": [
+          956,
+          789,
+          64,
+          54
+        ],
+        "left": {
+          "bare": 0.053631,
+          "withCuff": 0.022492,
+          "dropPct": 58.06
+        },
+        "right": {
+          "bare": 0.096907,
+          "withCuff": 0.038765,
+          "dropPct": 60
+        }
+      }
+    }
+  }
+}

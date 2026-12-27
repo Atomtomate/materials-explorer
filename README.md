@@ -24,7 +24,7 @@ Installer builds target Windows x64 and ARM64, Apple silicon Macs and x64 Linux.
 
 [Design library](desk/materials/studio/library/browse.html) · [Cabinet guide](desk/materials/studio/composer/guide.html) · [Instrument guide](desk/materials/studio/library/README.md) · [Six examples](examples/constellate/README.md)
 
-[Station 3A study](output/nocturne/scene-trial/README.md)
+[Station 3A study](output/nocturne/scene-trial/README.md) · [Cuff on oak](output/nocturne/bench-study/index.html) · [Replay a frame](desk/materials/studio/library/trial/README.md#cuff-on-oak)
 
 [Development and automation](docs/development.md) · [Sources and licences](THIRD_PARTY.md)
 
