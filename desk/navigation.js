@@ -64,6 +64,9 @@
       ['harbour', 'Harbour objects', rooms + 'tide_gate/inventory/index.html', 'tide gate harbour harbor outdoor objects register inventory'],
       ['harbourBook', 'Harbour notebook', rooms + 'tide_gate/index.html#study=dust', 'tide gate harbour lighting experiments water signal sky'],
       ['fieldNotes', 'Light at the Tide Gate', rooms + 'tide_gate/synthesis/index.html', 'field notes harbour seven experiments print mist light'],
+      ['roomPass', 'Beyond the three studies', studies + 'room_pass/index.html', 'star glass observatory surroundings components inventory'],
+      ['lanternStudy', 'Landing lantern', rooms + 'tide_gate/water/lantern/compare.html', 'harbour tide gate water night lamp beam reflection'],
+      ['leeStudy', 'In the lee of the landing', rooms + 'tide_gate/water/lee/compare.html', 'harbour tide gate water steps wake shelter'],
       ['smoke', 'Sea smoke in the channel', rooms + 'tide_gate/air/reach/look.html', 'tide gate harbour lighting air mist beam'],
       ['cloud', 'Broken cloud', rooms + 'tide_gate/sky/followup/compare.html', 'tide gate harbour sky sun lighting clouds'],
       ['paintings', 'Harbour paintings', rooms + 'tide_gate/index.html#view=art', 'tide gate illustration art'],
@@ -112,7 +115,7 @@
   // tool tabs always stay within the selected scene.
   const sceneTools=['Lightroom','Scene objects','Notebook'];
   const scenes=[['scenes','roomObjects','lighting'],['tidegate','harbour','harbourBook']];
-  const sceneReferences={tidegate:['paintings','ledger','fieldNotes','smoke','cloud']};
+  const sceneReferences={scenes:['roomPass'],tidegate:['paintings','ledger','fieldNotes','smoke','cloud','lanternStudy','leeStudy']};
   const sceneFor=id=>scenes.find(ids=>ids.includes(id)||sceneReferences[ids[0]]?.includes(id));
   const previews=plateViews.map(([, ,path])=>path);
   if (typeof document === 'undefined' && typeof module !== 'undefined' && module.exports) {

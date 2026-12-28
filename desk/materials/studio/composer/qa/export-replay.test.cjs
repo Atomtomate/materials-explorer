@@ -24,7 +24,9 @@ after(()=>{
 });
 
 function run(bin,args,cwd,input,status=0){
-  const result=spawnSync(bin,args,{cwd,input,encoding:'utf8',windowsHide:true,timeout:30000});
+  // A single PowerShell replay runs several Node commands on Windows on Arm.
+  const timeout=bin==='powershell.exe'&&process.arch==='arm64'?90000:30000;
+  const result=spawnSync(bin,args,{cwd,input,encoding:'utf8',windowsHide:true,timeout});
   assert.equal(result.status,status,result.error?.message||result.stderr);
   return status?result.stderr:result.stdout;
 }
