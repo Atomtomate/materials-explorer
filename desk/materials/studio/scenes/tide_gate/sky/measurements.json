@@ -1,0 +1,716 @@
+{
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "version": "5.2.6 LTS",
+  "source": {
+    "module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+    "study.py": "d561f70cf1f49c3711cbec0e8b0b82080f9a0223182f95e28018ecb2689eedf6"
+  },
+  "seed": 173,
+  "samples": 48,
+  "size": [
+    768,
+    216
+  ],
+  "volumeBiased": false,
+  "crop": "Upper half of the common 16:9 gate. Bounds are pixels from top left, end excluded.",
+  "meter": {
+    "size": [
+      384,
+      96
+    ],
+    "samples": 48,
+    "seed": 173,
+    "clearReferenceY": 0.15837035181782702,
+    "extentXY": [
+      [
+        -96,
+        96
+      ],
+      [
+        -4,
+        44
+      ]
+    ],
+    "targetXY": {
+      "glint": [
+        4.8097388022,
+        6.9145181471
+      ],
+      "firstBuoy": [
+        7.4,
+        12.4
+      ],
+      "west": [
+        -40,
+        20
+      ],
+      "east": [
+        47,
+        28
+      ]
+    },
+    "patchWidthMetres": 4
+  },
+  "timing": "Seconds from render_pre after queue acquisition to render_post. startDelay is separate.",
+  "measure": "Raw Combined RGB before denoising and display, Y = 0.2126 R + 0.7152 G + 0.0722 B.",
+  "frames": {
+    "single": {
+      "component": {
+        "state": "field",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 23,
+        "phase": "HG",
+        "g": 0.56,
+        "peakPerMetre": 0.13,
+        "sunShadows": true,
+        "world": [
+          0.17,
+          0.3,
+          0.56
+        ]
+      },
+      "volumes": 23,
+      "volumeBounces": 0,
+      "startDelay": 411.957,
+      "renderSeconds": 14.02,
+      "files": {
+        "single.exr": "0a260443ddd628d5dbcb91df9f5ebad99a481e1d204729862fbdaf3958f261a7",
+        "single.png": "f5b3fc6f6d206419352303b118dddf077fdef17675d438bc6c67becc7ba1d781"
+      },
+      "readings": {
+        "planet": {
+          "box": [
+            223,
+            26,
+            330,
+            117
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "core": {
+          "box": [
+            599,
+            100,
+            622,
+            124
+          ],
+          "rgb": [
+            0.6006057903278565,
+            0.4835737141632084,
+            0.432812686442681
+          ],
+          "Y": 0.5047897873543905
+        },
+        "lip": {
+          "box": [
+            658,
+            154,
+            684,
+            165
+          ],
+          "rgb": [
+            1.0646528742321721,
+            0.8488570664312456,
+            0.7448473295548579
+          ],
+          "Y": 0.8872257521672473
+        },
+        "opening": {
+          "box": [
+            694,
+            110,
+            710,
+            121
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        }
+      }
+    },
+    "open": {
+      "component": {
+        "state": "field",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 23,
+        "phase": "HG",
+        "g": 0.56,
+        "peakPerMetre": 0.13,
+        "sunShadows": true,
+        "world": [
+          0.17,
+          0.3,
+          0.56
+        ]
+      },
+      "volumes": 23,
+      "volumeBounces": 4,
+      "startDelay": 244.723,
+      "renderSeconds": 17.544,
+      "files": {
+        "open.exr": "9fe4a84412a1ce9580e4db48f1f0aef1467743e19339d2879a525aaa3e633d3f",
+        "open.png": "53b7a1042d4511c78fadec935e88bb57bf91f67ca0ecbe4e4355c8dbc131f310"
+      },
+      "readings": {
+        "planet": {
+          "box": [
+            223,
+            26,
+            330,
+            117
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "core": {
+          "box": [
+            599,
+            100,
+            622,
+            124
+          ],
+          "rgb": [
+            1.0626246759101101,
+            0.8968332277044005,
+            0.8764346514059149
+          ],
+          "Y": 0.9306077123841837
+        },
+        "lip": {
+          "box": [
+            658,
+            154,
+            684,
+            165
+          ],
+          "rgb": [
+            1.398171747168461,
+            1.131332695900977,
+            1.022589964466495
+          ],
+          "Y": 1.1802114529908745
+        },
+        "opening": {
+          "box": [
+            694,
+            110,
+            710,
+            121
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        }
+      }
+    },
+    "closed": {
+      "component": {
+        "state": "field",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 23,
+        "phase": "HG",
+        "g": 0.56,
+        "peakPerMetre": 0.13,
+        "closure": [
+          187,
+          395,
+          65,
+          30,
+          26,
+          22
+        ],
+        "sunShadows": true,
+        "world": [
+          0.17,
+          0.3,
+          0.56
+        ]
+      },
+      "volumes": 24,
+      "volumeBounces": 4,
+      "startDelay": 447.757,
+      "renderSeconds": 29.199,
+      "files": {
+        "closed.exr": "d60116f778dbf12cd8c18b02129739f22bdb057983df27268745adc391547d44",
+        "closed.png": "090340f0039df80cce1c700af587a76bcd7e4037608ac9992f32321a7078bc14"
+      },
+      "readings": {
+        "planet": {
+          "box": [
+            223,
+            26,
+            330,
+            117
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "core": {
+          "box": [
+            599,
+            100,
+            622,
+            124
+          ],
+          "rgb": [
+            1.0666443140286466,
+            0.8990115811103496,
+            0.8764937115104302
+          ],
+          "Y": 0.9330245099436654
+        },
+        "lip": {
+          "box": [
+            658,
+            154,
+            684,
+            165
+          ],
+          "rgb": [
+            1.400435791357414,
+            1.1321147458328233,
+            1.0214302072991859
+          ],
+          "Y": 1.1811683764292225
+        },
+        "opening": {
+          "box": [
+            694,
+            110,
+            710,
+            121
+          ],
+          "rgb": [
+            0.9719317633319985,
+            0.8274324180727656,
+            0.8207876983691346
+          ],
+          "Y": 0.8576732301122763
+        }
+      }
+    },
+    "unshadowed": {
+      "component": {
+        "state": "field",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 23,
+        "phase": "HG",
+        "g": 0.56,
+        "peakPerMetre": 0.13,
+        "sunShadows": false,
+        "world": [
+          0.17,
+          0.3,
+          0.56
+        ]
+      },
+      "volumes": 23,
+      "volumeBounces": 0,
+      "startDelay": 397.41,
+      "renderSeconds": 14.541,
+      "files": {
+        "unshadowed.exr": "6442a368aee2fb940e63a75fb05c07d073f29b635ce629ef0f52effdf2ef62ba",
+        "unshadowed.png": "c792ee1cc25564f00864064856db278237d73dcc8a2fbca533530a719333d0c0"
+      },
+      "readings": {
+        "planet": {
+          "box": [
+            223,
+            26,
+            330,
+            117
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "core": {
+          "box": [
+            599,
+            100,
+            622,
+            124
+          ],
+          "rgb": [
+            2.7225405308215516,
+            1.9263269370016844,
+            1.2493216772226319
+          ],
+          "Y": 2.0467221672917404
+        },
+        "lip": {
+          "box": [
+            658,
+            154,
+            684,
+            165
+          ],
+          "rgb": [
+            1.999183171070539,
+            1.483961388885558,
+            1.1036320011932532
+          ],
+          "Y": 1.5660377579867004
+        },
+        "opening": {
+          "box": [
+            694,
+            110,
+            710,
+            121
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        }
+      }
+    },
+    "clear": {
+      "component": {
+        "state": "control",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 0,
+        "sunShadows": true,
+        "world": [
+          0.17,
+          0.3,
+          0.56
+        ]
+      },
+      "volumes": 0,
+      "volumeBounces": 4,
+      "startDelay": 265.594,
+      "renderSeconds": 2.46,
+      "files": {
+        "clear.exr": "3dfba0f56bd39e43fce5c484b3adc8ee766c792b711e06266de69b6010632371",
+        "clear.png": "d6244e4b29cccedd01960781a8c6a2196c667a9999121a9f16b7346032d00587"
+      },
+      "readings": {
+        "planet": {
+          "box": [
+            223,
+            26,
+            330,
+            117
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "core": {
+          "box": [
+            599,
+            100,
+            622,
+            124
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "lip": {
+          "box": [
+            658,
+            154,
+            684,
+            165
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        },
+        "opening": {
+          "box": [
+            694,
+            110,
+            710,
+            121
+          ],
+          "rgb": [
+            0.17000004649162292,
+            0.3000001311302185,
+            0.559999942779541
+          ],
+          "Y": 0.29113409953713415
+        }
+      }
+    },
+    "meter-open": {
+      "component": {
+        "state": "field",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 23,
+        "phase": "HG",
+        "g": 0.56,
+        "peakPerMetre": 0.13,
+        "sunShadows": true,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "volumes": 23,
+      "volumeBounces": 0,
+      "startDelay": 357.337,
+      "renderSeconds": 10.608,
+      "files": {
+        "meter-open.exr": "3b19c3477252e6ed934337f6c2a788780e37f422fe55fc9cfc9420c73b24e436",
+        "meter-open.png": "faeaa880954ce65c285521d3503055e1f1cd8d2437dceafb1513a47a70486fa9"
+      },
+      "readings": {
+        "glint": {
+          "box": [
+            198,
+            70,
+            206,
+            78
+          ],
+          "rgb": [
+            0.21792098763398826,
+            0.1481862822547555,
+            0.08389958343468606
+          ],
+          "Y": 0.15837038096357137
+        },
+        "firstBuoy": {
+          "box": [
+            203,
+            59,
+            211,
+            67
+          ],
+          "rgb": [
+            0.2179248423781246,
+            0.14818889927119017,
+            0.08390106295701116
+          ],
+          "Y": 0.1583731789938407
+        },
+        "west": {
+          "box": [
+            108,
+            44,
+            116,
+            52
+          ],
+          "rgb": [
+            0.01628624949080404,
+            0.011074650152295362,
+            0.006270205889450153
+          ],
+          "Y": 0.011835755295884882
+        },
+        "east": {
+          "box": [
+            282,
+            28,
+            290,
+            36
+          ],
+          "rgb": [
+            0.020195836328639416,
+            0.013733169023907976,
+            0.007775397013574548
+          ],
+          "Y": 0.014676980953747807
+        }
+      }
+    },
+    "meter-closed": {
+      "component": {
+        "state": "field",
+        "mood": "dawn",
+        "emitters": 0,
+        "volumes": 23,
+        "phase": "HG",
+        "g": 0.56,
+        "peakPerMetre": 0.13,
+        "closure": [
+          187,
+          395,
+          65,
+          30,
+          26,
+          22
+        ],
+        "sunShadows": true,
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "volumes": 24,
+      "volumeBounces": 0,
+      "startDelay": 351.281,
+      "renderSeconds": 11.364,
+      "files": {
+        "meter-closed.exr": "d15e244839748724b53b86542410a16cf6a28b1e498e663277b8cc5d24f4d3a2",
+        "meter-closed.png": "927564d982ac12af5f0f9c63bdfab5fa6a1185e5a06bba21e869e326d1fc0c78"
+      },
+      "readings": {
+        "glint": {
+          "box": [
+            198,
+            70,
+            206,
+            78
+          ],
+          "rgb": [
+            0.011406723850086564,
+            0.00775657246413175,
+            0.004391588519865763
+          ],
+          "Y": 0.008289642808009739
+        },
+        "firstBuoy": {
+          "box": [
+            203,
+            59,
+            211,
+            67
+          ],
+          "rgb": [
+            0.013035578376729973,
+            0.008864193740009796,
+            0.005018697418563534
+          ],
+          "Y": 0.009473385279368083
+        },
+        "west": {
+          "box": [
+            108,
+            44,
+            116,
+            52
+          ],
+          "rgb": [
+            0.01628624991280958,
+            0.011074650203227066,
+            0.006270205831242492
+          ],
+          "Y": 0.011835755417827021
+        },
+        "east": {
+          "box": [
+            282,
+            28,
+            290,
+            36
+          ],
+          "rgb": [
+            0.020235601987224072,
+            0.013760209854808636,
+            0.007790706426021643
+          ],
+          "Y": 0.014705880074601737
+        }
+      }
+    }
+  },
+  "prints": {
+    "plates/single.webp": "edce3d830152d6bc8b1e23fd27b689ac7b981bb09effccb4f5df66d3f682d524",
+    "plates/open.webp": "87ac0be0083a3768d13c18e93184be5506a38aaffedd09dcd4133c722095ab64",
+    "plates/closed.webp": "5545a8c591f89bcfcf71377617767f993fb292f805a198806f24deec7e2c6019",
+    "plates/unshadowed.webp": "a54a182ed0280ce0078e114b086cc91bdf07a31c9e629686fe4cbc1225dbda34",
+    "plates/clear.webp": "71bbba48a28e395f8d64e74fe0c9d4599d8c28f40daae6a9ade2ada08ce05ce5",
+    "plates/meter-open.webp": "eca35e26b85f014cfe683dbc84a1213d569297101a61fcd32a5c1800549c9b7a",
+    "plates/meter-closed.webp": "a2b408557699682aff3298db11fe2fc2c86e1ba6aa600dfdf60c240506492094",
+    "plates/context.webp": "352461bf0081202d7ea788d6b088e791b296d3711c0b239f14139546226a0ea9"
+  },
+  "context": {
+    "component": {
+      "state": "field",
+      "mood": "dawn",
+      "emitters": 0,
+      "volumes": 23,
+      "phase": "HG",
+      "g": 0.56,
+      "peakPerMetre": 0.13
+    },
+    "key": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 4.8,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "size": [
+      768,
+      216
+    ],
+    "samples": 32,
+    "seed": 173,
+    "volumeBounces": 4,
+    "source": {
+      "module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "context.py": "6c6374771da8c47e56892ac5e2416cebb6dbe3cccc402c64c9fccdab1efaf950",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "vault.py": "53ca2762869a612e28c8d2fbb848f3c4aab1f04d2b3fdd3c2ddb2ac3a2a3f226"
+    },
+    "files": {
+      "context.png": "8f3ac04fb1fb44e8d84ac510be2fe3b06f0856627f17098e298361f6cef2bd39",
+      "context.exr": "d91b618966d786ba30587fa414c948e0cfe38c17725bacbec12d8a7d3a826e95"
+    }
+  }
+}

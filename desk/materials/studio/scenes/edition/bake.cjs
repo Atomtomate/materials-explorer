@@ -24,11 +24,12 @@ const read=f=>fs.readFileSync(f);
 const normal=f=>fs.readFileSync(f,'utf8').replace(/\r\n/g,'\n');
 const usage='node scenes/edition/bake.cjs bake [--threads 6] [--limit N] [--fresh]\n'+
   'node scenes/edition/bake.cjs pack [--threads 6]\n'+
-  'node scenes/edition/bake.cjs check';
+  'node scenes/edition/bake.cjs check [--sources]';
 
 function parse([command,...args]){
   if((!command||command==='help'||command==='--help')&&!args.length)return {command:'help'};
   if(!['bake','pack','check'].includes(command))throw Error(usage);
+  if(command==='check'&&args.length===1&&args[0]==='--sources')return {command,sources:true};
   const flags=new Set(),options={command,threads:6,limit:count,fresh:false};
   for(let i=0;i<args.length;i++){
     const flag=args[i];
@@ -64,7 +65,40 @@ function transient(error){
     (!/Traceback|SyntaxError|ImportError|AssertionError|ValueError|No such file/i.test(error.message)||
       /MemoryError|temporarily unavailable|resource busy/i.test(error.message));
 }
+// A forced exit can bypass the runner's finally block. This PID record is
+// local to one Studio workspace. Never infer death from the age of a frame.
+function resumeInterrupted(){
+  const file=path.join(work,'render.lock');
+  function inspect(){
+    const s=fs.lstatSync(file,{bigint:true,throwIfNoEntry:false});
+    if(!s)return;
+    const unclear=()=>Error('Unverified edition lock left in place: '+file);
+    if(!s.isFile()||s.nlink!==1n||!s.ino||s.size<1n||s.size>10n)throw unclear();
+    const text=fs.readFileSync(file,'latin1'),pid=Number(text);
+    if(text.length!==Number(s.size)||!Number.isInteger(pid)||pid<1||pid>0x7fffffff||String(pid)!==text)throw unclear();
+    return {pid,dev:s.dev,ino:s.ino,changed:s.ctimeNs,created:s.birthtimeNs};
+  }
+  const owner=inspect();
+  if(!owner)return;
+  function confirmExit(){
+    try{process.kill(owner.pid,0);}
+    catch(e){if(e.code==='ESRCH')return;}
+    throw Error('An edition worker may hold '+file+' (process '+owner.pid+').');
+  }
+  confirmExit();
+  // Only one restart may retire this stale lock. A second restart that
+  // arrives later must check the file again, even if a PID has been reused.
+  const claim=file+'.recover-'+owner.pid;
+  fs.mkdirSync(claim);
+  try{
+    confirmExit();
+    assert.deepEqual(inspect(),owner,'The edition lock changed during recovery. Retry the bake.');
+    fs.unlinkSync(file);
+  }finally{fs.rmdirSync(claim);}
+  console.warn('Recovered interrupted edition worker '+owner.pid+'.');
+}
 async function bake({threads=6,limit=count,fresh=false}={},E=require('./runner.cjs'),wait=pause){
+  if(E===require('./runner.cjs'))resumeInterrupted();
   const list=E.all();
   assert.equal(list.length,count);
   const source=E.planFor(list[0],{threads}).sourceSHA256;
@@ -217,9 +251,34 @@ async function inspect(dir,base=null){
   if(base)assert.equal(digest(bytes),index.samplesSHA256,'Sample script digest differs');
   return index;
 }
-async function check(){
+// An internally consistent image set may predate a study edit. Compare each
+// recorded input on disk without requiring prepared maps or importing Blender.
+function checkStudies(index,home=path.resolve(__dirname,'../studies')){
+  for(const id of ids){
+    const folder=path.join(home,id.replaceAll('-','_'));
+    for(const [name,expected] of Object.entries(index.sources.revisions[id].files)){
+      const parts=name.split('/');
+      assert(parts.every(part=>/^[\w-][\w.-]*$/.test(part)),'Invalid study input name');
+      let file=folder;
+      for(const part of parts){
+        assert(fs.lstatSync(file,{throwIfNoEntry:false})?.isDirectory(),'Missing study folder for '+id);
+        file=path.join(file,part);
+      }
+      assert(fs.lstatSync(file,{throwIfNoEntry:false})?.isFile(),'Missing study input '+id+'/'+name);
+      const data=/\.(py|cjs|js|json)$/.test(name)?normal(file):read(file);
+      assert.equal(digest(data),expected,'Changed study input '+id+'/'+name+'. Check the recorded edition before reusing its frames.');
+    }
+  }
+}
+async function check({sources=false}={}){
   const baseline=await inspect(originalDir);
-  return inspect(destination,baseline);
+  const index=await inspect(destination,baseline);
+  checkStudies(index);
+  if(sources){
+    const plan=require('./runner.cjs').planFor(M.create(),{threads:index.threads});
+    assert.equal(plan.sourceSHA256,index.sourceSHA256,'Current renderer, stock or study inputs differ from this edition.');
+  }
+  return index;
 }
 
 async function prepare(base,threads,E=require('./runner.cjs')){
@@ -289,9 +348,10 @@ async function main(args){
   const options=parse(args);
   if(options.command==='help')return console.log(usage);
   if(options.command==='bake')return bake(options);
-  const index=options.command==='pack'?await pack(options):await check();
+  const index=options.command==='pack'?await pack(options):await check(options);
+  if(options.sources)console.log('Verified current renderer, prepared stock and study sources.');
   console.log(options.command==='pack'?'Installed':'Verified',Object.keys(index.frames).length,
     'study frames, paired originals and five brightness samples per frame.',index.sourceSHA256);
 }
 if(require.main===module)main(process.argv.slice(2)).catch(error=>{console.error(error.message);process.exitCode=1;});
-module.exports={parse,bake,pack,check,inspect,prepare,verifyIndex,registration,pairWith,sampleScript};
+module.exports={parse,bake,pack,check,checkStudies,inspect,prepare,verifyIndex,registration,pairWith,sampleScript};

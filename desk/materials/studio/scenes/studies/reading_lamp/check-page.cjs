@@ -45,7 +45,10 @@ process.env.TMP = process.env.TEMP = process.env.TMPDIR = scratch;
     await p.setViewportSize({width:1366,height:768});
     await p.goto(home);
     await settle(p);
-    assert.equal(await p.getAttribute('.return','href'), '../../inventory/index.html');
+    const base='../../inventory/index.html';
+    const html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');
+    assert(html.includes('class="return" href="'+base+'"'));
+    assert.equal(await p.getAttribute('.return','href'),base+'#item=reading-lamp&card=1');
     await shot('desktop');
     for (const [width,height] of [[1024,640],[1280,720]]) {
       await p.setViewportSize({width,height});
@@ -96,6 +99,25 @@ process.env.TMP = process.env.TEMP = process.env.TMPDIR = scratch;
         }
         count++;
       }
+    }
+
+    // Follow the guide as an offline reader would. Halfway leaves the
+    // divider far from the only changed object in the room.
+    const manual=fs.readFileSync(path.join(__dirname,'AGENT-GUIDE.md'),'utf8');
+    for (const id of ['dawn','night']) {
+      const match = [...manual.matchAll(/\]\(index\.html(#view=[^)]+)\)/g)].find(m =>
+        new URLSearchParams(m[1].slice(1)).get('view') === id);
+      assert(match,'Missing guide link to ' + id);
+      await p.goto(home+match[1]);
+      await p.waitForSelector('#views button[value="'+id+'"][aria-pressed=true]');
+      assert.equal(await p.inputValue('#left'),'original');
+      assert.equal(await p.inputValue('#right'),'atlas');
+      assert.equal(await p.inputValue('#reveal'),'88');
+      assert.equal(await p.isVisible('#wipe'),true);
+      assert.deepEqual(await dimensions(),[1248,702]);
+      await p.evaluate(()=>document.querySelector('#reference').decode());
+      await noOverflow();
+      if(saveShots)await p.locator('#stage').screenshot({path:'guide-'+id+'.png'});
     }
 
     await p.goto(home+'#view=beam&frame=lowered&ref=raised');

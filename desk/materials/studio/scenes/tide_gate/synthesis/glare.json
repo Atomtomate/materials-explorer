@@ -1,0 +1,1154 @@
+{
+  "mood": "dawn",
+  "setup": {
+    "setting": "neutral",
+    "up": [
+      0,
+      -0.01199924,
+      0.999928
+    ],
+    "bias": 0,
+    "ior": 1.333,
+    "roughness": 0.032,
+    "cameraOnly": true,
+    "distribution": "GGX",
+    "original": "MULTI_GGX",
+    "compensationStops": 1
+  },
+  "size": [
+    914,
+    378
+  ],
+  "clip": [
+    878,
+    630,
+    1792,
+    1008
+  ],
+  "fullSize": [
+    1792,
+    1008
+  ],
+  "seed": 1827,
+  "samples": 80,
+  "sourceSet": "fcfd4afc2a84e0a7b0013dbd0f2b40e72dc9496c327f5bceeff1641bb94a03d0",
+  "receipts": {
+    "dawn-neutral": "4d71a53ece99c288952f761c50dc4bb9c9c01591c2eb2c073f7d484a48fcc97c",
+    "dawn-up": "ae475097cc6a796b1c7739170f707ee05afcaa9f568adf9edf147a1bd0ed3bd3",
+    "dawn-right": "49d0945b54e70db07d871f90e0a640f07412ff7596a05324246bfab8306d70fe"
+  },
+  "regions": {
+    "stone1": {
+      "flat": {
+        "angle": 80.72741,
+        "p": 0.2661204,
+        "s": 0.4833572
+      },
+      "all": {
+        "n": 2564,
+        "mean": [
+          4.457105,
+          2.969307,
+          5.478365
+        ],
+        "signedRecovery": -0.05233657,
+        "absoluteRecovery": 0.2568448,
+        "medianDelta": -0.07252207,
+        "medianAbsDelta": 0.07371509,
+        "darkerUp": 2352,
+        "brighterUp": 212
+      },
+      "excludingBright": {
+        "n": 2538,
+        "mean": [
+          0.3609902,
+          0.3053712,
+          0.8624592
+        ],
+        "signedRecovery": 0.6175376,
+        "absoluteRecovery": 0.6833454,
+        "medianDelta": -0.07169044,
+        "medianAbsDelta": 0.07282853,
+        "darkerUp": 2326,
+        "brighterUp": 212
+      },
+      "sharedCut": {
+        "n": 2535,
+        "mean": [
+          0.3565049,
+          0.3020922,
+          0.4093675
+        ],
+        "signedRecovery": -0.002173884,
+        "absoluteRecovery": 0.06446549,
+        "medianDelta": -0.07167763,
+        "medianAbsDelta": 0.07277066,
+        "darkerUp": 2323,
+        "brighterUp": 212
+      },
+      "rawMedian": [
+        0.3041386,
+        0.2572305,
+        0.3573257
+      ],
+      "display": [
+        155.8275,
+        146.4024,
+        161.658
+      ]
+    },
+    "band1": {
+      "flat": {
+        "angle": 80.42669,
+        "p": 0.2545695,
+        "s": 0.4723145
+      },
+      "all": {
+        "n": 2715,
+        "mean": [
+          3.71341,
+          2.295016,
+          4.644117
+        ],
+        "signedRecovery": -0.06566549,
+        "absoluteRecovery": 0.2270936,
+        "medianDelta": -0.08207276,
+        "medianAbsDelta": 0.08216688,
+        "darkerUp": 2677,
+        "brighterUp": 38
+      },
+      "excludingBright": {
+        "n": 2687,
+        "mean": [
+          0.2839068,
+          0.2241091,
+          0.5550844
+        ],
+        "signedRecovery": 0.3722696,
+        "absoluteRecovery": 0.4459262,
+        "medianDelta": -0.08084385,
+        "medianAbsDelta": 0.08095276,
+        "darkerUp": 2649,
+        "brighterUp": 38
+      },
+      "sharedCut": {
+        "n": 2684,
+        "mean": [
+          0.2804749,
+          0.2216317,
+          0.3384734
+        ],
+        "signedRecovery": -0.001505635,
+        "absoluteRecovery": 0.07290837,
+        "medianDelta": -0.08074734,
+        "medianAbsDelta": 0.08084385,
+        "darkerUp": 2646,
+        "brighterUp": 38
+      },
+      "rawMedian": [
+        0.240779,
+        0.1863677,
+        0.3006216
+      ],
+      "display": [
+        139.1021,
+        125.6748,
+        148.6474
+      ]
+    },
+    "edge1": {
+      "flat": {
+        "angle": 80.12075,
+        "p": 0.243299,
+        "s": 0.4613619
+      },
+      "all": {
+        "n": 1850,
+        "mean": [
+          2.775123,
+          1.38496,
+          2.908411
+        ],
+        "signedRecovery": -0.2264541,
+        "absoluteRecovery": 0.2362317,
+        "medianDelta": -0.09099865,
+        "medianAbsDelta": 0.09113766,
+        "darkerUp": 1807,
+        "brighterUp": 43
+      },
+      "excludingBright": {
+        "n": 1831,
+        "mean": [
+          0.3289967,
+          0.2594437,
+          0.396501
+        ],
+        "signedRecovery": -0.003113471,
+        "absoluteRecovery": 0.07659204,
+        "medianDelta": -0.0898169,
+        "medianAbsDelta": 0.08989935,
+        "darkerUp": 1788,
+        "brighterUp": 43
+      },
+      "sharedCut": {
+        "n": 1828,
+        "mean": [
+          0.3232548,
+          0.2541233,
+          0.3897182
+        ],
+        "signedRecovery": -0.004126892,
+        "absoluteRecovery": 0.07712755,
+        "medianDelta": -0.08929048,
+        "medianAbsDelta": 0.0898169,
+        "darkerUp": 1785,
+        "brighterUp": 43
+      },
+      "rawMedian": [
+        0.2508801,
+        0.1987326,
+        0.2980866
+      ],
+      "display": [
+        145.468,
+        132.3136,
+        154.7107
+      ]
+    },
+    "stone2": {
+      "flat": {
+        "angle": 79.91976,
+        "p": 0.2364349,
+        "s": 0.4544891
+      },
+      "all": {
+        "n": 6921,
+        "mean": [
+          8.960573,
+          6.498453,
+          11.53933
+        ],
+        "signedRecovery": 0.006508445,
+        "absoluteRecovery": 0.1936338,
+        "medianDelta": -0.07725981,
+        "medianAbsDelta": 0.07846135,
+        "darkerUp": 6346,
+        "brighterUp": 575
+      },
+      "excludingBright": {
+        "n": 6851,
+        "mean": [
+          0.8862564,
+          0.6810589,
+          2.171152
+        ],
+        "signedRecovery": 0.6091341,
+        "absoluteRecovery": 0.6635091,
+        "medianDelta": -0.07604533,
+        "medianAbsDelta": 0.07728903,
+        "darkerUp": 6278,
+        "brighterUp": 573
+      },
+      "sharedCut": {
+        "n": 6831,
+        "mean": [
+          0.6314641,
+          0.4751124,
+          0.8608125
+        ],
+        "signedRecovery": 0.05779961,
+        "absoluteRecovery": 0.1191228,
+        "medianDelta": -0.07578948,
+        "medianAbsDelta": 0.07711329,
+        "darkerUp": 6259,
+        "brighterUp": 572
+      },
+      "rawMedian": [
+        0.2914061,
+        0.2472726,
+        0.3335334
+      ],
+      "display": [
+        157.8872,
+        149.6048,
+        164.3797
+      ]
+    },
+    "band2": {
+      "flat": {
+        "angle": 79.40731,
+        "p": 0.2190603,
+        "s": 0.4370504
+      },
+      "all": {
+        "n": 4493,
+        "mean": [
+          4.133924,
+          2.883488,
+          5.906236
+        ],
+        "signedRecovery": 0.06312124,
+        "absoluteRecovery": 0.2908374,
+        "medianDelta": -0.08403757,
+        "medianAbsDelta": 0.08465296,
+        "darkerUp": 4376,
+        "brighterUp": 117
+      },
+      "excludingBright": {
+        "n": 4448,
+        "mean": [
+          0.2989146,
+          0.2284123,
+          1.138899
+        ],
+        "signedRecovery": 1.287126,
+        "absoluteRecovery": 1.354829,
+        "medianDelta": -0.08315518,
+        "medianAbsDelta": 0.08336298,
+        "darkerUp": 4335,
+        "brighterUp": 113
+      },
+      "sharedCut": {
+        "n": 4442,
+        "mean": [
+          0.293297,
+          0.2244077,
+          0.362656
+        ],
+        "signedRecovery": 0.000800543,
+        "absoluteRecovery": 0.06989304,
+        "medianDelta": -0.08295943,
+        "medianAbsDelta": 0.08327131,
+        "darkerUp": 4329,
+        "brighterUp": 113
+      },
+      "rawMedian": [
+        0.2172941,
+        0.1682127,
+        0.2675998
+      ],
+      "display": [
+        136.0274,
+        121.6242,
+        146.4275
+      ]
+    },
+    "edge2": {
+      "flat": {
+        "angle": 78.99145,
+        "p": 0.2058488,
+        "s": 0.423447
+      },
+      "all": {
+        "n": 4109,
+        "mean": [
+          2.646906,
+          1.66446,
+          3.089982
+        ],
+        "signedRecovery": -0.1018868,
+        "absoluteRecovery": 0.2244708,
+        "medianDelta": -0.07416628,
+        "medianAbsDelta": 0.07450244,
+        "darkerUp": 4035,
+        "brighterUp": 74
+      },
+      "excludingBright": {
+        "n": 4067,
+        "mean": [
+          0.2357063,
+          0.1825055,
+          0.428402
+        ],
+        "signedRecovery": 0.2959085,
+        "absoluteRecovery": 0.3838434,
+        "medianDelta": -0.07299799,
+        "medianAbsDelta": 0.07362784,
+        "darkerUp": 3993,
+        "brighterUp": 74
+      },
+      "sharedCut": {
+        "n": 4061,
+        "mean": [
+          0.2341694,
+          0.1811448,
+          0.2863289
+        ],
+        "signedRecovery": -0.001847021,
+        "absoluteRecovery": 0.08679588,
+        "medianDelta": -0.07291756,
+        "medianAbsDelta": 0.07321933,
+        "darkerUp": 3987,
+        "brighterUp": 74
+      },
+      "rawMedian": [
+        0.1894456,
+        0.1471289,
+        0.2304673
+      ],
+      "display": [
+        130.8623,
+        115.5326,
+        141.5001
+      ]
+    },
+    "stone3": {
+      "flat": {
+        "angle": 78.62367,
+        "p": 0.1950351,
+        "s": 0.4119684
+      },
+      "all": {
+        "n": 7008,
+        "mean": [
+          2.106325,
+          1.461819,
+          2.66569
+        ],
+        "signedRecovery": -0.02021076,
+        "absoluteRecovery": 0.2237833,
+        "medianDelta": -0.06002274,
+        "medianAbsDelta": 0.06058188,
+        "darkerUp": 6563,
+        "brighterUp": 445
+      },
+      "excludingBright": {
+        "n": 6937,
+        "mean": [
+          0.2557004,
+          0.2094998,
+          0.3844224
+        ],
+        "signedRecovery": 0.1613635,
+        "absoluteRecovery": 0.2369261,
+        "medianDelta": -0.05914649,
+        "medianAbsDelta": 0.05961087,
+        "darkerUp": 6493,
+        "brighterUp": 444
+      },
+      "sharedCut": {
+        "n": 6928,
+        "mean": [
+          0.254327,
+          0.2083444,
+          0.3002956
+        ],
+        "signedRecovery": -0.00002726061,
+        "absoluteRecovery": 0.07602953,
+        "medianDelta": -0.0591063,
+        "medianAbsDelta": 0.059559,
+        "darkerUp": 6484,
+        "brighterUp": 444
+      },
+      "rawMedian": [
+        0.2149587,
+        0.1808973,
+        0.2497399
+      ],
+      "display": [
+        137.0062,
+        124.9265,
+        145.1343
+      ]
+    },
+    "band3": {
+      "flat": {
+        "angle": 78.13392,
+        "p": 0.1811055,
+        "s": 0.3969922
+      },
+      "all": {
+        "n": 6322,
+        "mean": [
+          0.1967262,
+          0.1526997,
+          0.2405155
+        ],
+        "signedRecovery": -0.000603044,
+        "absoluteRecovery": 0.08927305,
+        "medianDelta": -0.05063362,
+        "medianAbsDelta": 0.05122215,
+        "darkerUp": 6025,
+        "brighterUp": 297
+      },
+      "excludingBright": {
+        "n": 6258,
+        "mean": [
+          0.1845399,
+          0.1443657,
+          0.2253096
+        ],
+        "signedRecovery": 0.001613508,
+        "absoluteRecovery": 0.09040383,
+        "medianDelta": -0.04985231,
+        "medianAbsDelta": 0.05056452,
+        "darkerUp": 5961,
+        "brighterUp": 297
+      },
+      "sharedCut": {
+        "n": 6239,
+        "mean": [
+          0.182682,
+          0.1428654,
+          0.2228434
+        ],
+        "signedRecovery": 0.000943408,
+        "absoluteRecovery": 0.09028002,
+        "medianDelta": -0.04965624,
+        "medianAbsDelta": 0.05034743,
+        "darkerUp": 5942,
+        "brighterUp": 297
+      },
+      "rawMedian": [
+        0.1485081,
+        0.119743,
+        0.1776281
+      ],
+      "display": [
+        112.8517,
+        98.66515,
+        123.7146
+      ]
+    },
+    "edge3": {
+      "flat": {
+        "angle": 77.455,
+        "p": 0.1633924,
+        "s": 0.3772891
+      },
+      "all": {
+        "n": 8614,
+        "mean": [
+          1.828625,
+          1.112909,
+          2.301611
+        ],
+        "signedRecovery": -0.06636968,
+        "absoluteRecovery": 0.2484958,
+        "medianDelta": -0.03524162,
+        "medianAbsDelta": 0.03574254,
+        "darkerUp": 8128,
+        "brighterUp": 486
+      },
+      "excludingBright": {
+        "n": 8527,
+        "mean": [
+          0.1681885,
+          0.1314961,
+          0.3843553
+        ],
+        "signedRecovery": 0.5335519,
+        "absoluteRecovery": 0.6205237,
+        "medianDelta": -0.03460354,
+        "medianAbsDelta": 0.0353232,
+        "darkerUp": 8043,
+        "brighterUp": 484
+      },
+      "sharedCut": {
+        "n": 8519,
+        "mean": [
+          0.1667094,
+          0.1304698,
+          0.2036352
+        ],
+        "signedRecovery": 0.002058121,
+        "absoluteRecovery": 0.08976349,
+        "medianDelta": -0.03454418,
+        "medianAbsDelta": 0.03526765,
+        "darkerUp": 8035,
+        "brighterUp": 484
+      },
+      "rawMedian": [
+        0.1182454,
+        0.09842262,
+        0.1395428
+      ],
+      "display": [
+        106.029,
+        93.06221,
+        115.8342
+      ]
+    },
+    "stone4": {
+      "flat": {
+        "angle": 77.0343,
+        "p": 0.1535027,
+        "s": 0.3658245
+      },
+      "all": {
+        "n": 8801,
+        "mean": [
+          1.11409,
+          0.8765817,
+          1.594693
+        ],
+        "signedRecovery": 0.1091001,
+        "absoluteRecovery": 0.2462396,
+        "medianDelta": -0.03753266,
+        "medianAbsDelta": 0.03850302,
+        "darkerUp": 8126,
+        "brighterUp": 675
+      },
+      "excludingBright": {
+        "n": 8712,
+        "mean": [
+          0.2031963,
+          0.1633609,
+          0.306695
+        ],
+        "signedRecovery": 0.1566547,
+        "absoluteRecovery": 0.2366,
+        "medianDelta": -0.03688718,
+        "medianAbsDelta": 0.037775,
+        "darkerUp": 8038,
+        "brighterUp": 674
+      },
+      "sharedCut": {
+        "n": 8703,
+        "mean": [
+          0.2020369,
+          0.1624481,
+          0.2403873
+        ],
+        "signedRecovery": -0.003064882,
+        "absoluteRecovery": 0.07723233,
+        "medianDelta": -0.03683573,
+        "medianAbsDelta": 0.03776749,
+        "darkerUp": 8029,
+        "brighterUp": 674
+      },
+      "rawMedian": [
+        0.1452864,
+        0.1267941,
+        0.1630539
+      ],
+      "display": [
+        115.9357,
+        104.678,
+        124.5569
+      ]
+    },
+    "band4": {
+      "flat": {
+        "angle": 76.38565,
+        "p": 0.1388924,
+        "s": 0.3486059
+      },
+      "all": {
+        "n": 10179,
+        "mean": [
+          0.4732493,
+          0.39953,
+          0.536429
+        ],
+        "signedRecovery": -0.01113539,
+        "absoluteRecovery": 0.04081774,
+        "medianDelta": -0.04364204,
+        "medianAbsDelta": 0.04452894,
+        "darkerUp": 9694,
+        "brighterUp": 485
+      },
+      "excludingBright": {
+        "n": 10077,
+        "mean": [
+          0.1676212,
+          0.1285455,
+          0.2072384
+        ],
+        "signedRecovery": 0.001614835,
+        "absoluteRecovery": 0.08074566,
+        "medianDelta": -0.04291148,
+        "medianAbsDelta": 0.0436241,
+        "darkerUp": 9593,
+        "brighterUp": 484
+      },
+      "sharedCut": {
+        "n": 10044,
+        "mean": [
+          0.1663333,
+          0.127377,
+          0.2052957
+        ],
+        "signedRecovery": 0.00001812458,
+        "absoluteRecovery": 0.07989305,
+        "medianDelta": -0.04268834,
+        "medianAbsDelta": 0.04337411,
+        "darkerUp": 9560,
+        "brighterUp": 484
+      },
+      "rawMedian": [
+        0.1168273,
+        0.09548505,
+        0.1350406
+      ],
+      "display": [
+        103.832,
+        90.00108,
+        114.6093
+      ]
+    },
+    "edge4": {
+      "flat": {
+        "angle": 75.84006,
+        "p": 0.1274204,
+        "s": 0.3347097
+      },
+      "all": {
+        "n": 11610,
+        "mean": [
+          0.1494656,
+          0.1113379,
+          0.1869008
+        ],
+        "signedRecovery": -0.002316518,
+        "absoluteRecovery": 0.09188106,
+        "medianDelta": -0.04079925,
+        "medianAbsDelta": 0.04094106,
+        "darkerUp": 11393,
+        "brighterUp": 217
+      },
+      "excludingBright": {
+        "n": 11493,
+        "mean": [
+          0.1415531,
+          0.1060455,
+          0.1772652
+        ],
+        "signedRecovery": 0.0007225398,
+        "absoluteRecovery": 0.09093594,
+        "medianDelta": -0.04021048,
+        "medianAbsDelta": 0.04032183,
+        "darkerUp": 11276,
+        "brighterUp": 217
+      },
+      "sharedCut": {
+        "n": 11430,
+        "mean": [
+          0.1395509,
+          0.1043354,
+          0.1742765
+        ],
+        "signedRecovery": -0.001755074,
+        "absoluteRecovery": 0.08983668,
+        "medianDelta": -0.03993379,
+        "medianAbsDelta": 0.04011814,
+        "darkerUp": 11213,
+        "brighterUp": 217
+      },
+      "rawMedian": [
+        0.1029173,
+        0.08055909,
+        0.1249241
+      ],
+      "display": [
+        95.84702,
+        80.88128,
+        107.4592
+      ]
+    },
+    "reach": {
+      "flat": {
+        "angle": 83.93968,
+        "p": 0.424606,
+        "s": 0.620367
+      },
+      "all": {
+        "n": 3075,
+        "mean": [
+          0.2861349,
+          0.2439507,
+          0.3299194
+        ],
+        "signedRecovery": 0.002796369,
+        "absoluteRecovery": 0.07026799,
+        "medianDelta": -0.06418318,
+        "medianAbsDelta": 0.06418318,
+        "darkerUp": 3064,
+        "brighterUp": 11
+      },
+      "excludingBright": {
+        "n": 3044,
+        "mean": [
+          0.2772207,
+          0.236528,
+          0.3198255
+        ],
+        "signedRecovery": 0.003448858,
+        "absoluteRecovery": 0.06945913,
+        "medianDelta": -0.06393703,
+        "medianAbsDelta": 0.06399533,
+        "darkerUp": 3033,
+        "brighterUp": 11
+      },
+      "sharedCut": {
+        "n": 3027,
+        "mean": [
+          0.2740496,
+          0.2334396,
+          0.3157389
+        ],
+        "signedRecovery": 0.001969378,
+        "absoluteRecovery": 0.06907649,
+        "medianDelta": -0.06399533,
+        "medianAbsDelta": 0.06399533,
+        "darkerUp": 3017,
+        "brighterUp": 10
+      },
+      "rawMedian": [
+        0.2527581,
+        0.2138707,
+        0.2954725
+      ],
+      "display": [
+        144.4881,
+        134.3259,
+        153.056
+      ]
+    },
+    "glint": {
+      "flat": {
+        "angle": 83.29041,
+        "p": 0.3871417,
+        "s": 0.5898743
+      },
+      "all": {
+        "n": 2700,
+        "mean": [
+          100.9443,
+          76.96497,
+          126.3551
+        ],
+        "signedRecovery": 0.007089999,
+        "absoluteRecovery": 0.187752,
+        "medianDelta": -0.280869,
+        "medianAbsDelta": 0.2945984,
+        "darkerUp": 2668,
+        "brighterUp": 32
+      },
+      "excludingBright": {
+        "n": 2673,
+        "mean": [
+          84.47666,
+          64.41314,
+          106.9658
+        ],
+        "signedRecovery": 0.01435697,
+        "absoluteRecovery": 0.2016421,
+        "medianDelta": -0.2764639,
+        "medianAbsDelta": 0.2892736,
+        "darkerUp": 2644,
+        "brighterUp": 29
+      },
+      "sharedCut": {
+        "n": 2657,
+        "mean": [
+          78.03087,
+          59.39792,
+          97.52393
+        ],
+        "signedRecovery": 0.005511303,
+        "absoluteRecovery": 0.2094157,
+        "medianDelta": -0.2748412,
+        "medianAbsDelta": 0.2825451,
+        "darkerUp": 2628,
+        "brighterUp": 29
+      },
+      "rawMedian": [
+        0.9080986,
+        0.7427493,
+        1.075491
+      ],
+      "display": [
+        238.8062,
+        236.6863,
+        240.7554
+      ]
+    },
+    "dock": {
+      "all": {
+        "n": 2944,
+        "mean": [
+          0.113573,
+          0.113573,
+          0.113573
+        ],
+        "signedRecovery": -4.735175e-11,
+        "absoluteRecovery": 2.989566e-8,
+        "medianDelta": 0,
+        "medianAbsDelta": 0,
+        "darkerUp": 464,
+        "brighterUp": 517
+      },
+      "excludingBright": {
+        "n": 2914,
+        "mean": [
+          0.1122431,
+          0.1122431,
+          0.1122431
+        ],
+        "signedRecovery": 1.566079e-10,
+        "absoluteRecovery": 3.021962e-8,
+        "medianDelta": 0,
+        "medianAbsDelta": 0,
+        "darkerUp": 463,
+        "brighterUp": 512
+      },
+      "sharedCut": {
+        "n": 2914,
+        "mean": [
+          0.1122431,
+          0.1122431,
+          0.1122431
+        ],
+        "signedRecovery": 1.566079e-10,
+        "absoluteRecovery": 3.021962e-8,
+        "medianDelta": 0,
+        "medianAbsDelta": 0,
+        "darkerUp": 463,
+        "brighterUp": 512
+      },
+      "rawMedian": [
+        0.1102912,
+        0.1102912,
+        0.1102912
+      ],
+      "display": [
+        89.33855,
+        89.31441,
+        89.35699
+      ]
+    },
+    "rod": {
+      "all": {
+        "n": 2205,
+        "mean": [
+          0.2062388,
+          0.2062388,
+          0.2062388
+        ],
+        "signedRecovery": -2.219987e-9,
+        "absoluteRecovery": 4.515339e-8,
+        "medianDelta": 0,
+        "medianAbsDelta": 0,
+        "darkerUp": 564,
+        "brighterUp": 507
+      },
+      "excludingBright": {
+        "n": 2182,
+        "mean": [
+          0.2012702,
+          0.2012702,
+          0.2012702
+        ],
+        "signedRecovery": -2.434489e-9,
+        "absoluteRecovery": 4.580572e-8,
+        "medianDelta": 0,
+        "medianAbsDelta": 0,
+        "darkerUp": 556,
+        "brighterUp": 504
+      },
+      "sharedCut": {
+        "n": 2182,
+        "mean": [
+          0.2012702,
+          0.2012702,
+          0.2012702
+        ],
+        "signedRecovery": -2.434489e-9,
+        "absoluteRecovery": 4.580572e-8,
+        "medianDelta": 0,
+        "medianAbsDelta": 0,
+        "darkerUp": 556,
+        "brighterUp": 504
+      },
+      "rawMedian": [
+        0.1541652,
+        0.1541652,
+        0.1541652
+      ],
+      "display": [
+        105.721,
+        105.7314,
+        105.7237
+      ]
+    }
+  },
+  "comparisons": {
+    "band1": {
+      "byMean": [
+        0.09102188,
+        0.1280868,
+        0.08241531
+      ],
+      "byMedian": [
+        0.1162738,
+        0.1597455,
+        0.08618334
+      ],
+      "bySharedCut": [
+        0.1193601,
+        0.1536315,
+        0.09479832
+      ],
+      "print": [
+        16.72541,
+        20.72768,
+        13.01052
+      ]
+    },
+    "band2": {
+      "byMean": [
+        0.3686014,
+        0.385311,
+        0.3228955
+      ],
+      "byMedian": [
+        0.1456891,
+        0.1902833,
+        0.1096822
+      ],
+      "bySharedCut": [
+        0.3656804,
+        0.3583954,
+        0.4071674
+      ],
+      "print": [
+        21.85978,
+        27.98062,
+        17.95211
+      ]
+    },
+    "band3": {
+      "byMean": [
+        0.8291604,
+        0.8108418,
+        0.8344815
+      ],
+      "byMedian": [
+        0.1828243,
+        0.2034137,
+        0.1687347
+      ],
+      "bySharedCut": [
+        0.1639439,
+        0.1864387,
+        0.148053
+      ],
+      "print": [
+        24.15443,
+        26.26134,
+        21.41961
+      ]
+    },
+    "band4": {
+      "byMean": [
+        0.40372,
+        0.3738322,
+        0.496576
+      ],
+      "byMedian": [
+        0.1085756,
+        0.1408545,
+        0.09397478
+      ],
+      "bySharedCut": [
+        0.09692298,
+        0.1210078,
+        0.07873654
+      ],
+      "print": [
+        12.10376,
+        14.67694,
+        9.947602
+      ]
+    },
+    "edge1": {
+      "byMean": [
+        0.2325676,
+        0.3638607,
+        0.3064293
+      ],
+      "byMedian": [
+        0.0959581,
+        0.1282953,
+        0.09038445
+      ],
+      "bySharedCut": [
+        0.0489145,
+        0.0862416,
+        0.02458981
+      ],
+      "print": [
+        10.35957,
+        14.08886,
+        6.947312
+      ]
+    },
+    "edge2": {
+      "byMean": [
+        0.543931,
+        0.5921897,
+        0.577563
+      ],
+      "byMedian": [
+        0.2120415,
+        0.253913,
+        0.1827412
+      ],
+      "bySharedCut": [
+        0.4589642,
+        0.4479457,
+        0.5007959
+      ],
+      "print": [
+        27.02485,
+        34.07214,
+        22.87953
+      ]
+    },
+    "edge3": {
+      "byMean": [
+        0.0705726,
+        0.1355132,
+        0.07329521
+      ],
+      "byMedian": [
+        0.2902523,
+        0.2952697,
+        0.2830774
+      ],
+      "bySharedCut": [
+        0.2080998,
+        0.2298447,
+        0.1918129
+      ],
+      "print": [
+        30.97712,
+        31.86428,
+        29.30001
+      ]
+    },
+    "edge4": {
+      "byMean": [
+        0.7634207,
+        0.7746013,
+        0.790187
+      ],
+      "byMedian": [
+        0.1707032,
+        0.222977,
+        0.1324053
+      ],
+      "bySharedCut": [
+        0.1829281,
+        0.217827,
+        0.1594322
+      ],
+      "print": [
+        20.08871,
+        23.79673,
+        17.09772
+      ]
+    }
+  }
+}

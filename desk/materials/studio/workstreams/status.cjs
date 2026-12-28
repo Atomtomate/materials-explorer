@@ -56,7 +56,7 @@ function integration(streams) {
   const gates = checklist(file, read(file), 'I')
   for (const gate of gates) {
     const clause = gate.text.match(/\bNeeds ([A-Z]\d+(?:, [A-Z]\d+)*)\.$/)
-    if (!clause && /\bNeeds\b/.test(gate.text)) {
+    if (!clause && (/\bNeeds\b/.test(gate.text) || /\bneeds\s+[a-z]\d+\b/i.test(gate.text))) {
       throw Error(`${file} has an invalid Needs list for ${gate.id}`)
     }
     gate.needs = clause ? clause[1].split(', ') : []

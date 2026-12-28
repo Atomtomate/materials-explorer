@@ -1,0 +1,1972 @@
+{
+  "day-turned": {
+    "files": {
+      "day-turned.png": "eb6f75a5294b50bca65ff44602c8748bff7f41893867583105b495af1ba2d8ce",
+      "day-turned.exr": "2cf17f156b7c215d091842e8376c464647fedeb54cb0e10e956d952633145687"
+    },
+    "seed": 1827,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "samples": 24,
+    "exposure": 0,
+    "clip": [
+      544,
+      396,
+      1024,
+      576
+    ],
+    "natural": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lamps": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "runner": "ff6939cccc3b428c3e180a4e8cfd67781e5577c22cd56ea810fccaf3089ea6e0",
+    "commonX": [
+      758,
+      937
+    ],
+    "blocks": 10,
+    "full": [
+      {
+        "x": [
+          757,
+          1023
+        ],
+        "columns": 267,
+        "raw": {
+          "face": 0.444662,
+          "top": 0.732455,
+          "contrast": 0.24449
+        },
+        "display": {
+          "face": 162.162,
+          "top": 189.264,
+          "contrast": 0.0771194
+        },
+        "blueFraction": 0.417105
+      },
+      {
+        "x": [
+          683,
+          1023
+        ],
+        "columns": 341,
+        "raw": {
+          "face": 0.348559,
+          "top": 0.709282,
+          "contrast": 0.340999
+        },
+        "display": {
+          "face": 149.353,
+          "top": 184.257,
+          "contrast": 0.104627
+        },
+        "blueFraction": 0.46852
+      },
+      {
+        "x": [
+          649,
+          1023
+        ],
+        "columns": 375,
+        "raw": {
+          "face": 0.217806,
+          "top": 0.458312,
+          "contrast": 0.355715
+        },
+        "display": {
+          "face": 121.102,
+          "top": 163.74,
+          "contrast": 0.149689
+        },
+        "blueFraction": 0.535534
+      },
+      {
+        "x": [
+          613,
+          952
+        ],
+        "columns": 340,
+        "raw": {
+          "face": 0.231549,
+          "top": 0.352161,
+          "contrast": 0.206631
+        },
+        "display": {
+          "face": 121.477,
+          "top": 141.846,
+          "contrast": 0.0773541
+        },
+        "blueFraction": 0.566288,
+        "below": {
+          "x": [
+            613,
+            896
+          ],
+          "raw": -0.191607,
+          "display": -0.0881868
+        }
+      }
+    ],
+    "raw": {
+      "pair": [
+        {
+          "median": 0.237342,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.0215304,
+          "positive": 5,
+          "above05": 5,
+          "longest05": 3
+        },
+        {
+          "median": 0.31315,
+          "positive": 7,
+          "above05": 7,
+          "longest05": 6
+        }
+      ],
+      "all": {
+        "median": -0.113113,
+        "positive": 3,
+        "above05": 3,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        -0.0972358,
+        -0.0317474,
+        -0.128991,
+        -0.176579,
+        0.46982,
+        0.349034,
+        0.175909,
+        -0.198811,
+        -0.302064,
+        -0.206728
+      ],
+      "face": [
+        {
+          "median": 0.367131,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.344534,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.507059,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 7
+        },
+        {
+          "median": 0.366535,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        }
+      ],
+      "nudge": [
+        3,
+        3
+      ]
+    },
+    "display": {
+      "pair": [
+        {
+          "median": 0.0791799,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.00578496,
+          "positive": 5,
+          "above05": 4,
+          "longest05": 3
+        },
+        {
+          "median": 0.114612,
+          "positive": 8,
+          "above05": 6,
+          "longest05": 6
+        }
+      ],
+      "all": {
+        "median": -0.0314233,
+        "positive": 3,
+        "above05": 3,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        -0.0744071,
+        -0.00787173,
+        -0.0287831,
+        -0.0340635,
+        0.18639,
+        0.108782,
+        0.0581034,
+        -0.105113,
+        -0.153093,
+        -0.034615
+      ],
+      "face": [
+        {
+          "median": 0.115179,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.0981847,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.2666,
+          "positive": 8,
+          "above05": 7,
+          "longest05": 7
+        },
+        {
+          "median": 0.20803,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 8
+        }
+      ],
+      "nudge": [
+        3,
+        2
+      ]
+    },
+    "image": "a6d4269da45db524bb10d8d2711813e7c6e5bc5ba589214296ce1855ac57a9ec"
+  },
+  "day-smalt": {
+    "files": {
+      "day-smalt.png": "d06e33c0a3215e68cc0f6cf513c5ac7c680834b9c79ae7dc9d54457f4f1835d5",
+      "day-smalt.exr": "7b98458effecea5374802362401611329f2840a5a4163ba2d7965cccecf1b499",
+      "day-smalt-GlossDir.exr": "50cafe6316f6d70434ebc487783e983a40e112596d7231ad1be4c811392897ab",
+      "day-smalt-GlossInd.exr": "0f665f233bf5ca771233d2e9e03245c05f2cd34a4bb3c25555e29b823fe1e8b7",
+      "day-smalt-GlossCol.exr": "37a198249c713fbc0ad1e8ae2e879f0ce43c40b3882d13dd7de498bfab5ff80b",
+      "day-smalt-TransDir.exr": "fb6c6264e8a5e56c45531e2cb628508601ae7f37db9d84a45d47d778429a55b0",
+      "day-smalt-TransInd.exr": "656d36ebbde544adc6b0e8a2e90faf78bda2e7660bb85a3c3243cbfecfd5214a",
+      "day-smalt-TransCol.exr": "e1367750ce3bcb3bdf93e781f056faeacf40a426ce2a21cf38c465d5a2378bd1"
+    },
+    "seed": 1827,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "samples": 24,
+    "exposure": 0,
+    "clip": [
+      544,
+      396,
+      1024,
+      576
+    ],
+    "natural": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lamps": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "change": {
+      "fronts": 18,
+      "shape": "22eabd5e07974b298c281ffe1b4f6f6c2b090d116f402246bd21294d4da2729b",
+      "tide": "c75e6b7f2f17bf5f09e5949daa47b0a66a03b03482d1eb8e1b8fe995aaa46678",
+      "bed": [
+        "Water · Indigo shale",
+        "Water · Marl",
+        "Water · Shell sand"
+      ],
+      "active": true,
+      "materialsAdded": 1,
+      "indigo": [
+        0.003,
+        0.009,
+        0.054
+      ],
+      "ochre": [
+        0.72,
+        0.414,
+        0.095
+      ],
+      "fraction": 0.74,
+      "rule_m": 0.012,
+      "star_m": [
+        0.134,
+        0.096
+      ],
+      "stop_m": 0.024
+    },
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "code": {
+      "smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "smalt_run.py": "60078ded2931d7ef1ad0cf7fe31993896b7de2ccf801aee10c8092a3a45b5604",
+      "assembly.py": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+      "alignment.py": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+      "turn_run.py": "ff6939cccc3b428c3e180a4e8cfd67781e5577c22cd56ea810fccaf3089ea6e0",
+      "turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b",
+      "shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "commonX": [
+      758,
+      937
+    ],
+    "blocks": 10,
+    "full": [
+      {
+        "x": [
+          757,
+          1023
+        ],
+        "columns": 267,
+        "raw": {
+          "face": 0.394796,
+          "top": 0.732394,
+          "contrast": 0.299504
+        },
+        "display": {
+          "face": 151.046,
+          "top": 189.126,
+          "contrast": 0.111944
+        },
+        "blueFraction": 0.415133,
+        "gloss": 0.305996,
+        "trans": 0.0706783,
+        "residual": 0.0181213,
+        "glossShare": 0.775074
+      },
+      {
+        "x": [
+          683,
+          1023
+        ],
+        "columns": 341,
+        "raw": {
+          "face": 0.301473,
+          "top": 0.708445,
+          "contrast": 0.402976
+        },
+        "display": {
+          "face": 137.695,
+          "top": 184.161,
+          "contrast": 0.144371
+        },
+        "blueFraction": 0.469467,
+        "gloss": 0.249252,
+        "trans": 0.0522211,
+        "residual": 3.21312e-10,
+        "glossShare": 0.82678
+      },
+      {
+        "x": [
+          649,
+          1023
+        ],
+        "columns": 375,
+        "raw": {
+          "face": 0.177917,
+          "top": 0.456082,
+          "contrast": 0.438746
+        },
+        "display": {
+          "face": 108.048,
+          "top": 163.297,
+          "contrast": 0.203613
+        },
+        "blueFraction": 0.546495,
+        "gloss": 0.118899,
+        "trans": 0.0590188,
+        "residual": -2.31998e-10,
+        "glossShare": 0.66828
+      },
+      {
+        "x": [
+          613,
+          952
+        ],
+        "columns": 340,
+        "raw": {
+          "face": 0.194137,
+          "top": 0.34966,
+          "contrast": 0.285995
+        },
+        "display": {
+          "face": 110.422,
+          "top": 141.364,
+          "contrast": 0.122893
+        },
+        "blueFraction": 0.575393,
+        "gloss": 0.140227,
+        "trans": 0.0539094,
+        "residual": 1.85491e-10,
+        "glossShare": 0.722312,
+        "below": {
+          "x": [
+            613,
+            896
+          ],
+          "raw": -0.117734,
+          "display": -0.048139
+        }
+      }
+    ],
+    "raw": {
+      "pair": [
+        {
+          "median": 0.301408,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.069642,
+          "positive": 5,
+          "above05": 5,
+          "longest05": 3
+        },
+        {
+          "median": 0.381021,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 7
+        }
+      ],
+      "all": {
+        "median": -0.0548307,
+        "positive": 4,
+        "above05": 3,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        0.00720834,
+        -0.012914,
+        -0.0967475,
+        -0.146049,
+        0.527072,
+        0.405339,
+        0.251804,
+        -0.160897,
+        -0.230924,
+        -0.121841
+      ],
+      "face": [
+        {
+          "median": 0.449541,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.41022,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.641331,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.506385,
+          "positive": 10,
+          "above05": 9,
+          "longest05": 9
+        }
+      ],
+      "nudge": [
+        3,
+        5
+      ]
+    },
+    "display": {
+      "pair": [
+        {
+          "median": 0.108219,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.0351146,
+          "positive": 6,
+          "above05": 5,
+          "longest05": 3
+        },
+        {
+          "median": 0.14938,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 7
+        }
+      ],
+      "all": {
+        "median": -0.00742002,
+        "positive": 4,
+        "above05": 3,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        -0.0105534,
+        -0.00428665,
+        -0.0212239,
+        -0.0223852,
+        0.230765,
+        0.142218,
+        0.101421,
+        -0.0951658,
+        -0.125206,
+        0.00636849
+      ],
+      "face": [
+        {
+          "median": 0.150175,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.136468,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.348406,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 7
+        },
+        {
+          "median": 0.282362,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 9
+        }
+      ],
+      "nudge": [
+        3,
+        3
+      ]
+    },
+    "image": "ee8d9a8abcbdeea5fb4483d0b289765ce5185e974d5eae3f48872a82348386b9"
+  },
+  "shelf-turned": {
+    "files": {
+      "shelf-turned.png": "26aaf252c1894ba84c5cff7f31f583840a343a23a9e697f1dd0a4196e3349a59",
+      "shelf-turned.exr": "a33172d352863357397d8fc984e493c33a36c013b26cac210d7303c4be99951e"
+    },
+    "seed": 1827,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "samples": 24,
+    "exposure": 0,
+    "clip": [
+      0,
+      0,
+      576,
+      324
+    ],
+    "natural": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lamps": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "camera": [
+      [
+        -0.601,
+        1.467,
+        2.369
+      ],
+      [
+        2.58,
+        4.54,
+        -0.307
+      ],
+      38
+    ],
+    "runner": "ff6939cccc3b428c3e180a4e8cfd67781e5577c22cd56ea810fccaf3089ea6e0",
+    "commonX": [
+      170,
+      421
+    ],
+    "blocks": 14,
+    "full": [
+      {
+        "x": [
+          155,
+          429
+        ],
+        "columns": 275,
+        "raw": {
+          "face": 0.189554,
+          "top": 0.665581,
+          "contrast": 0.556668
+        },
+        "display": {
+          "face": 111.426,
+          "top": 178.821,
+          "contrast": 0.232199
+        },
+        "blueFraction": 0.515325
+      },
+      {
+        "x": [
+          97,
+          528
+        ],
+        "columns": 432,
+        "raw": {
+          "face": 0.147799,
+          "top": 0.69822,
+          "contrast": 0.6506
+        },
+        "display": {
+          "face": 95.9854,
+          "top": 181.46,
+          "contrast": 0.308077
+        },
+        "blueFraction": 0.535538
+      },
+      {
+        "x": [
+          87,
+          568
+        ],
+        "columns": 482,
+        "raw": {
+          "face": 0.121309,
+          "top": 0.338209,
+          "contrast": 0.472015
+        },
+        "display": {
+          "face": 83.3717,
+          "top": 149.968,
+          "contrast": 0.285404
+        },
+        "blueFraction": 0.571212
+      },
+      {
+        "x": [
+          76,
+          517
+        ],
+        "columns": 442,
+        "raw": {
+          "face": 1.97525,
+          "top": 0.200922,
+          "contrast": -0.815344
+        },
+        "display": {
+          "face": 79.746,
+          "top": 113.427,
+          "contrast": 0.174355
+        },
+        "blueFraction": 0.296836,
+        "below": {
+          "x": [
+            79,
+            517
+          ],
+          "raw": -0.904664,
+          "display": -0.053283
+        }
+      }
+    ],
+    "raw": {
+      "pair": [
+        {
+          "median": 0.630015,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 12
+        },
+        {
+          "median": 0.417115,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.121882,
+          "positive": 12,
+          "above05": 10,
+          "longest05": 4
+        }
+      ],
+      "all": {
+        "median": 0.121882,
+        "positive": 11,
+        "above05": 10,
+        "longest05": 4
+      },
+      "worstByBlock": [
+        0.495052,
+        0.208983,
+        -0.992241,
+        -0.113848,
+        0.127123,
+        0.109258,
+        0.160428,
+        0.0108276,
+        0.104646,
+        0.197434,
+        0.210675,
+        0.116641,
+        -0.179712,
+        0.17083
+      ],
+      "face": [
+        {
+          "median": 0.571385,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.674227,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.436981,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.178923,
+          "positive": 12,
+          "above05": 12,
+          "longest05": 10
+        }
+      ],
+      "nudge": [
+        9,
+        11
+      ]
+    },
+    "display": {
+      "pair": [
+        {
+          "median": 0.260243,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 12
+        },
+        {
+          "median": 0.227014,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.0853407,
+          "positive": 13,
+          "above05": 10,
+          "longest05": 5
+        }
+      ],
+      "all": {
+        "median": 0.0787341,
+        "positive": 12,
+        "above05": 9,
+        "longest05": 5
+      },
+      "worstByBlock": [
+        0.25063,
+        0.191977,
+        -0.177003,
+        0.0403408,
+        0.0570623,
+        0.0467354,
+        0.0873024,
+        0.0701657,
+        0.0945002,
+        0.108909,
+        0.141386,
+        0.0384613,
+        -0.070692,
+        0.151963
+      ],
+      "face": [
+        {
+          "median": 0.248114,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 12
+        },
+        {
+          "median": 0.33576,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.279626,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.137758,
+          "positive": 13,
+          "above05": 12,
+          "longest05": 10
+        }
+      ],
+      "nudge": [
+        9,
+        12
+      ]
+    },
+    "image": "8acb25655025c4ccc908c6ed3edd9f5b59914546e2f8056effc53f780ee0ee83"
+  },
+  "shelf-smalt": {
+    "files": {
+      "shelf-smalt.png": "850775329dce14cd4faa2aa10c0c897374e78deae80bc599db2f81bd3361e635",
+      "shelf-smalt.exr": "a923b20f35691ca5a563b34a3beee1a55bdb18938fba5c0088098d28e0caabec"
+    },
+    "seed": 1827,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "samples": 24,
+    "exposure": 0,
+    "clip": [
+      0,
+      0,
+      576,
+      324
+    ],
+    "natural": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lamps": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "change": {
+      "fronts": 18,
+      "shape": "22eabd5e07974b298c281ffe1b4f6f6c2b090d116f402246bd21294d4da2729b",
+      "tide": "c75e6b7f2f17bf5f09e5949daa47b0a66a03b03482d1eb8e1b8fe995aaa46678",
+      "bed": [
+        "Water · Indigo shale",
+        "Water · Marl",
+        "Water · Shell sand"
+      ],
+      "active": true,
+      "materialsAdded": 1,
+      "indigo": [
+        0.003,
+        0.009,
+        0.054
+      ],
+      "ochre": [
+        0.72,
+        0.414,
+        0.095
+      ],
+      "fraction": 0.74,
+      "rule_m": 0.012,
+      "star_m": [
+        0.134,
+        0.096
+      ],
+      "stop_m": 0.024
+    },
+    "camera": [
+      [
+        -0.601,
+        1.467,
+        2.369
+      ],
+      [
+        2.58,
+        4.54,
+        -0.307
+      ],
+      38
+    ],
+    "code": {
+      "smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "smalt_run.py": "60078ded2931d7ef1ad0cf7fe31993896b7de2ccf801aee10c8092a3a45b5604",
+      "assembly.py": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+      "alignment.py": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+      "turn_run.py": "ff6939cccc3b428c3e180a4e8cfd67781e5577c22cd56ea810fccaf3089ea6e0",
+      "turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b",
+      "shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "commonX": [
+      170,
+      421
+    ],
+    "blocks": 14,
+    "full": [
+      {
+        "x": [
+          155,
+          429
+        ],
+        "columns": 275,
+        "raw": {
+          "face": 0.0996995,
+          "top": 0.665472,
+          "contrast": 0.739406
+        },
+        "display": {
+          "face": 70.4105,
+          "top": 178.812,
+          "contrast": 0.434958
+        },
+        "blueFraction": 0.57032
+      },
+      {
+        "x": [
+          97,
+          528
+        ],
+        "columns": 432,
+        "raw": {
+          "face": 0.0752212,
+          "top": 0.696876,
+          "contrast": 0.805151
+        },
+        "display": {
+          "face": 60.9341,
+          "top": 181.55,
+          "contrast": 0.497418
+        },
+        "blueFraction": 0.603578
+      },
+      {
+        "x": [
+          87,
+          568
+        ],
+        "columns": 482,
+        "raw": {
+          "face": 0.0649303,
+          "top": 0.335229,
+          "contrast": 0.675478
+        },
+        "display": {
+          "face": 55.2765,
+          "top": 149.408,
+          "contrast": 0.459885
+        },
+        "blueFraction": 0.634966
+      },
+      {
+        "x": [
+          76,
+          517
+        ],
+        "columns": 442,
+        "raw": {
+          "face": 1.92498,
+          "top": 0.197438,
+          "contrast": -0.813949
+        },
+        "display": {
+          "face": 53.5654,
+          "top": 112.238,
+          "contrast": 0.35387
+        },
+        "blueFraction": 0.292929,
+        "below": {
+          "x": [
+            79,
+            517
+          ],
+          "raw": -0.903665,
+          "display": 0.13861
+        }
+      }
+    ],
+    "raw": {
+      "pair": [
+        {
+          "median": 0.793762,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 12
+        },
+        {
+          "median": 0.663134,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.409546,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 11
+        }
+      ],
+      "all": {
+        "median": 0.409546,
+        "positive": 12,
+        "above05": 12,
+        "longest05": 9
+      },
+      "worstByBlock": [
+        0.714777,
+        0.41471,
+        -0.992354,
+        0.0842384,
+        0.523036,
+        0.456429,
+        0.576677,
+        0.404381,
+        0.487007,
+        0.493411,
+        0.394043,
+        0.319423,
+        -0.143556,
+        0.384376
+      ],
+      "face": [
+        {
+          "median": 0.777945,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.853028,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.666527,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.499301,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 11
+        }
+      ],
+      "nudge": [
+        11,
+        12
+      ]
+    },
+    "display": {
+      "pair": [
+        {
+          "median": 0.486965,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 12
+        },
+        {
+          "median": 0.450491,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.314404,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 11
+        }
+      ],
+      "all": {
+        "median": 0.314404,
+        "positive": 12,
+        "above05": 12,
+        "longest05": 9
+      },
+      "worstByBlock": [
+        0.436592,
+        0.320546,
+        -0.133368,
+        0.230689,
+        0.327552,
+        0.2903,
+        0.379319,
+        0.332669,
+        0.3776,
+        0.320506,
+        0.277711,
+        0.138537,
+        -0.0273698,
+        0.308303
+      ],
+      "face": [
+        {
+          "median": 0.482971,
+          "positive": 14,
+          "above05": 13,
+          "longest05": 12
+        },
+        {
+          "median": 0.549165,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.462504,
+          "positive": 14,
+          "above05": 14,
+          "longest05": 14
+        },
+        {
+          "median": 0.35973,
+          "positive": 13,
+          "above05": 13,
+          "longest05": 11
+        }
+      ],
+      "nudge": [
+        12,
+        12
+      ]
+    },
+    "image": "d5dda13d1b6862e9bae9209370865f54f440771196f684b41ae45edc5c30e3b7"
+  },
+  "repeat-stone": {
+    "files": {
+      "repeat-stone.png": "3b2c0cef9d1d14110eaa2ae8e74f85c473f9e799c25e3c46eef975687ac2b32a",
+      "repeat-stone.exr": "765fd6b87f71505233da35519c7304f9c58f1a2dedcdfdbcae0ac90b1ad9e336",
+      "repeat-stone-GlossDir.exr": "a3baa9c3871b5d6adba059849ea01e4c811234d382608567d875279bf17d6486",
+      "repeat-stone-GlossInd.exr": "11972e1fc01f41a2b577fa2f06029ef7cac7e9ec94f172acdd9158d884fe6362",
+      "repeat-stone-GlossCol.exr": "94eda2d20262fd04d59e80876837ea172fcf023c85f37af97cbb2a01026e6965",
+      "repeat-stone-TransDir.exr": "63b26cb4c50549f8d6d5416c85105ccf456212b6432d846ec582d5184cc73fe1",
+      "repeat-stone-TransInd.exr": "cdf073387be89389cdcc6a923ae435433919b0716ee92537a89a614c71116196",
+      "repeat-stone-TransCol.exr": "4c92fc1526cc0ce9ded6b6cc06966ed62c924f9dfaabfead1cbb1f2546e5e922"
+    },
+    "seed": 2899,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "samples": 24,
+    "exposure": 0,
+    "clip": [
+      744,
+      428,
+      952,
+      576
+    ],
+    "natural": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lamps": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "change": {
+      "fronts": 18,
+      "shape": "22eabd5e07974b298c281ffe1b4f6f6c2b090d116f402246bd21294d4da2729b",
+      "tide": "c75e6b7f2f17bf5f09e5949daa47b0a66a03b03482d1eb8e1b8fe995aaa46678",
+      "bed": [
+        "Water · Indigo shale",
+        "Water · Marl",
+        "Water · Shell sand"
+      ],
+      "active": false,
+      "materialsAdded": 0,
+      "indigo": [
+        0.003,
+        0.009,
+        0.054
+      ],
+      "ochre": [
+        0.72,
+        0.414,
+        0.095
+      ],
+      "fraction": 0.74,
+      "rule_m": 0.012,
+      "star_m": [
+        0.134,
+        0.096
+      ],
+      "stop_m": 0.024
+    },
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "code": {
+      "smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "smalt_run.py": "60078ded2931d7ef1ad0cf7fe31993896b7de2ccf801aee10c8092a3a45b5604",
+      "assembly.py": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+      "alignment.py": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+      "turn_run.py": "ff6939cccc3b428c3e180a4e8cfd67781e5577c22cd56ea810fccaf3089ea6e0",
+      "turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b",
+      "shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "commonX": [
+      758,
+      937
+    ],
+    "blocks": 10,
+    "full": [
+      {
+        "x": [
+          757,
+          951
+        ],
+        "columns": 195,
+        "raw": {
+          "face": 0.426544,
+          "top": 0.716884,
+          "contrast": 0.25392
+        },
+        "display": {
+          "face": 159.439,
+          "top": 190.52,
+          "contrast": 0.088812
+        },
+        "blueFraction": 0.447744,
+        "gloss": 0.311389,
+        "trans": 0.115155,
+        "residual": -2.12169e-9,
+        "glossShare": 0.730027
+      },
+      {
+        "x": [
+          744,
+          951
+        ],
+        "columns": 208,
+        "raw": {
+          "face": 0.353388,
+          "top": 0.834733,
+          "contrast": 0.405131
+        },
+        "display": {
+          "face": 151.864,
+          "top": 197.983,
+          "contrast": 0.131828
+        },
+        "blueFraction": 0.486879,
+        "gloss": 0.259418,
+        "trans": 0.0939709,
+        "residual": -2.6814e-9,
+        "glossShare": 0.734086
+      },
+      {
+        "x": [
+          744,
+          951
+        ],
+        "columns": 208,
+        "raw": {
+          "face": 0.213763,
+          "top": 0.498356,
+          "contrast": 0.399642
+        },
+        "display": {
+          "face": 115.342,
+          "top": 167.133,
+          "contrast": 0.183346
+        },
+        "blueFraction": 0.56633,
+        "gloss": 0.0997961,
+        "trans": 0.113967,
+        "residual": -2.28669e-9,
+        "glossShare": 0.466853
+      },
+      {
+        "x": [
+          744,
+          951
+        ],
+        "columns": 208,
+        "raw": {
+          "face": 0.218025,
+          "top": 0.450137,
+          "contrast": 0.347388
+        },
+        "display": {
+          "face": 114.978,
+          "top": 157.369,
+          "contrast": 0.155649
+        },
+        "blueFraction": 0.578652,
+        "gloss": 0.125398,
+        "trans": 0.0926273,
+        "residual": 5.52869e-10,
+        "glossShare": 0.575153,
+        "below": {
+          "x": [
+            744,
+            896
+          ],
+          "raw": -0.241853,
+          "display": -0.120502
+        }
+      }
+    ],
+    "raw": {
+      "pair": [
+        {
+          "median": 0.304478,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.0458053,
+          "positive": 5,
+          "above05": 5,
+          "longest05": 3
+        },
+        {
+          "median": 0.285698,
+          "positive": 7,
+          "above05": 7,
+          "longest05": 6
+        }
+      ],
+      "all": {
+        "median": -0.0489529,
+        "positive": 3,
+        "above05": 3,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        -0.142608,
+        -0.0656415,
+        -0.104674,
+        -0.00618547,
+        0.38223,
+        0.384841,
+        0.0977961,
+        -0.196395,
+        -0.358,
+        -0.0322643
+      ],
+      "face": [
+        {
+          "median": 0.323604,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.355589,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.483074,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 7
+        },
+        {
+          "median": 0.403329,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        }
+      ],
+      "nudge": [
+        3,
+        4
+      ]
+    },
+    "display": {
+      "pair": [
+        {
+          "median": 0.0895197,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.0150939,
+          "positive": 5,
+          "above05": 3,
+          "longest05": 2
+        },
+        {
+          "median": 0.102779,
+          "positive": 8,
+          "above05": 6,
+          "longest05": 6
+        }
+      ],
+      "all": {
+        "median": -0.00895341,
+        "positive": 3,
+        "above05": 2,
+        "longest05": 2
+      },
+      "worstByBlock": [
+        -0.0990079,
+        -0.00216461,
+        -0.0342248,
+        -0.0092725,
+        0.148473,
+        0.121313,
+        0.0388221,
+        -0.0693915,
+        -0.177874,
+        -0.00863431
+      ],
+      "face": [
+        {
+          "median": 0.0978544,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.109715,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.274194,
+          "positive": 8,
+          "above05": 7,
+          "longest05": 7
+        },
+        {
+          "median": 0.213275,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 8
+        }
+      ],
+      "nudge": [
+        3,
+        2
+      ]
+    },
+    "image": "5e5d246dbe70b093899e8215a1e09887a22bd1637529643b09690a5e18ffadfb"
+  },
+  "repeat-smalt": {
+    "files": {
+      "repeat-smalt.png": "549e307846588750e40c453eb63ae19d07ecf33df979e2664f192130e2dbb3ef",
+      "repeat-smalt.exr": "e9a46d6ec2d256e1c1cf47aa2754318c283dfaf5a7c3b76715a7aa610d6093c2",
+      "repeat-smalt-GlossDir.exr": "4769a451d6e52cc043f48b979383f088676a3ba2a37ccf0741f60a3fce2a16d4",
+      "repeat-smalt-GlossInd.exr": "c260f3fcd842ae44e39abec28cf21b0b08599624272c5ea159e2b9d295d3cf52",
+      "repeat-smalt-GlossCol.exr": "bc0f0fd7610dcc5f682e408a4f3e9765877b980fcb354644dc909192af370225",
+      "repeat-smalt-TransDir.exr": "77be1969c3155e23b943226ce7ad23fa26b6bcfd9831f1479bc1a8b7dc71541f",
+      "repeat-smalt-TransInd.exr": "ee1a4811ec55bbea6b5b0e84257feed5fb77db5a030b4893743161a9451c36d6",
+      "repeat-smalt-TransCol.exr": "c100189249cdfa055fb029905bcbd96bd066c87523fb35b1575b7a70845902aa"
+    },
+    "seed": 2899,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "samples": 24,
+    "exposure": 0,
+    "clip": [
+      744,
+      428,
+      952,
+      576
+    ],
+    "natural": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lamps": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "change": {
+      "fronts": 18,
+      "shape": "22eabd5e07974b298c281ffe1b4f6f6c2b090d116f402246bd21294d4da2729b",
+      "tide": "c75e6b7f2f17bf5f09e5949daa47b0a66a03b03482d1eb8e1b8fe995aaa46678",
+      "bed": [
+        "Water · Indigo shale",
+        "Water · Marl",
+        "Water · Shell sand"
+      ],
+      "active": true,
+      "materialsAdded": 1,
+      "indigo": [
+        0.003,
+        0.009,
+        0.054
+      ],
+      "ochre": [
+        0.72,
+        0.414,
+        0.095
+      ],
+      "fraction": 0.74,
+      "rule_m": 0.012,
+      "star_m": [
+        0.134,
+        0.096
+      ],
+      "stop_m": 0.024
+    },
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "code": {
+      "smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "smalt_run.py": "60078ded2931d7ef1ad0cf7fe31993896b7de2ccf801aee10c8092a3a45b5604",
+      "assembly.py": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+      "alignment.py": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+      "turn_run.py": "ff6939cccc3b428c3e180a4e8cfd67781e5577c22cd56ea810fccaf3089ea6e0",
+      "turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b",
+      "shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "commonX": [
+      758,
+      937
+    ],
+    "blocks": 10,
+    "full": [
+      {
+        "x": [
+          757,
+          951
+        ],
+        "columns": 195,
+        "raw": {
+          "face": 0.365095,
+          "top": 0.716883,
+          "contrast": 0.325134
+        },
+        "display": {
+          "face": 145.058,
+          "top": 190.437,
+          "contrast": 0.135261
+        },
+        "blueFraction": 0.450755,
+        "gloss": 0.311389,
+        "trans": 0.0537063,
+        "residual": -1.49037e-9,
+        "glossShare": 0.852898
+      },
+      {
+        "x": [
+          744,
+          951
+        ],
+        "columns": 208,
+        "raw": {
+          "face": 0.304887,
+          "top": 0.833497,
+          "contrast": 0.464351
+        },
+        "display": {
+          "face": 141.096,
+          "top": 197.848,
+          "contrast": 0.167438
+        },
+        "blueFraction": 0.491403,
+        "gloss": 0.259418,
+        "trans": 0.0454696,
+        "residual": -1.96767e-10,
+        "glossShare": 0.850864
+      },
+      {
+        "x": [
+          744,
+          951
+        ],
+        "columns": 208,
+        "raw": {
+          "face": 0.158743,
+          "top": 0.49636,
+          "contrast": 0.515364
+        },
+        "display": {
+          "face": 97.4387,
+          "top": 166.659,
+          "contrast": 0.262102
+        },
+        "blueFraction": 0.588297,
+        "gloss": 0.0997961,
+        "trans": 0.0589473,
+        "residual": -1.28545e-9,
+        "glossShare": 0.628663
+      },
+      {
+        "x": [
+          744,
+          951
+        ],
+        "columns": 208,
+        "raw": {
+          "face": 0.178305,
+          "top": 0.44784,
+          "contrast": 0.430467
+        },
+        "display": {
+          "face": 103.02,
+          "top": 156.979,
+          "contrast": 0.207535
+        },
+        "blueFraction": 0.592239,
+        "gloss": 0.125398,
+        "trans": 0.0529071,
+        "residual": 4.50567e-10,
+        "glossShare": 0.703278,
+        "below": {
+          "x": [
+            744,
+            896
+          ],
+          "raw": -0.161899,
+          "display": -0.0785725
+        }
+      }
+    ],
+    "raw": {
+      "pair": [
+        {
+          "median": 0.367521,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.118709,
+          "positive": 7,
+          "above05": 6,
+          "longest05": 3
+        },
+        {
+          "median": 0.362253,
+          "positive": 8,
+          "above05": 7,
+          "longest05": 6
+        }
+      ],
+      "all": {
+        "median": 0.0163599,
+        "positive": 5,
+        "above05": 4,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        -0.0417724,
+        -0.00135074,
+        -0.0658116,
+        0.0340705,
+        0.44365,
+        0.456461,
+        0.174504,
+        -0.144332,
+        -0.275383,
+        0.0629139
+      ],
+      "face": [
+        {
+          "median": 0.431481,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.43437,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.632163,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.516573,
+          "positive": 9,
+          "above05": 8,
+          "longest05": 8
+        }
+      ],
+      "nudge": [
+        3,
+        7
+      ]
+    },
+    "display": {
+      "pair": [
+        {
+          "median": 0.114402,
+          "positive": 10,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.0535743,
+          "positive": 7,
+          "above05": 5,
+          "longest05": 3
+        },
+        {
+          "median": 0.129829,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 7
+        }
+      ],
+      "all": {
+        "median": 0.00512466,
+        "positive": 6,
+        "above05": 3,
+        "longest05": 3
+      },
+      "worstByBlock": [
+        -0.0415688,
+        0.00240131,
+        -0.0235777,
+        0.00784801,
+        0.186132,
+        0.167863,
+        0.078498,
+        -0.0558761,
+        -0.144459,
+        0.0403112
+      ],
+      "face": [
+        {
+          "median": 0.15619,
+          "positive": 8,
+          "above05": 8,
+          "longest05": 8
+        },
+        {
+          "median": 0.152708,
+          "positive": 10,
+          "above05": 10,
+          "longest05": 10
+        },
+        {
+          "median": 0.355297,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 8
+        },
+        {
+          "median": 0.270031,
+          "positive": 9,
+          "above05": 9,
+          "longest05": 9
+        }
+      ],
+      "nudge": [
+        3,
+        3
+      ]
+    },
+    "image": "d1b708ee5e10b75f391c7b8dbb73d99bb85b90e7db820e49abde57e47d7a08c1"
+  }
+}

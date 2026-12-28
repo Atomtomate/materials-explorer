@@ -1,0 +1,250 @@
+{
+  "format": 1,
+  "outcome": "rejected",
+  "guardSHA256": "61d09459c9125c82bc03723a913afce6bf2b7b1c04992abbe63e9b2181205ed0",
+  "innerMix": [0.56, 0.56],
+  "preflightSHA256": "f932408ed254c8e11c9c468777ce219d927219417a01f7eddd19d1e2ca4f9cc3",
+  "capture": {
+    "width": 860,
+    "height": 1140,
+    "samples": 28,
+    "angle": 0,
+    "seed": 23,
+    "denoise": true,
+    "blender": "5.2.6 LTS",
+    "engine": "CYCLES",
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "ev": 1.0,
+    "settings": {
+      "angleDeg": 0,
+      "shade": "bell",
+      "finish": "brass",
+      "reachMm": 76
+    },
+    "geometry": {
+      "panel": 515000.0,
+      "values": {
+        "bulb": 18.0,
+        "shade": 2.124
+      },
+      "parts": 75,
+      "bulb": [435.0, 233.0, -67.0],
+      "shade": [440.0, 230.0, -70.0],
+      "shadeTriangles": 910080
+    },
+    "factor": 2,
+    "rect": [1234, 222, 430, 570],
+    "adaptive": false,
+    "bounces": [6, 2, 3, 5],
+    "clamp": 7.0,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "mode": "GPU"
+  },
+  "threads": 3,
+  "lights": 17,
+  "paddingLTRB": [32, 32, 0, 32],
+  "maxErrorPx": 0.0003196707759453677,
+  "hostFiles": [
+    "cycles_device.py",
+    "library/materials/stock.py",
+    "library/trial/window.py",
+    "scenes/edition/inspection/render.py",
+    "scenes/edition/qa/passes.py",
+    "scenes/model.js",
+    "scenes/studies/reading_lamp/examples/fitting/render.py",
+    "scenes/studies/reading_lamp/examples/fitting/trial.py",
+    "scenes/studies/reading_lamp/examples/reflector/hostcheck.py",
+    "scenes/studies/reading_lamp/examples/reflector/parts/inspect_pass.py",
+    "scenes/studies/reading_lamp/examples/reflector/parts/meter.py",
+    "scenes/studies/reading_lamp/examples/reflector/parts/pilot.py",
+    "scenes/studies/reading_lamp/examples/reflector/parts/proof.py",
+    "scenes/studies/reading_lamp/examples/reflector/study.py",
+    "scenes/studies/reading_lamp/examples/reflector/verify.py",
+    "scenes/studies/reading_lamp/finish.py",
+    "scenes/studies/reading_lamp/render.py",
+    "scenes/studies/reading_lamp/study.py",
+    "scenes/trial/build.py",
+    "scenes/trial/instrument.py",
+    "scenes/trial/lighting.py",
+    "scenes/trial/reading.py",
+    "scenes/trial/room.py",
+    "scenes/trial/workshop.py"
+  ],
+  "hostSHA256": "318e1becac18e68d71edd9c0e9c040864c4b1832290848c03ee035aaf237fec2",
+  "builderFiles": [
+    "__init__.py",
+    "ablation.py",
+    "aperture.py",
+    "blank.py",
+    "bowl.py",
+    "bulb.py",
+    "camber.py",
+    "cloth.py",
+    "dome.py",
+    "drawn.py",
+    "dressed.py",
+    "edge.py",
+    "finish.py",
+    "glaze.py",
+    "hand.py",
+    "meridian.py",
+    "milk.py",
+    "models.py",
+    "outer.py",
+    "pearl.py",
+    "planish.py",
+    "polish.py",
+    "press.py",
+    "scoop.py",
+    "sheet.py",
+    "source.py",
+    "spin.py",
+    "study.py",
+    "tooling.py",
+    "turn.py",
+    "turning.py"
+  ],
+  "matched": {
+    "control": "night-whole-dressed",
+    "controlPNG": "e8b73a411be6b9a7d329811ebcfd912c1c837f6571a83f1b325b3825fb3f8a9a",
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "sources": "9843be82aea5172f8d362a851d75f467446c24810a83b3dbb0adf5e8e2cda34d",
+    "addon": "230a974698fbb993cca7cd548ad7e73ce1a2be4a5e8361431bedc4055e40bb17",
+    "geometry": "d4311c65f4575f083d571114545d4441957c3497bf2aa4b720da17cb8686c716",
+    "assigned": "dbabdeed28ba6bf6e29ad7b487aa33bb8ded7e03338094592b01703b9b61e449",
+    "parts": 75,
+    "slots": 138,
+    "fixture": "adba8d1824ba795135c2d858930b9f2c1a8dad06deecba13d764681756e9ebc4",
+    "registration": "694be042003e60273d36370643a6534ffa192946f0bf268e3c592f18323b5a6d",
+    "power": {
+      "panel": 515000.0,
+      "values": {
+        "bulb": 18.0,
+        "shade": 2.124
+      },
+      "parts": 75,
+      "bulb": [435.0, 233.0, -67.0],
+      "shade": [440.0, 230.0, -70.0]
+    },
+    "ray": {
+      "hitMm": [307.8629150390625, 43.943878173828125, 53.93267059326172],
+      "originMm": [428.0, 215.0, -66.99998474121094],
+      "panelW": 515000.0,
+      "lens": [
+        [0.4536585509777069, 0.37068480253219604],
+        [0.18350975215435028, 0.8253788650035858]
+      ],
+      "page": "Sheet.001"
+    },
+    "shaders": "29e4d8dc91f4532b4717044a4dbe7b4ea53ad5a76fc2df2b8e490522e9cb0c26",
+    "inner": "7dee72805977d106e3d1f32d84d84c2b740fe005d56d56e6119fef872557ac9b",
+    "guard": {
+      "bulbMesh": "0b7b53a253c70c8a348c6240eeea0a4d399b61237f81e5781aebe3ae731423e6",
+      "guard": "Window · Liner · white vitreous.001",
+      "sampling": "NONE",
+      "guardStrength": 0,
+      "changed": 288,
+      "indicesSHA256": "d2f3f368c792e81ee1a06f8b23f54ea0093a358787c6f5ef48f8a68fc9b52ef1",
+      "newIndicesSHA256": "43471f3d14d25fc60fdc1dc75744e5c9c0fec6c24992b58b6a4d3763e8d30755",
+      "areaMm2": {
+        "cap": 208.14416099324978,
+        "bevel": 3.0876932967745745,
+        "original": 211.23185429002436,
+        "side": 187.13291715204716,
+        "total": 398.3647714420715
+      },
+      "gainFraction": 0.885912391296395,
+      "sideFraction": 0.4697526753548769
+    }
+  },
+  "encoding": {
+    "sharp": "0.35.6",
+    "libwebp": "1.6.0",
+    "quality": 95,
+    "effort": 6,
+    "smartSubsample": true
+  },
+  "columns": [
+    "n",
+    "pngYprime",
+    "pngRed255",
+    "cleanY",
+    "glowY",
+    "webpYprime",
+    "webpRed255"
+  ],
+  "control": {
+    "name": "night-whole-dressed",
+    "version": "dressed",
+    "variant": [
+      "pearlwipe",
+      1.0
+    ],
+    "recordSHA256": "f7e07b67d8a270afdb68e6411eaca4ace1b93ee4162c1fcc41ced10e0793f472",
+    "pngSHA256": "e8b73a411be6b9a7d329811ebcfd912c1c837f6571a83f1b325b3825fb3f8a9a",
+    "rgbSHA256": "22ac23a5bd4f23bb448632ca0c1998d47fceddcc9735fa5c7a301216d06e3ebd",
+    "floatSHA256": {
+      "Noisy": "593411c5e12986fee2186c0da47d67e885800ffc6211bf4e67c548f5c87f385c",
+      "Clean": "65ad46e6818d760fcd871df5ef353d1ae9af38e061d8e941191acff30d8022a0",
+      "Glow": "56bc4f254144ae9db858a2af5e63c1aed65d436f7e4457ffdf8834e2e2f12685"
+    },
+    "webpSHA256": "ae377e6cb89a09a39fdef84ae3cca05db29723cad289bee95b6558b708bf0f7a",
+    "samples": {
+      "source": [132, 226.0175182, 2, 1.0425395, 1.1032508, 226.1090379, 12],
+      "left": [8, 225.4484, 0, 1.0168304, 1.0729323, 225.867175, 0],
+      "centre": [18, 228.8328667, 0, 1.1283606, 1.2118688, 229.1330222, 0],
+      "right": [8, 200.487575, 0, 0.5005243, 0.5028783, 200.807975, 0],
+      "oldliner": [132, 108.1183167, 0, 0.0828586, 0.0836162, 108.29235, 0],
+      "halo6": [144, 8.3535236, 0, 0.0036614, 0.0040085, 8.5250931, 0],
+      "halo16": [144, 7.3175875, 0, 0.0034242, 0.0036391, 7.3157, 0],
+      "halo30": [144, 6.8737486, 0, 0.0033382, 0.0034683, 6.9644278, 0],
+      "halo42": [144, 6.6822167, 0, 0.0033297, 0.0034229, 6.95025, 0],
+      "paper1": [315, 185.1176051, 0, 0.3098813, 0.3098912, 185.3927416, 0],
+      "paper2": [450, 199.1912013, 0, 0.4465623, 0.446583, 199.3034333, 0],
+      "paper3": [767, 207.0568196, 0, 0.5482911, 0.548319, 207.1553703, 0],
+      "paper4": [560, 178.5983146, 0, 0.2648543, 0.2648778, 178.5947418, 0]
+    }
+  },
+  "pilot": {
+    "name": "night-whole-side",
+    "version": "side",
+    "variant": [
+      "dressed",
+      {
+        "outerGuardFaces": 288,
+        "innerTransmission": 0.56
+      }
+    ],
+    "recordSHA256": "b6f5771855be0cab23d0c02db22bdf2d4b9d0a8e3660f223fc0eb2c413f8edc1",
+    "pngSHA256": "f31bfe086f3745f92ab9c23dc258b7060d60a804ba1c870441f61e63f4fa9df8",
+    "rgbSHA256": "addb5d2ee1b93cc038a474bdc310d6c9c50aaf002055bfda30702b9448ec7e65",
+    "floatSHA256": {
+      "Noisy": "da604eaba2b040c7d7602b5e0e6fd9905e4623b82890b886c0445b884d57ec69",
+      "Clean": "fb6d14e6a38198a4350dffa3b16cef028695ed1e4d8de4006c8ec84af43f7743",
+      "Glow": "a871ac0a14c9e5b820c5132b68907bf8d54524b30368f0e2268b7ed16f80b953"
+    },
+    "webpSHA256": "b76f5b7a39c7e71aba3d8240f2db6d446dcc0e8cc1636073bcde278fb23a3d23",
+    "samples": {
+      "source": [132, 234.2560576, 63, 1.3856263, 1.5453024, 234.2485818, 40],
+      "left": [8, 230.517325, 2, 1.2000751, 1.3072884, 231.38905, 0],
+      "centre": [18, 234.4260111, 9, 1.3925148, 1.5551836, 234.9462667, 12],
+      "right": [8, 227.299625, 0, 1.0967336, 1.1668203, 227.68365, 2],
+      "oldliner": [132, 110.6531121, 0, 0.0863263, 0.087273, 110.8143576, 0],
+      "halo6": [144, 9.2532931, 0, 0.0036567, 0.0043303, 9.2915111, 0],
+      "halo16": [144, 7.8500819, 0, 0.0034202, 0.0038355, 8.0352333, 0],
+      "halo30": [144, 7.1508042, 0, 0.0033336, 0.0035815, 7.3142333, 0],
+      "halo42": [144, 6.8998444, 0, 0.0033288, 0.0035036, 7.0356667, 0],
+      "paper1": [315, 185.1071733, 0, 0.309826, 0.3098368, 185.1861092, 0],
+      "paper2": [450, 199.2032573, 0, 0.446685, 0.4467071, 199.2923649, 0],
+      "paper3": [767, 207.1171528, 0, 0.5492789, 0.5493082, 207.2446563, 0],
+      "paper4": [560, 178.5990761, 0, 0.2648504, 0.2648754, 178.6807829, 0]
+    }
+  }
+}

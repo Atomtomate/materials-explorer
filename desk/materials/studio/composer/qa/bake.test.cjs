@@ -49,6 +49,7 @@ test('seed renders resume safely and stale frames cannot be published', async t 
   await pack(true);
   const script = path.join(dir, 'previews.js'), previous = fs.readFileSync(script, 'utf8');
   assert.equal(require(script).plates.length, 1);
+  assert.deepEqual(require(script).defaults,require('../design.js').create().values);
 
   // A changed camera or renderer cannot silently re-stamp old WebPs.
   const valid = fs.readFileSync(manifest, 'utf8'), altered = JSON.parse(valid);

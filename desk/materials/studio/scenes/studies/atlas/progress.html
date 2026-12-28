@@ -57,14 +57,16 @@
       figcaption,.section .lede {margin:2mm 0}
     }
   </style>
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="atlas"></script>
 </head>
 <body id="top">
-  <header>
-    <div class="page mast">
-      <a class="brand" href="index.html">← The open atlas</a>
-      <nav aria-label="Atlas"><a href="AGENT-GUIDE.md">Build guide</a><a href="INVESTIGATION.md">Experiment notes</a><a href="../../inventory/index.html">Object table</a></nav>
-    </div>
-  </header>
+  <header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="inventory" href="../../inventory/index.html">Room objects</a>
+  <nav class="mx-extra" aria-label="On this page"><a href="AGENT-GUIDE.md">Build guide</a><a href="INVESTIGATION.md">Experiment notes</a></nav>
+</header>
   <main class="page">
     <div class="opening">
       <p class="kicker">Object 04 &nbsp; / &nbsp; Illustrated progress</p>
@@ -78,7 +80,7 @@
       </figure>
       <figure>
         <a href="room.webp"><img src="room.webp" width="832" height="335" alt="A raised chart and a curled right corner flank a sewn arch over a hollow spine"></a>
-        <figcaption><strong>R · Selected for the room</strong>The chart casts a tapered shadow on the next leaf. The folded paper rises over a hollow, and a narrow silk marker emerges from beneath a guard.</figcaption>
+        <figcaption><strong>U · Selected for the room</strong>The chart casts a tapered shadow on the next leaf. The folded paper rises over a hollow, and a narrow silk marker emerges from beneath a guard.</figcaption>
       </figure>
     </div>
     <p class="fine">Open any picture at its native size. These two historical frames differ in resolution. The tests below identify which settings stayed fixed.</p>
@@ -91,7 +93,9 @@
       <a href="#grain"><span>06</span>Leather grain</a>
       <a href="#marker"><span>07</span>Bookmark</a>
       <a href="#fibres"><span>08</span>Fibres</a>
-      <a href="#corner"><span>09</span>Final corner</a>
+      <a href="#corner"><span>09</span>Corner lift</a>
+      <a href="#edges"><span>10</span>Outer cut</a>
+      <a href="#ends"><span>11</span>Right-hand fibres</a>
     </div>
     <section class="section" id="pages">
       <p class="kicker">01 &nbsp; / &nbsp; Pages</p>
@@ -128,7 +132,7 @@
           <figcaption><strong>1 mm grid</strong>The edge follows the bend more closely. The same error fell to 0.08 px. The overlap comes from the way the individual sheets rest on each other.</figcaption>
         </figure>
       </div>
-      <p class="fine">Matched R pair · 128 mm across · 16 samples · Same material, camera and light.</p>
+      <p class="fine">Matched U pair · 128 mm across · 16 samples · Same material, camera and light.</p>
       <div class="links"><a href="index.html?view=geometry">Move the divider</a><a href="README.md#controlled-comparisons">Read the measurements</a></div>
     </section>
     <section class="section" id="light">
@@ -150,7 +154,7 @@
         </figure>
       </div>
       <p class="fine">N binding · 151 mm across · Only scattering changes between the last two images.</p>
-      <div class="links"><a href="index.html?view=paper">Compare the stock</a><a href="index.html?view=transmission">Isolate scattering</a></div>
+      <div class="links"><a href="index.html?view=paper">Compare the stock</a><a href="index.html?view=transmission">Isolate scattering</a><a href="#edges">Diagnose fused sheets</a><a href="#ends">Inspect the thin rim at 42×</a></div>
     </section>
     <section class="section" id="spine">
       <p class="kicker">04 &nbsp; / &nbsp; Hinge</p>
@@ -167,7 +171,7 @@
         </figure>
         <figure>
           <a href="hinge.webp"><img src="hinge.webp" width="960" height="629" alt="Warm lining under a broad arch joining two red leather shoulders"></a>
-          <figcaption><strong>P · Two shoulders</strong>The 36 mm span and 14.36 mm rise from L give the binding a lower arch. The warm lining and fitted leather close it at both ends. R retains this joint.</figcaption>
+          <figcaption><strong>P · Two shoulders</strong>The 36 mm span and 14.36 mm rise from L give the binding a lower arch. The warm lining and fitted leather close it at both ends. U retains this joint.</figcaption>
         </figure>
       </div>
       <p class="fine">Design stages · Same 78 mm view · Multiple changes to fit and finish.</p>
@@ -247,14 +251,14 @@
         </figure>
         <figure>
           <a href="fibre.webp"><img src="fibre.webp" width="832" height="488" alt="Short feathered ends along the edge of the printed leaf"></a>
-          <figcaption><strong>P · Short, uneven ends</strong>We varied the break and tapered the longest bundles. The finest feathering remains visible on the right. R keeps this treatment.</figcaption>
+          <figcaption><strong>P · Short, uneven ends</strong>We varied the break and tapered the longest bundles. The finest feathering remains visible on the right. The left chart keeps this treatment.</figcaption>
         </figure>
       </div>
       <p class="fine">13.6 mm across · 18 samples · Same edge and fibre roots.</p>
-      <div class="links"><a href="index.html?view=fibres">Compare the cut</a><a href="lip.webp">Step back to 65 mm</a></div>
+      <div class="links"><a href="index.html?view=fibres">Compare the cut</a><a href="lip.webp">Step back to 65 mm</a><a href="#ends">Check bright tips on the other sheet</a></div>
     </section>
     <section class="section" id="corner">
-      <p class="kicker">09 &nbsp; / &nbsp; Final corner</p>
+      <p class="kicker">09 &nbsp; / &nbsp; Corner lift</p>
       <h2>Which leaves should lift at 18×?</h2>
       <p class="lede">At room size the first corner seemed to work. A fresh close render showed that six tips ended together. We tested the shape without ink, then put the blue and gold rules back to see where the print distorted.</p>
       <div class="turns">
@@ -268,11 +272,58 @@
         </figure>
         <figure>
           <a href="corner-r.webp"><img src="corner-r.webp" width="1656" height="1152" alt="A separate raised tip above a second curled leaf on the stack"></a>
-          <figcaption><strong>R · Selected</strong>The top tip rises another 3.15 mm. Its neighbour follows partway, opening a second gap of up to 2.85 mm. The lower pages stay close and the rule stays distinct through the bend.</figcaption>
+          <figcaption><strong>R · Two openings</strong>The top tip rises another 3.15 mm. Its neighbour follows partway, opening a second gap of up to 2.85 mm. The lower pages stay close and the rule stays distinct through the bend.</figcaption>
         </figure>
       </div>
       <p class="fine">18× · 1,656 × 1,152 px · 28 samples · Same view and light. The shared scene also evolved.</p>
-      <div class="links"><a href="index.html#turn">Compare all three at the desk</a><a href="index.html?view=corner">Slide between P and R</a><a href="evidence/corner-trials.json">View the render settings</a></div>
+      <div class="links"><a href="index.html#turn">Compare all three at the desk</a><a href="index.html?view=corner">Slide between P and R</a><a href="evidence/corner-trials.json">View the render settings</a><a href="#edges">Follow the correction below the tip</a></div>
+    </section>
+    <section class="section" id="edges">
+      <p class="kicker">10 &nbsp; / &nbsp; Outer cut</p>
+      <h2>When do separate sheets look fused?</h2>
+      <p class="lede">After the top leaves settled, the new close view revealed two bright ledges on the lower stack. Look just below the second shadow at the far right. The paper surface, print, triangle count, camera and window light stay fixed in these three trials.</p>
+      <div class="turns">
+        <figure>
+          <a href="evidence/edge-r-18-0615-off.webp"><img src="evidence/edge-r-18-0615-off.webp" width="1656" height="1152" alt="Two bright shelves projecting from the lower stack"></a>
+          <figcaption><strong>R · Stepped</strong>Whole sections project together. Of 113 adjacent pairs at the corner, 56 differ by over half a millimetre.</figcaption>
+        </figure>
+        <figure>
+          <a href="evidence/edge-s-18-0615-off.webp"><img src="evidence/edge-s-18-0615-off.webp" width="1656" height="1152" alt="A rounded edge with two broad bands of indistinct sheets"></a>
+          <figcaption><strong>S · Too smooth</strong>Pressing all lengths towards their neighbours removed every large jump. Several sheets merged visually into rounded bands.</figcaption>
+        </figure>
+        <figure>
+          <a href="evidence/edge-t-18-0615-off.webp"><img src="evidence/edge-t-18-0615-off.webp" width="1656" height="1152" alt="Many short overlapping tips and an uneven but continuous profile"></a>
+          <figcaption><strong>T · Better contact</strong>Reducing the shared offset of each section kept some variation between sheets. Three large jumps remain. Both lifted tips still cast shadows.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">18× · 28 samples · Same assembled room. The cuts also differ in pulp colour and exposed fibres. Check the same three corners under the lamp in <a href="evidence/edge-r-18-0000-on.webp">R</a>, <a href="evidence/edge-s-18-0000-on.webp">S</a> and <a href="evidence/edge-t-18-0000-on.webp">T</a>.</p>
+    </section>
+    <section class="section" id="ends">
+      <p class="kicker">11 &nbsp; / &nbsp; Right-hand fibres</p>
+      <h2>What did the next magnification reveal?</h2>
+      <p class="lede">The lifted leaf looked thin at the desk. Under the ornament, a closer view showed that a few wide fibre ends caught too much light. We held T’s sheet shapes fixed and changed only the exposed fibres.</p>
+      <div class="details">
+        <figure>
+          <a href="evidence/edge-t-cut-0615-off.webp"><img src="evidence/edge-t-cut-0615-off.webp" width="924" height="420" alt="White triangular ends beneath the rule and red ornament"></a>
+          <figcaption><strong>T · Bright teeth</strong>Broad tips lean out over the shadow. A cluster beneath the red ornament catches the eye.</figcaption>
+        </figure>
+        <figure>
+          <a href="evidence/edge-u-cut-0615-off.webp"><img src="evidence/edge-u-cut-0615-off.webp" width="924" height="420" alt="Short, tapered fibres breaking a thin paper rim"></a>
+          <figcaption><strong>U · Fine ends</strong>Narrower strands turn back into the cut and darken towards their ends. Only a few catch the light. The roots stay attached.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">42× · Window light · Same camera and 28 samples. The shadow below the rim contained 55 conspicuously bright pixels in T and one in U. <a href="INVESTIGATION.md#what-survives-a-closer-look-at-a-fibre">How the strip was measured</a>.</p>
+      <div class="details">
+        <figure>
+          <a href="evidence/edge-u-18-0615-off.webp"><img src="evidence/edge-u-18-0615-off.webp" width="1656" height="1152" alt="Short overlaps in window light beneath the turning leaf"></a>
+          <figcaption><strong>U · First light</strong>The lower sheets remain distinguishable. The two loose edges still overlap.</figcaption>
+        </figure>
+        <figure>
+          <a href="evidence/edge-u-18-0000-on.webp"><img src="evidence/edge-u-18-0000-on.webp" width="1656" height="1152" alt="The turned edge in silhouette and layered paper beneath it"></a>
+          <figcaption><strong>U · Midnight</strong>The lamp separates the dark underside from the desk. Individual strands disappear at normal size.</figcaption>
+        </figure>
+      </div>
+      <div class="links"><a href="index.html?view=edges">Slide between R and U</a><a href="index.html?view=midnight">Check under the lamp</a><a href="index.html?view=ends">Compare at 42×</a><a href="index.html#edges">Return to the desk</a><a href="evidence/edge-measures.json">Measured trials</a></div>
     </section>
     <section class="section" id="reading">
       <p class="kicker">Reading the result</p>

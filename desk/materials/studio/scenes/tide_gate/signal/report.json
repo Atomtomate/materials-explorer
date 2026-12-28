@@ -1,0 +1,185 @@
+{
+  "id": "signal",
+  "ready": true,
+  "status": "verified",
+  "title": "The blue compass and the ivory tide scale",
+  "control": "The jewel and its reflective cuts remain in place with all six emission strengths at zero. Separate controls disable the other lamps and blacken the metal or ivory.",
+  "field": "The original carved blue compass lights the ivory at dawn and night. For the fitted harbour, Kite increases the size at constant outward RGB. Its optional Cobalt bevel changes only the passive colour.",
+  "held": "The original 25° bench uses 48 samples at dawn. The 22.5° fitting and size series use 36 CUDA samples. The model-9 bevel trials use 40, with fixed glass and exposure, seed 1827 and a daylight repeat at 7643.",
+  "result": "All 303 ivory samples gain blue through the first housing. Larger Kite gains 31.6% in area. Cobalt cuts weak model-9 daylight edges from 86 to 41 and from 92 to 46 of 490. It retains 99% of Kite’s inner night spill. The separate timing pattern retains 6.18% at 60 s.",
+  "limits": "The RGB field stores no charge. The normalized timing study uses chosen weights. A 365 nm test stops at the stone and uses N-BK7 as a proxy for the unspecified glass. Pole tips stay at 373 mm. The later sockets were checked separately.",
+  "next": "Concentrate a fixed share of front emission at the heart and meter the raw light on the ivory and clear glass. Measure a physical film’s output profile and decay before choosing a phosphor.",
+  "plates": [
+    {
+      "label": "Dawn · control",
+      "file": "plates/control.webp"
+    },
+    {
+      "label": "Dawn · field",
+      "file": "plates/field.webp"
+    },
+    {
+      "label": "Day · disabled",
+      "file": "plates/day.webp"
+    },
+    {
+      "label": "Bloom · 0.19",
+      "file": "plates/bloom-fine.webp"
+    },
+    {
+      "label": "Bloom · 0.94",
+      "file": "plates/bloom-wide.webp"
+    },
+    {
+      "label": "Excited upper half",
+      "file": "plates/pump.webp"
+    },
+    {
+      "label": "After 1 ms",
+      "file": "plates/cut.webp"
+    },
+    {
+      "label": "After 5 s",
+      "file": "plates/five.webp"
+    },
+    {
+      "label": "After 60 s",
+      "file": "plates/minute.webp"
+    },
+    {
+      "label": "Globe · original day",
+      "file": "plates/globe-day-old-day-1.webp"
+    },
+    {
+      "label": "Globe · prism day",
+      "file": "plates/globe-day-prism-day-1.webp"
+    },
+    {
+      "label": "Globe · night off",
+      "file": "plates/globe-night-old-off-1.webp"
+    },
+    {
+      "label": "Globe · night on",
+      "file": "plates/globe-night-old-on-1.webp"
+    },
+    {
+      "label": "Globe · black discs",
+      "file": "plates/globe-night-old-on-1-ink.webp"
+    },
+    {
+      "label": "Globe · black metal",
+      "file": "plates/globe-night-old-on-1-metal.webp"
+    },
+    {
+      "label": "Globe · black ivory",
+      "file": "plates/globe-night-old-on-1-slate.webp"
+    },
+    {
+      "label": "Globe · no lamps",
+      "file": "plates/globe-night-old-off-1-dark.webp"
+    },
+    {
+      "label": "Globe · star alone",
+      "file": "plates/globe-night-old-on-1-alone.webp"
+    },
+    {
+      "label": "Globe · dim all faces",
+      "file": "plates/globe-night-dim-on-1.webp"
+    },
+    {
+      "label": "Prism · night off",
+      "file": "plates/globe-night-prism-off-1.webp"
+    },
+    {
+      "label": "Prism · night on",
+      "file": "plates/globe-night-prism-on-1.webp"
+    },
+    {
+      "label": "Prism · dawn off",
+      "file": "plates/globe-dawn-prism-off-1.webp"
+    },
+    {
+      "label": "Prism · dawn on",
+      "file": "plates/globe-dawn-prism-on-1.webp"
+    },
+    {
+      "label": "Prism · day, dawn, off, night",
+      "file": "plates/size-prism.webp"
+    },
+    {
+      "label": "Kite · day, dawn, off, night",
+      "file": "plates/size-kite.webp"
+    },
+    {
+      "label": "Split back · day, dawn, off, night",
+      "file": "plates/size-balance.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kuge, Yatagawa and Morishima · Planar area lights, Eq. 1",
+      "url": "https://www.jcgt.org/published/0011/01/01/paper-lowres.pdf#page=3",
+      "use": "A polygon’s projected solid angle predicts direct illumination of a matte surface."
+    },
+    {
+      "title": "Wu et al. · Blue-green afterglow, Fig. 8 and Eqs. 2–3",
+      "url": "https://www.mdpi.com/2079-4991/13/17/2457",
+      "use": "Reported response times of a Eu,Nd co-doped aluminate at 365 nm. The colour and brightness of the jewel are authored."
+    },
+    {
+      "title": "Wu et al. · Fitted prompt amplitudes in Fig. 8a",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10490405/pdf/#page=8",
+      "use": "The two prompt amplitudes give a mean lifetime of 1,149 ns. They do not determine the afterglow weights."
+    },
+    {
+      "title": "CIE International Lighting Vocabulary · Afterglow",
+      "url": "https://cie.co.at/eilvterm/17-24-024",
+      "use": "Persistence after the excitation ends."
+    },
+    {
+      "title": "Blender Manual · Glare node",
+      "url": "https://docs.blender.org/manual/en/5.0/compositing/types/filter/glare.html",
+      "use": "Bloom adds an image effect after the lighting calculation. The test uses the Blender 5.2 node."
+    },
+    {
+      "title": "SCHOTT · N-BK7 optical glass",
+      "url": "https://media.schott.com/api/public/content/41e799d0bf874807a0bb8e702fbb75b5?v=54856406#page=1",
+      "use": "At 365 nm this crown proxy has index 1.53627 and internal transmission .988 at 10 mm and .971 at 25 mm."
+    },
+    {
+      "title": "SCHOTT · TIE-35, pp. 7–8",
+      "url": "https://media.schott.com/api/public/content/110b56518128431b9f3134627d7f4c4e?v=f403887e#page=7",
+      "use": "Measurement accuracy and median transmittance across melts inform the bulk sensitivity calculation."
+    },
+    {
+      "title": "SCHOTT · GG400 filter glass",
+      "url": "https://media.schott.com/api/public/content/4c6abc8e7d2b4c5fba6db4aab35949ed?v=1d8e9705#page=2",
+      "use": "Similar visible index, yet at 3 mm transmittance falls below .00001 at 360 and 370 nm. The sheet omits 365 nm."
+    },
+    {
+      "title": "Rodríguez-de Marcos et al. · Optical constants of fluoride films",
+      "url": "https://doi.org/10.1364/OME.7.000989",
+      "use": "A fit to an evaporated magnesium fluoride film allows a separate absorption sensitivity test."
+    },
+    {
+      "title": "MgF₂ · Numerical data for the film fit",
+      "url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/MgF2/nk/Rodriguez-de%20Marcos.yml#L584-L585",
+      "use": "Two tabulated samples bracket 365 nm. Interpolation gives n + ik = 1.431388 + 0.000947i."
+    },
+    {
+      "title": "Byrnes · Multilayer optical calculations",
+      "url": "https://arxiv.org/abs/1603.02720",
+      "use": "Polarized s and p transmission through one coherent film, followed by a single crossing of the thick wall."
+    },
+    {
+      "title": "W3C · CSS Color 4, sRGB and ΔEOK",
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "use": "Decode display codes and compare Euclidean distances in Oklab as a sensitivity check on the bevel."
+    },
+    {
+      "title": "Björn Ottosson · A perceptual color space for image processing",
+      "url": "https://bottosson.github.io/posts/oklab/",
+      "use": "Linear sRGB to Oklab matrices for the independent display-colour comparison."
+    }
+  ]
+}

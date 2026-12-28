@@ -1,0 +1,97 @@
+{
+  "scope": "Two AI agents reviewed native PNGs with no technique names or measurements. The same readers returned for the second clock. Counts refer to distinct submerged courses, excluding the dry blue bands above the waterline.",
+  "key": "Each letter is the anonymous suffix in the corresponding deck. Full filenames, treatment names and SHA-256 values are in evidence.json under blind. The following are reviewer summaries.",
+  "registered": [
+    {
+      "reader": 1,
+      "size": [
+        476,
+        196
+      ],
+      "sequence": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "context": "Crops alone",
+      "certain": {
+        "A": 2,
+        "B": 2,
+        "C": 3,
+        "D": 2
+      },
+      "notes": {
+        "A": "A third starts at the left but fades into the pale middle reflection.",
+        "B": "A third is tentative. Right ends break near the staff.",
+        "C": "A fourth may begin at the left. The middle distorts across unusually smooth water.",
+        "D": "A tentative third. The lower edge holds a little better through the middle."
+      },
+      "preference": "D slightly over A and B. C separates the most, at a cost to the appearance of the water."
+    },
+    {
+      "reader": 2,
+      "size": [
+        476,
+        196
+      ],
+      "sequence": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "context": "The original whole dock, then the anonymous crops",
+      "certain": {
+        "A": 3,
+        "B": 1,
+        "C": 3,
+        "D": 3
+      },
+      "notes": {
+        "A": "The low edge dissolves in ripples above the dock.",
+        "B": "Two extra tips at left. The broad reflections obscure the edges.",
+        "C": "The lowest edge shows only in short stretches.",
+        "D": "The low band still looks uncertain."
+      },
+      "preference": "C and D tie. A is close."
+    }
+  ],
+  "shifted": [
+    {
+      "reader": 1,
+      "size": [
+        424,
+        156
+      ],
+      "sequence": [
+        "A",
+        "B"
+      ],
+      "certain": {
+        "A": 2,
+        "B": 2
+      },
+      "notes": "A possible third fades in the centre and the ends break near the staff. Both keep plausible ripples.",
+      "preference": "Tie."
+    },
+    {
+      "reader": 2,
+      "size": [
+        424,
+        156
+      ],
+      "sequence": [
+        "B",
+        "A"
+      ],
+      "certain": {
+        "B": 3,
+        "A": 3
+      },
+      "notes": "Both show a fourth only in fragments by the dock. Ripple reflections look intact.",
+      "preference": "A has a slight edge."
+    }
+  ],
+  "limits": "The first shuffles put the same two treatments first and last. The two later shuffles happen to match, so the second reader saw the new pair in reverse order. Familiarity and the obvious upper limit prevent full blinding. No human judgement or safety conclusion."
+}

@@ -1,0 +1,184 @@
+{
+  "mood": "night",
+  "version": "5.2.6 LTS",
+  "size": [
+    896,
+    504
+  ],
+  "samples": 28,
+  "seed": 1827,
+  "sourceCount": 17,
+  "receipts": [
+    "dbb1aac36be7a8e7bba564b34c1809442d6f6a0b68e32aeb21c8cc8573ebcdb0",
+    "6df4b42adf890fbcc42f6cec98e6aff5a34b8d8c4c9ba796db0ad20d6768bf4b",
+    "01e00a0fe7bf6e3fc3658280f56c2f6bcd4ebccf802224a0351cfec6b8e56b7b"
+  ],
+  "disabled": [
+    "Star",
+    "Pilot",
+    "Cabin",
+    "Buoys",
+    "Beam",
+    "Near",
+    "Far",
+    "Watch"
+  ],
+  "offGroups": {
+    "Natural": 0.04835601,
+    "Star": 0,
+    "Pilot": 0,
+    "Cabin": 0,
+    "Buoys": 0,
+    "Beam": 0,
+    "Near": 0,
+    "Far": 0,
+    "Watch": 0
+  },
+  "definition": "Mean raw Y. Signed error is Natural in lit minus actual off. Absolute takes the magnitude per pixel. Change is Combined lit minus Combined off.",
+  "areas": {
+    "frame": {
+      "pixels": 451584,
+      "litY": 0.08557938,
+      "naturalPassY": 0.04790421,
+      "offY": 0.04835601,
+      "signedY": -0.0004518015,
+      "absoluteY": 0.009572309,
+      "changeY": 0.03722337
+    },
+    "star": {
+      "pixels": 15872,
+      "litY": 0.2063838,
+      "naturalPassY": 0.09066749,
+      "offY": 0.09161772,
+      "signedY": -0.0009502294,
+      "absoluteY": 0.02696932,
+      "changeY": 0.1147661
+    },
+    "panel": {
+      "pixels": 17864,
+      "litY": 0.4296413,
+      "naturalPassY": 0.03373692,
+      "offY": 0.03360301,
+      "signedY": 0.0001339125,
+      "absoluteY": 0.006093924,
+      "changeY": 0.3960382
+    },
+    "cabin": {
+      "pixels": 7611,
+      "litY": 0.1921519,
+      "naturalPassY": 0.04890291,
+      "offY": 0.0503717,
+      "signedY": -0.001468787,
+      "absoluteY": 0.01780978,
+      "changeY": 0.1417802
+    },
+    "beacons": {
+      "pixels": 13365,
+      "litY": 0.1293138,
+      "naturalPassY": 0.06028265,
+      "offY": 0.06042247,
+      "signedY": -0.0001398184,
+      "absoluteY": 0.009586803,
+      "changeY": 0.06889136
+    },
+    "sky": {
+      "pixels": 4400,
+      "litY": 0.02665453,
+      "naturalPassY": 0.02664369,
+      "offY": 0.02664683,
+      "signedY": -0.000003136099,
+      "absoluteY": 0.001114311,
+      "changeY": 0.000007702093
+    },
+    "water": {
+      "pixels": 16613,
+      "litY": 0.05915519,
+      "naturalPassY": 0.03120735,
+      "offY": 0.03210761,
+      "signedY": -0.0009002572,
+      "absoluteY": 0.01203496,
+      "changeY": 0.02704758
+    }
+  },
+  "regions": {
+    "frame": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "star": [
+      0.152,
+      0.219,
+      0.291,
+      0.474
+    ],
+    "panel": [
+      0.097,
+      0.558,
+      0.323,
+      0.734
+    ],
+    "cabin": [
+      0.538,
+      0.529,
+      0.683,
+      0.646
+    ],
+    "beacons": [
+      0.71,
+      0.328,
+      0.894,
+      0.49
+    ],
+    "sky": [
+      0.902,
+      0.013,
+      0.992,
+      0.123
+    ],
+    "water": [
+      0.426,
+      0.738,
+      0.927,
+      0.811
+    ]
+  },
+  "displayCodeErrors": {
+    "frame": {
+      "mean": 2.2458,
+      "bias": 0.35391,
+      "p95": 8
+    },
+    "star": {
+      "mean": 3.4515,
+      "bias": -0.17351,
+      "p95": 12
+    },
+    "panel": {
+      "mean": 2.4108,
+      "bias": 0.39963,
+      "p95": 8
+    },
+    "cabin": {
+      "mean": 4.8684,
+      "bias": -0.3226,
+      "p95": 17
+    },
+    "beacons": {
+      "mean": 1.9762,
+      "bias": 0.38177,
+      "p95": 6
+    },
+    "sky": {
+      "mean": 0.7053,
+      "bias": 0.40848,
+      "p95": 2
+    },
+    "water": {
+      "mean": 4.0106,
+      "bias": 1.0084,
+      "p95": 13
+    }
+  }
+}

@@ -55,17 +55,51 @@
   const folded=new Set();
   const storageKey=model+'.recipes';
   let saved=[];
-  try {
-    const fromStorage=C.parse(localStorage.getItem(storageKey)||'[]');
-    if(Array.isArray(fromStorage)){
-      for(const r of fromStorage)if(r.model===model)saved.push(C.recipe(r.name,r.changes));
-    }
-  } catch {notify('Could not read the saved recipes in this browser.',true)}
-  function writeSaved(list) {
-    localStorage.setItem(storageKey,JSON.stringify(list));
-    saved=list;
-    renderRecipes();
+  function readSaved() {
+    try {
+      const rows=C.parse(localStorage.getItem(storageKey)??'[]');
+      if(Array.isArray(rows))return rows;
+    } catch { /* Never replace an unreadable list with an empty one. */ }
+    throw new Error('Could not read the saved recipes in this browser.');
   }
+  function savedRecipe(row) {
+    if(row?.model!==model)return null;
+    try {return C.recipe(row.name,row.changes)}
+    catch {return null} // Leave unfamiliar records intact on disk.
+  }
+  function refreshSaved() {
+    try {
+      const local=readSaved().filter(row=>row?.model===model);
+      saved=local.map(savedRecipe).filter(Boolean);
+      if(saved.length!==local.length)notify('Some saved recipes could not be opened. Their data is still in this browser.',true);
+    }
+    catch(e){report(e)}
+    renderRecipes();
+    if(panel.open&&$('#results.recipes'))results();
+  }
+  function writeSaved(recipe,remove=false) {
+    // Serialize the entire read/check/write, not just setItem. A fresh read
+    // also handles stale tabs in browsers without the Web Locks API.
+    function write() {
+      const rows=readSaved();
+      const index=rows.findIndex(row=>savedRecipe(row)?.id===recipe.id);
+      if(remove) {
+        if(index<0||JSON.stringify(savedRecipe(rows[index]))!==JSON.stringify(recipe)){
+          refreshSaved();
+          throw new Error('This recipe changed in another tab. Check the updated list.');
+        }
+        rows.splice(index,1);
+      } else {
+        if(index>=0||recipes.some(r=>r.id===recipe.id))throw new Error('That name is already in use. Choose another name.');
+        rows.unshift(recipe);
+      }
+      localStorage.setItem(storageKey,JSON.stringify(rows));
+      refreshSaved();
+    }
+    return navigator.locks?navigator.locks.request(storageKey,write):write();
+  }
+  addEventListener('storage',e=>{if(e.key===storageKey||e.key===null)refreshSaved()});
+  addEventListener('pageshow',e=>{if(e.persisted)refreshSaved()});
   const link=()=>new URL(C.link(spec),location.href).href;
   function remember() {
     try {history.replaceState(null,'',link())} catch { /* Copy link also works with read-only URLs. */ }
@@ -297,12 +331,19 @@
     });
   }
 
+  // A session URL may outlive its file. Keep the runtime entry so an explicit
+  // retry can verify it before deciding whether another render is needed.
+  const failedImages=new Set();
+  function available(doc,options) {
+    const url=S.preview(doc,options);
+    return failedImages.has(url)?null:url;
+  }
   function showDifference() {
     const button=$('#pin-button'), difference=$('#difference');
     button.setAttribute('aria-pressed',String(!!pinned));
     $('span',button).textContent=pinned?'Unpin':'Pin to compare';
     button.title=pinned?'Unpin cabinet':'Pin to compare';
-    const baseline=pinned&&S.preview(pinned),ready=baseline&&S.preview(spec,quality);
+    const baseline=pinned&&available(pinned),ready=baseline&&available(spec,quality);
     $('#comparison').hidden=!ready||JSON.stringify(pinned.values)===JSON.stringify(spec.values);
     difference.hidden=!pinned;
     if(!pinned)return;
@@ -331,25 +372,39 @@
   }
   function renderCanvas(auto=false) {
     clearTimeout(renderTimer);
-    const url=S.preview(spec,quality);
-    refresh($('#targets'),url?targets():'');
+    const url=S.preview(spec,quality),failed=failedImages.has(url);
+    const final=quality.quality==='final',name=final?'Final':'Preview';
+    refresh($('#targets'),url&&!failed?targets():'');
     const main=$('#current');
-    if(url) {
+    if(url&&!failed) {
       main.innerHTML=photograph(spec,url,'Music cabinet in '+format('scene.lighting',resolved.values['scene.lighting']).toLowerCase());
-      if(!activeJob){
-        const final=quality.quality==='final',bundled=!!S.bundled(spec,quality);
+      const image=$('img',main),bundled=!!S.bundled(spec,quality);
+      function ready() {
+        if(activeJob||!main.contains(image))return;
         const description=final?'Final render':bundled?'Included preview':'Rendered preview';
         status(`${description} · ${S.settings(quality).width} px`,true,Rendering.ready?(final?'Export final':'Render final'):'Render locally');
+      }
+      if(bundled)ready();
+      else {
+        if(!activeJob)status('Loading '+name.toLowerCase()+'…');
+        image.onload=ready;
+        image.onerror=()=>{
+          if(!main.contains(image))return;
+          failedImages.add(url);
+          renderCanvas();
+          renderVariants();
+          notify('The preview file could not be loaded. Retry to check the saved image.',true);
+        };
       }
     } else {
       main.innerHTML=`<div class="missing">
           ${icon('mark')}
-          <h2>${Rendering.ready?'Preview pending':'Custom design'}</h2>
+          <h2>${failed?name+' unavailable':Rendering.ready?name+' pending':'Custom design'}</h2>
           <p>${Rendering.ready?'The renderer will use your exact settings.':'Enable local rendering to see this combination.'}</p>
-          <button data-action="${Rendering.ready?'render':'service'}" class="outlined">${Rendering.ready?'Render preview':'Enable local rendering'}</button>
+          <button data-action="${Rendering.ready?'render':'service'}" class="outlined">${Rendering.ready?'Render '+name.toLowerCase():'Enable local rendering'}</button>
         </div>`;
-      if(!activeJob)status(Rendering.ready?'Preview needed':'Offline · No matching preview',false,'');
-      if(auto&&Rendering.ready&&!activeJob)renderTimer=setTimeout(()=>start('preview'),480);
+      if(!activeJob)status(Rendering.ready?name+' needed':'Offline · No matching preview');
+      if(auto&&Rendering.ready&&!activeJob&&!failed&&!final)renderTimer=setTimeout(()=>start('preview'),480);
     }
     showDifference();
     fitLabels();
@@ -365,7 +420,7 @@
     $('#progress').hidden=false;
     $('#elapsed').textContent=time;
     $('#progress progress').value=pct;
-    if(!S.preview(spec,quality)){
+    if(!available(spec,quality)){
       if(!$('#current .working'))$('#current').innerHTML=`<div class="missing working">${icon('mark')}<h2></h2>
         <p></p><button class="outlined" data-action="cancel">Cancel render</button></div>`;
       $('#current .working h2').textContent=info.stage||'Queued';
@@ -375,7 +430,8 @@
   async function start(kind,options={}) {
     if(!Rendering.ready){
       const included=S.online&&kind==='package'&&(options.views||[spec.values['scene.view']]).every(view=>
-        S.bundled(C.patch(spec,{'scene.view':view}),{width:options.width,quality:options.quality}));
+        S.bundled(view===spec.values['scene.view']?spec:C.patch(spec,{'scene.view':view}),
+          {width:options.width,quality:options.quality}));
       if(!included)return service();
     }
     if(activeJob){notify('Finish or cancel the current render first.');return}
@@ -385,13 +441,14 @@
     try {
       if(kind==='variants'){
         const missing=new Map();
-        for(const doc of choices)if(!S.preview(doc))missing.set(S.rawIdentity(doc),doc);
+        for(const doc of choices)if(!available(doc))missing.set(S.rawIdentity(doc),doc);
         job.total=missing.size;
         job.done=0;
         for(const doc of missing.values()){
           progress(job,{stage:'Queued'});
-          await S.render(doc,{},...args);
+          const result=await S.render(doc,{},...args);
           if(job!==activeJob)return;
+          failedImages.delete(result.url);
           job.done++;
           renderVariants();
         }
@@ -402,8 +459,10 @@
           notify('Package ready for download.');
         } else {
           const opts=kind==='final'?{quality:'final'}:{};
-          await S.render(kind==='pinned'?pinned:spec,opts,...args);
-          if(job===activeJob&&kind!=='pinned')quality=opts;
+          const result=await S.render(kind==='pinned'?pinned:spec,opts,...args);
+          if(job!==activeJob)return;
+          failedImages.delete(result.url);
+          if(kind!=='pinned')quality=opts;
         }
       }
     } catch(e) {
@@ -466,7 +525,7 @@
     const grid=rows.map(row=>{
       const cards=cols.map(value=>{
         const i=choices.findIndex(d=>d.values[axis]===value&&(!second||d.values[second]===row));
-        const doc=choices[i],url=S.preview(doc);
+        const doc=choices[i],url=available(doc);
         const current=spec.values[axis]===value&&(!second||spec.values[second]===row);
         const name=format(axis,value);
         const caption=second?`${name} · ${format(second,row)}`:name;
@@ -480,7 +539,7 @@
         <div class="strip" style="--n:${cols.length}">${cards}</div>`;
     }).join('');
     area.innerHTML=grid;
-    const missing=new Set(choices.filter(d=>!S.preview(d)).map(S.rawIdentity)).size;
+    const missing=new Set(choices.filter(d=>!available(d)).map(S.rawIdentity)).size;
     info.innerHTML=`<p>${esc(axes[axis].description.replace('Use null to inherit from shared hardware.','Choose Shared to follow both handles.'))}</p>`
       +(missing?`<button data-action="${Rendering.ready?'render-variants':'service'}" class="text-button">${Rendering.ready?'Render '+count(missing,'preview'):'Render locally'} ${icon('arrow')}</button>`:'');
     fitLabels();
@@ -547,7 +606,7 @@
           <a class="text-button" href="library/references.html?reference=${encodeURIComponent(r.id)}" target="_blank" rel="noopener">Compare recipe ${icon('out')}</a></article>`);
     } else if(shelf==='recipes') {
       cards=[...saved,...recipes].filter(r=>match(r.name,r.id,summary(r),Object.keys(r.changes))).map(r=>{
-        const doc=C.create(r.changes),url=S.preview(doc),local=saved.includes(r);
+        const doc=C.create(r.changes),url=available(doc),local=saved.includes(r);
         const description=summary(r);
         return `<article>
           <button data-action="recipe" data-id="${esc(r.id)}" title="${esc('Apply '+r.name+'\n'+description)}">
@@ -600,13 +659,12 @@
     const keys=scope==='changes'?C.keys.filter(changed):scope==='selected'?fields(selected):C.keys;
     $('#recipe-fields').innerHTML=keys.map(k=>`<label class="row"><input checked type="checkbox" name="key" value="${k}">${property(k)}<span>${esc(format(k,spec.values[k]))}</span></label>`).join('');
   }
-  function saveRecipe(form) {
+  async function saveRecipe(form) {
     const data=new FormData(form);
     const changes=Object.fromEntries(data.getAll('key').map(k=>[k,spec.values[k]]));
     const r=C.recipe(data.get('name'),changes);
-    if([...saved,...recipes].some(v=>v.id===r.id))throw new Error('That name is already in use. Choose another name.');
-    writeSaved([r,...saved]);
-    panel.close();
+    await writeSaved(r);
+    if(form.isConnected)panel.close();
     notify('Saved '+r.name+'.');
   }
 
@@ -701,7 +759,7 @@
   panel.addEventListener('click',event=>{if(event.target===panel)panel.close()});
   large.addEventListener('click',event=>{if(event.target===large)large.close()});
 
-  document.addEventListener('click',event=>{
+  document.addEventListener('click',async event=>{
     const target=event.target.closest('[data-action]');
     if(!target||target.disabled)return;
     const {action,id,key,index}=target.dataset;
@@ -759,7 +817,10 @@
         case 'render':
           panel.close();
           if(!Rendering.ready)service();
-          else if(!S.preview(spec,quality))start('preview');
+          else if(!available(spec,quality)){
+            $('#toast').hidden=true;
+            start(quality.quality==='final'?'final':'preview');
+          }
           else if(quality.quality==='final')exportPanel();
           else start('final');
           break;
@@ -780,12 +841,11 @@
         case 'recipe':applyRecipe(id);break;
         case 'download-recipe':downloadJSON([...saved,...recipes].find(r=>r.id===id),'recipe.json');break;
         case 'save':saveDialog();break;
-        case 'remove':
-          if(confirm('Delete this saved recipe from this browser?')){
-            writeSaved(saved.filter(r=>r.id!==id));
-            results();
-          }
+        case 'remove':{
+          const recipe=saved.find(r=>r.id===id);
+          if(recipe&&confirm('Delete this saved recipe from this browser?'))await writeSaved(recipe,true);
           break;
+        }
         case 'spec':specPanel();break;
         case 'apply':imported(S.readDesign(C.parse($('#json').value),spec));break;
         case 'copy-json':copy($('#json').value);break;
@@ -820,12 +880,12 @@
       else if(el.id==='file'&&el.files.length)imported(await S.importFile(el.files[0],spec));
       else if(el.name==='scope')recipeFields();
       else if(el.name==='quality')$('#export-form [name=width]').value=el.value==='final'?'2320':'900';
-    } catch(e){report(e)}
+    } catch(e){if(el.type==='file')el.value='';report(e)}
   });
   document.addEventListener('submit',event=>{
     event.preventDefault();
     try {
-      if(event.target.id==='save-form')saveRecipe(event.target);
+      if(event.target.id==='save-form')saveRecipe(event.target).catch(report);
       if(event.target.id==='export-form'){
         const data=new FormData(event.target);
         const options={quality:data.get('quality'),width:Number(data.get('width')),views:data.getAll('view')};
@@ -838,7 +898,7 @@
   document.addEventListener('keydown',event=>{
     if(event.target.matches('input,textarea,select')){
       if(event.key==='Enter'&&event.target.closest('.field'))event.target.blur();
-      return;
+      if(!event.target.matches('input[data-slider]'))return;
     }
     if(panel.open)return;
     const key=event.key.toLowerCase();
@@ -848,7 +908,7 @@
     }
   });
   addEventListener('rendererchange',()=>{if(!activeJob){renderCanvas(Rendering.ready);renderVariants()}});
-  renderRecipes();
+  refreshSaved();
   draw();
   if(params.get('field')===axis)$('.field.active')?.scrollIntoView({block:'center'});
   if(new URLSearchParams(location.search).get('panel')==='surfaces')surfaces();

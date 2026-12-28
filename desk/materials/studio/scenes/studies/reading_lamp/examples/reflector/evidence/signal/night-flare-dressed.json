@@ -1,0 +1,40 @@
+{
+  "key": "night-flare-dressed",
+  "box": {
+    "left": 123,
+    "top": 423,
+    "width": 966,
+    "height": 417
+  },
+  "source": "84461264a6ce2914ea34551ffabcb9decbbd8c4000ae2a1ccb6ab2b72c94f555",
+  "seed": 23,
+  "samples": 56,
+  "clips": {
+    "Noisy": {
+      "linear": "23ef04f6c679a6a0a4d7083beb64165e74dab8aa6e2e9de58238bbd22209dd23",
+      "rgb": "4e8bb6908401bd848ed049cff0393efb846b64b704bf2b796fe3d6f4e3029799",
+      "webp": "7bcc10a9937b250a10d6139afac871229aec054b6d6db8619e42d07ec898ea39",
+      "webpMAE": 0.90462,
+      "structure": 7.08943
+    },
+    "Clean": {
+      "linear": "5488941c8414495cf0b63a55fae74793fcf234dbd3fe5522b272146a0c0a1b77",
+      "rgb": "e6965ec2d4c7dece3d49395680acdf46b374ffe702551e14adf5342965da627e",
+      "webp": "4d2fa4d8f448df547914e806e2f3e267e35b15a018c478985d9e9556c9bad1b6",
+      "webpMAE": 0.75053,
+      "structure": 1.23344
+    },
+    "Glow": {
+      "linear": "8412fb15ed5d2f4dfd9d9c080e22bd1c19f71aaa2fb2f78a1be9e674048790d5",
+      "rgb": "5f7a34d7fd250f89e1228a175af8c54bff1a8bb15c36f20ced2fd7f24d85a901",
+      "webp": "83734b3e7a2bb46a651f8ef93949b5c77ec7d95e9978cd28800aa26da5f61b3a",
+      "webpMAE": 0.75154,
+      "structure": 1.23294
+    }
+  },
+  "metrics": {
+    "denoising": 5.59712,
+    "bloom": 0.02855,
+    "control": 0.28077
+  }
+}

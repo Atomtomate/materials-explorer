@@ -1,0 +1,43 @@
+* { box-sizing:border-box }
+body { margin:0; color:#f5efdf; background:#10191a; font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif }
+main { width:min(91%,1350px); margin:0 auto 60px }
+h1,h2 { font:500 clamp(30px,2.4vw,36px)/1.08 var(--mx-serif); letter-spacing:-.02em; margin:0 }
+h1 { font-size:clamp(44px,4.2vw,60px) }
+.collection-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin:clamp(22px,3vw,42px) 0 24px }
+#mx-groups { display:flex; flex-wrap:wrap; gap:0 clamp(14px,2vw,32px); color:var(--mx-dim) }
+#mx-groups a { display:inline-flex; min-height:42px; align-items:center; border-bottom:2px solid transparent; font-size:15px; font-weight:500 }
+#mx-groups a:hover, #mx-groups [aria-current] { color:var(--mx-gold) }
+#mx-groups [aria-current] { border-color:currentColor }
+a { text-decoration:none; color:inherit }
+a:focus-visible { outline:2px solid var(--mx-gold); outline-offset:6px }
+a:is(:hover,:focus-visible) h2, section a { color:var(--mx-gold) }
+#mx-collection { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:36px 2.2vw }
+#mx-collection img {
+  display:block;
+  width:100%;
+  aspect-ratio:1.9;
+  object-fit:cover;
+  border:1px solid #ffffff24;
+  background:#172524;
+}
+#mx-collection a:is(:hover,:focus-visible) img { border-color:var(--mx-gold) }
+#mx-collection [data-mx-to="lamp"] img { object-position:50% 4% }
+#mx-collection small { display:block; margin:16px 0 4px; color:var(--mx-gold); font:12px/1.4 "IBM Plex Mono",monospace; text-transform:uppercase; letter-spacing:.075em }
+#mx-collection h2 { display:flex; align-items:center; justify-content:space-between }
+#mx-collection h2::after, section a::after { content:"→"; font:22px/1 var(--mx-sans); color:var(--mx-gold); margin-left:.45em }
+#mx-collection p { margin:7px 0 0; color:var(--mx-dim); max-width:44ch }
+section { margin-top:40px; padding-top:24px; border-top:1px solid var(--mx-line); display:flex; flex-wrap:wrap; align-items:center; gap:12px 30px }
+section h2 { font-size:27px; margin-right:auto }
+section a { display:inline-flex; align-items:center; min-height:40px }
+section a:hover { text-decoration:underline; text-underline-offset:4px }
+@media(max-width:940px) {
+  #mx-collection { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 4vw }
+}
+@media(max-width:590px) {
+  #mx-collection { grid-template-columns:minmax(0,1fr) }
+  #mx-collection small { margin-top:12px }
+  .collection-head { margin:22px 0 18px }
+  #mx-groups { width:100%; justify-content:space-between }
+  #mx-groups a { font-size:clamp(13px,3.8vw,15px) }
+  section { display:grid; gap:6px }
+}

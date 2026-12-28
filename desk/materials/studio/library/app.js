@@ -44,7 +44,7 @@
   const modal = byId('panel');
   let switchingFields=false, redrawPending=false;
   const P=NocturnePlacement;
-  const placement=PlacementEditor.create({dialog,notice,report,back:()=>{
+  const placement=PlacementEditor.create({dialog,notice,report,onChange:browseLink,back:()=>{
     address();
     paint();
     schedule();
@@ -73,9 +73,13 @@
     const source = I.link(spec).slice('index.html'.length);
     const hash = placement.active ? P.link(placement.record).slice('index.html'.length) : source;
     if (location.hash !== hash) history.replaceState(null, '', hash);
+    // A click on Library can commit a field on blur before the inspector redraws.
+    browseLink();
     document.querySelectorAll('[data-shelf]').forEach(a=>a.href='references.html'+source);
-    document.querySelector('[data-mechanism]').href='mechanism/'+I.link(spec);
-    document.querySelector('[data-matrix]').href=matrixLink();
+    for (const link of document.querySelectorAll('[data-mechanism], #mx-sections [data-mx-to="mechanism"]'))
+      link.href='mechanism/'+I.link(spec);
+    for (const link of document.querySelectorAll('[data-matrix], #mx-sections [data-mx-to="compare"]'))
+      link.href=matrixLink();
   }
   function commit(next, remember=true) {
     const wasDragging=!!draftScene;
@@ -146,7 +150,9 @@
   }
   function reset() {
     const basis = I.create(I.hostChanges(value('scene.host')));
-    const changes = groups[tool].keys.filter(k=>!locked(k) && spec.values[k] !== basis.values[k]);
+    // A locked inherited finish also protects the shared field it follows.
+    const sources = new Set(spec.locks.map(k=>resolved.sources[k]));
+    const changes = groups[tool].keys.filter(k=>!locked(k) && !sources.has(k) && spec.values[k] !== basis.values[k]);
     if (changes.length) edit(Object.fromEntries(changes.map(k=>[k,basis.values[k]])));
     else notice('Unlocked settings already match the defaults.');
   }
@@ -305,12 +311,17 @@
        <p class="hint">Changing the view or camera leaves the lights fixed to the stage.${station()&&c.view==='full'?
          ' Strong combinations of yaw and tilt can crop the corners. Choose Front elevation to see the full panel.':''}</p>`;
   }
+  function browseLink() {
+    document.querySelector('[data-browse]').href='browse.html#'+new URLSearchParams({
+      returnSpec:JSON.stringify(placement.record||spec),focus:tool
+    });
+  }
   function inspector() {
     // A programmatic or fast edit can redraw the inspector before the browser
     // delivers the queued toggle event. Read the actual disclosure first.
     overrides=byId('overrides')?.open ?? overrides;
     if(!station()&&tool==='signal')tool='finish';
-    document.querySelector('[data-browse]').href='browse.html#'+new URLSearchParams({returnSpec:JSON.stringify(spec),focus:tool});
+    browseLink();
     byId('tabs').classList.toggle('has-signal',station());
     byId('tabs').innerHTML = tabsForHost().map(id=>[id,groups[id]]).map(([id,t])=>
       `<button type="button" id="tab-${id}" role="tab" aria-selected="${id===tool}" tabindex="${id===tool?0:-1}"
@@ -643,7 +654,8 @@
   function included(opts){
     if(!opts.views)return available(spec,opts);
     return S.online&&opts.views.every(view=>
-      S.bundled(I.patch(spec,{'scene.view':view}),{width:opts.width,quality:opts.quality}));
+      S.bundled(view===value('scene.view')?spec:I.patch(spec,{'scene.view':view}),
+        {width:opts.width,quality:opts.quality}));
   }
   function renderHint() {
     const form=byId('render-form'), opts=renderOptions(form);
@@ -704,7 +716,8 @@
     const k=input.dataset.key;
     if (!k || input.disabled) return;
     const next=input.type==='text'?input.value:input.valueAsNumber;
-    if (next===spec.values[k]) {discardDraft();return}
+    // The box shows the resolved value even when the authored value is null.
+    if (next===value(k)) {discardDraft();return}
     if (input.type==='number' && !input.validity.valid) {
       const a=axes[k];
       notice('Enter '+a.min+' to '+a.max+' in steps of '+a.step+'.');
@@ -716,7 +729,10 @@
   document.addEventListener('change',async e=>{
     const input=e.target;
     try {
-      if (input.closest('#render-form')) renderHint();
+      if (input.closest('#render-form')) {
+        if (input.name==='quality') input.form.elements.width.value=S.settings({quality:input.value},spec).width;
+        renderHint();
+      }
       else if (input.id==='file' && input.files[0]) {
         const {data,archive}=await InstrumentStudio.parseFile(input.files[0]);
         if (input.isConnected && modal.open) load(data,archive);
@@ -780,7 +796,7 @@
         target.value=value(target.dataset.key);
         target.blur();
       }
-      return;
+      if (target.type!=='range') return;
     }
     if ((e.ctrlKey||e.metaKey) && ['z','y'].includes(e.key.toLowerCase())) {
       e.preventDefault();

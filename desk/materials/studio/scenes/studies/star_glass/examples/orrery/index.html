@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Star glass · Between two lights</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../../../fonts.css">
+  <link rel="stylesheet" href="orbit.css">
+  <link rel="stylesheet" href="../../../../../../../navigation.css">
+  <script defer src="../../../../../../../navigation.js"></script>
+  <script defer src="../../../../../workspace.js"></script>
+  <script defer src="../../../../inventory/study-return.js" data-item="star-glass"></script>
+  <script defer src="proofs.js"></script>
+  <script defer src="compare.js"></script>
+  <script defer src="section-data.js"></script>
+  <script defer src="link-data.js"></script>
+  <script defer src="sections.js"></script>
+  <script defer src="diagnostics.js"></script>
+  <script defer src="ray-data.js"></script>
+  <script defer src="terminal/cuts.js"></script>
+  <script defer src="../vitreous/qa/joint/joint-data.js"></script>
+  <script defer src="inspect.js"></script>
+</head>
+<body>
+  <header id="mx-context" role="group">
+    <a data-mx-link="roomObjects" class="inventory" href="../../../../inventory/index.html">Room objects</a>
+    <nav class="mx-extra" aria-label="More on Star glass"><a href="INVESTIGATION.md">Lab notes ↗</a></nav>
+  </header>
+  <main class="page">
+    <div class="intro">
+      <div>
+        <p class="label">02 &nbsp; / &nbsp; Star glass &nbsp; · &nbsp; Optical study</p>
+        <h1>Between two lights</h1>
+      </div>
+      <p>Two lights sit at different depths inside the crystal. Follow the wire between them, then find the smaller points well behind it.</p>
+    </div>
+
+    <section class="workbench" aria-label="Compare the interior">
+      <aside class="choices">
+        <div id="options" class="block">
+          <h2 class="label">Inside the glass</h2>
+          <div id="models" role="group" aria-label="Construction"></div>
+          <div id="chooser">
+            <button id="previous" aria-label="Previous construction">←</button>
+            <select id="interior" aria-label="Construction"></select>
+            <button id="following" aria-label="Next construction">→</button>
+          </div>
+        </div>
+        <div class="controls">
+          <div id="view-block" class="block">
+            <h2 class="label">Distance</h2>
+            <div class="toggle" role="group" aria-label="Distance">
+              <button data-view="room">Room</button>
+              <button data-view="desk">2× Globe</button>
+              <button data-view="pair">6× Stars</button>
+            </div>
+          </div>
+          <div id="light-block" class="block">
+            <h2 class="label">Room light</h2>
+            <div class="toggle" role="group" aria-label="Lighting">
+              <button data-light="0615-off">First light</button>
+              <button data-light="0000-on">Midnight</button>
+            </div>
+          </div>
+        </div>
+        <div class="readout">
+          <div class="label">What to look for</div>
+          <p id="question"></p>
+          <div class="bar source"><a id="example" download href="#">Save settings ↓</a><a href="study.py" id="builder">Builder ↗</a></div>
+        </div>
+      </aside>
+
+      <figure id="compare">
+        <div id="window">
+          <img id="image" src="plates/almanac-0615-off-desk.webp" width="1336" height="1020" alt="One blue star under a dark lip and a warm star above the brass scale">
+          <div id="before" aria-hidden="true" hidden><img id="original" alt=""></div>
+          <div id="seam" hidden></div>
+          <div id="names" hidden><span>Original</span><span id="candidate"></span></div>
+          <input type="range" min="0" max="100" step="1" value="50" id="position" aria-label="Percentage of original visible" hidden>
+        </div>
+        <figcaption class="bar photobar">
+          <div class="bar">
+            <button id="split" aria-pressed="false">Compare original</button>
+            <button id="against" hidden aria-pressed="false">Without pointers</button>
+            <span id="exposure" aria-live="polite"></span>
+          </div>
+          <a id="full" href="plates/almanac-0615-off-desk.webp">Full image ↗</a>
+        </figcaption>
+        <p id="note">The original lens and lights stay fixed. Move the divider to compare frames.</p>
+        <nav class="jump" aria-label="Inspect the stars">
+          <a href="#phone">At 390 px ↓</a>
+          <a href="#focus">Inside the stars ↓</a>
+          <a href="#fan" id="show-fan" hidden>18× Blue star ↓</a>
+          <a href="#move" id="show-orbit" hidden>Move the eye ↓</a>
+          <a href="#paper" id="show-print" hidden>Printed stars ↓</a>
+          <a href="#workings" id="show-cut" hidden>Cutaways ↓</a>
+        </nav>
+      </figure>
+    </section>
+
+    <section class="section" id="phone">
+      <div class="section-intro">
+        <div>
+          <p class="label">01 &nbsp; / &nbsp; At 390 pixels</p>
+          <h2>What survives at a glance?</h2>
+        </div>
+        <p>Start with the lights. Can you follow the route right into each socket? Check the reflection over 70° on the blue scale as the centre changes.</p>
+      </div>
+      <div class="proof-bar">
+        <div class="toggle" role="group" id="phone-light" aria-label="Phone lighting" hidden>
+          <button data-phone-light="0615-off">First light</button>
+          <button data-phone-light="0000-on">Midnight</button>
+        </div>
+        <div class="toggle" role="group" id="phone-view" aria-label="Phone distance" hidden>
+          <button data-phone-view="desk">Globe</button>
+          <button data-phone-view="room">Whole room</button>
+        </div>
+      </div>
+      <div id="proofs" class="cards"></div>
+      <details id="paper" hidden>
+        <summary>Which seven points are on the strip?</summary>
+        <div class="paper-layout">
+          <div class="paper-crops">
+            <figure>
+              <a id="glass-field" class="field"><img alt="The pair and the quiet points on the curved plate"><span aria-hidden="true"></span></a>
+              <figcaption>In the glass</figcaption>
+            </figure>
+            <figure>
+              <a id="tape-field" class="field"><img alt="The first two runs of seven printed marks by the press"><span aria-hidden="true"></span></a>
+              <figcaption>At the press</figcaption>
+            </figure>
+          </div>
+          <div class="paper-copy">
+            <p class="label">Printed record &nbsp; / &nbsp; Room at first light</p>
+            <h3>From the dome to the paper</h3>
+            <p>The paper bends as it comes out of the press. The first two runs keep their order and relative sizes in the glass. Find matching pairs with the rings, then switch them off to judge each figure.</p>
+            <div class="toggle" role="group" aria-label="Printed figure">
+              <button data-trail="0">Upper seven</button>
+              <button data-trail="1">Lower seven</button>
+            </div>
+            <div class="toggle" id="find-star" aria-label="Matching point" role="group"></div>
+            <p id="measurement" aria-live="polite"></p>
+            <div class="sources"><a id="presslink" href="#">Open the 1× room ↗</a><a href="almanac.py">Check the mapping ↗</a><a href="#terminal" id="show-tip" hidden>Last point ↗</a></div>
+          </div>
+        </div>
+      </details>
+      <details id="trials">
+        <summary>Earlier trials at first light</summary>
+        <div class="cards" id="tests"></div>
+      </details>
+    </section>
+
+    <section class="section" id="focus" hidden>
+      <div class="section-intro">
+        <div>
+          <p class="label">02 &nbsp; / &nbsp; The sources at 6×</p>
+          <h2>Light inside a bead</h2>
+        </div>
+        <p>Both glass balls are 11.90 mm across. These are native 6× crops at one source pixel per CSS pixel. Compare the hot centres, the surrounding light and the fingers that hold each bead.</p>
+      </div>
+      <div class="toggle" role="group" id="focus-light" aria-label="Close light" hidden>
+        <button data-focus-light="0615-off">First light</button>
+        <button data-focus-light="0000-on">Midnight</button>
+      </div>
+      <div id="samples"></div>
+      <details id="crossing" hidden>
+        <summary>Which light sits behind the wire?</summary>
+        <div class="repair">
+          <div class="mouthphotos">
+            <figure><div id="bare-wire"></div><figcaption id="initial-wire-label">Fluted stars</figcaption></figure>
+            <figure><div id="wire"></div><figcaption id="wire-label">Shaded pair</figcaption></figure>
+          </div>
+          <div>
+            <h3>One crossing</h3>
+            <p id="wiring">Look immediately left of the large bead in the second picture. A warm point on a long fibre stands behind the lead. A narrow edge is visible on each side of the wire.</p>
+            <div class="toggle" role="group" id="wire-options" aria-label="Left picture, detail of the wire" hidden>
+              <button data-wire="flute">Solid bead</button>
+              <button data-wire="chart">First sleeve</button>
+            </div>
+            <div class="sources">
+              <a href="#bead">Through the bore ↗</a>
+              <a id="follow" href="#move" hidden>Follow this point from both sides ↗</a>
+              <a href="INVESTIGATION.md#can-one-small-star-actually-pass-behind-the-transit">Check the overlap ↗</a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="optical-test" id="fan" hidden>
+        <summary>Why does the blue light spread into a fan?</summary>
+        <div class="fan-layout">
+          <figure>
+            <div class="fan-picture">
+              <img id="inside" width="1080" height="936" alt="The blue star through the crystal at 18×">
+              <span id="sight" aria-hidden="true" hidden></span>
+            </div>
+            <figcaption class="bar"><span id="inside-title"></span><a id="inside-link">Open 18× ↗</a></figcaption>
+            <div class="fan-controls">
+              <div class="toggle" role="group" aria-label="View of the blue star">
+                <button data-fan="held">Original</button>
+                <button data-fan="almanac">Linked</button>
+                <button data-fan="no-vault">Panel off</button>
+              </div>
+              <div class="toggle" role="group" aria-label="Point on the linked star">
+                <button data-spot="none">Clear</button>
+                <button data-spot="core">Core</button>
+                <button data-spot="panel">Panel</button>
+                <button data-spot="both">Both</button>
+                <button data-spot="between">Gap</button>
+              </div>
+            </div>
+            <div class="patch-label"><span>Same position at native size</span><span id="patch-locus"></span></div>
+            <div class="patches">
+              <a data-fan-patch="held"><span class="field"><img alt="Detail of the original opal"></span>Original</a>
+              <a data-fan-patch="almanac"><span class="field"><img alt="Same area of the folded blue reflector"></span>Linked</a>
+              <a data-fan-patch="no-vault"><span class="field"><img alt="Same area with the top light off"></span>Panel off</a>
+            </div>
+          </figure>
+          <div class="fan-intro">
+            <p class="label">First light &nbsp; / &nbsp; 18×</p>
+            <h3>Light in the folded mirror</h3>
+            <p>Look below the white centre. A tiny mirror inside the bead reflects both the luminous core and a large overhead light.</p>
+            <p id="inside-note" aria-live="polite"></p>
+            <div id="fan-find">
+              <p class="label">Follow one reflection</p>
+              <p id="inside-score" aria-live="polite"></p>
+              <div id="inner-plate">
+                <svg id="path-plate" viewBox="0 0 448 284" xmlns="http://www.w3.org/2000/svg" role="img"></svg>
+                <p id="path-caption"></p>
+              </div>
+            </div>
+            <div class="sources">
+              <a href="INVESTIGATION.md#why-is-there-a-wide-blue-fan-below-the-centre">Ray test ↗</a>
+              <a id="edge-link" href="#edge" hidden>Reflected edge ↗</a>
+              <a href="#density">6× and 18× ↗</a>
+              <a href="#rolled">Through the metal ↗</a>
+            </div>
+          </div>
+        </div>
+        <details id="edge" hidden>
+          <summary>What happens at the reflected edge?</summary>
+          <div class="edge-layout">
+            <div class="edge-chart">
+              <div class="edge-exposures">
+                <figure>
+                  <a class="field" id="edge-light"><img alt="The reflection next to the right retaining finger at first light"><span aria-hidden="true"></span></a>
+                  <figcaption>Panel on <b id="edge-lit"></b></figcaption>
+                </figure>
+                <figure>
+                  <a class="field" id="edge-dark"><img alt="The same return with only the overhead panel dark"><span aria-hidden="true"></span></a>
+                  <figcaption>Panel off <b id="edge-dim"></b></figcaption>
+                </figure>
+              </div>
+              <svg id="edge-profile" role="img" aria-label="Median display brightness in the two photographs along a vertical traverse of the predicted reflection" viewBox="0 0 442 183" xmlns="http://www.w3.org/2000/svg"></svg>
+              <div class="edge-pos">
+                <label for="edge-distance">Along the blue ray</label>
+                <output id="edge-value" for="edge-distance"></output>
+              </div>
+              <input type="range" min="-25" max="25" step="1" value="0" id="edge-distance">
+            </div>
+            <div class="fan-intro">
+              <p class="label">21 columns &nbsp; / &nbsp; 18×</p>
+              <h3>A wide reflection with a soft edge</h3>
+              <p id="edge-conclusion">Move across the lower right ray. The paired ticks follow the same pixels. Switching off one large light changes the lower fan and leaves the upper ray bright.</p>
+              <p>The dashed line marks where the mirror first catches the panel. Each reading is the median brightness out of 255 along 21 pixels of that curve in the original exposure.</p>
+              <p>Across this boundary the change due to the panel rises from 20% to 80% in 3.8 pixels. The edge of a metal clip takes 2.4 pixels.</p>
+              <div class="sources">
+                <a href="INVESTIGATION.md#what-changes-when-the-overhead-panel-goes-dark">What changed ↗</a>
+                <a href="spread.py">Measure the edge ↗</a>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details id="density">
+          <summary>What changes with nine times as many pixels?</summary>
+          <div class="density-layout">
+            <div class="density-pair">
+              <figure>
+                <a class="field" id="density-pair"><img alt="Cool light in the 6× close view"></a>
+                <figcaption>6× at native size</figcaption>
+              </figure>
+              <figure>
+                <a class="field" id="density-fan"><img alt="Cool light at 18× with the same apparent size"></a>
+                <figcaption>18× at one third</figcaption>
+              </figure>
+            </div>
+            <div class="fan-intro">
+              <p class="label">Same field &nbsp; / &nbsp; 28 samples</p>
+              <h3 id="density-title">Look at the lower rays</h3>
+              <div class="toggle" role="group" aria-label="Resolution comparison">
+                <button data-density="almanac">Linked stars</button>
+                <button data-density="held">Original pair</button>
+              </div>
+              <p id="density-result" aria-live="polite"></p>
+              <p>The second exposure has three times as many pixels in each direction. Both views keep the same apparent size. The edges of the views crop on a small screen.</p>
+              <div class="sources">
+                <a href="INVESTIGATION.md#does-the-lower-fan-survive-a-finer-render">Compare the pixels ↗</a>
+                <a href="density.py">Run the check ↗</a>
+              </div>
+            </div>
+          </div>
+        </details>
+      </details>
+
+      <details class="optical-test" id="terminal" hidden>
+        <summary>Can the last point clear the reflection?</summary>
+        <div class="tip-layout">
+          <div class="tip-pair">
+            <figure><a id="tip-fixed" class="field"><img alt="The original end of the blue figure near a reflected strip"><span class="tip-mark" aria-hidden="true" hidden></span></a><figcaption>Linked stars</figcaption></figure>
+            <figure><a id="tip-turned" class="field"><img alt="The last bead on its inclined support"><span class="tip-mark" aria-hidden="true" hidden></span></a><figcaption>Angled tip</figcaption></figure>
+          </div>
+          <div class="fan-intro">
+            <p class="label">End fitting &nbsp; / &nbsp; Separate trial</p>
+            <h3 id="tip-title">Same hole, new angle</h3>
+            <p id="tip-text">Find the last blue point at the right of the lower figure. The original fibre ends beside a reflection on the crystal. The second version inclines the fibre by 15° and refits one bridge.</p>
+            <div class="toggle" role="group" aria-label="End fitting distance">
+              <button data-terminal="room">Room</button>
+              <button data-terminal="desk">2× Globe</button>
+              <button data-terminal="pair">6× Stars</button>
+            </div>
+            <div class="toggle" id="terminal-light" role="group" aria-label="End fitting light">
+              <button data-end-light="0615-off">First light</button>
+              <button data-end-light="0000-on">Midnight</button>
+            </div>
+            <div class="toggle" id="terminal-size" hidden role="group" aria-label="End fitting display size">
+              <button data-end-size="native">Native crop</button>
+              <button data-end-size="390">At 390 px</button>
+            </div>
+            <div class="toggle" id="terminal-focus" role="group" aria-label="Detail inside the 6× view">
+              <button data-end-focus="end">Last point</button>
+              <button data-end-focus="link">Link glint</button>
+              <button data-end-focus="return">Blue glint</button>
+            </div>
+            <p id="end-score" aria-live="polite"></p>
+            <div class="sources">
+              <a id="ghost-proof" href="INVESTIGATION.md#what-moves-at-the-edge-of-the-glass" hidden>Trace this glint ↗</a>
+              <a href="#inlet">See the joint ↗</a>
+              <a href="terminal/README.md">Measurements ↗</a>
+              <a id="tip-choice" download="star-glass-terminal.json">Save angled tip ↓</a>
+              <a href="terminal/study.py">Builder ↗</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="optical-test" id="inlet" hidden>
+        <summary>How is the last light held?</summary>
+        <div class="inlet-layout">
+          <div class="inlet-pair">
+            <figure>
+              <svg id="straight-plot" viewBox="0 0 300 430" xmlns="http://www.w3.org/2000/svg" role="img"></svg>
+              <figcaption>Original fitting</figcaption>
+            </figure>
+            <figure>
+              <svg id="angled-plot" viewBox="0 0 300 430" xmlns="http://www.w3.org/2000/svg" role="img"></svg>
+              <figcaption>Inclined by 15°</figcaption>
+            </figure>
+          </div>
+          <div class="fan-intro">
+            <p class="label">Section &nbsp; / &nbsp; Final blue point</p>
+            <h3 id="inlet-title">From the dish to the glass</h3>
+            <div class="toggle" role="group" aria-label="Fibre section">
+              <button data-inlet="all">Whole</button>
+              <button data-inlet="foot">Foot</button>
+              <button data-inlet="cup">Cup</button>
+            </div>
+            <p id="inlet-text" aria-live="polite"></p>
+            <p>These are cuts through the same plane of the assembled parts. Each pair uses a common scale. The angled fitting is a separate build.</p>
+            <div class="sources">
+              <a id="inlet-photo" href="#terminal" hidden>Compare the views ↗</a>
+              <a href="terminal/README.md#how-is-the-inclined-fibre-supported">Measure the seat ↗</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details id="mouth" hidden>
+        <summary>What made the dark spots next to the apertures?</summary>
+        <div class="repair">
+          <div class="mouthphotos">
+            <figure><div id="rough"></div><figcaption>Blended edge</figcaption></figure>
+            <figure><div id="lapped"></div><figcaption>Separate bevel</figcaption></figure>
+          </div>
+          <div>
+            <h3>Same holes, different polish</h3>
+            <p>The tapered wall at each hole pulled the blue surface’s reflection to one side. Splitting the shading at the edge kept the hole and its bevel intact. The patch on the left has two dark specks close to the small white points.</p>
+            <p id="dark-reading"></p>
+            <div class="sources"><a href="INVESTIGATION.md#are-the-dark-marks-beside-the-apertures-actual-shadows">Six test locations ↗</a><a href="#" id="repairfile" download>Save settings ↓</a></div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="section" id="move" hidden>
+      <div class="section-intro">
+        <div>
+          <p class="label">03 &nbsp; / &nbsp; Parallax</p>
+          <h2>Move the eye</h2>
+        </div>
+        <p id="find-guide">The camera turns about the centre of the crystal. Choose Rear port under Locate. Step between the two views and compare its movement to the left star. The locator is a viewing aid and the full images are unmarked.</p>
+      </div>
+      <div class="tracking">
+        <figure>
+          <div class="turn">
+            <img id="angle" width="858" height="789" alt="The same transit viewed from a different position">
+            <span id="locator" aria-hidden="true" hidden></span>
+          </div>
+          <figcaption class="bar photobar">
+            <div class="toggle" role="group" aria-label="Camera orbit">
+              <button data-side="left">−8°</button>
+              <button data-side="centre">Front</button>
+              <button data-side="right">+8°</button>
+            </div>
+            <label class="find">Locate
+              <select id="target">
+                <option value="">Off</option>
+              </select>
+            </label>
+            <a id="orbitlink" href="#">Full image ↗</a>
+          </figcaption>
+        </figure>
+        <div>
+          <h3 id="tracking-title">Relative movement</h3>
+          <div class="toggle" role="group" aria-label="Tracked model" id="tracks" hidden></div>
+          <p id="tracking-label"></p>
+          <table>
+            <thead>
+              <tr><th rowspan="2" scope="col">Point</th><th colspan="2" scope="colgroup">Depth · mm</th><th colspan="2" scope="colgroup">Shift · px</th></tr>
+              <tr><th scope="col">Set</th><th scope="col">Fit</th><th scope="col">Seen</th><th scope="col">Model</th></tr>
+            </thead>
+            <tbody id="drift"></tbody>
+          </table>
+          <p>The fit traces the light back through the curved glass from two camera positions. Highlights can move a measured centre. Locate follows the light on either side and the model at the front.</p>
+        </div>
+      </div>
+      <div class="witness">
+        <div>
+          <h3 id="fixed-on"></h3>
+          <p id="witness-lesson"></p>
+          <p class="label">Same crop at each angle</p>
+        </div>
+        <div id="triplet" role="group" aria-label="Fixed crops from the three camera positions"></div>
+      </div>
+    </section>
+
+    <details id="workings" hidden>
+      <summary>How the lights, shade and wire are held</summary>
+      <div class="slice-grid">
+        <svg id="section-drawing" viewBox="0 0 640 536" role="img"></svg>
+        <div>
+          <p class="label" id="section-trial">Measured sections &nbsp; / &nbsp; Printed record</p>
+          <h3 id="section-heading"></h3>
+          <div class="toggle section-select" role="group" aria-label="Cutaway">
+            <button data-section="rolled">Blue star</button>
+            <button data-section="foot">Shade foot</button>
+            <button data-section="bead">Marker 15</button>
+            <button data-section="span">Bridge</button>
+            <button data-section="join">Socket</button>
+            <button data-section="body">Early star</button>
+          </div>
+          <p class="guide">The outlines come from the actual mesh. Choose a colour to locate a part.</p>
+          <div id="piece-list" role="group" aria-label="Highlight a part"></div>
+          <p id="section-copy" aria-live="polite"></p>
+          <div class="bar"><button id="show-all" disabled>See all parts</button><a href="section.py">Section method ↗</a></div>
+        </div>
+      </div>
+    </details>
+
+    <details id="numerals" class="optical-test" hidden>
+      <summary>What holds the white numbers?</summary>
+      <div class="numeral-layout">
+        <div>
+          <a class="numeral-photo" href="../vitreous/plates/macro.webp">
+            <img src="../vitreous/plates/macro.webp" alt="The 40 and its reflection in engraved silver below blue glass" width="1188" height="792">
+          </a>
+          <p class="label">Unchanged dial &nbsp; / &nbsp; 11.8 mm across</p>
+          <h3>A pocket for each stroke</h3>
+          <p>The white enamel sits just below the blue surface. The design calls for firing it a second time to fuse it to the floor and walls of the pocket.</p>
+          <p>The straight sides locate the number. No pin reaches the silver. The section shows the fit. Bond strength would need a physical test.</p>
+        </div>
+        <div>
+          <div class="toggle" role="group" aria-label="Stroke of the 40">
+            <button data-stroke="0">4 slope</button>
+            <button data-stroke="1">4 stem</button>
+            <button data-stroke="2">0 left</button>
+            <button data-stroke="3">0 right</button>
+          </div>
+          <figure>
+            <svg id="number-shape" role="img" viewBox="0 0 540 330" xmlns="http://www.w3.org/2000/svg"></svg>
+            <figcaption>Section through the globe’s own 40. Equal scales on both axes.</figcaption>
+          </figure>
+          <div class="toggle" role="group" aria-label="Show the white fill">
+            <button data-letter="seated">White in place</button>
+            <button data-letter="empty">Empty pocket</button>
+          </div>
+          <p id="number-read" aria-live="polite"></p>
+          <div class="sources">
+            <a href="../vitreous/qa/joint/index.html">Lift a recut number ↗</a>
+            <a href="INVESTIGATION.md#what-holds-the-40-on-the-mounted-globe">Measure the fit ↗</a>
+          </div>
+        </div>
+      </div>
+    </details>
+
+    <section class="section engineering">
+      <div>
+        <p class="label">Construction</p>
+        <h2>Behind the polished face</h2>
+        <p>Each ball is 11.90 mm across. Changing the light inside it changes the visible diameter while the fingers and the optical centres stay put. A curved lead joins the two settings. Each fifth interval has a collar.</p>
+        <p>The rear mask has 138 flared openings. In the later designs the brightest points rise from those openings on slender fibres. Three beds carry the mask on the back of the crystal.</p>
+      </div>
+      <dl>
+        <div><dt>Glass index</dt><dd>1.51680</dd></div>
+        <div><dt>Inner wall to left star</dt><dd>74.53 mm</dd></div>
+        <div><dt>Inner wall to right star</dt><dd>42.98 mm</dd></div>
+        <div><dt>Inner wall to rear port</dt><dd>176.11 mm</dd></div>
+        <div><dt>Vernier setting</dt><dd>34.6°</dd></div>
+      </dl>
+      <div>
+        <p class="label">Evidence</p>
+        <h3>Repeat the comparison</h3>
+        <p>Blender Cycles, fixed room optics, 28 samples and seed 23. The two times use different room states. Compare constructions at the same time.</p>
+        <nav class="guides" aria-label="Evidence">
+          <a href="AGENT-GUIDE.md">Build and check ↗</a>
+          <a href="INVESTIGATION.md">Experiments and failures ↗</a>
+          <a href="README.md">Reproduce the views ↗</a>
+          <a href="../vitreous/index.html#first">Blue and brass at 18× ↗</a>
+          <a href="../vitreous/index.html#first-phone">Both dials at 390 px ↗</a>
+          <a href="#numerals">How the numbers fit ↗</a>
+          <a href="../../index.html">Mechanism and scale ↗</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <footer><div class="page bar"><a href="../../../../inventory/index.html">← Object register</a><a href="#">Back to top ↑</a></div></footer>
+</body>
+</html>

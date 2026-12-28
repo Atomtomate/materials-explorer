@@ -106,7 +106,7 @@ The initial Studio Concepts choices were `pbr`, `contact` and `specular`. The tw
 
 ## Reproduce from Studio
 
-Use an already prepared Studio checkout, Blender 5.2.6 Python modules, Pillow with WebP, NumPy, Node and the installed Studio test browser. See [renderer setup](../../../composer/RENDERER.md). This session used a local Python 3.13 environment and the already installed Blender runtime. Run these PowerShell lines in `desk/materials/studio`.
+Use an already prepared Studio checkout, Blender 5.2.6 Python modules, Pillow with WebP, NumPy, Node and the installed Studio test browser. See [renderer setup](../../../composer/RENDERER.md). This session used a local Python 3.13 environment and the already installed Blender runtime. Run these PowerShell lines in `desk/materials/studio`. Stop at the end of this first block to check the model, saved images and viewer. The last two Python checks read the existing plates. They cannot certify the appearance of an edited builder.
 
 ```powershell
 $python = (Get-Command python).Source
@@ -126,19 +126,35 @@ $env:BLENDER_USER_RESOURCES = Join-Path $work.FullName 'user'
 & $python -B -m scenes.studies.star_glass.check_dial
 & $python -B -m scenes.studies.star_glass.check_views
 node scenes/studies/star_glass/check-page.cjs
-& $python -B -m scenes.studies.star_glass.render transit --width 700 --samples 5
-& $python -B -m scenes.studies.star_glass.render transit --settings .work/study-star_glass/star-glass.json
-& $python -B -m scenes.studies.star_glass.render transit collet dial vernier crown seat knurl crystal opal --samples 32 --threads 4 --plates
-& $python -B -m scenes.studies.star_glass.render original west east brass prism --samples 32 --threads 4 --plates
-& $python -B -m scenes.studies.star_glass.render room --samples 24 --threads 4 --plates
-& $python -B -m scenes.studies.star_glass.render room --joint --threads 4 --plates
-& $python -B -m scenes.studies.star_glass.render room --register --threads 4 --plates
-& $python -B -m scenes.studies.star_glass.render transit room crown --proof --plates
-& $python -B -m scenes.studies.star_glass.render transit room --proof --omit facets --plates
-& $python -B -m scenes.studies.star_glass.render transit room --proof --omit quiet --plates
-& $python -B -m scenes.studies.star_glass.render crown --proof --omit wear --plates
 ```
 
-The [physical test notes](PHYSICS.md) cover the separate variants and how to reproduce them. The command with `--settings` assumes the exported file exists. Without `--plates` the renderer saves PNGs under `.work/study-star_glass`, including `custom-full.png` for new settings. The local `--plates` option re-encodes the named study WebPs at quality 94. The bench sequence renders one view at a time and leaves the historical pilots and the separate method proofs alone. The room render uses a disposable, freshly prepared room and replaces its local copy of collection 02. It never writes to the original frames directory.
+### Make a temporary rendering
 
-The six whole instruments use 1152 × 1152 and the eight close bench views use 1152 × 768, all at 32 samples. The room plate uses 1664 × 936 at 24 samples. The 18× registered comparison uses the supplied 12-sample inspection condition. The optional `--cuda` flag selects the installed Cycles CUDA device for a disposable worker. Compare the original and revised rooms for framing, clearances and legibility. GPU and CPU sampling, denoising and image compression can affect individual pixels.
+Use the [shared device launcher](../../../composer/RENDERER.md#render-device). It queues GPU work and reports the active card. The first example works from defaults. The second uses a file exported from the study page. Both write to scratch.
+
+```powershell
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render transit --width 700 --samples 5
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render transit --settings .work/study-star_glass/star-glass.json
+```
+
+### Replace published plates
+
+These commands overwrite the named WebPs used by the app. Run them only when replacing a comparison set. Match the backend of the existing series or start a separate series. A change to a selected builder also changes the [combined room inputs](../../edition/RENDERER.md#check-and-render).
+
+```powershell
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render transit collet dial vernier crown seat knurl crystal opal --samples 32 --threads 4 --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render original west east brass prism --samples 32 --threads 4 --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render room --samples 24 --threads 4 --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render room --joint --threads 4 --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render room --register --threads 4 --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render transit room crown --proof --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render transit room --proof --omit facets --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render transit room --proof --omit quiet --plates
+& $python -B -u -m cycles_device -m scenes.studies.star_glass.render crown --proof --omit wear --plates
+```
+
+The [physical test notes](PHYSICS.md) cover the separate variants and how to reproduce them. The command with `--settings` assumes the exported file exists. Without `--plates` the renderer saves PNGs under `.work/study-star_glass`, including `custom-full.png` for new settings.
+
+The local `--plates` option re-encodes the named study WebPs at quality 94. The first five commands leave the method proofs intact. The last four combine `--proof` and `--plates` to replace all eight `method-*.webp` comparisons. The historical pilots stay intact. The room render uses a disposable, freshly prepared room and replaces its local copy of collection 02. It never writes to the original frames directory.
+
+The six whole instruments use 1152 × 1152 and the eight close bench views use 1152 × 768, all at 32 samples. The room plate uses 1664 × 936 at 24 samples. The 18× registered comparison uses the supplied 12-sample inspection condition. Set `NOCTURNE_DEVICE` to `CPU` to replay an existing CPU series through the launcher. Compare the original and revised rooms for framing, clearances and legibility. GPU and CPU sampling, denoising and image compression can affect individual pixels.

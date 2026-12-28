@@ -8,18 +8,23 @@ const [command='help',...args]=process.argv.slice(2);
 const fail=(code,message)=>{throw new C.InputError(code,'',message);};
 
 function read(input) {
-  if(input==='-') return C.parse(fs.readFileSync(0,'utf8'));
-  return C.parse(/^\s*[\[{]/.test(input)?input:fs.readFileSync(input,'utf8'));
+  if(/^\s*[\[{]/.test(input)&&!fs.existsSync(input)) return C.parse(input);
+  return C.parse(fs.readFileSync(input==='-'?0:input));
 }
 function parameters(inputs) {
   if(!inputs.length) return {};
   const data=read(inputs[0]);
   if(inputs.length===1) {
-    // Commands consuming one design also accept a bare specification from "new".
-    const acceptsSpec=Object.hasOwn(methods[command].params,'spec');
-    if(acceptsSpec&&data&&!Object.hasOwn(data,'spec')&&(Object.hasOwn(data,'values')||
-      (room&&data.model===room.model&&Object.hasOwn(data,'mood'))||
-      (placementModel&&data.model===placementModel&&Object.hasOwn(data,'transform'))))return {spec:data};
+    // Let the model diagnose a damaged document, even when values, mood or
+    // transform is missing. Patch and recipe also accept model parameters.
+    const {params}=methods[command];
+    if(Object.hasOwn(params,'spec')&&data&&!Object.hasOwn(data,'spec')) {
+      const has=key=>Object.hasOwn(data,key);
+      const bareModel=has('model')&&!Object.hasOwn(params,'model');
+      const document=has('values')||has('model')&&['locks','mood','transform','design'].some(has);
+      const commandArgs=Object.keys(params).some(key=>key!=='model'&&key!=='locks'&&has(key));
+      if((bareModel||document)&&!commandArgs)return {spec:data};
+    }
     return data;
   }
   const second={patch:'changes',lock:'locks',sweep:'axes',diff:'b',render:'options',export:'options'}[command];
@@ -66,8 +71,15 @@ async function main() {
     output=path.resolve(args[index+1]);
     args.splice(index);
     const extension=command==='render'?'.webp':command==='export'?'.zip':'.json';
-    if(path.extname(output).toLowerCase()!==extension) fail('OUTPUT_FORMAT','Choose a new '+extension+' file.');
-    if(fs.existsSync(output)) throw Object.assign(new Error('Output already exists.'),{code:'EEXIST',path:output});
+    if(path.extname(output).toLowerCase()!==extension)
+      throw new C.InputError('OUTPUT_FORMAT','/out','Choose a new '+extension+' file.');
+    let parent;
+    try {parent=fs.statSync(path.dirname(output),{throwIfNoEntry:false});}
+    catch(error) {if(error.code!=='ENOTDIR') throw error;}
+    if(!parent?.isDirectory()) throw new C.InputError('OUTPUT_PATH','/out','Choose an existing output folder.');
+    const target=fs.lstatSync(output,{throwIfNoEntry:false});
+    if(target?.isDirectory()) throw new C.InputError('OUTPUT_PATH','/out','Choose a file instead of a directory.');
+    if(target) throw Object.assign(new Error('Output already exists.'),{code:'EEXIST',path:output});
   }
   const fromDesign=placementModel&&args[0]==='--design';
   if(fromDesign)args.shift();

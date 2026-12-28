@@ -21,7 +21,7 @@ The [design library](browse.html) is shared by the cabinet and instrument editor
 | Compare one change | **Pin to compare** keeps a baseline while you edit. The [gallery](comparison.html) holds the reading and light fixed for 20 combinations per host. **Return to design** restores your settings. **Open in editor** opens the selected study. |
 | Find the earlier cabinet tools | Choose **Cabinet** in the header or open [Edit surfaces](../index.html?panel=surfaces) directly. [Light direction and wear](../../index.html#moving) and [Texture maps](../studies.html#textures) open the earlier studies. |
 
-The editor switch remembers the most recent design in each editor within the tab when session storage is available. Explicit links and imported files take priority. Save the JSON for a permanent copy. The instrument scene and the [original cabinet](../composer/README.md) have separate contracts. Choosing the cabinet *host* inside Instrument keeps the gauge scene open.
+Use the arrow beside **Objects** to switch between **Instrument** and **Music cabinet**, or open the [gallery](../objects/index.html). Each editor remembers the most recent design within the tab when session storage is available. Explicit links and imported files take priority. Save the JSON for a permanent copy. The instrument scene and the [original cabinet](../composer/README.md) have separate contracts. Choosing the cabinet *host* inside Instrument keeps the gauge scene open.
 
 ## Place an instrument
 

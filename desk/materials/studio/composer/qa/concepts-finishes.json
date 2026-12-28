@@ -8,5 +8,9 @@
   {"task":"The numbered scale on the globe looks artificial","subjects":["star-glass"]},
   {"task":"The globe's scale still looks like a flat texture","subjects":["star-glass"]},
   {"task":"Look at the blue band on the lamp. It looks flat.","subjects":["reading-lamp"]},
-  {"task":"The globe’s numbered scale. It looks flat.","subjects":["star-glass"]}
+  {"task":"The globe’s numbered scale. It looks flat.","subjects":["star-glass"]},
+  {"task":"Enamel over engraved silver","subjects":["star-glass"],"trial":"silver"},
+  {"task":"Cobalt glass over machined silver","subjects":["star-glass"],"trial":"silver"},
+  {"task":"Tint on a glass surface","subjects":["reading-lamp"],"trial":"tint"},
+  {"task":"Blue glass on the star band","subjects":["reading-lamp"],"trial":"tint"}
 ]

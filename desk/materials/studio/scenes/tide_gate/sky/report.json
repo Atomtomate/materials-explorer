@@ -1,0 +1,27 @@
+{
+  "id": "sky",
+  "ready": true,
+  "status": "verified",
+  "title": "A break in the dawn bank",
+  "control": "Clear air beyond the inlet.",
+  "field": "23 bounded scattering volumes share one mesh and material. The bank stays fixed across moods. It adds no light.",
+  "held": "The bounce pair holds density, HG g = 0.56, 25° dawn key, uniform sky, camera, seed, 48 samples per pixel, exposure and CUDA device fixed. The gap pair adds just one billow.",
+  "result": "The core measured Y 2.047 without sun shadows, 0.505 with single scattering and 0.931 at four volume bounces. Clear, single and four took 2.46, 14.02 and 17.54 s for 768 × 216 px excluding queue time. Closing the gap raised camera Y from 0.291 to 0.858 but reduced direct light at the water-level glint by 94.8%.",
+  "limits": "One seed. The 25° sky test omits the visible solar disc. A matte receiver measures direct light at sea level. It excludes wave reflections. The harbour uses 22.5°, where both central rays clear.",
+  "next": "Repeat four and eight bounces with fresh seeds. Then test the reflected path against the actual ripples.",
+  "plates": [
+    {"label": "Single scattering", "file": "plates/single.webp"},
+    {"label": "Four volume bounces", "file": "plates/open.webp"},
+    {"label": "Four with gap closed", "file": "plates/closed.webp"},
+    {"label": "Single with sun shadows disabled", "file": "plates/unshadowed.webp"},
+    {"label": "Clear control", "file": "plates/clear.webp"},
+    {"label": "Harbour sky at 22.5° · placement only", "file": "plates/context.webp"}
+  ],
+  "sources": [
+    {"title": "Burley et al., Hyperion, §4.5, figures 11 and 12", "url": "https://media.disneyanimation.com/uploads/production/publication_asset/177/asset/a.pdf#page=12", "use": "Visual comparison of cloud integrators at equal time. Motivates tracking interior fill and cost independently."},
+    {"title": "Schneider, Nubis, pp. 75–85", "url": "https://d3d3g8mu99pzk9.cloudfront.net/AndrewSchneider/Nubis-Authoring-Realtime-Volumetric-Cloudscapes-with-the-Decima-Engine-Final.pdf#page=75", "use": "Compare the forward rim and off-axis cloud. The realtime lighting approximation stays outside this study."},
+    {"title": "Disney Research, Deep Scattering", "url": "https://la.disneyresearch.com/publication/deep-scattering/", "use": "Evaluate the bright edge separately from interior fill."},
+    {"title": "Physically Based Rendering, Phase Functions", "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Phase_Functions", "use": "Henyey–Greenstein direction and limits of a single mean cosine."},
+    {"title": "Blender 5.2, Multiple Scattering", "url": "https://docs.blender.org/manual/en/5.2/render/materials/components/volume.html#multiple-scattering", "use": "Interpret zero volume bounces as single scattering."}
+  ]
+}

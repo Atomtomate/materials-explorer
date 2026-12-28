@@ -1,0 +1,133 @@
+{
+  "seed": 3581,
+  "pointsEach": 65536,
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "version": "5.2.6 LTS",
+  "source": {
+    "wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+    "wall.py": "f62cc476ad928f264ccace9604c6ce1e52ce732896f814c49f3cf5d8c3ea584a",
+    "check_wall.py": "f4ff429988a119a652996d61ca27da2bea77f72c677f6623fdb5e0d66c247a88"
+  },
+  "banks": {
+    "Pier wash": {
+      "centre": [
+        11.27,
+        57.65,
+        2.1030998389694044
+      ],
+      "radii": [
+        2.576,
+        3.7152000000000003,
+        1.9530998389694043
+      ],
+      "source": {
+        "name": "Pier wash",
+        "centre": [
+          6.91,
+          34.4,
+          1.13
+        ],
+        "radii": [
+          4.48,
+          3.44,
+          0.98
+        ],
+        "scale": 0.132,
+        "g": 0.54,
+        "phase": 2.1,
+        "grain": 1.14,
+        "albedo": [
+          0.92,
+          0.963,
+          0.995
+        ]
+      },
+      "map": {
+        "xy": [
+          11.27,
+          57.65
+        ],
+        "scale": [
+          0.575,
+          1.08
+        ],
+        "rise": 0.75,
+        "crest": 12.29,
+        "frequency": 3.08,
+        "shear": 0.18,
+        "start": []
+      },
+      "crossSection_m2": [
+        1.1378300239910177,
+        1.1378300138453117
+      ],
+      "meanRelativeDeviation": 4.622967026080005e-06,
+      "largestAbsolutePerM": 1.1086463928222656e-05,
+      "determinantError": 6.171347877170774e-10,
+      "edgeMaxPerM": 0.0
+    },
+    "Windward hook": {
+      "centre": [
+        23.55,
+        49.4,
+        1.4625
+      ],
+      "radii": [
+        5.66,
+        4.83,
+        1.3125
+      ],
+      "source": {
+        "name": "Windward hook",
+        "centre": [
+          23.55,
+          49.4,
+          1.0
+        ],
+        "radii": [
+          5.66,
+          4.83,
+          0.85
+        ],
+        "scale": 0.153,
+        "g": 0.56,
+        "phase": 1.9,
+        "grain": 0.84,
+        "albedo": [
+          0.92,
+          0.963,
+          0.995
+        ]
+      },
+      "map": {
+        "xy": [
+          23.55,
+          49.4
+        ],
+        "scale": [
+          1.0,
+          1.0
+        ],
+        "rise": 0.925,
+        "crest": 22.95,
+        "frequency": 1.862,
+        "shear": 0.427,
+        "start": [
+          21.92,
+          22.95
+        ]
+      },
+      "crossSection_m2": [
+        2.1660024403324933,
+        2.1660022874074993
+      ],
+      "meanRelativeDeviation": 4.252249254932394e-06,
+      "largestAbsolutePerM": 1.405179500579834e-05,
+      "determinantError": 2.86106915936557e-10,
+      "edgeMaxPerM": 0.0
+    }
+  }
+}

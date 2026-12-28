@@ -1,0 +1,62 @@
+{
+  "id": "water-lee",
+  "ready": true,
+  "status": "verified",
+  "title": "Short waves in the lee of the dry return",
+  "control": "The unmodified model-13 quiet field over the registered indigo stair. All artificial emitters are off in daylight.",
+  "field": "A local maximum suppression of only the 21 short slopes, a directional shadow behind the first dry wall, and a 20% wind taper in the lee of the upper stone edge. A second short-wave phase compares quiet and taper.",
+  "held": "Frozen model-13 dock eye, daylight 38° / 37°, dawn key option 21° / 8.2°, --water-bend on, linear print, ripple / quiet / sub 4, fetch, five swells, index 1.333 and all geometry held. 1024 × 576, crop X 548–1023 and Y 380–575, 40 samples, seed 1827, five volume bounces, exposure 0, CUDA GTX 980 Ti.",
+  "result": "Keep quiet. The original, directional, wind taper and local limit pass 5, 4, 5 and 3 of 13 sections at a 12-code gap. The taper drops from 5 to 3 against quiet at the second phase. Through-water light orders all 70 central comparisons correctly. Reflections reverse 3 in quiet and 16 at the limit. Neither blind reader counted four.",
+  "limits": "Daylight only. One broad-wave pose, two short-wave phases of the original and the taper, one shared noise seed and two AI readers. The wind direction, strength and recovery are assumptions. The comparison measures all reflected paths together.",
+  "next": "Retain the registered stair and original ripples. Use pocket.build(scene) after assembly and pocket.restore(scene) only for an optional comparison. No second hour was warranted by this result.",
+  "plates": [
+    {
+      "label": "Original quiet ripples",
+      "file": "day-quiet.webp"
+    },
+    {
+      "label": "Directional shelter",
+      "file": "day-directional.webp"
+    },
+    {
+      "label": "Wind shelter, up to 20%",
+      "file": "day-pocket.webp"
+    },
+    {
+      "label": "Local limit, five swells",
+      "file": "day-bound.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Imperial Coastal Research Group, Wave diffraction",
+      "url": "https://ic-coast.com/tools/diffraction/",
+      "use": "Transition scale around the end of a barrier."
+    },
+    {
+      "title": "Markfort et al., Wind sheltering of a lake by a tree canopy or bluff topography",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2009WR007759",
+      "use": "Sensitivity of the downwind reach of reduced shear to height."
+    },
+    {
+      "title": "Uz et al., Laboratory observations of gravity-capillary waves under transient wind forcing",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2000JC000643",
+      "use": "Finite response time and directional dependence of short waves."
+    },
+    {
+      "title": "Deike et al., Energy flux measurement from the dissipated energy in capillary wave turbulence",
+      "url": "https://labo.msc.u-paris.fr/~falcon/PRE13c/PRE14.pdf",
+      "use": "Free surface viscous attenuation in the absence of wind input."
+    },
+    {
+      "title": "Physically Based Rendering, Specular Reflection and Transmission",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission",
+      "use": "Snell paths and Fresnel transmission."
+    },
+    {
+      "title": "Blender manual, Passes",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/passes.html",
+      "use": "Colour, direct and indirect reflection and transmission passes."
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const fs=require('node:fs');
+const {parse}=require('../patterns/engine.js');
 const M=require('./model.js');
 const help=`Run from desk/materials/studio. Use - in place of a JSON file for stdin.
 
@@ -9,13 +10,29 @@ node scenes/cli.cjs new [HH:MM [auto|on|off]]
 node scenes/cli.cjs inspect DESIGN.json
 node scenes/cli.cjs edit DESIGN.json [mood.time=HH:MM] [mood.lamp=auto|on|off]
 node scenes/cli.cjs lock DESIGN.json mood.time|mood.lamp on|off
+
+Inspect reports the first model's rig. Camera eye, panel positions, targets and
+sizes are in millimetres. Panel power is in Blender watts at this scene scale.
+
+First model only (requires the source renderer and prepared stock)
 node scenes/cli.cjs check DESIGN.json
 node scenes/cli.cjs render DESIGN.json [--draft] [--blend]
 node scenes/cli.cjs replay REPORT.json [--check] [--blend]
+node scenes/cli.cjs bake
+node scenes/cli.cjs pack
 
-Rendering and geometry checks need the source renderer and prepared stock.
-Use bake to build the complete final set, then pack to replace the bundled frames.`;
-const read=file=>fs.readFileSync(file==='-'?0:file,'utf8');
+Bake builds the first model's final set. Pack replaces its bundled frames.
+For the Atelier prints shown in Mood when installed, run node scenes/trial/atelier.cjs help.`;
+function read(file,report=false){
+  const text=fs.readFileSync(file==='-'?0:file,'utf8');
+  // Keep the room model's limit on standalone designs. Reports also contain render evidence.
+  if(!report&&text.length>4096)throw Error('room — design is too large');
+  const data=parse(text);
+  const doc=report?data?.document:data;
+  // M.parse accepts raw text too. Never decode a JSON string a second time.
+  if(!doc||typeof doc!=='object'||Array.isArray(doc))throw Error('room — expected a record');
+  return data;
+}
 const print=value=>console.log(JSON.stringify(value,null,2));
 function renderer(){
   if(!fs.existsSync(require('node:path').join(__dirname,'trial/render.cjs')))
@@ -61,8 +78,9 @@ async function main([command,...args]){
     if(new Set(args).size!==args.length || args.some(s=>!allowed.includes(s))) usage();
     const check=command==='check'||args.includes('--check'),blend=args.includes('--blend');
     if(check&&blend) usage();
-    const replay=command==='replay'?JSON.parse(read(file)):null;
-    const doc=M.parse(replay?replay.document:read(file));
+    const data=read(file,command==='replay');
+    const replay=command==='replay'?data:null;
+    const doc=M.parse(replay?replay.document:data);
     const draft=replay?replay.profile==='draft':args.includes('--draft');
     const report=await renderer().render(doc,{draft,check,blend,replay});
     if(report.pixelMatch===false)process.exitCode=1;

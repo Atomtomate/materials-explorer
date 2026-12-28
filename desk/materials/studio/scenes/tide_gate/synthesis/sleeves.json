@@ -1,0 +1,394 @@
+{
+  "night-left-arc": {
+    "png": "758313c2167dc6e048a1ecad275f993e6fa0a7e08fbfdefb89139afd05c62394",
+    "Oil": {
+      "n": 72,
+      "held": 72,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 72,
+        "18": 72,
+        "20": 72,
+        "22": 72,
+        "25": 72
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 47,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 47,
+        "18": 47,
+        "20": 47,
+        "22": 47,
+        "25": 47
+      }
+    }
+  },
+  "night-left-sleeve": {
+    "png": "139c1c6f1e43b6af0ffe2c1da81aeeb3088eb2e38a68d25118c267bfdf781508",
+    "Oil": {
+      "n": 72,
+      "held": 16,
+      "rejected": {
+        "hue": 0,
+        "level": 55,
+        "chroma": 0,
+        "separation": 1
+      },
+      "sole": {
+        "hue": 0,
+        "level": 55,
+        "chroma": 0,
+        "separation": 1
+      },
+      "byL": {
+        "15": 25,
+        "18": 20,
+        "20": 16,
+        "22": 14,
+        "25": 14
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 24,
+      "rejected": {
+        "hue": 0,
+        "level": 22,
+        "chroma": 1,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 22,
+        "chroma": 1,
+        "separation": 0
+      },
+      "byL": {
+        "15": 32,
+        "18": 25,
+        "20": 24,
+        "22": 18,
+        "25": 11
+      }
+    }
+  },
+  "night-left-light": {
+    "png": "63b82f10a032492e37671d2e38a67179f61ff352ef9fc9ed7e7758a5dd2948fc",
+    "Oil": {
+      "n": 72,
+      "held": 71,
+      "rejected": {
+        "hue": 0,
+        "level": 1,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 1,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 71,
+        "18": 71,
+        "20": 71,
+        "22": 71,
+        "25": 71
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 47,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 47,
+        "18": 47,
+        "20": 47,
+        "22": 47,
+        "25": 47
+      }
+    }
+  },
+  "night-front-arc": {
+    "png": "7bfc724c0b03045f93c880d18f41981310d8ce8de98d1b0104b94d8ecf0be9c8",
+    "Oil": {
+      "n": 72,
+      "held": 72,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 72,
+        "18": 72,
+        "20": 72,
+        "22": 72,
+        "25": 72
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 47,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 47,
+        "18": 47,
+        "20": 47,
+        "22": 47,
+        "25": 47
+      }
+    }
+  },
+  "night-front-sleeve": {
+    "png": "4d842bde7db2ad27d26ee51e1ca4fe8510fdc40608c5bbff6a45bf71210e6a4c",
+    "Oil": {
+      "n": 72,
+      "held": 68,
+      "rejected": {
+        "hue": 0,
+        "level": 2,
+        "chroma": 0,
+        "separation": 2
+      },
+      "sole": {
+        "hue": 0,
+        "level": 2,
+        "chroma": 0,
+        "separation": 2
+      },
+      "byL": {
+        "15": 69,
+        "18": 69,
+        "20": 68,
+        "22": 68,
+        "25": 9
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 46,
+      "rejected": {
+        "hue": 0,
+        "level": 1,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 1,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 47,
+        "18": 47,
+        "20": 46,
+        "22": 45,
+        "25": 31
+      }
+    }
+  },
+  "night-front-light": {
+    "png": "a948b35f71ae7dd95acdf95fbdba6d88ca072715aa81f1bd163c12afb63917d5",
+    "Oil": {
+      "n": 72,
+      "held": 71,
+      "rejected": {
+        "hue": 0,
+        "level": 1,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 1,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 72,
+        "18": 72,
+        "20": 71,
+        "22": 71,
+        "25": 71
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 47,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 47,
+        "18": 47,
+        "20": 47,
+        "22": 47,
+        "25": 47
+      }
+    }
+  },
+  "dawn-front-arc": {
+    "png": "ea256eb8c5e79d80027b3229d9b86ee8661a5d659aee7bc3aebe74dca0d78626",
+    "Oil": {
+      "n": 72,
+      "held": 72,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 72,
+        "18": 72,
+        "20": 72,
+        "22": 72,
+        "25": 72
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 47,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 0
+      },
+      "byL": {
+        "15": 47,
+        "18": 47,
+        "20": 47,
+        "22": 47,
+        "25": 47
+      }
+    }
+  },
+  "dawn-front-sleeve": {
+    "png": "db68483626108a62cac57b39757f565e3ae091d63bf573efb76605194262bad0",
+    "Oil": {
+      "n": 72,
+      "held": 69,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 3
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 0,
+        "separation": 3
+      },
+      "byL": {
+        "15": 69,
+        "18": 69,
+        "20": 69,
+        "22": 69,
+        "25": 69
+      }
+    },
+    "Aqua": {
+      "n": 47,
+      "held": 31,
+      "rejected": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 16,
+        "separation": 0
+      },
+      "sole": {
+        "hue": 0,
+        "level": 0,
+        "chroma": 16,
+        "separation": 0
+      },
+      "byL": {
+        "15": 31,
+        "18": 31,
+        "20": 31,
+        "22": 31,
+        "25": 30
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "glass",
+  "ready": true,
+  "status": "verified",
+  "title": "A clear sight through the crown",
+  "control": "Dry concentric crown glass, bare and polished.",
+  "field": "Twenty-four lozenge cuts, 99.64 nm outer window film, 15 lower-edge droplets sharing glass–water contacts. No emitters.",
+  "held": "First series. Same chart, dawn strip and projection within each pair. The 35° pair keeps the beads. Exterior radius 398 mm, cavity radius 382 mm, index 1.52. The inlet borders hold the hatch-3 jewel, camera, sky and circuits within each hour. A separate chart isolates index from absorption.",
+  "result": "The first film raised contrast under glare from 0.494 to 0.602 head-on and 0.498 to 0.607 at 35°. At 35° clear AR on a 55° shoulder reached 0.850, retained both reflections and restored 15/15 right ticks from 10/15. Detected right splits fell from 25/151 to zero. On the hatch-3 jewel, printed edge contrast rose from 0.154 to 0.175 by day and 0.402 to 0.425 at dawn. N-BK7 bulk loss cost the bright chart under 0.08 blue levels on two seeds.",
+  "limits": "The public build and eight plates retain the original 50° cuts. Model-5 is a socket fit test only. The optional glint depends on the sun bearing. The cool rear finish is an artistic filter, checked by day only. Straight shadows approximate normal-incidence loss. The largest drop is passing runoff.",
+  "next": "Use scenes.tide_gate.glass.option.build(scene, 'field') for clear AR. Compare scenes.tide_gate.glass.quiet.build(scene, 'field', cool=True, roughness=.080) on the same faces. It reached 0.227 by day and kept about half the lower foliage detail. Check it at dawn through the enlarged jewel before adoption. See glass/REVIEW.md and glass/review.html.",
+  "plates": [
+    {
+      "label": "Plain glass",
+      "file": "plates/control.webp"
+    },
+    {
+      "label": "Cut, coated and wet",
+      "file": "plates/field.webp"
+    },
+    {
+      "label": "Bare cuts",
+      "file": "plates/cut.webp"
+    },
+    {
+      "label": "Coated cuts, dry",
+      "file": "plates/film.webp"
+    },
+    {
+      "label": "35° right, bare and wet",
+      "file": "plates/angle-bare.webp"
+    },
+    {
+      "label": "35° right, coated and wet",
+      "file": "plates/angle-field.webp"
+    },
+    {
+      "label": "Lower edge, dry",
+      "file": "plates/edge-dry.webp"
+    },
+    {
+      "label": "Lower edge, wet",
+      "file": "plates/edge-wet.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reflection and transmission",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission",
+      "use": "Air–glass Fresnel check."
+    },
+    {
+      "title": "Edmund Optics · Anti-reflection coatings",
+      "url": "https://www.edmundoptics.com/knowledge-center/application-notes/lasers/anti-reflection-coatings/",
+      "use": "Quarter-wave optical thickness and interface losses."
+    },
+    {
+      "title": "ZEISS · Reduction of reflections in lenses",
+      "url": "https://www.zeiss.co.uk/photonics-and-optics/photography/blog/technical-article-on-t-coating-and-reduction-of-reflections-in-lenses.html",
+      "use": "Matched photographs inspired the bright strip across a dark target. No pixel values taken."
+    },
+    {
+      "title": "IAPWS · Refractive index of ordinary water",
+      "url": "https://iapws.org/public/documents/cMTlA/rindex.pdf#page=3",
+      "use": "Approximate visible index 1.333 for water."
+    },
+    {
+      "title": "IAPWS · Surface tension of ordinary water",
+      "url": "https://iapws.org/public/documents/CH-L9/Surf-H2O-2014.pdf#page=4",
+      "use": "20 °C surface tension in the runoff check."
+    },
+    {
+      "title": "Forces on the contact line of sliding drops",
+      "url": "https://pure.mpg.de/rest/items/item_3676105_2/component/file_3710218/content#page=27",
+      "use": "Furmidge estimate for the largest splash."
+    },
+    {
+      "title": "Blender · Glass BSDF",
+      "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/glass.html",
+      "use": "Glass, thin film and transparent shadow approximation."
+    },
+    {
+      "title": "SCHOTT N-BK7",
+      "url": "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/SCHOTT-N-BK7/c/glass-SCHOTT%20N-BK7%C2%AE",
+      "use": "Crown indices and internal transmission through 25 mm."
+    },
+    {
+      "title": "SCHOTT N-SF11",
+      "url": "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/N-SF11/c/glass-N-SF11",
+      "use": "Dense flint indices, dispersion and internal transmission."
+    },
+    {
+      "title": "SCHOTT N-LAF21",
+      "url": "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/N-LAF21/c/glass-N-LAF21",
+      "use": "High-index control with less blue absorption."
+    },
+    {
+      "title": "SCHOTT TIE-35",
+      "url": "https://media.schott.com/api/public/content/110b56518128431b9f3134627d7f4c4e?download=true&v=7661a42a#page=2",
+      "use": "Convert internal transmission from catalogue thickness to 16 mm and 32 mm."
+    },
+    {
+      "title": "Nanoporous organosilicate films",
+      "url": "https://pubs.acs.org/doi/10.1021/la070003q",
+      "use": "An effective index near 1.23 on glass."
+    },
+    {
+      "title": "Water adsorption in porous coatings",
+      "url": "https://www.nature.com/articles/srep06595",
+      "use": "A limit on the dry coating assumption in humid air."
+    }
+  ]
+}

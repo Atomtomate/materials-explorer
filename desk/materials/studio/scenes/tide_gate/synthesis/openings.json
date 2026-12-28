@@ -1,0 +1,127 @@
+{
+  "files": {
+    "causeway/screen.json": "936dd5eb771689fd96eab4fb0f269321e08af64dd8300b1c6006469f7b428d21",
+    "causeway/trial.json": "f28adf19e4cf576f35b8c9f4ff99513160f385b0f89450c720285129ccf4beb7",
+    "causeway/verified.json": "d794f2abf9e9f4ccef600b3c74b44ba4b8883ded7b5345c236a823d58e3bd8d6",
+    "causeway/open.json": "9a9a3f1f32eda661e448e062dc6e87952ad35675df050af8c4bede56af2e3cc0",
+    "causeway/register.json": "3de943ee94124fc1cbdb3adfa57670f7bf4ee364448e9877dfef369b85f42533",
+    "causeway/gaps.json": "09bc48c340c788f26d2fe88b7737c910f96fa519ea38396a497ae8e451618308",
+    "causeway/mooring.json": "a14ec9317a8e3beef134918769de86259c9159a79a7580483ad9078dcaf2cbd4",
+    "wetfoot/notes.json": "dc494143615fe0e9a54004de653d27f3c2938710ecd4604ff04b64c4f3415d12",
+    "wetfoot/tail.json": "3da4a5e6667fda419d486b4b4cabf60a82cb7c1bb0877083e33e4ab69aac49a7",
+    "wetfoot/end.json": "8af9b93b85221fd70d55099ef30672f77bbbb323a0cd1029e131cf6b8d6b39c8"
+  },
+  "versions": {
+    "arc": {
+      "projected": 6107,
+      "slope": 0.23054759194719826,
+      "clear": [
+        644,
+        1015
+      ],
+      "hiddenSecond": 25,
+      "firstLost": [
+        191,
+        59
+      ],
+      "power": {
+        "levelPct": [
+          1.432,
+          0,
+          0,
+          0
+        ],
+        "totalPct": 0.299
+      }
+    },
+    "shell": {
+      "projected": 4954,
+      "slope": 0.10151327226512158,
+      "clear": [
+        644,
+        1015
+      ],
+      "hiddenSecond": 17,
+      "firstLost": [
+        0,
+        0
+      ],
+      "power": {
+        "levelPct": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "totalPct": 0
+      }
+    }
+  },
+  "lamps": {
+    "before": {
+      "apparent": 247.25,
+      "weighted": 222.76820529777473,
+      "centre": [
+        938.4873018179821,
+        325.60885713150486
+      ],
+      "transmission": 0.9009836412447916,
+      "gap": {
+        "columns": 67,
+        "minimum": 2,
+        "median": 4,
+        "surfaces": {
+          "tide": 338
+        }
+      },
+      "reflection": 0,
+      "flatSun": {
+        "21.0": 67,
+        "22.5": 179
+      }
+    },
+    "after": {
+      "apparent": 145.5625,
+      "weighted": 131.1529546186388,
+      "centre": [
+        944.6124937721789,
+        319.06091169603826
+      ],
+      "transmission": 0.9010078462422588,
+      "gap": {
+        "columns": 52,
+        "minimum": 27,
+        "median": 28,
+        "surfaces": {
+          "tide": 1445
+        }
+      },
+      "reflection": 41,
+      "flatSun": {
+        "21.0": 67,
+        "22.5": 179
+      }
+    },
+    "loss": 0.41125819798509233
+  },
+  "lint": {
+    "21.0": {
+      "centres": 234,
+      "axisCabinet": 24,
+      "axisHarbour": 24,
+      "discCabinet": 5049,
+      "discHarbour": 5049,
+      "discRays": 46098,
+      "shutterLeaks": 0
+    },
+    "22.5": {
+      "centres": 234,
+      "axisCabinet": 31,
+      "axisHarbour": 31,
+      "discCabinet": 6096,
+      "discHarbour": 4311,
+      "discRays": 46098,
+      "shutterLeaks": 0
+    }
+  }
+}

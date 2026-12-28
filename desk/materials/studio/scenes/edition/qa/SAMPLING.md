@@ -69,6 +69,19 @@ On the lamp the overall fraction of mirror directions crossing a panel changed l
 
 At a display width of 390 pixels, the [lamp study](../../studies/reading_lamp/INVESTIGATION.md) measured how much the brightness varied inside the central reflection, clear of the gold. The original band and the rougher version measured 0.99 and 1.00 respectively. Forming the edges and changing the finish raised the value to 1.70. Bowing that same surface brought it to 6.65. Adding facets to the stars left it at 6.62. These values are the standard deviation of displayed luma on a 0–255 scale. They describe the visible gradient in [those two strips](../../studies/reading_lamp/meter-finish.cjs) under this light.
 
+## Does a separate glass layer help?
+
+Inspect the two objects independently. Each pair uses the same camera, exposure, light, seed and CUDA device on both sides. Sample counts belong to each pair. The earlier CPU experiments above retain their own controls.
+
+| Comparison | What to look for | Limit |
+| --- | --- | --- |
+| [Dial · absorption](../../inventory/index.html#item=star-glass&method=absorption) · 32 samples | Compare clear and blue glass over the same silver. The groove behind the zero stays in place. The ivory numeral stands out more clearly against blue. | This isolates colour inside the glass. |
+| [Dial · construction](../../inventory/index.html#item=star-glass&method=silver) · 64 samples | A broad reflection moves across much narrower glints on the silver below. Check the [cutaway](../../studies/star_glass/examples/vitreous/plates/section.webp) and the [glare angle](../../studies/star_glass/examples/vitreous/plates/rake.webp). | The fixed ring, markers and moving rule all change. At the glare angle, part of the 40 disappears into the reflection. |
+| [Shade · construction](../../inventory/index.html#item=reading-lamp&method=silver) · 28 samples | Select **1:1**. The bright stud casts a narrow shadow over fine ripples under the blue. | The silver and glass change together. |
+| [Shade · tint](../../inventory/index.html#item=reading-lamp&method=tint) · 28 samples | Select **Fit**. A clear face over absorptive glass leaves the window reflection pale. The star on the left still sits against dark blue. | A stronger surface tint made the whole band look luminous. The lamp was off throughout. |
+
+The [dial builder](../../studies/star_glass/examples/vitreous/REVIEW.md) places 0.426–0.691 mm of glass over cut silver. The exposed face reflects the room. Light entering the glass can also return from the patterned metal, picking up colour along its path. A first-hit ray stops at the glass and cannot tell us how bright the buried silver will appear. Use the actual renders for that comparison.
+
 ## What should I test first on another object?
 
 | What the viewer sees | Hold fixed | Try next |

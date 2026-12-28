@@ -26,7 +26,7 @@ Choose **Place in scene** on a saved signal panel or wrist cuff, or open a fitte
 
 ## In progress · object studies
 
-[Track the objects](scenes/inventory/index.html) by importance and level of detail. The [first three studies](workstreams/OBSERVATORY.md) address the armillary instrument, reading lamp and open atlas. Each must work in the room and withstand close inspection. The first model remains available as their control.
+[Track the objects](scenes/inventory/index.html) by importance and level of detail. The [first three studies](workstreams/OBSERVATORY.md) address the armillary instrument, reading lamp and open atlas. Each must work in the room and withstand close inspection. The first model remains available as their control. The [refinement checkpoint](workstreams/OBSERVATORY.md#refinement-checkpoint--28-december-2026) records the three selected designs and remaining release checks. The [first pass on the rest of the room](scenes/studies/room_pass/index.html) covers 130 reworked entries and 20 fixed controls. Its provisional scores leave 27 entries below target. Keep the press drive first in the queue for a future close study. The painted [Observatory](scenes/inventory/observatory/TABLE.md) and [Atelier](scenes/inventory/staged/TABLE.md) each have a separate parts list and provisional scores.
 
 Each study should leave a [reusable guide](scenes/studies/README.md). Keep a quick check in the app, a construction recipe for agents and a record of experiments to consult for specific questions. Keep failed attempts with their measurements and images so the next study can test a different explanation.
 

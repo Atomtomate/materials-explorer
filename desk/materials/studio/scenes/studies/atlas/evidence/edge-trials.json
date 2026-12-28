@@ -1,0 +1,210 @@
+[
+  {
+    "image": "edge-r-18-0615-off.webp",
+    "shape": "R",
+    "frame": "0615-off",
+    "plate": "printed",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "f6f0c36b37a8d94d336a3445065b46bba37b41bb44cb7e66377e7df950275c6e",
+    "variantSourceSHA256": {
+      "leaves.py": "b4be6eb9d8e96360966b08799b3223a08fd0f0c8d355ae4c6001ec4cfa8955f3",
+      "fringe.py": "947d21584d8c9b620e0d9d01ea5bd84485107086cf665af6ec2f9882f2fe7640"
+    },
+    "sha256": "2b2379bf447151f34d17c1fa07e4d5a3fc706f5679184a883ac3a0b7bd91128c",
+    "sourcePngSHA256": "9f87b4cad3c40f608575c39186ae0fd63a9a53693777080f18ca465cd14455aa",
+    "lowerCorner": {
+      "neighbourCount": 113,
+      "medianHorizontalOffsetMm": 0.499152,
+      "jumpsOverHalfMm": 56,
+      "sumVerticalAirMm": 0.759155
+    },
+    "printedTip": {
+      "rimHeightMm": 0.151,
+      "normalComponentMm": 0.14701,
+      "approximateScreenWidthPx": 3.00102
+    }
+  },
+  {
+    "image": "edge-t-18-0615-off.webp",
+    "shape": "T",
+    "frame": "0615-off",
+    "plate": "printed",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "f6f0c36b37a8d94d336a3445065b46bba37b41bb44cb7e66377e7df950275c6e",
+    "variantSourceSHA256": {
+      "leaves.py": "728aa01c43335abbdacdc39bd193e80c335a720a0e3bce8ff4c7d6d9971f55da",
+      "fringe.py": "293d60cf5ba024ed33155ddfa15b98061f5dec8890ec200de67438105ceb4a6e"
+    },
+    "sha256": "d066714ebd3f23cc0ca0770f3dc36e550cd08447bf5bfc98710686c66ba5243e",
+    "sourcePngSHA256": "c2f46fffcac86d9733f719ffb17d27cc771da72f670105e5ea5648a04c43ec95",
+    "lowerCorner": {
+      "neighbourCount": 113,
+      "medianHorizontalOffsetMm": 0.217937,
+      "jumpsOverHalfMm": 3,
+      "sumVerticalAirMm": 0.563945
+    },
+    "printedTip": {
+      "rimHeightMm": 0.10423,
+      "normalComponentMm": 0.10147,
+      "approximateScreenWidthPx": 2.07197
+    }
+  },
+  {
+    "image": "edge-r-18-0000-on.webp",
+    "shape": "R",
+    "frame": "0000-on",
+    "plate": "printed",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "f6f0c36b37a8d94d336a3445065b46bba37b41bb44cb7e66377e7df950275c6e",
+    "variantSourceSHA256": {
+      "leaves.py": "b4be6eb9d8e96360966b08799b3223a08fd0f0c8d355ae4c6001ec4cfa8955f3",
+      "fringe.py": "947d21584d8c9b620e0d9d01ea5bd84485107086cf665af6ec2f9882f2fe7640"
+    },
+    "sha256": "ea2dd203cfde76f004037d3d55765868cd66549a532a9623c4d62928f0a2457b",
+    "sourcePngSHA256": "218d3db13e520143763b553db9d97c0c790a7991666f98540e07ea11cda00bad",
+    "lowerCorner": {
+      "neighbourCount": 113,
+      "medianHorizontalOffsetMm": 0.499152,
+      "jumpsOverHalfMm": 56,
+      "sumVerticalAirMm": 0.759155
+    },
+    "printedTip": {
+      "rimHeightMm": 0.151,
+      "normalComponentMm": 0.14701,
+      "approximateScreenWidthPx": 3.00102
+    }
+  },
+  {
+    "image": "edge-t-18-0000-on.webp",
+    "shape": "T",
+    "frame": "0000-on",
+    "plate": "printed",
+    "renderer": "5.2.6 LTS",
+    "gate": {
+      "factor": 18,
+      "rect": [
+        1450,
+        724,
+        92,
+        64
+      ],
+      "name": "Paper at the corner",
+      "check": "Look for thin overlapping leaves, a broken fibre edge and shadows that narrow where one sheet settles on the next."
+    },
+    "width": 1656,
+    "height": 1152,
+    "maxMappingErrorPx": 0.0018469683534912862,
+    "triangles": {
+      "board.right": 1310,
+      "pastedown.right": 300,
+      "edges.right": 873696,
+      "leaves.right": 515088,
+      "sheet.right": 49764,
+      "fibres.right": 35812
+    },
+    "samples": 28,
+    "seed": 23,
+    "EV": 1.0,
+    "compute": "CUDA",
+    "tile": 192,
+    "sharedJobSourceSHA256": "f6f0c36b37a8d94d336a3445065b46bba37b41bb44cb7e66377e7df950275c6e",
+    "variantSourceSHA256": {
+      "leaves.py": "728aa01c43335abbdacdc39bd193e80c335a720a0e3bce8ff4c7d6d9971f55da",
+      "fringe.py": "293d60cf5ba024ed33155ddfa15b98061f5dec8890ec200de67438105ceb4a6e"
+    },
+    "sha256": "68800ff8e34df931ba89549602e078b9bdd8e37060c89ed17036fc9f43a1cd19",
+    "sourcePngSHA256": "f7c68a04e6fc1c8f9ded53a8827761c0a416c7f30f3aa78fab097aef8172b491",
+    "lowerCorner": {
+      "neighbourCount": 113,
+      "medianHorizontalOffsetMm": 0.217937,
+      "jumpsOverHalfMm": 3,
+      "sumVerticalAirMm": 0.563945
+    },
+    "printedTip": {
+      "rimHeightMm": 0.10423,
+      "normalComponentMm": 0.10147,
+      "approximateScreenWidthPx": 2.07197
+    }
+  }
+]

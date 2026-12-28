@@ -6,17 +6,20 @@ const path = require('node:path');
 const {file,launch,settle} = require('../../../../../../tools/browser.cjs');
 const base = file(path.join(__dirname, 'index.html'));
 const temp = path.resolve('.work/study-atlas');
-fs.mkdirSync(temp, {recursive:true});
+fs.mkdirSync(path.join(temp,'.qa','downloads'), {recursive:true});
+// Keep Chromium's temporary profile and the QA download on the same local
+// workspace volume. Windows can cancel the save from an external temp folder.
+if (process.platform==='win32') process.env.TEMP = process.env.TMP = temp;
 process.chdir(temp);
 (async () => {
   const b = await launch();
   try {
-    const context = await b.newContext({offline:true});
+    const context = await b.newContext({offline:true,acceptDownloads:true});
     const errors = [];
     context.on('request', r => {if (/^https?:/.test(r.url())) errors.push(r.url());});
     context.on('requestfailed', r => {if(r.failure().errorText!=='net::ERR_ABORTED') errors.push(r.url());});
     context.on('weberror', err => errors.push(String(err.error())));
-    for (const width of [1440,390]) {
+    for (const width of [1440,390,820,320]) {
       const p = await context.newPage();
       p.setDefaultTimeout(45000);
       await p.setViewportSize({width,height:width>500?1000:844});
@@ -27,11 +30,40 @@ process.chdir(temp);
       const initial = await recipe();
       assert.equal(Object.keys(initial).length,8);
       assert.equal(initial.route,'tucked');
-      assert.equal(await p.locator('#pairs button').count(),16);
+      assert.equal(await p.locator('#pairs button').count(),19);
       assert.equal(await p.locator('#examples button').count(),5);
       assert.equal(initial.gatherings,12);
       assert.equal(initial.plate,'meridian');
       assert.deepEqual(await p.locator('#sizes img').evaluateAll(imgs=>imgs.map(img=>img.width)), [560,560,360,360,240,240]);
+      const proportions = () => p.locator('img').evaluateAll(async images=>{
+        await Promise.all(images.map(i=>i.decode()));
+        return images.filter(i=>i.width && i.height &&
+          Math.abs(i.height - i.width * i.naturalHeight / i.naturalWidth)>1.5)
+          .map(i=>[i.getAttribute('src'),i.width,i.height]);
+      });
+      assert.deepEqual(await proportions(),[]);
+      await p.locator('#edges').screenshot({path:'paper-desk-'+width+'.png'});
+      await p.evaluate(()=>scrollTo(0,0));
+      if(width===1440) {
+        await p.locator('#sizes').screenshot({path:'sizes-'+width+'.png'});
+        await p.evaluate(()=>scrollTo(0,0));
+      }
+      for (const [view,version,other,gate,light] of [
+        ['edges','u','r','18','0615-off'],
+        ['midnight','u','r','18','0000-on'],
+        ['ends','u','t','cut','0615-off']
+      ]) {
+        const name = view[0].toUpperCase()+view.slice(1);
+        await p.locator('#pairs').getByRole('button',{name,exact:true}).click();
+        await p.locator('#imageB').evaluate(i=>i.decode());
+        for (const [side,stamp] of [['B',version],['A',other]]) {
+          const key = 'evidence/edge-'+stamp+'-'+gate+'-'+light+'.webp';
+          assert.equal(await p.locator('#image'+side).getAttribute('src'),key);
+        }
+        assert.equal(await size(),width);
+        if(view==='edges')await p.screenshot({path:'edges-'+width+'.png'});
+      }
+      await p.locator('#pairs button').first().click();
       await p.screenshot({path:'atlas-'+width+'.png',fullPage:true});
       await p.locator('#turn summary').click();
       assert.equal(await p.locator('#turn details[open] img').count(),2);
@@ -39,7 +71,7 @@ process.chdir(temp);
       const imgs = new Set();
       for (const btn of await p.locator('#pairs button').all()) {
         await btn.click();
-        await p.locator('img').evaluateAll(images=>Promise.all(images.map(i=>i.decode())));
+        assert.deepEqual(await proportions(),[]);
         for (const src of await p.locator('img').evaluateAll(images=>images.map(i=>i.getAttribute('src')))) imgs.add(src);
         assert.equal(await size(), width);
         await p.locator('[data-pos="50"]').click();
@@ -60,7 +92,7 @@ process.chdir(temp);
         assert.equal(await p.locator('#openDetail').evaluate(i=>i.href),url);
         imgs.add(url.split('/').pop());
       }
-      assert.equal(imgs.size,36);
+      assert.equal(imgs.size,44);
       for (const select of await p.locator('#fields select').all()) await select.selectOption({index:1});
       const patch = await recipe();
       assert.deepEqual(patch, {plate:'transit',detail:'survey',gatherings:20,tooling:'single',paper:'oat',cover:'indigo',ribbon:'plain',route:'exposed'});
@@ -78,10 +110,12 @@ process.chdir(temp);
       }
       await p.locator('#examples button').first().click();
       assert.deepEqual(await recipe(),initial);
-      await p.locator('nav a').last().click();
+      const room=p.locator('#mx-sections [data-mx-to=roomObjects]');
+      if(!await room.isVisible())await p.click('#mx-toggle');
+      await room.click();
       assert.match(p.url(),/scenes\/inventory\/index\.html/);
       await p.close();
-      console.log(width, 'px · 16 comparisons, 8 detail views, 36 images, 8 controls, 5 examples, JSON replay and exit');
+      console.log(width, 'px · 19 comparisons, 8 detail views, 44 images, 8 controls, 5 examples, JSON replay and exit');
     }
     assert.deepEqual(errors,[]);
   } finally { await b.close(); }

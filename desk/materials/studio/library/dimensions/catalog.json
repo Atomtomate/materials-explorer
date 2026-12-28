@@ -99,8 +99,8 @@
     },
     "materials.wear": {
       "group":"Surface","component":"materials","facet":10,"label":"Shared wear",
-      "description":"Weather the shared metal and the cut and burnished areas of the hide.",
-      "affects":["hardware wear","leather edge wear","inherited housing and movement wear"],
+      "description":"Weather the shared metal, expose fibers on leather faces and fade the gold tooling on the cabinet backing.",
+      "affects":["hardware wear","leather face wear","cabinet tooling","inherited housing and movement wear"],
       "type":"number","min":0,"max":1,"step":0.01,"default":0.5
     },
     "materials.roughness": {
@@ -111,7 +111,7 @@
     },
     "materials.leather": {
       "group":"Surface","component":"materials","facet":1,"label":"Leather",
-      "description":"Choose the leather on the wrist strap or cabinet backing.",
+      "description":"Choose the leather dye for the wrist strap, cabinet backing or both Station saddles under the gauge and lamp.",
       "affects":["leather binding"],
       "type":"string","default":"saddle",
       "options":[{"value":"saddle","label":"Saddle"},{"value":"forest","label":"Forest"},{"value":"oxblood","label":"Oxblood"}]

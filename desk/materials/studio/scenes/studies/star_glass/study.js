@@ -4,6 +4,7 @@
   const byId = id => document.getElementById(id);
   const el = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
   const image = key => 'plates/' + key + '.webp';
+  const jsonURL = text => 'data:application/json;charset=utf-8,' + encodeURIComponent(text + '\n');
   const title = s => s[0].toUpperCase() + s.slice(1);
   const degrees = value => value.toFixed(1) + '°';
   const base = {readingDeg:34.6, scale:'ink', cut:'table'};
@@ -302,7 +303,20 @@
     byId('caption').textContent = on ? 'Left · ' + ref.label + '   /   Right · ' + views[current].label : views[current].name;
     byId('change').hidden = !on;
     byId('change').textContent = difference(ref.settings,views[current].settings);
+    rememberView();
   }
+  // Keep the register query and in-page anchors when sharing a comparison.
+  function rememberView(){
+    const url=new URL(location.href);
+    const comparing=compare.getAttribute('aria-pressed')==='true';
+    const state={view:current==='transit'?'':current,against:comparing?against.value:'',cut:comparing&&wipe.value!=='50'?wipe.value:''};
+    for(const [key,value] of Object.entries(state)){
+      if(value)url.searchParams.set(key,value);
+      else url.searchParams.delete(key);
+    }
+    if(url.href!==location.href)history.replaceState(null,'',url);
+  }
+  wipe.addEventListener('input',rememberView);
   compare.onclick = () => showCompare(compare.getAttribute('aria-pressed') !== 'true');
   against.onchange = () => showCompare(true);
 
@@ -334,7 +348,24 @@
   byId('current').onload = e => {
     byId('resolution').textContent = 'Cycles · ' + e.target.naturalWidth + ' px';
   };
-  select('transit');
+  const query=new URLSearchParams(location.search);
+  select(keys.includes(query.get('view'))?query.get('view'):'transit');
+  if(keys.includes(query.get('against'))&&query.get('against')!==current){
+    against.value=query.get('against');
+    const cut=Number(query.get('cut')??50);
+    if(Number.isInteger(cut)&&cut>=0&&cut<=100)wipe.value=cut;
+    wipe.oninput();
+    showCompare(true);
+  }
+  // Chromium navigates to a file: JSON link even with the download attribute.
+  // Use the active preset directly on disk, preserving the authored link over HTTP.
+  if (location.protocol === 'file:') byId('settings').onclick = event => {
+    event.preventDefault();
+    const link = document.createElement('a');
+    link.download = current + '.json';
+    link.href = jsonURL(JSON.stringify(views[current].settings,null,2));
+    link.click();
+  };
 
   const dialog = byId('editor');
   const numeric = byId('degrees');
@@ -392,7 +423,7 @@
     matching = keys.find(k => Object.entries(settings).every(([f,v]) => views[k].settings?.[f] === v));
     const json = JSON.stringify(settings,null,2);
     byId('json').textContent = json;
-    byId('download').href = 'data:application/json;charset=utf-8,' + encodeURIComponent(json + '\n');
+    byId('download').href = jsonURL(json);
     byId('match').hidden = !matching;
     byId('availability').textContent = matching ? 'Saved view · ' + views[matching].name :
       'This combination needs a new Cycles render. Save the JSON and follow the instructions below.';

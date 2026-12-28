@@ -8,7 +8,7 @@ const {search} = require('./matcher.js');
 const {existsSync} = require('node:fs');
 const {posix, join} = require('node:path');
 const own = Object.hasOwn;
-const collections = {all:'All concepts', studies:'Explorer studies',
+const collections = {all:'All concepts', studies:'Explorer studies', transport:'Light in matter',
   ...Object.fromEntries(Object.entries(sources).map(([id,s]) => [id, s.title]))};
 const ids = Object.freeze([...byId.keys()]);
 const uri = id => 'materials://concepts/' + id;
@@ -67,6 +67,24 @@ function validate(p) {
     fail('INVALID_VALUE', 'limit', 'Choose a limit from 1 to ' + limits.limit + '.');
 }
 
+// The portable editor can omit the research reader. Expand a single topic
+// only on a detail query. A research setting never becomes a host control.
+function research(id) {
+  if (!require('./library.js').bench[id] || !existsSync(join(__dirname,'transport','guide.js'))) return {};
+  const {studies, references, sections, future, cases} = require('./transport/guide.js');
+  const {section,kind,change,held,result,limit,next,refs,field,cases:applications} = studies[id];
+  const notes='concepts/transport/'+sections[section].file;
+  const open=future.filter(q=>q.via===id).map(({name,question,trial,refs})=>
+    ({name,question,trial,references:refs.map(k=>references[k])}));
+  const outdoors='scenes/tide_gate/index.html#';
+  const outdoor=existsSync(join(__dirname,'../scenes/tide_gate/index.html'))
+    ? {field:outdoors+cases[field].hash, fieldStudies:applications.map(key=>{
+      const {title,note,hash}=cases[key];
+      return {id:key,title,href:outdoors+hash,note};
+    })} : {};
+  return {research:{kind,change,held,result,limit,next,notes,...outdoor,
+    references:refs.map(k=>references[k]),...(open.length?{open}:{})}};
+}
 function detail(c) {
   const {id,description,aliases,apply,verify,prompt,check,related} = c;
   const pair = require('./comparisons.js')[id];
@@ -74,7 +92,7 @@ function detail(c) {
     ...(hasPreviews ? {uri:comparisonURI(id),href:'concepts/previews/' + id + '.webp'} : {}),
     ...(pair.images ? {subject:pair.subject, images:pair.images.map(href)} : {})};
   return {...preview(c), description, aliases, apply, verify, prompt, check, related,
-    href:'concepts/index.html#concept=' + id, comparison,
+    href:'concepts/index.html#concept=' + id, comparison, ...research(id),
     ...(c.study ? {study:{title:c.study[0],href:href(c.study[1])}} : {}),
     examples:examplesFor(id).map(key => ({id:key,title:examples[key].title,
       href:'../../../examples/constellate/index.html#' + key})),
@@ -145,7 +163,7 @@ function query(p, engine) {
   if (own(p,'id')) {
     result = detail(concept(p.id, 'id'));
   } else {
-    const {rows:pool, selection:inferred} = p.ids ? {} : search(p.q,p.collection,p.group);
+    const {rows:pool, selection:inferred} = p.ids ? {} : search(p.q,p.collection,p.group,p.limit);
     let checks;
     if (planning) {
       const selection = p.ids ? {hits:p.ids.map((id,i) => ({c:concept(id, 'ids/' + i)}))}
@@ -159,7 +177,7 @@ function query(p, engine) {
       checks = selection.checks;
     } else {
       const items = pool.slice(0, p.limit).map(preview);
-      result = {...index, count:pool.length, items};
+      result = {...index, count:inferred?.total ?? pool.length, items};
       if (inferred && items.length) {
         result.suggested = true;
         items.forEach((item,i)=>{item.matched=inferred.hits[i].matched;});

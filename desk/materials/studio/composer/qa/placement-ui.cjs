@@ -34,7 +34,7 @@ async function check(p,expected) {
   await p.locator('#placement').waitFor();
   assert.deepEqual(scene(p),expected);
   assert.equal(await p.isVisible('#instrument'),false);
-  for(const name of ['.switch [aria-current]','header [data-shelf]','footer [data-shelf]','[data-mechanism]']) {
+  for(const name of ['#mx-choices [data-mx-to=instrument]','#mx-sections [data-mx-to=instrument]','header [data-shelf]','footer [data-shelf]','[data-mechanism]']) {
     const link=new URL(await p.getAttribute(name,'href'),p.url());
     assert.deepEqual(I.fromHash(link.hash),expected.design,name+' must open the original design');
   }

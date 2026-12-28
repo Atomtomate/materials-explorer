@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landing lantern · Tide Gate</title>
+<style>
+:root { color-scheme: dark; --paper: #f1eee8; --thin: #a6bac9; --gold: #efbf7b; --wet: #82dbd6; --rule: #304357 }
+* { box-sizing: border-box }
+body { margin: 0; background: #0c1622; color: var(--paper); font: 16px/1.53 "Segoe UI", sans-serif }
+main { max-width: 1140px; padding: 48px 32px 32px; margin: auto }
+header, footer { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; flex-wrap: wrap }
+header { border-bottom: 1px solid var(--rule); padding-bottom: 18px }
+.eyebrow { color: var(--gold); letter-spacing: .14em; text-transform: uppercase; font-size: 13px; font-weight: 600 }
+h1, h2, p { margin: 0 }
+h1 { font: 42px/1.18 Georgia, serif; margin-top: 6px }
+h2 { font-size: 18px; font-weight: 550 }
+.hint { color: var(--thin); font-size: 14px; margin: 14px 0 24px }
+.views { display: grid; grid-template-columns: repeat(2, minmax(0, 520px)); justify-content: space-between; gap: 28px }
+fieldset { padding: 0; border: 0; margin: 0; min-width: 0 }
+legend { font-size: 22px; font-weight: 600; padding: 0 0 10px }
+input { position: absolute; width: 1px; height: 1px; opacity: 0; margin: 0 }
+label { display: inline-block; line-height: 34px; border: 1px solid #486077; border-radius: 4px; padding: 0 11px; margin: 0 4px 8px 0; cursor: pointer; color: var(--thin); font-size: 14px; font-weight: 550 }
+label:hover { color: white; border-color: var(--wet) }
+input:checked + label { background: var(--wet); border-color: var(--wet); color: #0a2330 }
+input:focus-visible + label { outline: 2px solid var(--gold); outline-offset: 3px }
+figure { margin: 6px 0 12px; background: #060c14; aspect-ratio: 520/176; width: 100% }
+figure img { width: 100%; height: auto; display: none }
+#n0:checked ~ figure .n0, #n1:checked ~ figure .n1, #n2:checked ~ figure .n2,
+#n3:checked ~ figure .n3, #a0:checked ~ figure .a0, #a1:checked ~ figure .a1,
+#a2:checked ~ figure .a2 { display: block }
+fieldset p { color: var(--thin); font-size: 15px; max-width: 54ch }
+strong { font-weight: 580; color: var(--paper) }
+.detail { display: grid; grid-template-columns: 1fr 384px; gap: 36px; border-top: 1px solid var(--rule); margin-top: 32px; padding-top: 26px; align-items: center }
+.detail img { display: block; width: 100%; height: auto }
+.detail p { margin-top: 10px; color: var(--thin); max-width: 57ch }
+.detail h2 { color: var(--gold) }
+footer { border-top: 1px solid var(--rule); margin-top: 26px; padding-top: 15px; color: var(--thin); font-size: 13px }
+footer nav { display: flex; gap: 22px }
+a { color: var(--wet); text-decoration-thickness: 1px; text-underline-offset: 3px }
+@media (max-width: 1010px) {
+ main { max-width: 584px; padding-top: 28px }
+ .views, .detail { grid-template-columns: minmax(0,1fr) }
+ .detail img { max-width: 384px }
+ .detail { gap: 16px }
+}
+@media (max-width: 560px) {
+ main { padding: 22px 16px }
+ h1 { font-size: 34px }
+ label { font-size: 13px; padding: 0 8px; line-height: 41px }
+}
+@media (max-width: 425px) {
+ fieldset:first-child label { width: calc(50% - 7px); text-align: center }
+ fieldset:last-child label { width: calc(33.33% - 7px); text-align: center; padding: 0 2px }
+ .fraction { display: none }
+ label[for=a2]::before { content: "⅛ " }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<p class="eyebrow">Tide Gate &nbsp; / &nbsp; Water study</p>
+<h1>Landing lantern</h1>
+</div>
+<p class="eyebrow">Model 10 &nbsp; · &nbsp; Dock eye</p>
+</header>
+<p class="hint">Select a view, then use the arrow keys to switch pictures in place. Each pair keeps the same hardware, waves and harbour lights.</p>
+<div class="views">
+<fieldset>
+<legend>Night</legend>
+<input id="n0" type="radio" name="night"><label for="n0">Grille off</label>
+<input id="n1" type="radio" name="night" checked><label for="n1">Grille on</label>
+<input id="n2" type="radio" name="night"><label for="n2">Open hood off</label>
+<input id="n3" type="radio" name="night"><label for="n3">Open hood on</label>
+<figure>
+<img class="n0" src="night-dark.webp" width="520" height="176" alt="Unpowered louvred lamp in the night harbour">
+<img class="n1" src="night-lit.webp" width="520" height="176" alt="The deeper treads turn blue through the moving water">
+<img class="n2" src="broad-night-dark.webp" width="520" height="176" alt="Night control with the first lamp unpowered">
+<img class="n3" src="broad-night-lit.webp" width="520" height="176" alt="The broad lamp brightens the vertical faces and weed">
+</figure>
+<p><strong>Follow the two deeper edges.</strong> The grille lifts the fourth tread from 40 to 72 display codes. The brighter open hood washes light over the indigo faces.</p>
+</fieldset>
+<fieldset>
+<legend>Dawn</legend>
+<input id="a0" type="radio" name="dawn"><label for="a0">Grille off</label>
+<input id="a2" type="radio" name="dawn" aria-label="One-eighth power" checked><label for="a2"><span class="fraction">One-eighth </span>power</label>
+<input id="a1" type="radio" name="dawn"><label for="a1">Full power</label>
+<figure>
+<img class="a0" src="dawn-dark.webp" width="520" height="176" alt="The existing dawn glint over the unpowered landing">
+<img class="a2" src="dawn-low.webp" width="520" height="176" alt="The same dawn sky with the inspection lamp at one-eighth power">
+<img class="a1" src="dawn-lit.webp" width="520" height="176" alt="The same dawn sun and grille with power at the opal">
+</figure>
+<p><strong>Watch the reflection and the staff.</strong> The sun streak is present with the lamp off. One-eighth power keeps a trace of blue on the lower step and leaves the staff clear.</p>
+</fieldset>
+</div>
+<section class="detail">
+<div>
+<h2>Daylight inspection</h2>
+<p>A separate underwater camera shows the steel grille in the brass hood. One milk-glass face sits 130 mm behind it. The fixture is fixed to the west side of the fourth landing.</p>
+<p>The lamp follows the existing Buoys circuit at dawn and night. In daylight the opal stays dark even if the group is enabled.</p>
+</div>
+<img src="inspection.webp" width="384" height="224" alt="The submerged hood and its metal louvres by daylight">
+</section>
+<footer>
+<p>520 × 176 crops from a 1024 × 576 frame &nbsp; · &nbsp; 40 samples &nbsp; · &nbsp; Seed 1827</p>
+<nav><a href="README.md">Findings</a><a href="reading.png">Night readings</a><a href="grille.png">Beam geometry</a></nav>
+</footer>
+</main>
+</body>
+</html>

@@ -36,7 +36,8 @@
     const p=new URLSearchParams();
     if ((opened || !includeOrigin) && current) {
       p.set('item',current.id);
-      if (host!==current.defaultHost) p.set('host',host);
+      // An omitted host resolves against the assembly filter on restore.
+      if (host!==hostFor(current,where.value)) p.set('host',host);
       if (preset) p.set('preset',preset);
     }
     if (kind) p.set('kind',kind);
@@ -55,25 +56,26 @@
   function restoreOrigin(raw, focus) {
     origin=null;
     originFocus='';
-    const home=document.querySelectorAll('.brand,.switch [aria-current]');
-    for (const a of home) a.href='browse.html';
+    const library=document.querySelector('#mx-primary [data-mx-to="library"]');
+    library.href='browse.html';
     $('cabinet').href='../index.html';
     $('instrument').href='index.html';
     $('resume').hidden=true;
-    if (!raw) return;
+    $('resume').removeAttribute('href');
+    if (raw===null) return;
     try {
-      const value=JSON.parse(raw);
-      const engine=byModel.get(value?.model);
+      const value=Instrument.parse(raw);
+      const engine=value?.model===NocturnePlacement.model?NocturnePlacement:byModel.get(value?.model);
       origin=engine.canonical(value);
       originFocus=focus || '';
       const state=new URLSearchParams({returnSpec:JSON.stringify(origin),focus:originFocus});
-      for (const a of home) a.href='browse.html#'+state;
+      library.href='browse.html#'+state;
       const params=new URLSearchParams({[engine===Cabinet?'part':'tool']:originFocus});
-      const direct=L.link(origin);
+      const direct=engine===NocturnePlacement?engine.link(origin):L.link(origin);
       $('resume').href=$(engine===Cabinet?'cabinet':'instrument').href=originFocus?direct.replace('#','?'+params+'#'):direct;
       $('resume').hidden=false;
     } catch {
-      note('The return design was invalid. Open its original file in the editor.');
+      return 'The return design was invalid. Open its original file in the editor.';
     }
   }
 
@@ -251,7 +253,7 @@
   function detail() {
     record.hidden=!current;
     document.body.classList.toggle('viewing',opened && !!current);
-    document.title=(opened && current?current.name+' · ':'')+'Design library · Nocturne';
+    document.title=(opened && current?current.name+' · ':'')+'Design library · Materials Explorer';
     for (const b of $('list').querySelectorAll('[data-id]')) b.setAttribute('aria-pressed',String(b.dataset.id===current?.id));
     if (!current) { $('detail').replaceChildren(); return; }
     const i=current, cabinetOnly=i.scope==='model-bound';
@@ -315,7 +317,8 @@
   }
   function restore() {
     const p=new URLSearchParams(location.hash.slice(1));
-    restoreOrigin(p.get('returnSpec'),p.get('focus'));
+    $('message').hidden=true;
+    const returnWarning=restoreOrigin(p.get('returnSpec'),p.get('focus'));
     query.value=(p.get('q')||'').slice(0,160);
     where.value=has(L.hostNames,p.get('assembly'))?p.get('assembly'):'';
     const id=p.get('item');
@@ -325,9 +328,10 @@
     if (!kind && !query.value && !where.value && ['material','preset'].includes(item?.kind)) kind=item.kind;
     list();
     const selected=results.find(x=>x.id===id);
+    const itemWarning=id && !selected && 'That item is unavailable with these filters.';
+    if (returnWarning || itemWarning) note([returnWarning,itemWarning].filter(Boolean).join(' '));
     if (!selected) {
       browse();
-      if (id) note('That item is unavailable with these filters.');
       return;
     }
     opened=true;

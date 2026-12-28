@@ -1,0 +1,50 @@
+{
+  "id": "signal",
+  "ready": true,
+  "status": "verified",
+  "title": "Light on the ivory tide scale",
+  "control": "Complete cut jewel with its emission set to zero.",
+  "field": "The opal facets and planar back emit ice blue at dawn and night when tideStar is enabled.",
+  "held": "The dawn pair fixes the jewel, wires, matte ivory, jetty camera rays, sun, sky, exposure, seed and 48 CUDA samples. Both bloom settings use the same field exposure.",
+  "result": "All 469 sampled ivory pixels gained blue. The mean scene-linear increase was 0.208 at 174 mm left and 0.102 at 224 mm left. Both sky patches were unchanged. In a separate masked test the prompt side went dark by 1 ms. The persistent side retained 6.18% at 60 s.",
+  "limits": "Isolated interior without the protective shell. Timing uses published decay constants with illustrative weights, colour and excitation. The field switch has no afterglow. Bloom affects only the prints.",
+  "next": "Retest the same ivory marks through the fitted shell. Check the ±373 mm pole ends at the collars, then measure the actual glass transmission at 365 nm before modelling charge.",
+  "plates": [
+    {"label":"Dawn · control","file":"plates/control.webp"},
+    {"label":"Dawn · field","file":"plates/field.webp"},
+    {"label":"Day · disabled","file":"plates/day.webp"},
+    {"label":"Bloom · 0.19","file":"plates/bloom-fine.webp"},
+    {"label":"Bloom · 0.94","file":"plates/bloom-wide.webp"},
+    {"label":"Excited upper half","file":"plates/pump.webp"},
+    {"label":"After 1 ms","file":"plates/cut.webp"},
+    {"label":"After 5 s","file":"plates/five.webp"},
+    {"label":"After 60 s","file":"plates/minute.webp"}
+  ],
+  "sources": [
+    {
+      "title": "Kuge, Yatagawa and Morishima · Planar area lights, Eq. 1",
+      "url": "https://www.jcgt.org/published/0011/01/01/paper-lowres.pdf#page=3",
+      "use": "A polygon’s projected solid angle predicts direct illumination of a matte surface."
+    },
+    {
+      "title": "Wu et al. · Blue-green afterglow, Fig. 8 and Eqs. 2–3",
+      "url": "https://www.mdpi.com/2079-4991/13/17/2457",
+      "use": "Reported response times of a Eu,Nd co-doped aluminate at 365 nm. The colour and brightness of the jewel are authored."
+    },
+    {
+      "title": "Wu et al. · Fitted prompt amplitudes in Fig. 8a",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10490405/pdf/#page=8",
+      "use": "The two prompt amplitudes give a mean lifetime of 1,149 ns. They do not determine the afterglow weights."
+    },
+    {
+      "title": "CIE International Lighting Vocabulary · Afterglow",
+      "url": "https://cie.co.at/eilvterm/17-24-024",
+      "use": "Persistence after the excitation ends."
+    },
+    {
+      "title": "Blender Manual · Glare node",
+      "url": "https://docs.blender.org/manual/en/5.0/compositing/types/filter/glare.html",
+      "use": "Bloom adds an image effect after the lighting calculation. The test uses the Blender 5.2 node."
+    }
+  ]
+}

@@ -10,6 +10,9 @@
 <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
 <link rel="stylesheet" href="../studio.css">
 <link rel="stylesheet" href="light.css">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -34,11 +37,11 @@
  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
 </defs>
 </svg>
-<header>
- <a class="brand" href="../studies.html"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Nocturne</h1><span>Lighting studies</span></a>
- <nav aria-label="Studies"><a href="contact.html">Contact shadows</a><a href="#size">Desk scale</a><a href="#sources">Lighting recipes</a><a class="back" href="../studies.html#metals">← Materials</a></nav>
+<header id="mx-context" role="group">
+  <nav class="mx-extra" aria-label="On this page"><a href="#size">Desk scale</a><a href="#sources">Lighting recipes</a><a href="../studies.html#metals">Metal studies</a></nav>
 </header>
 <main>
+ <h1 class="mx-page-title">Reflections</h1>
  <section id="bench" aria-label="Cabinet lighting comparison">
   <div class="exposure">
    <div id="viewport" tabindex="0" role="group" aria-label="Rendered cabinet. Click to magnify. Use the arrow keys to pan." aria-describedby="hint">

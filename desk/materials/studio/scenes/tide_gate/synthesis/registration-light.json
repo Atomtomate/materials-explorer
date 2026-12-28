@@ -1,0 +1,614 @@
+{
+  "grid": 80,
+  "coarseGrid": 40,
+  "ids": [
+    7,
+    9,
+    10,
+    13,
+    15,
+    16
+  ],
+  "results": {
+    "dawn-front-stock": {
+      "1024": {
+        "aligned": 1,
+        "histogram": [
+          217,
+          5052,
+          1131,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          523,
+          5117,
+          760,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.14281,
+        "coarseMean": 1.14875
+      },
+      "1600": {
+        "aligned": 1,
+        "histogram": [
+          0,
+          643,
+          3426,
+          2107,
+          224,
+          0,
+          0
+        ],
+        "eachSide": [
+          0,
+          1121,
+          3187,
+          1914,
+          178,
+          0,
+          0
+        ],
+        "mean": 2.29875,
+        "coarseMean": 2.28375
+      },
+      "png": "71cb2135cdf8526f75a79845fd69357190aaadd4cd123a49c3aa7a9a1c72f19f",
+      "receipt": "c2dc687f042dc07359761fb6478b51ffaf966dca8fb67bf5598decd63e62c8e1"
+    },
+    "dawn-front-arc": {
+      "1024": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          3,
+          224,
+          1293,
+          2409,
+          2471
+        ],
+        "eachSide": [
+          0,
+          0,
+          40,
+          548,
+          2112,
+          1941,
+          1759
+        ],
+        "mean": 5.11266,
+        "coarseMean": 5.10813
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "ea256eb8c5e79d80027b3229d9b86ee8661a5d659aee7bc3aebe74dca0d78626",
+      "receipt": "210b0c730fc3e5a4055bd0b23cb3b728a777e568517cc50f244a771c47fb53aa"
+    },
+    "dawn-left-stock": {
+      "1024": {
+        "aligned": 0,
+        "histogram": [
+          3497,
+          890,
+          2013,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          3655,
+          1142,
+          1603,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.76812,
+        "coarseMean": 0.75187
+      },
+      "1600": {
+        "aligned": 2,
+        "histogram": [
+          0,
+          517,
+          3343,
+          1702,
+          838,
+          0,
+          0
+        ],
+        "eachSide": [
+          0,
+          588,
+          3586,
+          1639,
+          587,
+          0,
+          0
+        ],
+        "mean": 2.44703,
+        "coarseMean": 2.455
+      },
+      "png": "578987ed95874e4325a43edfcd7d711fa3621ad9dd9fed4e7f6208176a35ee35",
+      "receipt": "ace23c4cd7dbc7eebd4c40d6c80ed380223a5812b59dccf6fec5347da39b30dc"
+    },
+    "dawn-left-arc": {
+      "1024": {
+        "aligned": 0,
+        "histogram": [
+          721,
+          608,
+          286,
+          115,
+          269,
+          928,
+          3473
+        ],
+        "eachSide": [
+          780,
+          766,
+          281,
+          156,
+          468,
+          938,
+          3011
+        ],
+        "mean": 4.38734,
+        "coarseMean": 4.37437
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "118a53eb91d896eeb4ed9e9ae542d1189c904a1e6e28ab2388ea87bd8ca453ea",
+      "receipt": "68fc7ec353c98a970c2445b584b4d8ed25d4e6e1356bca34bf757b4037d35f77"
+    },
+    "dawn-right-stock": {
+      "1024": {
+        "aligned": 1,
+        "histogram": [
+          2666,
+          2287,
+          1447,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          2810,
+          2382,
+          1208,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.80953,
+        "coarseMean": 0.8175
+      },
+      "1600": {
+        "aligned": 2,
+        "histogram": [
+          0,
+          1437,
+          4950,
+          13,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          0,
+          1544,
+          4856,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.7775,
+        "coarseMean": 1.77875
+      },
+      "png": "8adcb6fe6dbf39731c59a8df8803a5544186dbe90c3585e4cb5bcaa79e4d32a6",
+      "receipt": "ad56ef3014e69b5f5d9db912f6271754eea9c2d5975b1e16d32655a2d54a73a2"
+    },
+    "dawn-right-arc": {
+      "1024": {
+        "aligned": 6,
+        "histogram": [
+          156,
+          153,
+          210,
+          723,
+          797,
+          592,
+          3769
+        ],
+        "eachSide": [
+          187,
+          219,
+          776,
+          263,
+          914,
+          461,
+          3580
+        ],
+        "mean": 4.9225,
+        "coarseMean": 4.93438
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "a8d5c161a1451832309e3fcc846947e448ab7166cb3a2a85f59d77436d935477",
+      "receipt": "701e2a58dd9e4efe9c6943c9a5fc9bbe09fae4c3f967bd1d30b2fec9f6a5a2d3"
+    },
+    "day-front-stock": {
+      "1024": {
+        "aligned": 1,
+        "histogram": [
+          3057,
+          3232,
+          111,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          3972,
+          2413,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.53969,
+        "coarseMean": 0.53063
+      },
+      "1600": {
+        "aligned": 1,
+        "histogram": [
+          0,
+          2435,
+          3965,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          0,
+          2843,
+          3557,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.61953,
+        "coarseMean": 1.62688
+      },
+      "png": "57e857dee6fd83affb52288af0e5299804ca7865b3b8e05fd0a21a1774092d15",
+      "receipt": "5832a0ea689e68ccc79c377ecaf2280a44d074d123752b3f26ef9ce9308ce928"
+    },
+    "day-front-arc": {
+      "1024": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          225,
+          1315,
+          2433,
+          2427
+        ],
+        "eachSide": [
+          0,
+          0,
+          35,
+          583,
+          2164,
+          1823,
+          1795
+        ],
+        "mean": 5.10344,
+        "coarseMean": 5.09812
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "81e59ce1d309a9724172a845ba75b08e9d16f00ec54ebe45f137c52189e1bb5a",
+      "receipt": "4dd81f50211a7c26825ca82629cd167b193c12b8384500d825d0ce978580c141"
+    },
+    "day-left-stock": {
+      "1024": {
+        "aligned": 0,
+        "histogram": [
+          5061,
+          858,
+          481,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          5236,
+          1063,
+          101,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.28437,
+        "coarseMean": 0.2925
+      },
+      "1600": {
+        "aligned": 1,
+        "histogram": [
+          0,
+          2748,
+          3652,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          0,
+          3279,
+          3121,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.57062,
+        "coarseMean": 1.57187
+      },
+      "png": "4a70b25c47cc6c16950bcd1d11c3b0a3aafe3ffd1e6fc38d14f1cb94d21d7baf",
+      "receipt": "88d85e0a44da5c3c8c5367204f078fad2f6e2b00734cb594ce8db3c5d1d64320"
+    },
+    "day-left-arc": {
+      "1024": {
+        "aligned": 2,
+        "histogram": [
+          349,
+          574,
+          418,
+          68,
+          210,
+          754,
+          4027
+        ],
+        "eachSide": [
+          377,
+          955,
+          194,
+          128,
+          346,
+          897,
+          3503
+        ],
+        "mean": 4.74781,
+        "coarseMean": 4.7425
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "c56a8f6e4b96a0bc2250f7508a33ed8fc2955d7433ccc53be4078d043642c3be",
+      "receipt": "60e94ddc56e6fe3a90e196c680d4ac2c6ff6b7a9f522b6d7722022b0a5483242"
+    },
+    "day-right-stock": {
+      "1024": {
+        "aligned": 0,
+        "histogram": [
+          5931,
+          469,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          6160,
+          240,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.07328,
+        "coarseMean": 0.07687
+      },
+      "1600": {
+        "aligned": 2,
+        "histogram": [
+          0,
+          3322,
+          3078,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          0,
+          3796,
+          2604,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.48094,
+        "coarseMean": 1.48375
+      },
+      "png": "43a2e43220c3f6827f39eae43961b69cac1e664e77cc28a23a6b5d15e9386777",
+      "receipt": "cc1310266439b8d02951d43301758b4f3c8c7bf578565e5ec7521d2deddccef3"
+    },
+    "day-right-arc": {
+      "1024": {
+        "aligned": 6,
+        "histogram": [
+          99,
+          156,
+          221,
+          745,
+          824,
+          591,
+          3764
+        ],
+        "eachSide": [
+          108,
+          243,
+          787,
+          269,
+          989,
+          415,
+          3589
+        ],
+        "mean": 4.94813,
+        "coarseMean": 4.96312
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "7f27b4a4e3c63a4b12c076254908a8595422f04091f03c4285d337360eb5dac3",
+      "receipt": "0df85db1fbecb9508b46ebf620a4da7ffbe0a0ddf1f8e7b574a2eed88fc92499"
+    }
+  }
+}

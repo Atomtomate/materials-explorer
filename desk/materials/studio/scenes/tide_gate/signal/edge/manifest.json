@@ -1,0 +1,15 @@
+{
+  "README.md": "317b97d04e2572f2dfe196b273e00a683a7a9ab2523a75f4e040a5973cb3b4c4",
+  "REPLAY.md": "16fa3b06a298293c1a4cda5a96a87829983a5bd45fd64f6ec1bfc58cac1b4546",
+  "check.py": "9c906a5ce3815036459107f4c6c3c48eb900be3cfdd9fb5c50a334ab994c24f0",
+  "colour.cjs": "3dc5dd923b3a89c1a1cbc3893a25dd94c7c56a950398de427e37b7d2147dd4b6",
+  "edges.png": "1deb5fd1fe2e01661548a8ee4fb5f6b2aa02abd3d2f01c1ae71ae0d99ee7e8f7",
+  "figures.py": "ad43251afd5e86a06fb202dc6b6945502fe5d89e97f6fa78588489ff8ce86698",
+  "lock.json": "01b3cf16e12eaa9b47fceb64529000798dbd2dda824a55f04af8ae6c0e2e58ce",
+  "measure.cjs": "cf2b2a0029d4518c89ba66b862700669eb44db263f5893ff68a862778078b6ac",
+  "option.py": "a58623820b89a744e0bda70783eb48c80a07e3f487b691f4e91d330563ac8dbb",
+  "pale.py": "d4969c442a2f00b63ab8bf39891bd79a373a54f169e8541c74678dde1d8f61c8",
+  "readings.json": "3fc85c220778ada3a66e1486bc4bd9d35d44ecd9b8e65ecffbcf916cb8fd76b2",
+  "run.py": "56b998cc5a7b0a041e70921a3fcf80442add7eb85d626f710f03ffb9db150324",
+  "verify.cjs": "da9e59cbd8c0d26bd8aca3da3d7bcc50fe0ad64a6e15cc1ba39b80a104f7ebc5"
+}

@@ -1,0 +1,164 @@
+{
+  "day": {
+    "size": [
+      1024,
+      576
+    ],
+    "receipt": "c84ff2f816d3dc1c49b36dd2469d18f00e31e0b0e2f9baa7e133ec64fa9e74b8",
+    "files": {
+      "day.png": "9872d18630ce3d9a92904a4b8ba75ab714fe0b7fb62f68b3fba847cb410884be",
+      "day.exr": "2108c6c8518df6e9863ea59e93969ad5010057bad165dfaa75c92e4930e49bcc",
+      "day-Natural.exr": "b2b935d95f6dd3f386deb8ee04e5de96527ced6f8e82f9eee38e9660d79f1973",
+      "day-Star.exr": "b82e02194252072df53cdae98af68754081ff201f8806a66eae7df14bd724bd0",
+      "day-Pilot.exr": "fba3cb49e9540417fe24c4bf1aaaba5c34b04832bb2f7316f434d6c410876c28",
+      "day-Cabin.exr": "b82e02194252072df53cdae98af68754081ff201f8806a66eae7df14bd724bd0",
+      "day-Buoys.exr": "fba3cb49e9540417fe24c4bf1aaaba5c34b04832bb2f7316f434d6c410876c28",
+      "day-Beam.exr": "fba3cb49e9540417fe24c4bf1aaaba5c34b04832bb2f7316f434d6c410876c28",
+      "day-Near.exr": "fba3cb49e9540417fe24c4bf1aaaba5c34b04832bb2f7316f434d6c410876c28",
+      "day-Far.exr": "b82e02194252072df53cdae98af68754081ff201f8806a66eae7df14bd724bd0",
+      "day-Watch.exr": "b82e02194252072df53cdae98af68754081ff201f8806a66eae7df14bd724bd0"
+    },
+    "zero": [
+      "Star",
+      "Pilot",
+      "Cabin",
+      "Buoys",
+      "Beam",
+      "Near",
+      "Far",
+      "Watch"
+    ],
+    "fields": {
+      "near": {
+        "printed": -9.65625,
+        "Combined": 0.7505298,
+        "Natural": 0.7505298,
+        "Star": 0,
+        "Pilot": 0,
+        "Cabin": 0,
+        "Buoys": 0,
+        "Beam": 0,
+        "Near": 0,
+        "Far": 0,
+        "Watch": 0,
+        "fullMinusWindow": 0
+      },
+      "far": {
+        "printed": -11.7631579,
+        "Combined": 0.7699654,
+        "Natural": 0.7699654,
+        "Star": 0,
+        "Pilot": 0,
+        "Cabin": 0,
+        "Buoys": 0,
+        "Beam": 0,
+        "Near": 0,
+        "Far": 0,
+        "Watch": 0,
+        "fullMinusWindow": 0
+      }
+    }
+  },
+  "dawn": {
+    "size": [
+      1024,
+      576
+    ],
+    "receipt": "483bd541298430bac32edf06f5b230012d4045fb0f57ea4f32d0985b50e1f1c7",
+    "files": {
+      "dawn.png": "09b964ebbe0d781aa25023e9f2a8d80889044a13b8aae6ef05b37528dc3f6fe2",
+      "dawn.exr": "4e6d2dc432975be1ea1f10f8a9f425fd3290012d8b8feaf50373639f0d8d72e4",
+      "dawn-Natural.exr": "ea296ef4022c31444f927d436aac8a5ce100b01f1564e8073d7d4ea45db4c137",
+      "dawn-Star.exr": "ad661fd27f217bc53618cf15b79da50153e267e3b249929066cfd85774781deb",
+      "dawn-Pilot.exr": "4a8026f580ebbf142684d9ebd358bec3932a5c3adf390180c281607bb852490c",
+      "dawn-Cabin.exr": "06699e696c49ea498c62b09b5ddd6322fd4dd5aa963272d339866792eda56129",
+      "dawn-Buoys.exr": "03534c382f6cf8231fed4f1613137b2ce6fa594c6a86e7097c5d530cdbd4a4d5",
+      "dawn-Beam.exr": "fb46dd4d7f97ce0880ab09e201ee253cf9f953458d7f89a6434a26b268df18a2",
+      "dawn-Near.exr": "23d3c5b9be8cc4dcb9ab00d62ae3474b2786d6ebd7213782b012edd78e127a73",
+      "dawn-Far.exr": "d87c332751d4958b0aec67b79817a09336149e8192575bdda2cf332ab4f5b9d6",
+      "dawn-Watch.exr": "f7d97c4c5b07b67b07532321c1bb173cd8bdf29047f342c76aed5254ac95e585"
+    },
+    "zero": [],
+    "fields": {
+      "near": {
+        "printed": -28.59375,
+        "Combined": 0.4325203,
+        "Natural": 0.2342943,
+        "Star": 0.1952893,
+        "Pilot": 0.0028941,
+        "Cabin": 0.0000018,
+        "Buoys": 0,
+        "Beam": 0.0000323,
+        "Near": 0.0000042,
+        "Far": 0.0000029,
+        "Watch": 0.0000013,
+        "fullMinusWindow": 0.0007069
+      },
+      "far": {
+        "printed": -41.4736842,
+        "Combined": 0.331359,
+        "Natural": 0.2285988,
+        "Star": 0.1004472,
+        "Pilot": 0.0022822,
+        "Cabin": 1e-7,
+        "Buoys": 0,
+        "Beam": 0.000025,
+        "Near": 0.0000012,
+        "Far": 0.000004,
+        "Watch": 5e-7,
+        "fullMinusWindow": -0.0029389
+      }
+    }
+  },
+  "night": {
+    "size": [
+      1024,
+      576
+    ],
+    "receipt": "9123afadd5673c55928af4265e965d3a507e840c907e16f61ea5288861099545",
+    "files": {
+      "night.png": "300f3b3e3a449310c9d6e2c243e7ace7c6c253ca27cf24d0484b0dc29db95148",
+      "night.exr": "b76b7b2a80a6ee82e7ba1d06ccb28a6f70594b56ff89801bf75cdcf790c4a29f",
+      "night-Natural.exr": "2a2333696ac3039d03444d0488c3caf2e6485bb5aa31039411dd406cdd88f642",
+      "night-Star.exr": "d035cd147bab0694f3056f90929f45bcfda0a012bb27c1f846cb4106618e2a86",
+      "night-Pilot.exr": "d49f102061ac095d53ad85688e5c0bba16434ae57586c23f9b42f1aea7bb51db",
+      "night-Cabin.exr": "06005392ae4e884e24c88867b45b2d835021352cdd388c6b361b66e8a229722a",
+      "night-Buoys.exr": "4fd6952597d51f7686eb0b2c7da02932daa68eb49f1c863327340011879125bb",
+      "night-Beam.exr": "9f557c2d91f95d3a0025435511d9cebd3928e685ff6c49e7efe379e7647ba404",
+      "night-Near.exr": "33c6edfdf5a2937108f34ea86fb437ad18a66694f7d8e16d95dc6d205c5075a1",
+      "night-Far.exr": "edbe02751e22e47b50155c8f2f6e446d5b3f48b95ec947409e727a19d83db238",
+      "night-Watch.exr": "f177f38b8c07cf54c7084e723ceb19c0739e97c3e9384729e8963cd60c14a7ed"
+    },
+    "zero": [],
+    "fields": {
+      "near": {
+        "printed": 47.59375,
+        "Combined": 0.6468263,
+        "Natural": 0.4482807,
+        "Star": 0.1955267,
+        "Pilot": 0.0029711,
+        "Cabin": 0.0000055,
+        "Buoys": 0,
+        "Beam": 0.0000283,
+        "Near": 0.0000023,
+        "Far": 0.0000095,
+        "Watch": 0.0000022,
+        "fullMinusWindow": 0.0084804
+      },
+      "far": {
+        "printed": 43.8421053,
+        "Combined": 0.5466478,
+        "Natural": 0.4466514,
+        "Star": 0.0969409,
+        "Pilot": 0.0030287,
+        "Cabin": 0.0000051,
+        "Buoys": 0,
+        "Beam": 0.0000172,
+        "Near": 0.0000014,
+        "Far": 0.0000018,
+        "Watch": 0.0000014,
+        "fullMinusWindow": -0.001353
+      }
+    }
+  }
+}

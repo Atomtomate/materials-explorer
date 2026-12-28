@@ -35,17 +35,22 @@
     const inspected=primary?s:s?.findings?.[row.id];
     const accepted=s?.status==='Accepted';
     const proof=accepted&&inspected;
+    // Reviewing the lamp head need not send a sound pivot back for revision.
+    const status=!inspected?'Original':!primary&&s.status==='Revise'&&!inspected.revise?'Review':s.status;
+    const draftDetail=accepted?undefined:inspected?.score;
+    if(draftDetail!==undefined&&(!Number.isInteger(draftDetail)||draftDetail<1||draftDetail>5))
+      throw Error('Invalid draft detail for '+row.id);
     const verified=proof?proof.score:row.detail;
     if(!Number.isInteger(verified)||verified<1||verified>5)throw Error('Invalid score for '+row.id);
     const revisedIdentity=proof&&!primary?proof.revisedIdentity:undefined;
     if(revisedIdentity!==undefined&&(!revisedIdentity||Object.keys(revisedIdentity).length!==2||
         ['name','role'].some(k=>typeof revisedIdentity[k]!=='string'||!revisedIdentity[k].trim())))
       throw Error('Invalid revised identity for '+row.id);
-    return {...row,verified,primary,status:inspected?s.status:'Original',
+    return {...row,verified,primary,status,...(draftDetail===undefined?{}:{draftDetail}),
       ...(revisedIdentity?{revisedIdentity}:{}),
       userVisual:primary?s.userVisual??null:null,reviewVisual:primary?s.reviewVisual??null:null,
       study:s?.id||null,studyPath:accepted?'studies/'+s.path+'/index.html':null,
-      reason:proof?.assessment||(primary?s.assessment:row.evidence)};
+      reason:inspected?.assessment||row.evidence};
   });
   const byID=new Map(rows.map(r=>[r.id,r]));
   const parts=new Map();
@@ -69,11 +74,11 @@
   function exportRows(data){
     return csv(['ID','Group','Object','Original quantity','Importance','Original detail','Verified detail','Target',
       'Review','Role','Original construction','Latest assessment','Original source','Original native objects',
-      'User visual score /10','Approximate','Feedback date','Independent visual review /10','Design methods'],
+      'User visual score /10','Approximate','Feedback date','Independent visual review /10','Design methods','Draft detail /5'],
       data.map(r=>[r.id,r.group,r.name,r.quantity,r.importance,r.detail,r.verified,r.target,
         r.status,r.role,r.evidence,r.reason,r.source,r.parts.length,
         r.userVisual?.score,r.userVisual?.approximate,r.userVisual?.date,r.reviewVisual?.score,
-        r.primary?studies.get(r.id).methods?.map(m=>m.id).join(' '):'']));
+        r.primary?studies.get(r.id).methods?.map(m=>m.id).join(' '):'',r.draftDetail]));
   }
   function exportParts(items,source){
     const revised=source?.revised;

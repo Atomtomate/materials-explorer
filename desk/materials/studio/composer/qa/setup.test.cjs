@@ -5,6 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const http=require('node:http');
 const {once}=require('node:events');
+const {spawnSync}=require('node:child_process');
 const {download,manager}=require('../setup.cjs');
 const {sha}=require('../store.cjs');
 const {openStudio}=require('../open.cjs');
@@ -59,4 +60,26 @@ test('launcher chooses another port, serves application pages and restricts setu
   const again=await openStudio({editor:'home',port:first.server.address().port,launch:false});
   assert.equal(again.server,undefined);
   assert.equal(again.url,first.url);
+});
+
+test('the Windows launcher names Node.js only when it is missing',{skip:process.platform!=='win32'},t=>{
+  const dir=path.resolve(__dirname,'../.work');
+  fs.mkdirSync(dir,{recursive:true});
+  const temp=fs.mkdtempSync(path.join(dir,'launcher-'));
+  t.after(()=>fs.rmSync(temp,{recursive:true,force:true}));
+  const script=path.join(temp,'Open Studio.cmd');
+  fs.copyFileSync(path.resolve(__dirname,'../../Open Studio.cmd'),script);
+  fs.mkdirSync(path.join(temp,'composer'));
+  fs.writeFileSync(path.join(temp,'composer/open.cjs'),"console.error('Damaged preview');process.exitCode=1");
+  const env=Object.fromEntries(Object.entries(process.env).filter(([name])=>name.toUpperCase()!=='PATH'));
+  const system=path.join(process.env.SystemRoot,'System32');
+  const launch=(...folders)=>spawnSync('cmd.exe',['/d','/c',script,'--check'],{env:{...env,PATH:folders.join(';')},encoding:'utf8'});
+  const broken=launch(path.dirname(process.execPath),system);
+  assert.equal(broken.status,1);
+  assert.match(broken.stderr,/Damaged preview/);
+  assert.doesNotMatch(broken.stdout,/Node\.js/);
+  const missing=launch(system);
+  assert.equal(missing.status,1);
+  assert.match(missing.stdout,/needs Node\.js 22/);
+  assert.equal(missing.stderr,'');
 });

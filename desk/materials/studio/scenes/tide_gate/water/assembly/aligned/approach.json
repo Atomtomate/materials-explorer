@@ -1,0 +1,488 @@
+{
+  "countAll": 42431,
+  "staffPass": 2665,
+  "admitted": 240,
+  "inward": 68,
+  "guard": "988 <= post x <= 994, >=144 shared midface, >=72 shared full-height, 3 px crop and board edge",
+  "maximum": {
+    "hits": 10330,
+    "both": 206,
+    "strong": 94,
+    "longest": 145,
+    "strongRun": 68
+  },
+  "held": {
+    "dx": 0,
+    "dy": 0,
+    "staff": [
+      4.2,
+      4.614
+    ],
+    "plan": [
+      [
+        0.96,
+        5
+      ],
+      [
+        2.4656,
+        7.4644
+      ]
+    ],
+    "dock": {
+      "dx": 0,
+      "dy": 0,
+      "staff": [
+        990.2406,
+        485.6777
+      ],
+      "face": [
+        {
+          "first": 757.258,
+          "last": 1020.796,
+          "width": 263.5378,
+          "midFirst": 757.2523,
+          "midLast": 1020.812,
+          "midWidth": 263.5597,
+          "meanHeight": 4.172131,
+          "area": 1111.613,
+          "low": 491.7461,
+          "visible": 0.7907558
+        },
+        {
+          "first": 683.2643,
+          "last": 1020.623,
+          "width": 337.359,
+          "midFirst": 683.2586,
+          "midLast": 1020.623,
+          "midWidth": 337.3647,
+          "meanHeight": 6.234017,
+          "area": 2145.259,
+          "low": 519.4625,
+          "visible": 0.7183011
+        },
+        {
+          "first": 649.2696,
+          "last": 1020.824,
+          "width": 371.5546,
+          "midFirst": 649.2628,
+          "midLast": 1020.824,
+          "midWidth": 371.5613,
+          "meanHeight": 9.580126,
+          "area": 3652.565,
+          "low": 553.6154,
+          "visible": 0.7345409
+        },
+        {
+          "first": 612.812,
+          "last": 905.7713,
+          "width": 292.9593,
+          "midFirst": 612.8049,
+          "midLast": 943.6658,
+          "midWidth": 330.8609,
+          "meanHeight": 13.21742,
+          "area": 3947.939,
+          "low": 572.9809,
+          "visible": 0.7014366
+        }
+      ],
+      "common": 148.5133,
+      "commonMid": 186.4136,
+      "totalArea": 10857.38,
+      "minWidth": 263.5378,
+      "summedWidth": 1265.411
+    },
+    "shelf": {
+      "dx": 0,
+      "dy": 0,
+      "staff": [
+        395.7416,
+        72.33626
+      ],
+      "face": [
+        {
+          "first": 155.0256,
+          "last": 430.4038,
+          "width": 275.3782,
+          "midFirst": 154.558,
+          "midLast": 430.4038,
+          "midWidth": 275.8458,
+          "meanHeight": 7.666548,
+          "area": 2436.985,
+          "low": 74.87283,
+          "visible": 1
+        },
+        {
+          "first": 97.9616,
+          "last": 529.4357,
+          "width": 431.4741,
+          "midFirst": 96.90375,
+          "midLast": 529.4357,
+          "midWidth": 432.532,
+          "meanHeight": 11.6746,
+          "area": 5538.566,
+          "low": 122.3226,
+          "visible": 0.9806371
+        },
+        {
+          "first": 88.62355,
+          "last": 569.1879,
+          "width": 480.5644,
+          "midFirst": 86.89285,
+          "midLast": 569.1879,
+          "midWidth": 482.2951,
+          "meanHeight": 17.27595,
+          "area": 8357.587,
+          "low": 179.483,
+          "visible": 0.8963148
+        },
+        {
+          "first": 78.6572,
+          "last": 517.7179,
+          "width": 439.0607,
+          "midFirst": 76.05914,
+          "midLast": 517.7179,
+          "midWidth": 441.6588,
+          "meanHeight": 23.01717,
+          "area": 11357.13,
+          "low": 251.442,
+          "visible": 0.985634
+        }
+      ],
+      "common": 275.3782,
+      "commonMid": 275.8458,
+      "totalArea": 27690.27,
+      "minWidth": 275.3782,
+      "summedWidth": 1626.477
+    },
+    "wave": {
+      "hits": 10392,
+      "areas": [
+        885,
+        1887,
+        3188,
+        4432
+      ],
+      "both": 222,
+      "longest": 222,
+      "strong": 97,
+      "strongRun": 57,
+      "minFaceColumns": 246
+    }
+  },
+  "suggestion": {
+    "dx": -0.74,
+    "dy": -1.38,
+    "staff": [
+      3.46,
+      3.234
+    ],
+    "plan": [
+      [
+        0.22,
+        4.26
+      ],
+      [
+        1.0856,
+        6.0844
+      ]
+    ],
+    "dock": {
+      "dx": -0.74,
+      "dy": -1.38,
+      "staff": [
+        988.1783,
+        524.6419
+      ],
+      "face": [
+        {
+          "first": 718.1391,
+          "last": 1020.728,
+          "width": 302.5888,
+          "midFirst": 718.1324,
+          "midLast": 1020.751,
+          "midWidth": 302.6184,
+          "meanHeight": 5.835143,
+          "area": 1792.416,
+          "low": 532.6065,
+          "visible": 0.7820112
+        },
+        {
+          "first": 630.5436,
+          "last": 1014.523,
+          "width": 383.9791,
+          "midFirst": 630.5382,
+          "midLast": 1020.627,
+          "midWidth": 390.0892,
+          "meanHeight": 8.966729,
+          "area": 3538.587,
+          "low": 572.9283,
+          "visible": 0.703935
+        },
+        {
+          "first": null,
+          "last": null,
+          "width": 0,
+          "midFirst": 586.9651,
+          "midLast": 659.9697,
+          "midWidth": 73.0046,
+          "meanHeight": 0,
+          "area": 0,
+          "low": 0,
+          "visible": 0
+        },
+        {
+          "first": null,
+          "last": null,
+          "width": 0,
+          "midFirst": null,
+          "midLast": null,
+          "midWidth": 0,
+          "meanHeight": 0,
+          "area": 0,
+          "low": 0,
+          "visible": 0
+        }
+      ],
+      "common": 0,
+      "commonMid": 0,
+      "totalArea": 5331.003,
+      "minWidth": 0,
+      "summedWidth": 686.5679
+    },
+    "shelf": {
+      "dx": -0.74,
+      "dy": -1.38,
+      "staff": [
+        485.4238,
+        146.6498
+      ],
+      "face": [
+        {
+          "first": 179.2606,
+          "last": 518.4189,
+          "width": 339.1583,
+          "midFirst": 178.6763,
+          "midLast": 518.4189,
+          "midWidth": 339.7425,
+          "meanHeight": 10.7546,
+          "area": 4224.958,
+          "low": 148.6803,
+          "visible": 0.9893816
+        },
+        {
+          "first": 110.1124,
+          "last": 572.669,
+          "width": 462.5566,
+          "midFirst": 108.567,
+          "midLast": 572.669,
+          "midWidth": 464.102,
+          "meanHeight": 16.46097,
+          "area": 7604.651,
+          "low": 222.9832,
+          "visible": 0.7451593
+        },
+        {
+          "first": 100.2382,
+          "last": 572.5679,
+          "width": 472.3297,
+          "midFirst": 97.70633,
+          "midLast": 572.627,
+          "midWidth": 474.9206,
+          "meanHeight": 23.25724,
+          "area": 10965.19,
+          "low": 313.6425,
+          "visible": 0.6664585
+        },
+        {
+          "first": null,
+          "last": null,
+          "width": 0,
+          "midFirst": null,
+          "midLast": null,
+          "midWidth": 0,
+          "meanHeight": 0,
+          "area": 0,
+          "low": 0,
+          "visible": 0
+        }
+      ],
+      "common": 0,
+      "commonMid": 0,
+      "totalArea": 22794.79,
+      "minWidth": 0,
+      "summedWidth": 1274.045
+    },
+    "wave": {
+      "hits": 5762,
+      "areas": [
+        1508,
+        3141,
+        1113,
+        0
+      ],
+      "both": 0,
+      "longest": 0,
+      "strong": 0,
+      "strongRun": 0,
+      "minFaceColumns": 0
+    }
+  },
+  "candidate": {
+    "dx": -0.055,
+    "dy": -0.12,
+    "staff": [
+      4.145,
+      4.494
+    ],
+    "plan": [
+      [
+        0.905,
+        4.945
+      ],
+      [
+        2.3456,
+        7.3444
+      ]
+    ],
+    "dock": {
+      "dx": -0.055,
+      "dy": -0.12,
+      "staff": [
+        991.1706,
+        488.5237
+      ],
+      "face": [
+        {
+          "first": 755.1585,
+          "last": 1020.754,
+          "width": 265.5955,
+          "midFirst": 755.1526,
+          "midLast": 1020.754,
+          "midWidth": 265.6014,
+          "meanHeight": 4.283241,
+          "area": 1150.887,
+          "low": 494.5825,
+          "visible": 0.7876327
+        },
+        {
+          "first": 680.1753,
+          "last": 1020.703,
+          "width": 340.5273,
+          "midFirst": 680.1696,
+          "midLast": 1020.703,
+          "midWidth": 340.533,
+          "meanHeight": 6.415816,
+          "area": 2231.304,
+          "low": 523.2041,
+          "visible": 0.7164272
+        },
+        {
+          "first": 645.5504,
+          "last": 1020.739,
+          "width": 375.1886,
+          "midFirst": 645.5437,
+          "midLast": 1020.739,
+          "midWidth": 375.1953,
+          "meanHeight": 9.885408,
+          "area": 3808.153,
+          "low": 558.4771,
+          "visible": 0.7320425
+        },
+        {
+          "first": 608.371,
+          "last": 835.9885,
+          "width": 227.6175,
+          "midFirst": 608.3641,
+          "midLast": 917.462,
+          "midWidth": 309.098,
+          "meanHeight": 13.04774,
+          "area": 3008.192,
+          "low": 562.3714,
+          "visible": 0.5683948
+        }
+      ],
+      "common": 80.83003,
+      "commonMid": 162.3095,
+      "totalArea": 10198.54,
+      "minWidth": 227.6175,
+      "summedWidth": 1208.929
+    },
+    "shelf": {
+      "dx": -0.055,
+      "dy": -0.12,
+      "staff": [
+        402.5647,
+        77.25711
+      ],
+      "face": [
+        {
+          "first": 157.493,
+          "last": 437.1704,
+          "width": 279.6774,
+          "midFirst": 157.0188,
+          "midLast": 437.1704,
+          "midWidth": 280.1516,
+          "meanHeight": 7.877053,
+          "area": 2545.753,
+          "low": 79.80552,
+          "visible": 1
+        },
+        {
+          "first": 99.68808,
+          "last": 538.6761,
+          "width": 438.988,
+          "midFirst": 98.60241,
+          "midLast": 538.6761,
+          "midWidth": 440.0737,
+          "meanHeight": 12.01009,
+          "area": 5677.38,
+          "low": 128.8976,
+          "visible": 0.9594004
+        },
+        {
+          "first": 90.38962,
+          "last": 572.7252,
+          "width": 482.3356,
+          "midFirst": 88.61231,
+          "midLast": 572.7618,
+          "midWidth": 484.1495,
+          "meanHeight": 17.73936,
+          "area": 8545.82,
+          "low": 188.1086,
+          "visible": 0.8750781
+        },
+        {
+          "first": 80.44132,
+          "last": 528.3993,
+          "width": 447.9579,
+          "midFirst": 77.7768,
+          "midLast": 528.3993,
+          "midWidth": 450.6225,
+          "meanHeight": 23.51714,
+          "area": 11559.3,
+          "low": 262.6294,
+          "visible": 0.9612742
+        }
+      ],
+      "common": 279.6774,
+      "commonMid": 280.1516,
+      "totalArea": 28328.26,
+      "minWidth": 279.6774,
+      "summedWidth": 1648.959
+    },
+    "wave": {
+      "hits": 10278,
+      "areas": [
+        867,
+        1925,
+        3246,
+        4240
+      ],
+      "both": 199,
+      "longest": 142,
+      "strong": 91,
+      "strongRun": 68,
+      "minFaceColumns": 249
+    }
+  }
+}

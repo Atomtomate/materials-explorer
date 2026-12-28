@@ -94,6 +94,25 @@ jobs:
           curl --retry 3 --max-time 60 -fsSL "https://raw.githubusercontent.com/nodejs/node/$(node -v)/LICENSE" -o "$app/NODE-LICENSE.txt"
           pnpm --dir "$app/desk/materials/studio/composer" install --prod --frozen-lockfile --node-linker=hoisted --ignore-scripts
           "$app/node" "$app/desk/materials/studio/composer/open.cjs" --check
+      - name: Bundle the offline studies and the original Atelier collection
+        if: matrix.target == 'linux-x64' && inputs.preview != ''
+        run: |
+          set -euo pipefail
+          export STAR_GLASS_CACHE="$PWD/.work/studies"
+          out="$STAR_GLASS_CACHE/portable"
+          dist="$PWD/.work/release/dist"
+          node desk/materials/studio/scenes/trial/portable.cjs
+          node desk/materials/studio/scenes/tide_gate/bench/archive.cjs pack "$out" --draft
+          node desk/materials/studio/concepts/transport/bench/portable.cjs "$out"
+          (
+            cd "$out"
+            echo '28f7037517ee808af05383738c641695b01190bfa74f7502940e66ba2e86205e  The Tide Gate.html' | sha256sum --check
+            zip -q -1 "$dist/Scenes-and-Light.zip" 'The Star Glass.html' 'The Tide Gate.html' 'Light in matter.html'
+            unzip -tq "$dist/Scenes-and-Light.zip"
+          )
+          cd "$dist"
+          curl -fsSL --retry 3 --max-time 300 'https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.2/Star-Glass.zip' -o Star-Glass.zip
+          echo 'ab079a4fb0b8d637654afdb34698f11143e9253043043733633903836fd40d93  Star-Glass.zip' | sha256sum --check
       - name: Test local rendering, offline restart, repair and removal
         timeout-minutes: 15
         run: |
@@ -241,7 +260,7 @@ jobs:
         run: |
           cd downloads
           files=(Materials-Explorer-win32-{x64,arm64}.exe Materials-Explorer-darwin-arm64.dmg Materials-Explorer-linux-x64.AppImage renderer-{win32-x64,win32-arm64,linux-x64,darwin-arm64}.tar.gz materials-catalog.tar.gz blender-5.2.6.tar.gz LICENSE SOURCES.md THIRD_PARTY.md)
-          if [[ -n "$PREVIEW" ]]; then files+=(Materials-Explorer-win32-x64.zip); fi
+          if [[ -n "$PREVIEW" ]]; then files+=(Materials-Explorer-win32-x64.zip Scenes-and-Light.zip Star-Glass.zip); fi
           for file in "${files[@]}"; do
             test -s "$file" || { echo "Missing $file"; exit 1; }
           done

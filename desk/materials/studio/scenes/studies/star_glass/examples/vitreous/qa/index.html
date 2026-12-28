@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Star glass · The lip and the lettering</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../../../../fonts.css">
+  <link rel="stylesheet" href="../study.css">
+  <link rel="stylesheet" href="bench.css">
+  <link rel="stylesheet" href="../../../../../../../../navigation.css">
+  <script defer src="../../../../../../../../navigation.js"></script>
+  <script defer src="../../../../../../workspace.js"></script>
+  <script defer src="../../../../../inventory/study-return.js" data-item="star-glass"></script>
+  <script defer src="bench.js"></script>
+</head>
+<body>
+  <header id="mx-context" role="group">
+  <nav class="mx-extra" aria-label="On this page"><a href="#together">Both changes</a><a href="README.md">Notes</a></nav>
+</header>
+  <main class="page">
+    <div class="lead">
+      <div>
+        <p class="label">Star glass &nbsp; / &nbsp; Bench trials</p>
+        <h1>The lip and the lettering</h1>
+      </div>
+      <p>Drag the divider or switch views. On the left is the silver and glass dial from the study. On the right is the selected trial. Lighting and camera stay fixed within each pair.</p>
+    </div>
+    <section aria-label="Compare the enamel finishes">
+      <div class="row controls">
+        <div class="modes" role="group" aria-label="Inspect a feature">
+          <button data-show="lip" aria-pressed="true">Glass lip</button>
+          <button data-show="figure" aria-pressed="false">40 at 18×</button>
+          <button data-show="macro" aria-pressed="false">40 close up</button>
+          <button data-show="one" aria-pressed="false">10 close up</button>
+          <button data-show="reflection" aria-pressed="false">Polish</button>
+        </div>
+        <p class="technical" id="gate">06:15 · 32 samples</p>
+      </div>
+      <div class="stage">
+        <figure>
+          <figcaption class="row">
+            <a id="left-file" target="_blank" rel="noopener" href="../plates/flinque.webp">Rounded lip ↗</a>
+            <a id="right-file" target="_blank" rel="noopener" href="plates/vault-patch.webp">Steeper cut ↗</a>
+          </figcaption>
+          <div class="wipe" id="bench">
+            <img id="candidate" src="plates/vault-patch.webp" width="896" height="640" alt="Steeper lapped edge on blue glass.">
+            <img id="original" class="clear" src="../plates/flinque.webp" width="896" height="640" alt="The rounded glass lip above 40.">
+            <div class="hairline" aria-hidden="true"><span>↔</span></div>
+            <input id="seam" type="range" min="0" max="100" step="1" value="50" aria-label="Width of the study image on the left">
+          </div>
+          <div class="modes field" role="group" aria-label="Show a full image or divide the view">
+            <button data-seam="100">Study</button>
+            <button data-seam="50" aria-pressed="true">Split</button>
+            <button data-seam="0">Trial</button>
+          </div>
+        </figure>
+        <div class="spec" aria-live="polite">
+          <p class="label" id="kicker">01 &nbsp; / &nbsp; Reflection</p>
+          <h2 id="heading">Across the upper lip</h2>
+          <p id="observe">Follow the blue reflection just below the brass. The engraved silver, polish and lights stay the same.</p>
+          <div class="modes" id="options" role="group" aria-label="Alternative treatments"></div>
+          <p id="finding"></p>
+          <dl>
+            <dt id="unit">Cut width</dt>
+            <dd id="amount"></dd>
+            <dt>Inspection</dt>
+            <dd id="inspect"></dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="together">
+      <div class="lead">
+        <div>
+          <p class="label">Optional assembly &nbsp; / &nbsp; 34.6°</p>
+          <h2>Finer polish and recut numbers</h2>
+        </div>
+        <p>Keep the rounded lip and the warm ivory. Recut the recesses to follow the curve and reduce the ripple in the glass. The result is most visible in the warm reflection and along the upright of the 1.</p>
+      </div>
+      <div class="row controls">
+        <div class="modes" role="group" aria-label="Combined comparison">
+          <button data-result="dial" aria-pressed="true">18×</button>
+          <button data-result="phone" aria-pressed="false">Phone</button>
+          <button data-result="dawn" aria-pressed="false">First light</button>
+          <button data-result="midnight" aria-pressed="false">Midnight</button>
+          <button data-result="hours" aria-pressed="false">Day and night</button>
+          <button data-result="angle" aria-pressed="false">Reflection</button>
+          <button data-result="globe" aria-pressed="false">Globe</button>
+          <button data-result="room" aria-pressed="false">Room</button>
+        </div>
+        <p id="proof-label" class="technical">1,584 × 1,152 each</p>
+      </div>
+      <div class="pair" id="comparison">
+        <figure>
+          <figcaption class="row"><b>First dial</b><a href="../../../../../inventory/proofs/glass-scale-early.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <img width="1584" height="1152" src="../../../../../inventory/proofs/glass-scale-early.webp" alt="The flat blue dial from the first study.">
+        </figure>
+        <figure>
+          <figcaption class="row"><b>Enamel over silver</b><a href="plates/precision-dial.webp" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <img width="1584" height="1152" src="plates/precision-dial.webp" alt="The enamel dial with refitted numbers and the lighter surface ripple.">
+        </figure>
+      </div>
+      <p class="help" id="caption" role="status">The first dial is an archive image. Use Reflection to compare the two glass finishes under matched lighting.</p>
+    </section>
+    <footer class="row">
+      <a href="joint/index.html">What holds the 40?</a>
+      <a href="../index.html#matched">Coated dial and separate glass</a>
+      <a href="../index.html#trace">Measure the section</a>
+      <a href="../index.html#room">Whole instrument</a>
+      <a href="../../../index.html">Star glass studies</a>
+    </footer>
+  </main>
+</body>
+</html>

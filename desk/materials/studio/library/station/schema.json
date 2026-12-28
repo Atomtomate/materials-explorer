@@ -158,7 +158,7 @@
         "materials.wear": {
           "type": "number",
           "title": "Shared wear",
-          "description": "Weather the shared metal and the cut and burnished areas of the hide.",
+          "description": "Weather the shared metal, expose fibers on leather faces and fade the gold tooling on the cabinet backing.",
           "default": 0.5,
           "minimum": 0,
           "maximum": 1,
@@ -460,7 +460,7 @@
         "materials.leather": {
           "type": "string",
           "title": "Leather",
-          "description": "Choose the leather on the wrist strap or cabinet backing.",
+          "description": "Choose the leather dye for the wrist strap, cabinet backing or both Station saddles under the gauge and lamp.",
           "default": "saddle",
           "enum": [
             "saddle",

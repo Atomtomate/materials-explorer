@@ -10,8 +10,10 @@ const cycles=require('./cycles.cjs');
 const running=new Set();
 process.once('exit',()=>{for(const child of running)child.kill()});
 
-// The OS releases this lease when the owner dies. The CLI, stdio and HTTP servers
-// share a cache and a single Cycles slot, even if launched in different processes.
+// CLI, stdio and HTTP processes share one Cycles slot per cache. Windows
+// named pipes and Linux abstract sockets disappear when the owner exits.
+// Other platforms, including macOS, use a socket file. After a crash the
+// path can remain, so this loop retries EADDRINUSE until cancellation or cleanup.
 async function lease(signal){
   const name='nocturne-'+sha(dir).slice(0,32);
   const channel=process.platform==='win32'?'\\\\.\\pipe\\'+name:

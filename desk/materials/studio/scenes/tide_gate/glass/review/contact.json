@@ -1,0 +1,2197 @@
+{
+  "renderer": "Geometry only",
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "version": "5.2.6 LTS",
+  "frozen": {
+    "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9"
+  },
+  "shape": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+  "cases": {
+    "original": {
+      "outerTris": 21198,
+      "innerTris": 20448,
+      "minCosToRadial": 0.992138738,
+      "minCosShadingToTriangle": 0.998005445,
+      "minExteriorVertexMm": 394.8,
+      "maxExteriorVertexMm": 398.000045,
+      "closestCavityMm": 381.818205,
+      "waterVolumeMl": [
+        0.25864675,
+        0.0470162225,
+        0.447959068,
+        0.0178875532,
+        0.0339095144,
+        0.0353886981,
+        0.865942247,
+        0.142336411,
+        0.0674943091,
+        0.316754778,
+        1.27392346,
+        0.726105442,
+        0.0860523575,
+        0.386419196,
+        0.0645737415
+      ],
+      "waterCosToShading": 0.981333453,
+      "freeWaterMm": 398.298383,
+      "contactEdges": 360,
+      "waterSha256": "bb0f9eb32ff10a1682d316d6e8caba5ecce746ebce67514fe27d22b7786cb1ce",
+      "outerWaterMm": 408.099991,
+      "key": {
+        "day": {
+          "smooth": {
+            "polar": 53.5379821,
+            "azimuth": 36.0988507,
+            "xy": [
+              311.420099,
+              125.320741
+            ],
+            "sunErrorDeg": 8.53773646e-07,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.42696648
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.467532636
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.53773646e-07
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.460131227
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.36017635
+              }
+            }
+          },
+          "return": {
+            "polar": 58.7433211,
+            "azimuth": 36.2487397,
+            "xy": [
+              315.124956,
+              123.715907
+            ],
+            "sunErrorDeg": 7.10014275,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 2.67808987
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 3.6362958
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.10477858
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.56597589
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 5.46728717
+              }
+            }
+          }
+        },
+        "dawn": {
+          "smooth": {
+            "polar": 66.5732362,
+            "azimuth": 1.97281149,
+            "xy": [
+              341.035912,
+              182.624752
+            ],
+            "sunErrorDeg": 0.0,
+            "metalToEyeMm": null,
+            "metalToSunMm": 59.523,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": 61.782,
+                "halfAngleErrorDeg": 1.48497011
+              },
+              "-1": {
+                "metalToSunMm": 59.581,
+                "halfAngleErrorDeg": 0.49508022
+              },
+              "0": {
+                "metalToSunMm": 59.523,
+                "halfAngleErrorDeg": 0.0
+              },
+              "1": {
+                "metalToSunMm": 59.477,
+                "halfAngleErrorDeg": 0.495182243
+              },
+              "3": {
+                "metalToSunMm": 69.694,
+                "halfAngleErrorDeg": 1.48587185
+              }
+            }
+          },
+          "return": {
+            "polar": 66.2449847,
+            "azimuth": 6.24999848,
+            "xy": [
+              340.230018,
+              174.60668
+            ],
+            "sunErrorDeg": 2.66962803,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.8546196
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.63579404
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.60019352
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.61614066
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.79968599
+              }
+            }
+          }
+        }
+      },
+      "clearanceLowerMm": {
+        "Signal · Wind rose": 246.725609,
+        "Signal · Polar wires": 8.81820917,
+        "Signal · Tensioners": 55.7924186,
+        "Signal · Witness": 55.7798562,
+        "Signal · Tidal divisions": 56.3690822,
+        "T0 · Enamel stand": {
+          "dryMm": 2.99999665,
+          "wetMm": 90.8907306
+        },
+        "T0 · Polar mounts": {
+          "dryMm": 1.99983071,
+          "wetMm": 24.6964477
+        },
+        "T0 · Meridians": {
+          "dryMm": 12.9998381,
+          "wetMm": 17.0057022
+        },
+        "T0 · Hydraulic lines": {
+          "dryMm": 127.34363,
+          "wetMm": 143.364831
+        },
+        "T0 · Oil reader": {
+          "dryMm": 308.663463,
+          "wetMm": 358.02207
+        }
+      },
+      "outline": {
+        "rose": {
+          "Wind rose": 705
+        },
+        "flank": {
+          "Beyond": 495
+        },
+        "inside": {
+          "Wind rose": 196
+        },
+        "outside": {
+          "Beyond": 214
+        },
+        "tips": {
+          "Beyond": 439,
+          "Tensioners": 13,
+          "Tidal divisions": 13,
+          "Witness": 9
+        },
+        "canopy": {
+          "Beyond": 558
+        },
+        "ledge": {
+          "Beyond": 254,
+          "Tensioners": 1
+        }
+      },
+      "direct": {
+        "right": {
+          "scans": 151,
+          "missing": 1,
+          "single": 97,
+          "split": 53,
+          "splitProfiles": [
+            0,
+            1,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            21,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150
+          ],
+          "mostBands": 3,
+          "correct": 9,
+          "missedMarks": [
+            73,
+            78,
+            79,
+            0,
+            1,
+            7
+          ],
+          "medianDisplacementMm": 1.7712471,
+          "worstDisplacementMm": 6.54826286
+        },
+        "left": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.00351622762,
+          "worstDisplacementMm": 0.0048686522
+        }
+      },
+      "orbit": {
+        "0": {
+          "hits": 80,
+          "maxErrorMm": 0.00314545096
+        },
+        "28": {
+          "hits": 80,
+          "maxErrorMm": 0.00486636251
+        },
+        "29": {
+          "hits": 80,
+          "maxErrorMm": 0.00491275182
+        },
+        "30": {
+          "hits": 80,
+          "maxErrorMm": 1.08530107
+        },
+        "31": {
+          "hits": 80,
+          "maxErrorMm": 2.04760677
+        },
+        "32": {
+          "hits": 80,
+          "maxErrorMm": 2.77046283
+        },
+        "33": {
+          "hits": 73,
+          "maxErrorMm": 9.48874906
+        },
+        "34": {
+          "hits": 72,
+          "maxErrorMm": 9.86430278
+        },
+        "35": {
+          "hits": 71,
+          "maxErrorMm": 7.24696357
+        },
+        "36": {
+          "hits": 65,
+          "maxErrorMm": 13.6175517
+        },
+        "37": {
+          "hits": 63,
+          "maxErrorMm": 13.0927854
+        },
+        "38": {
+          "hits": 60,
+          "maxErrorMm": 14.2737642
+        },
+        "39": {
+          "hits": 59,
+          "maxErrorMm": 21.3417285
+        },
+        "40": {
+          "hits": 57,
+          "maxErrorMm": 22.0843879
+        },
+        "41": {
+          "hits": 55,
+          "maxErrorMm": 24.7360419
+        },
+        "42": {
+          "hits": 52,
+          "maxErrorMm": 22.1193587
+        },
+        "43": {
+          "hits": 50,
+          "maxErrorMm": 22.2388806
+        },
+        "44": {
+          "hits": 46,
+          "maxErrorMm": 24.7363477
+        },
+        "45": {
+          "hits": 44,
+          "maxErrorMm": 22.927026
+        }
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0
+      }
+    },
+    "plus5": {
+      "outerTris": 21198,
+      "innerTris": 20448,
+      "minCosToRadial": 0.992445686,
+      "minCosShadingToTriangle": 0.998005445,
+      "minExteriorVertexMm": 394.799986,
+      "maxExteriorVertexMm": 398.000045,
+      "closestCavityMm": 381.818205,
+      "waterVolumeMl": [
+        0.25864675,
+        0.0470162225,
+        0.447959068,
+        0.0178875532,
+        0.0339095144,
+        0.0353886981,
+        0.865942247,
+        0.142336411,
+        0.0674943091,
+        0.316754778,
+        1.27392346,
+        0.726105442,
+        0.0860523575,
+        0.386419196,
+        0.0645737415
+      ],
+      "waterCosToShading": 0.981333453,
+      "freeWaterMm": 398.298383,
+      "contactEdges": 360,
+      "waterSha256": "bb0f9eb32ff10a1682d316d6e8caba5ecce746ebce67514fe27d22b7786cb1ce",
+      "outerWaterMm": 408.099991,
+      "key": {
+        "day": {
+          "smooth": {
+            "polar": 53.5379821,
+            "azimuth": 36.0988507,
+            "xy": [
+              311.420099,
+              125.320741
+            ],
+            "sunErrorDeg": 8.53773646e-07,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.42696648
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.467532636
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.53773646e-07
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.460131227
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.36017635
+              }
+            }
+          },
+          "return": {
+            "polar": 58.7411711,
+            "azimuth": 36.2487319,
+            "xy": [
+              315.273186,
+              123.604713
+            ],
+            "sunErrorDeg": 15.6560043,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 6.71966651
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 7.5662261
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 7.99702096
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.42993343
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.29661417
+              }
+            }
+          }
+        },
+        "dawn": {
+          "smooth": {
+            "polar": 66.5732362,
+            "azimuth": 1.97281149,
+            "xy": [
+              341.035912,
+              182.624752
+            ],
+            "sunErrorDeg": 0.0,
+            "metalToEyeMm": null,
+            "metalToSunMm": 59.523,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": 61.782,
+                "halfAngleErrorDeg": 1.48497011
+              },
+              "-1": {
+                "metalToSunMm": 59.581,
+                "halfAngleErrorDeg": 0.49508022
+              },
+              "0": {
+                "metalToSunMm": 59.523,
+                "halfAngleErrorDeg": 0.0
+              },
+              "1": {
+                "metalToSunMm": 59.477,
+                "halfAngleErrorDeg": 0.495182243
+              },
+              "3": {
+                "metalToSunMm": 69.694,
+                "halfAngleErrorDeg": 1.48587185
+              }
+            }
+          },
+          "return": {
+            "polar": 66.2439968,
+            "azimuth": 6.24795379,
+            "xy": [
+              339.92954,
+              174.64602
+            ],
+            "sunErrorDeg": 7.83611333,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 10.1355499
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.66488527
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.45669413
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.26851709
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.95779354
+              }
+            }
+          }
+        }
+      },
+      "clearanceLowerMm": {
+        "Signal · Wind rose": 246.725609,
+        "Signal · Polar wires": 8.81820917,
+        "Signal · Tensioners": 55.7924186,
+        "Signal · Witness": 55.7798562,
+        "Signal · Tidal divisions": 56.3690822,
+        "T0 · Enamel stand": {
+          "dryMm": 2.99999665,
+          "wetMm": 90.8907306
+        },
+        "T0 · Polar mounts": {
+          "dryMm": 1.99983071,
+          "wetMm": 24.6964477
+        },
+        "T0 · Meridians": {
+          "dryMm": 12.9998381,
+          "wetMm": 17.0057022
+        },
+        "T0 · Hydraulic lines": {
+          "dryMm": 127.34363,
+          "wetMm": 143.364831
+        },
+        "T0 · Oil reader": {
+          "dryMm": 308.663463,
+          "wetMm": 358.02207
+        }
+      },
+      "outline": {
+        "rose": {
+          "Wind rose": 705
+        },
+        "flank": {
+          "Beyond": 495
+        },
+        "inside": {
+          "Wind rose": 196
+        },
+        "outside": {
+          "Beyond": 214
+        },
+        "tips": {
+          "Beyond": 439,
+          "Tensioners": 13,
+          "Tidal divisions": 13,
+          "Witness": 9
+        },
+        "canopy": {
+          "Beyond": 558
+        },
+        "ledge": {
+          "Beyond": 254,
+          "Tensioners": 1
+        }
+      },
+      "direct": {
+        "right": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.0014440528,
+          "worstDisplacementMm": 0.00408813577
+        },
+        "left": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.00351622762,
+          "worstDisplacementMm": 0.0048686522
+        }
+      },
+      "orbit": {
+        "0": {
+          "hits": 80,
+          "maxErrorMm": 0.00314545096
+        },
+        "28": {
+          "hits": 80,
+          "maxErrorMm": 0.00486636251
+        },
+        "29": {
+          "hits": 80,
+          "maxErrorMm": 0.00491275182
+        },
+        "30": {
+          "hits": 80,
+          "maxErrorMm": 0.00478763838
+        },
+        "31": {
+          "hits": 80,
+          "maxErrorMm": 0.00442864174
+        },
+        "32": {
+          "hits": 80,
+          "maxErrorMm": 0.00503368841
+        },
+        "33": {
+          "hits": 80,
+          "maxErrorMm": 0.00481615144
+        },
+        "34": {
+          "hits": 80,
+          "maxErrorMm": 0.00524761322
+        },
+        "35": {
+          "hits": 80,
+          "maxErrorMm": 0.0048686522
+        },
+        "36": {
+          "hits": 80,
+          "maxErrorMm": 0.720036431
+        },
+        "37": {
+          "hits": 80,
+          "maxErrorMm": 2.08554498
+        },
+        "38": {
+          "hits": 80,
+          "maxErrorMm": 3.41972278
+        },
+        "39": {
+          "hits": 76,
+          "maxErrorMm": 9.54631839
+        },
+        "40": {
+          "hits": 72,
+          "maxErrorMm": 9.32717526
+        },
+        "41": {
+          "hits": 69,
+          "maxErrorMm": 10.4951387
+        },
+        "42": {
+          "hits": 68,
+          "maxErrorMm": 15.2522074
+        },
+        "43": {
+          "hits": 64,
+          "maxErrorMm": 13.2211641
+        },
+        "44": {
+          "hits": 62,
+          "maxErrorMm": 14.4153246
+        },
+        "45": {
+          "hits": 57,
+          "maxErrorMm": 18.2262183
+        }
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50
+      }
+    },
+    "plus10": {
+      "outerTris": 21198,
+      "innerTris": 20448,
+      "minCosToRadial": 0.987558033,
+      "minCosShadingToTriangle": 0.998005445,
+      "minExteriorVertexMm": 394.799997,
+      "maxExteriorVertexMm": 398.000045,
+      "closestCavityMm": 381.818205,
+      "waterVolumeMl": [
+        0.25864675,
+        0.0470162225,
+        0.447959068,
+        0.0178875532,
+        0.0339095144,
+        0.0353886981,
+        0.865942247,
+        0.142336411,
+        0.0674943091,
+        0.316754778,
+        1.27392346,
+        0.726105442,
+        0.0860523575,
+        0.386419196,
+        0.0645737415
+      ],
+      "waterCosToShading": 0.981333453,
+      "freeWaterMm": 398.298383,
+      "contactEdges": 360,
+      "waterSha256": "bb0f9eb32ff10a1682d316d6e8caba5ecce746ebce67514fe27d22b7786cb1ce",
+      "outerWaterMm": 408.099991,
+      "key": {
+        "day": {
+          "smooth": {
+            "polar": 53.5379821,
+            "azimuth": 36.0988507,
+            "xy": [
+              311.420099,
+              125.320741
+            ],
+            "sunErrorDeg": 8.53773646e-07,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.42696648
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.467532636
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.53773646e-07
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.460131227
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.36017635
+              }
+            }
+          },
+          "return": {
+            "polar": 58.743956,
+            "azimuth": 36.2499954,
+            "xy": [
+              315.422593,
+              123.491128
+            ],
+            "sunErrorDeg": 9.41909052,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 3.80756938
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.38498535
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 4.72706715
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 5.09212775
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 5.86645323
+              }
+            }
+          }
+        },
+        "dawn": {
+          "smooth": {
+            "polar": 66.5732362,
+            "azimuth": 1.97281149,
+            "xy": [
+              341.035912,
+              182.624752
+            ],
+            "sunErrorDeg": 0.0,
+            "metalToEyeMm": null,
+            "metalToSunMm": 59.523,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": 61.782,
+                "halfAngleErrorDeg": 1.48497011
+              },
+              "-1": {
+                "metalToSunMm": 59.581,
+                "halfAngleErrorDeg": 0.49508022
+              },
+              "0": {
+                "metalToSunMm": 59.523,
+                "halfAngleErrorDeg": 0.0
+              },
+              "1": {
+                "metalToSunMm": 59.477,
+                "halfAngleErrorDeg": 0.495182243
+              },
+              "3": {
+                "metalToSunMm": 69.694,
+                "halfAngleErrorDeg": 1.48587185
+              }
+            }
+          },
+          "return": {
+            "polar": 66.2409212,
+            "azimuth": 6.24798669,
+            "xy": [
+              339.625699,
+              174.681322
+            ],
+            "sunErrorDeg": 9.27282033,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.7583437
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.02229903
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.18865068
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.37658443
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.81266666
+              }
+            }
+          }
+        }
+      },
+      "clearanceLowerMm": {
+        "Signal · Wind rose": 246.725609,
+        "Signal · Polar wires": 8.81820917,
+        "Signal · Tensioners": 55.7924186,
+        "Signal · Witness": 55.7798562,
+        "Signal · Tidal divisions": 56.3690822,
+        "T0 · Enamel stand": {
+          "dryMm": 2.99999665,
+          "wetMm": 90.8907306
+        },
+        "T0 · Polar mounts": {
+          "dryMm": 1.99983071,
+          "wetMm": 24.6964477
+        },
+        "T0 · Meridians": {
+          "dryMm": 12.9998381,
+          "wetMm": 17.0057022
+        },
+        "T0 · Hydraulic lines": {
+          "dryMm": 127.34363,
+          "wetMm": 143.364831
+        },
+        "T0 · Oil reader": {
+          "dryMm": 308.663463,
+          "wetMm": 358.02207
+        }
+      },
+      "outline": {
+        "rose": {
+          "Wind rose": 705
+        },
+        "flank": {
+          "Beyond": 495
+        },
+        "inside": {
+          "Wind rose": 196
+        },
+        "outside": {
+          "Beyond": 214
+        },
+        "tips": {
+          "Beyond": 439,
+          "Tensioners": 13,
+          "Tidal divisions": 13,
+          "Witness": 9
+        },
+        "canopy": {
+          "Beyond": 558
+        },
+        "ledge": {
+          "Beyond": 254,
+          "Tensioners": 1
+        }
+      },
+      "direct": {
+        "right": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.0014440528,
+          "worstDisplacementMm": 0.00408813577
+        },
+        "left": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.00351622762,
+          "worstDisplacementMm": 0.0048686522
+        }
+      },
+      "orbit": {
+        "0": {
+          "hits": 80,
+          "maxErrorMm": 0.00314545096
+        },
+        "28": {
+          "hits": 80,
+          "maxErrorMm": 0.00486636251
+        },
+        "29": {
+          "hits": 80,
+          "maxErrorMm": 0.00491275182
+        },
+        "30": {
+          "hits": 80,
+          "maxErrorMm": 0.00478763838
+        },
+        "31": {
+          "hits": 80,
+          "maxErrorMm": 0.00442864174
+        },
+        "32": {
+          "hits": 80,
+          "maxErrorMm": 0.00503368841
+        },
+        "33": {
+          "hits": 80,
+          "maxErrorMm": 0.00481615144
+        },
+        "34": {
+          "hits": 80,
+          "maxErrorMm": 0.00524761322
+        },
+        "35": {
+          "hits": 80,
+          "maxErrorMm": 0.0048686522
+        },
+        "36": {
+          "hits": 80,
+          "maxErrorMm": 0.0051241818
+        },
+        "37": {
+          "hits": 80,
+          "maxErrorMm": 0.0050580938
+        },
+        "38": {
+          "hits": 80,
+          "maxErrorMm": 0.00451476232
+        },
+        "39": {
+          "hits": 80,
+          "maxErrorMm": 0.00558734609
+        },
+        "40": {
+          "hits": 80,
+          "maxErrorMm": 0.00434628656
+        },
+        "41": {
+          "hits": 80,
+          "maxErrorMm": 0.00498996836
+        },
+        "42": {
+          "hits": 80,
+          "maxErrorMm": 0.0971685164
+        },
+        "43": {
+          "hits": 80,
+          "maxErrorMm": 1.38064038
+        },
+        "44": {
+          "hits": 80,
+          "maxErrorMm": 2.69667903
+        },
+        "45": {
+          "hits": 79,
+          "maxErrorMm": 3.96182229
+        }
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 60,
+        "suppressedVertices": 6,
+        "coatedCapDeg": 50
+      }
+    },
+    "pick-ar": {
+      "outerTris": 21198,
+      "innerTris": 20448,
+      "minCosToRadial": 0.992445686,
+      "minCosShadingToTriangle": 0.998005445,
+      "minExteriorVertexMm": 394.799986,
+      "maxExteriorVertexMm": 398.000045,
+      "closestCavityMm": 381.818205,
+      "waterVolumeMl": [
+        0.25864675,
+        0.0470162225,
+        0.447959068,
+        0.0178875532,
+        0.0339095144,
+        0.0353886981,
+        0.865942247,
+        0.142336411,
+        0.0674943091,
+        0.316754778,
+        1.27392346,
+        0.726105442,
+        0.0860523575,
+        0.386419196,
+        0.0645737415
+      ],
+      "waterCosToShading": 0.981333453,
+      "freeWaterMm": 398.298383,
+      "contactEdges": 360,
+      "waterSha256": "bb0f9eb32ff10a1682d316d6e8caba5ecce746ebce67514fe27d22b7786cb1ce",
+      "outerWaterMm": 408.099991,
+      "key": {
+        "day": {
+          "smooth": {
+            "polar": 53.5379821,
+            "azimuth": 36.0988507,
+            "xy": [
+              311.420099,
+              125.320741
+            ],
+            "sunErrorDeg": 8.53773646e-07,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.42696648
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.467532636
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.53773646e-07
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.460131227
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.36017635
+              }
+            }
+          },
+          "return": {
+            "polar": 58.7411711,
+            "azimuth": 36.2487319,
+            "xy": [
+              315.273186,
+              123.604713
+            ],
+            "sunErrorDeg": 15.6560043,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 6.71966651
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 7.5662261
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 7.99702096
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.42993343
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.29661417
+              }
+            }
+          }
+        },
+        "dawn": {
+          "smooth": {
+            "polar": 66.5732362,
+            "azimuth": 1.97281149,
+            "xy": [
+              341.035912,
+              182.624752
+            ],
+            "sunErrorDeg": 0.0,
+            "metalToEyeMm": null,
+            "metalToSunMm": 59.523,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": 61.782,
+                "halfAngleErrorDeg": 1.48497011
+              },
+              "-1": {
+                "metalToSunMm": 59.581,
+                "halfAngleErrorDeg": 0.49508022
+              },
+              "0": {
+                "metalToSunMm": 59.523,
+                "halfAngleErrorDeg": 0.0
+              },
+              "1": {
+                "metalToSunMm": 59.477,
+                "halfAngleErrorDeg": 0.495182243
+              },
+              "3": {
+                "metalToSunMm": 69.694,
+                "halfAngleErrorDeg": 1.48587185
+              }
+            }
+          },
+          "return": {
+            "polar": 66.2439968,
+            "azimuth": 6.24795379,
+            "xy": [
+              339.92954,
+              174.64602
+            ],
+            "sunErrorDeg": 7.83611333,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 10.1355499
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.66488527
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.45669413
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.26851709
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.95779354
+              }
+            }
+          }
+        }
+      },
+      "clearanceLowerMm": {
+        "Signal · Wind rose": 246.725609,
+        "Signal · Polar wires": 8.81820917,
+        "Signal · Tensioners": 55.7924186,
+        "Signal · Witness": 55.7798562,
+        "Signal · Tidal divisions": 56.3690822,
+        "T0 · Enamel stand": {
+          "dryMm": 2.99999665,
+          "wetMm": 90.8907306
+        },
+        "T0 · Polar mounts": {
+          "dryMm": 1.99983071,
+          "wetMm": 24.6964477
+        },
+        "T0 · Meridians": {
+          "dryMm": 12.9998381,
+          "wetMm": 17.0057022
+        },
+        "T0 · Hydraulic lines": {
+          "dryMm": 127.34363,
+          "wetMm": 143.364831
+        },
+        "T0 · Oil reader": {
+          "dryMm": 308.663463,
+          "wetMm": 358.02207
+        }
+      },
+      "outline": {
+        "rose": {
+          "Wind rose": 705
+        },
+        "flank": {
+          "Beyond": 495
+        },
+        "inside": {
+          "Wind rose": 196
+        },
+        "outside": {
+          "Beyond": 214
+        },
+        "tips": {
+          "Beyond": 439,
+          "Tensioners": 13,
+          "Tidal divisions": 13,
+          "Witness": 9
+        },
+        "canopy": {
+          "Beyond": 558
+        },
+        "ledge": {
+          "Beyond": 254,
+          "Tensioners": 1
+        }
+      },
+      "direct": {
+        "right": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.0014440528,
+          "worstDisplacementMm": 0.00408813577
+        },
+        "left": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.00351622762,
+          "worstDisplacementMm": 0.0048686522
+        }
+      },
+      "orbit": {
+        "0": {
+          "hits": 80,
+          "maxErrorMm": 0.00314545096
+        },
+        "28": {
+          "hits": 80,
+          "maxErrorMm": 0.00486636251
+        },
+        "29": {
+          "hits": 80,
+          "maxErrorMm": 0.00491275182
+        },
+        "30": {
+          "hits": 80,
+          "maxErrorMm": 0.00478763838
+        },
+        "31": {
+          "hits": 80,
+          "maxErrorMm": 0.00442864174
+        },
+        "32": {
+          "hits": 80,
+          "maxErrorMm": 0.00503368841
+        },
+        "33": {
+          "hits": 80,
+          "maxErrorMm": 0.00481615144
+        },
+        "34": {
+          "hits": 80,
+          "maxErrorMm": 0.00524761322
+        },
+        "35": {
+          "hits": 80,
+          "maxErrorMm": 0.0048686522
+        },
+        "36": {
+          "hits": 80,
+          "maxErrorMm": 0.720036431
+        },
+        "37": {
+          "hits": 80,
+          "maxErrorMm": 2.08554498
+        },
+        "38": {
+          "hits": 80,
+          "maxErrorMm": 3.41972278
+        },
+        "39": {
+          "hits": 76,
+          "maxErrorMm": 9.54631839
+        },
+        "40": {
+          "hits": 72,
+          "maxErrorMm": 9.32717526
+        },
+        "41": {
+          "hits": 69,
+          "maxErrorMm": 10.4951387
+        },
+        "42": {
+          "hits": 68,
+          "maxErrorMm": 15.2522074
+        },
+        "43": {
+          "hits": 64,
+          "maxErrorMm": 13.2211641
+        },
+        "44": {
+          "hits": 62,
+          "maxErrorMm": 14.4153246
+        },
+        "45": {
+          "hits": 57,
+          "maxErrorMm": 18.2262183
+        }
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0
+      }
+    },
+    "finish-cut": {
+      "outerTris": 21198,
+      "innerTris": 20448,
+      "minCosToRadial": 0.983226123,
+      "minCosShadingToTriangle": 0.994541629,
+      "minExteriorVertexMm": 394.799986,
+      "maxExteriorVertexMm": 398.000045,
+      "closestCavityMm": 381.818205,
+      "waterVolumeMl": [
+        0.25864675,
+        0.0470162225,
+        0.447959068,
+        0.0178875532,
+        0.0339095144,
+        0.0353886981,
+        0.865942247,
+        0.142336411,
+        0.0674943091,
+        0.316754778,
+        1.27392346,
+        0.726105442,
+        0.0860523575,
+        0.386419196,
+        0.0645737415
+      ],
+      "waterCosToShading": 0.981333453,
+      "freeWaterMm": 398.298383,
+      "contactEdges": 360,
+      "waterSha256": "bb0f9eb32ff10a1682d316d6e8caba5ecce746ebce67514fe27d22b7786cb1ce",
+      "outerWaterMm": 408.099991,
+      "key": {
+        "day": {
+          "smooth": {
+            "polar": 53.5379821,
+            "azimuth": 36.0988507,
+            "xy": [
+              311.420099,
+              125.320741
+            ],
+            "sunErrorDeg": 8.53773646e-07,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.42696648
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.467532636
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.53773646e-07
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.460131227
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.36017635
+              }
+            }
+          },
+          "return": {
+            "polar": 58.7464517,
+            "azimuth": 36.249994,
+            "xy": [
+              315.143618,
+              123.700006
+            ],
+            "sunErrorDeg": 0.153259857,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.33564108
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.373831112
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.0955521704
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.556013912
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.45736306
+              }
+            }
+          }
+        },
+        "dawn": {
+          "smooth": {
+            "polar": 66.5732362,
+            "azimuth": 1.97281149,
+            "xy": [
+              341.035912,
+              182.624752
+            ],
+            "sunErrorDeg": 0.0,
+            "metalToEyeMm": null,
+            "metalToSunMm": 59.523,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": 61.782,
+                "halfAngleErrorDeg": 1.48497011
+              },
+              "-1": {
+                "metalToSunMm": 59.581,
+                "halfAngleErrorDeg": 0.49508022
+              },
+              "0": {
+                "metalToSunMm": 59.523,
+                "halfAngleErrorDeg": 0.0
+              },
+              "1": {
+                "metalToSunMm": 59.477,
+                "halfAngleErrorDeg": 0.495182243
+              },
+              "3": {
+                "metalToSunMm": 69.694,
+                "halfAngleErrorDeg": 1.48587185
+              }
+            }
+          },
+          "return": {
+            "polar": 66.2478348,
+            "azimuth": 6.25253765,
+            "xy": [
+              339.882859,
+              174.643981
+            ],
+            "sunErrorDeg": 0.097398246,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.52729562
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.538856091
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.0938092242
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.46995139
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.45854646
+              }
+            }
+          }
+        }
+      },
+      "clearanceLowerMm": {
+        "Signal · Wind rose": 246.725609,
+        "Signal · Polar wires": 8.81820917,
+        "Signal · Tensioners": 55.7924186,
+        "Signal · Witness": 55.7798562,
+        "Signal · Tidal divisions": 56.3690822,
+        "T0 · Enamel stand": {
+          "dryMm": 2.99999665,
+          "wetMm": 90.8907306
+        },
+        "T0 · Polar mounts": {
+          "dryMm": 1.99983071,
+          "wetMm": 24.6964477
+        },
+        "T0 · Meridians": {
+          "dryMm": 12.9998381,
+          "wetMm": 17.0057022
+        },
+        "T0 · Hydraulic lines": {
+          "dryMm": 127.34363,
+          "wetMm": 143.364831
+        },
+        "T0 · Oil reader": {
+          "dryMm": 308.663463,
+          "wetMm": 358.02207
+        }
+      },
+      "outline": {
+        "rose": {
+          "Wind rose": 705
+        },
+        "flank": {
+          "Beyond": 495
+        },
+        "inside": {
+          "Wind rose": 196
+        },
+        "outside": {
+          "Beyond": 214
+        },
+        "tips": {
+          "Beyond": 439,
+          "Tensioners": 13,
+          "Tidal divisions": 13,
+          "Witness": 9
+        },
+        "canopy": {
+          "Beyond": 558
+        },
+        "ledge": {
+          "Beyond": 254,
+          "Tensioners": 1
+        }
+      },
+      "direct": {
+        "right": {
+          "scans": 151,
+          "missing": 0,
+          "single": 128,
+          "split": 23,
+          "splitProfiles": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            68,
+            69
+          ],
+          "mostBands": 3,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.0014440528,
+          "worstDisplacementMm": 0.00408813577
+        },
+        "left": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.00351622762,
+          "worstDisplacementMm": 0.0048686522
+        }
+      },
+      "orbit": {
+        "0": {
+          "hits": 80,
+          "maxErrorMm": 0.00314545096
+        },
+        "28": {
+          "hits": 80,
+          "maxErrorMm": 0.00486636251
+        },
+        "29": {
+          "hits": 80,
+          "maxErrorMm": 0.00491275182
+        },
+        "30": {
+          "hits": 80,
+          "maxErrorMm": 0.00478763838
+        },
+        "31": {
+          "hits": 80,
+          "maxErrorMm": 0.00442864174
+        },
+        "32": {
+          "hits": 80,
+          "maxErrorMm": 0.00503368841
+        },
+        "33": {
+          "hits": 80,
+          "maxErrorMm": 0.00481615144
+        },
+        "34": {
+          "hits": 80,
+          "maxErrorMm": 0.00524761322
+        },
+        "35": {
+          "hits": 80,
+          "maxErrorMm": 0.0048686522
+        },
+        "36": {
+          "hits": 80,
+          "maxErrorMm": 0.81725218
+        },
+        "37": {
+          "hits": 80,
+          "maxErrorMm": 2.17205868
+        },
+        "38": {
+          "hits": 79,
+          "maxErrorMm": 3.51539471
+        },
+        "39": {
+          "hits": 75,
+          "maxErrorMm": 29.6919797
+        },
+        "40": {
+          "hits": 71,
+          "maxErrorMm": 26.5392331
+        },
+        "41": {
+          "hits": 68,
+          "maxErrorMm": 23.4734636
+        },
+        "42": {
+          "hits": 67,
+          "maxErrorMm": 14.5386068
+        },
+        "43": {
+          "hits": 64,
+          "maxErrorMm": 16.8759878
+        },
+        "44": {
+          "hits": 62,
+          "maxErrorMm": 19.322624
+        },
+        "45": {
+          "hits": 57,
+          "maxErrorMm": 21.7853467
+        }
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.24,
+        "bevelPairs": 8,
+        "bevels": 16,
+        "bevelRoughness": 0.12
+      }
+    },
+    "trim-clear": {
+      "outerTris": 21198,
+      "innerTris": 20448,
+      "minCosToRadial": 0.985958136,
+      "minCosShadingToTriangle": 0.994541629,
+      "minExteriorVertexMm": 394.799986,
+      "maxExteriorVertexMm": 398.000045,
+      "closestCavityMm": 381.818205,
+      "waterVolumeMl": [
+        0.25864675,
+        0.0470162225,
+        0.447959068,
+        0.0178875532,
+        0.0339095144,
+        0.0353886981,
+        0.865942247,
+        0.142336411,
+        0.0674943091,
+        0.316754778,
+        1.27392346,
+        0.726105442,
+        0.0860523575,
+        0.386419196,
+        0.0645737415
+      ],
+      "waterCosToShading": 0.981333453,
+      "freeWaterMm": 398.298383,
+      "contactEdges": 360,
+      "waterSha256": "bb0f9eb32ff10a1682d316d6e8caba5ecce746ebce67514fe27d22b7786cb1ce",
+      "outerWaterMm": 408.099991,
+      "key": {
+        "day": {
+          "smooth": {
+            "polar": 53.5379821,
+            "azimuth": 36.0988507,
+            "xy": [
+              311.420099,
+              125.320741
+            ],
+            "sunErrorDeg": 8.53773646e-07,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.42696648
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.467532636
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.53773646e-07
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.460131227
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.36017635
+              }
+            }
+          },
+          "return": {
+            "polar": 58.7411711,
+            "azimuth": 36.2487319,
+            "xy": [
+              315.273186,
+              123.604713
+            ],
+            "sunErrorDeg": 15.6560043,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 6.71966651
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 7.5662261
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 7.99702096
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 8.42993343
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 9.29661417
+              }
+            }
+          }
+        },
+        "dawn": {
+          "smooth": {
+            "polar": 66.5732362,
+            "azimuth": 1.97281149,
+            "xy": [
+              341.035912,
+              182.624752
+            ],
+            "sunErrorDeg": 0.0,
+            "metalToEyeMm": null,
+            "metalToSunMm": 59.523,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": 61.782,
+                "halfAngleErrorDeg": 1.48497011
+              },
+              "-1": {
+                "metalToSunMm": 59.581,
+                "halfAngleErrorDeg": 0.49508022
+              },
+              "0": {
+                "metalToSunMm": 59.523,
+                "halfAngleErrorDeg": 0.0
+              },
+              "1": {
+                "metalToSunMm": 59.477,
+                "halfAngleErrorDeg": 0.495182243
+              },
+              "3": {
+                "metalToSunMm": 69.694,
+                "halfAngleErrorDeg": 1.48587185
+              }
+            }
+          },
+          "return": {
+            "polar": 66.2478348,
+            "azimuth": 6.25253765,
+            "xy": [
+              339.882859,
+              174.643981
+            ],
+            "sunErrorDeg": 0.097398246,
+            "metalToEyeMm": null,
+            "metalToSunMm": null,
+            "azimuthOffset": {
+              "-3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.52729562
+              },
+              "-1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.538856091
+              },
+              "0": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.0938092242
+              },
+              "1": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 0.46995139
+              },
+              "3": {
+                "metalToSunMm": null,
+                "halfAngleErrorDeg": 1.45854646
+              }
+            }
+          }
+        }
+      },
+      "clearanceLowerMm": {
+        "Signal · Wind rose": 246.725609,
+        "Signal · Polar wires": 8.81820917,
+        "Signal · Tensioners": 55.7924186,
+        "Signal · Witness": 55.7798562,
+        "Signal · Tidal divisions": 56.3690822,
+        "T0 · Enamel stand": {
+          "dryMm": 2.99999665,
+          "wetMm": 90.8907306
+        },
+        "T0 · Polar mounts": {
+          "dryMm": 1.99983071,
+          "wetMm": 24.6964477
+        },
+        "T0 · Meridians": {
+          "dryMm": 12.9998381,
+          "wetMm": 17.0057022
+        },
+        "T0 · Hydraulic lines": {
+          "dryMm": 127.34363,
+          "wetMm": 143.364831
+        },
+        "T0 · Oil reader": {
+          "dryMm": 308.663463,
+          "wetMm": 358.02207
+        }
+      },
+      "outline": {
+        "rose": {
+          "Wind rose": 705
+        },
+        "flank": {
+          "Beyond": 495
+        },
+        "inside": {
+          "Wind rose": 196
+        },
+        "outside": {
+          "Beyond": 214
+        },
+        "tips": {
+          "Beyond": 439,
+          "Tensioners": 13,
+          "Tidal divisions": 13,
+          "Witness": 9
+        },
+        "canopy": {
+          "Beyond": 558
+        },
+        "ledge": {
+          "Beyond": 254,
+          "Tensioners": 1
+        }
+      },
+      "direct": {
+        "right": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.0014440528,
+          "worstDisplacementMm": 0.00408813577
+        },
+        "left": {
+          "scans": 151,
+          "missing": 0,
+          "single": 151,
+          "split": 0,
+          "splitProfiles": [],
+          "mostBands": 1,
+          "correct": 15,
+          "missedMarks": [],
+          "medianDisplacementMm": 0.00351622762,
+          "worstDisplacementMm": 0.0048686522
+        }
+      },
+      "orbit": {
+        "0": {
+          "hits": 80,
+          "maxErrorMm": 0.00314545096
+        },
+        "28": {
+          "hits": 80,
+          "maxErrorMm": 0.00486636251
+        },
+        "29": {
+          "hits": 80,
+          "maxErrorMm": 0.00491275182
+        },
+        "30": {
+          "hits": 80,
+          "maxErrorMm": 0.00478763838
+        },
+        "31": {
+          "hits": 80,
+          "maxErrorMm": 0.00442864174
+        },
+        "32": {
+          "hits": 80,
+          "maxErrorMm": 0.00503368841
+        },
+        "33": {
+          "hits": 80,
+          "maxErrorMm": 0.00481615144
+        },
+        "34": {
+          "hits": 80,
+          "maxErrorMm": 0.00524761322
+        },
+        "35": {
+          "hits": 80,
+          "maxErrorMm": 0.0048686522
+        },
+        "36": {
+          "hits": 80,
+          "maxErrorMm": 0.720036431
+        },
+        "37": {
+          "hits": 80,
+          "maxErrorMm": 2.08554498
+        },
+        "38": {
+          "hits": 80,
+          "maxErrorMm": 3.41972278
+        },
+        "39": {
+          "hits": 76,
+          "maxErrorMm": 9.54631839
+        },
+        "40": {
+          "hits": 72,
+          "maxErrorMm": 9.32717526
+        },
+        "41": {
+          "hits": 69,
+          "maxErrorMm": 10.4951387
+        },
+        "42": {
+          "hits": 68,
+          "maxErrorMm": 15.2522074
+        },
+        "43": {
+          "hits": 64,
+          "maxErrorMm": 13.2211641
+        },
+        "44": {
+          "hits": 62,
+          "maxErrorMm": 14.4153246
+        },
+        "45": {
+          "hits": 57,
+          "maxErrorMm": 18.2262183
+        }
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0,
+        "bevels": 8,
+        "bevelRoughness": 0.12
+      }
+    }
+  }
+}

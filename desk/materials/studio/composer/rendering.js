@@ -54,7 +54,8 @@
     bar.hidden=!pending();
     if(state.progress)bar.value=state.progress;else bar.removeAttribute('value');
     const key=[state.stage,state.installed,state.ready,state.managed].join('/');
-    if(actions.dataset.mode===key)return;
+    // Keep controls stable during local progress polls. Offline links depend on the design at each opening.
+    if(local&&actions.dataset.mode===key)return;
     actions.dataset.mode=key;
     actions.replaceChildren();
     function button(text,action){
@@ -78,10 +79,15 @@
           if(response.ok){clearTimeout(timer);dialog.close();home.querySelector('small').textContent='The app has closed. Reopen it to continue.';home.querySelector('button').hidden=true}
         });
       }else{
-        if(!local&&link)anchor('Continue with this design',link());
+        if(!local&&link){
+          const target=new URL(link());
+          message.textContent='Open Materials Explorer first. Continue only if the app’s address bar shows '+target.host+
+            '. If the address differs, save this design as JSON and open the file in the app.';
+          anchor('Continue with this design',target.href);
+        }
         anchor('Setup guide',new URL('docs/getting-started.html',base));
       }
-      if(local)button('Check again',()=>request(state.managed||state.stage!=='error'?'check':undefined));
+      if(local)button('Check again',()=>request('check'));
     }
     button('Close',()=>dialog.close());
   }
@@ -94,8 +100,8 @@
       dialog.innerHTML='<h2 id="renderer-title">Local rendering</h2><p role="status"></p><progress max="100"></progress><small></small><div></div>';
       document.body.append(dialog);
     }
-    dialog.showModal();
     paint();
+    dialog.showModal();
     request();
   }
   window.Rendering={get ready(){return !!state.ready},show,label};

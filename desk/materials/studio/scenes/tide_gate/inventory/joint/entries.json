@@ -1,0 +1,50 @@
+{
+  "star": {
+    "change": "The signal study replaces the centre with a prism construction."
+  },
+  "crown": {
+    "change": "The glass study keeps the wet shell and changes the shoulder cut to start 55° from the pole."
+  },
+  "facets": {
+    "change": "The shoulder study applies 24 cuts to the outer profile from 55°."
+  },
+  "rails": {
+    "name": "Reflector cartridges",
+    "quantity": "2 sets",
+    "change": "An arc, two edges and a spine take the place of each straight pilot strip and reflector."
+  },
+  "scale": {
+    "quantity": "21 marks",
+    "change": "Twenty-one ink divisions cross an opal level rule. This version omits the two witness strips."
+  },
+  "sea": {
+    "change": "The shoal test adjusts water absorption and scattering along with the shelf geometry."
+  },
+  "treads": {
+    "change": "The flight changes its skew and tread positions. The second tread remains 350 mm below mean water."
+  },
+  "mosaic": {
+    "quantity": "128 tiles and 128 edge blocks",
+    "change": "A second course of dark blocks runs along four stair edges."
+  },
+  "eelgrass": {
+    "quantity": "108 blades and 35 long leaves",
+    "change": "Five groups of seven long leaves follow the new stair seams."
+  },
+  "drift": {
+    "quantity": "1 curl",
+    "change": "The nearest ferry bank curls behind the sail."
+  },
+  "sea-smoke": {
+    "quantity": "3 wisps",
+    "change": "Spring condensation spreads into the freshwater lee, spill drift and pier wash."
+  },
+  "channel-air": {
+    "quantity": "7 wisps",
+    "change": "Four near patches and three outer banks break the marine layer into separate streaks."
+  },
+  "clouds": {
+    "quantity": "34 envelopes",
+    "change": "Thirty-four cumulus volumes replace the earlier bank of 23 billows."
+  }
+}

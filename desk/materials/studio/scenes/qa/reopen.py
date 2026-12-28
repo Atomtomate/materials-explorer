@@ -11,7 +11,7 @@ def verify(job):
     report=json.loads(source.with_suffix('.json').read_text(encoding='utf-8'))
     printed='plan' in report
     if printed:
-        assert report['plan']['version']=='nocturne.room-print@1'
+        assert report['plan']['version'] in ('nocturne.room-print@1','nocturne.observatory@1')
         report={**report['plan'],**report['pass']}
     bpy.ops.wm.open_mainfile(filepath=str(source),load_ui=False,use_scripts=False)
     assert not bpy.data.libraries and not bpy.utils.blend_paths(packed=False)
@@ -40,10 +40,25 @@ def verify(job):
         assert json.loads(scene['physicalRoom'])==report['fixed']
         assert scene['modelInputs']==report['inputs']
         assert json.loads(scene['studyDefaults'])==report['studyDefaults']
+    if report.get('version')=='nocturne.observatory@1':
+        assert scene.cycles.device==('CPU' if report['backend']=='CPU' else 'GPU')
+        assert [x.name for x in scene.view_layers[0].aovs]==[f['name'] for f in report['fields']]
+        nodes=scene.compositing_node_group.nodes
+        assert not any(n.bl_idname=='CompositorNodeOutputFile' for n in nodes), 'Leftover proof output'
+        assert any(n.label=='Ambient occlusion' and n.outputs[2].is_linked for n in nodes)
+        radii={s.label:s.inputs['Distance'].default_value for mat in bpy.data.materials if mat.node_tree
+               for s in mat.node_tree.nodes if s.bl_idname=='ShaderNodeAmbientOcclusion'}
+        for field in report['fields']:
+            label='%s · %g mm' % (field['name'],field['distanceMm'])
+            assert radii[label]==field['distanceMm']
     if job.get('output'):
+        # Match the saved backend, including pre-device reports made on CPU.
+        # configure also observes the shared GPU queue on a replay.
+        from cycles_device import configure
+        chosen=configure(scene,report.get('backend','CPU'))
+        assert chosen['device']==report.get('device',report.get('adapter','CPU'))
         if printed:
-            from ..trial.atelier import device
-            assert device(scene,report)==report['device']
+            scene.render.threads=report['threads']
         scene.render.filepath=job['output']
         bpy.ops.render.render(write_still=True)
     print('PACKED '+report['frame'])

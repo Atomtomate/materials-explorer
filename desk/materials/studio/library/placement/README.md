@@ -32,8 +32,15 @@ Use `P.patch(record, {camera:'low', lateralMm:3, 'gauge.reading':47})` on a cuff
 ## What the record means
 
 - `P.validate(record)` and `P.canonical(record)` return the same canonical object. The stored offset is `transform.translationMm[0]`. The other coordinates, rotation and scale are checked against the selected support. `P.schema` describes the JSON structure. Canonicalization also checks the nested assembly graph and its derived bindings.
-- `P.resolve(record)` includes the validated `spec`, resolved `assembly`, support, transform, offset, scene camera and `cameraPlan`. Station's `lightingValues` use the original design light and air settings or a complete named preset. The cuff's `lightingPlan` uses one of two calibrated key positions. Changing the scene lighting preserves the original light settings in `design`.
+- `P.resolve(record)` includes the validated `spec`, resolved `assembly`, support, transform, offset, scene camera and `cameraPlan`. Station's `lightingValues` use the original design light and air settings with `light: 'design'`. The other two choices use complete presets.
+- For a cuff, edit the placement's `light` to choose `left` or `right`. Edits to `environment.id`, `light.*` and `medium.density` still obey locks and persist in `design`, but leave the placed image unchanged. [The bench rig](../trial/bench_light.py) lights the Cycles scene. The engine mirrors its calibration in `lightingPlan` for the live view and report checks.
 - `P.link(record)` returns a link relative to [the instrument editor directory](../index.html). `P.fromHash(location.hash)` restores it. `P.parse(text)` also detects duplicate JSON keys. Rejections carry `error.issue.code`, `path`, `message` and optional `allowed`.
-- `P.preview(record)` returns an image path relative to [the bundled output folder](../../../../../output/nocturne/) only when the effective render inputs match an archived frame. A return value of `null` means a fresh render is needed. The available frames come from the [Station study](../../../../../output/nocturne/scene-trial/index.html) and [cuff study](../../../../../output/nocturne/bench-study/index.html).
+- `P.preview(record)` matches the resolved design and placement settings to a [Station](../../../../../output/nocturne/scene-trial/index.html) or [cuff](../../../../../output/nocturne/bench-study/index.html) study. It returns a path relative to [the bundled output folder](../../../../../output/nocturne/) or `null` if no study frame matches.
+
+## Reading a preview receipt
+
+[The placement renderer](../../composer/placement-renderer.cjs) checks the selected PNG's digest, recorded measurements and device compatibility before reuse. These checks do not compare the study's geometry or renderer sources with the current checkout. Use final quality to bypass bundled frames and check the current build.
+
+For `report.source === 'bundled'`, the renderer resizes the archived PNG as needed and encodes a WebP. Read `report.sourceFrame.samples` for the original sample count, 40 for cuff or 48 for Station. The preview profile's `settings.samples` is 6, the count for a native preview.
 
 [Agent interface](../AGENTS-API.md) · [Placement tests](../qa/placement.test.cjs) · [Original trial procedures](../trial/README.md)

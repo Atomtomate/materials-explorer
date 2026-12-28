@@ -1,0 +1,9 @@
+# Paused at the project owner’s request
+
+28 Dec 2026, 10:14 UTC. No worker or subagent remains. Stopped the signal batch and its waiting day worker before GPU acquisition. No shared queue files touched. Leave paused until the next scheduled review.
+
+The original, globe, size and edge series are verified. The current report covers those four. Keep all existing receipts and original builders intact. The optional lantern is unfinished. In model-9 with the Cobalt bevel, 5 mm Pin reached raw Star Y 19.38 and 18.88. Soft spreads the same centre output over 8 mm and reached 10.39 in the first seed. The coordinator narrowly preferred Soft. Check the possible dark notch above Pin, facet definition and both registered marks before deciding.
+
+Evidence is in `D:/Constellate-render-cache/TideGate/signal/lantern-9`. Audit, direct integration and night Plain, Plain2, Pin, Pin2, Soft, Facets and Star-off Pin are complete. The scratch readings predate the off frame. Day Pin never started rendering. No lantern archive or finished recommendation yet.
+
+**On explicit resumption** use nested Studio, the environment in [size replay](size/REPLAY.md) and [lantern replay](lantern/REPLAY.md). Set `$root='D:/Constellate-render-cache/TideGate/signal/globe-4'`, `$focus='D:/Constellate-render-cache/TideGate/signal/lantern-9'`, `$dest9='D:/Constellate-render-cache/TideGate/signal/globe-9'`, `$fixture9=Join-Path $joint 'model-9'`. Recreate the two `$series` lines from the lantern replay. Resume at `& $python @series day pin` and continue down the remaining commands one FIFO worker at a time. Never rerun earlier exposures. The last two section scripts are new and untested. Wire section verification into the portable checker, update figures, archive and verify only after the remaining data are complete. Finish README, report and manifest. Retain the two choices via `lantern.option.build(scene, "field", bevel="cobalt", pattern="soft")` or `pattern="pin"`. No shared edits.

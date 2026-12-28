@@ -9,6 +9,9 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../../fonts.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
   <script defer src="library.js"></script>
   <script defer src="matcher.js"></script>
   <script defer src="../composer/previews.js"></script>
@@ -30,16 +33,7 @@
     <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></symbol>
     <symbol id="split" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
   </defs></svg>
-  <header>
-    <div class="page mast">
-      <a class="brand" href="../../../../index.html"><svg aria-hidden="true"><use href="#star"/></svg>Materials Explorer</a>
-      <nav aria-label="Explore">
-        <a href="../../../../examples/constellate/index.html">Examples</a>
-        <a href="../library/browse.html">Design library</a>
-        <a href="../catalog/index.html">Material catalog</a>
-      </nav>
-    </div>
-  </header>
+  <header id="mx-context" role="group"></header>
   <main class="page">
     <div class="toolbar">
       <h1>Concepts library</h1>

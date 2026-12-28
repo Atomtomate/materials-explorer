@@ -1,0 +1,321 @@
+{
+  "frames": {
+    "dawn": {
+      "title": "Dawn",
+      "file": "plates/dawn.webp",
+      "note": "Original harbour · Dawn · 1024 × 576 px. The star, pilot and channel lights are on. Fittings are shown separately below."
+    },
+    "day": {
+      "title": "Day",
+      "file": "plates/day.webp",
+      "note": "Original harbour · Day · 1024 × 576 px. All local lights are off. Fittings are shown separately below."
+    },
+    "night": {
+      "title": "Night",
+      "file": "plates/night.webp",
+      "note": "Original harbour · Night · 1024 × 576 px. The star, pilot and channel lights are on. Fittings are shown separately below."
+    }
+  },
+  "studies": {
+    "pivots": {
+      "label": "Frame",
+      "title": "Follow the bearing into the bow",
+      "pin": [
+        37.8,
+        31
+      ],
+      "views": [
+        {
+          "key": "pivots-day",
+          "label": "Bearing",
+          "lesson": "Start at the blue barrel. Follow the outer hoop past the cap, then look into the screw slot from the side.",
+          "decision": "The slotted keeper, small ribs and blue index track remain distinct. This angle shows the bearing and part of the bow. Open the joint measurements below to check the poles and rear rails.",
+          "control": "plates/pivots-day-control.webp",
+          "field": "plates/pivots-day-field.webp",
+          "settings": "Isolated day study · 384 × 288 px · 8 samples · 302 mm field · Same camera and light"
+        }
+      ]
+    },
+    "valve": {
+      "label": "Valve",
+      "title": "Read the valve from grip to outlet",
+      "pin": [
+        5.6,
+        58.8
+      ],
+      "views": [
+        {
+          "key": "valve-day",
+          "label": "Valve",
+          "lesson": "Follow the six spokes into the spindle. Look down the exhaust and across the slot at the front of the casting.",
+          "decision": "The rake opens the wheel to view. The lip now surrounds a 26 mm deep bore. This angle shows the upper joints. Both images keep the earlier pedestal. The later 48-sided feed is measured below.",
+          "control": "plates/valve-day-control.webp",
+          "field": "plates/valve-day-field.webp",
+          "settings": "Isolated day study · 416 × 312 px · 10 samples · 597 mm field · Same camera and light"
+        }
+      ]
+    },
+    "staff": {
+      "label": "Staff",
+      "title": "Read the waterline in centimetres",
+      "pin": [
+        72.2,
+        68.4
+      ],
+      "views": [
+        {
+          "key": "staff-day",
+          "label": "Rule",
+          "lesson": "Compare the large divisions with the four minor marks on each sleeve. The label identifies the lower collar of its interval.",
+          "decision": "The 15 cm bays count up from mean water, with 3 cm subdivisions. The alternating bands and large figures are visible in the joint daylight view. Inspect the ticks up close.",
+          "control": "plates/staff-day-control.webp",
+          "field": "plates/staff-day-field.webp",
+          "settings": "Isolated day study · 352 × 264 px · 8 samples · 745 mm field · Same camera and light"
+        },
+        {
+          "key": "cap-day",
+          "label": "Crown",
+          "lesson": "At the top, look for a white sleeve covering the finial. Follow the last numbered interval up to the shoulder of the crown.",
+          "decision": "The old final sleeve hid the finial. The new rule ends at +135 cm and leaves a complete sphere above the fluted neck. The visible 120 marks the lower edge of the last interval.",
+          "control": "plates/cap-day-control.webp",
+          "field": "plates/cap-day-field.webp",
+          "settings": "Isolated day study · 352 × 264 px · 6 samples · 717 mm field · Same camera and light"
+        }
+      ]
+    },
+    "buoys": {
+      "label": "Buoys",
+      "title": "Follow the load around the chimney",
+      "pin": [
+        95.8,
+        62.8
+      ],
+      "views": [
+        {
+          "key": "buoys-day",
+          "label": "Lantern buoy",
+          "lesson": "Look through the stays at the clear chimney, then trace each stay from the cobalt shoulder to the lantern deck.",
+          "decision": "The hoop now rests on the cage. Even on the far buoy the geometry leaves 31.9 mm of clearance around the chimney. These are unlit fittings. Check the glow separately at night.",
+          "control": "plates/buoys-day-control.webp",
+          "field": "plates/buoys-day-field.webp",
+          "settings": "Isolated day study · 368 × 276 px · 8 samples · 2740 mm field · Same camera and light"
+        }
+      ]
+    },
+    "stand": {
+      "label": "Stand",
+      "title": "Seat the star chart in the enamel",
+      "pin": [
+        19.8,
+        73
+      ],
+      "views": [
+        {
+          "key": "stand-day",
+          "label": "Enamel",
+          "lesson": "Follow a long gilt line across the bend into the flattened apron. Look for a loose point or a bar casting a detached shadow.",
+          "decision": "Seven of the original ten studs floated clear. All nine revised studs and all 196 wire sections meet the enamel. One short stretch of the lower line still loses contrast here. Inspect it in the model before judging the finish.",
+          "control": "plates/stand-day-control.webp",
+          "field": "plates/stand-day-field.webp",
+          "settings": "Isolated day study · 400 × 300 px · 8 samples · 435 mm field · Same camera and light"
+        }
+      ]
+    },
+    "cleat": {
+      "label": "Cleat",
+      "title": "Trace a turn under the horns",
+      "pin": [
+        44.8,
+        83.8
+      ],
+      "views": [
+        {
+          "key": "cleat-day",
+          "label": "Cleat",
+          "lesson": "Trace the underside of the two horns into the narrow waist. Look under the four fasteners where the bedding meets the wet boards.",
+          "decision": "A 52 mm test line on a 64 mm radius clears the revised cleat by 8 mm at the sampled stations. The earlier bar cuts across the same turn. The existing rope stays in place. Check the brightness of the brass in the inlet.",
+          "control": "plates/cleat-day-control.webp",
+          "field": "plates/cleat-day-field.webp",
+          "settings": "Isolated day study · 368 × 276 px · 8 samples · 487 mm field · Same camera and light"
+        },
+        {
+          "key": "posts-day",
+          "label": "Fender",
+          "lesson": "Compare the edge of the timber, the dark straps and the end of the cap. Follow each rivet into its band.",
+          "decision": "The straps have rounded shoulders and individual heads. A stepped lip keeps the cap separate from the timber in this close view. The distant posts use fewer sides.",
+          "control": "plates/posts-day-control.webp",
+          "field": "plates/posts-day-field.webp",
+          "settings": "Isolated day study · 320 × 240 px · 6 samples · 710 mm field · Same camera and light"
+        }
+      ]
+    },
+    "reader": {
+      "label": "Lamp",
+      "title": "Fit the guard around the opal",
+      "pin": [
+        11.5,
+        72.5
+      ],
+      "views": [
+        {
+          "key": "reader-day",
+          "label": "Day",
+          "lesson": "Trace the rim below the opal. Follow each bowed rod up to its socket, then check the lifting ring above the crown.",
+          "decision": "The new lip follows the globe. A dark seam separates the brass returns. The open centre and the fluted blue foot read clearly in daylight.",
+          "control": "plates/reader-day-control.webp",
+          "field": "plates/reader-day-field.webp",
+          "settings": "Isolated day study · 320 × 240 px · 8 samples · 424 mm field · Same camera and light"
+        },
+        {
+          "key": "reader-dawn",
+          "label": "Dawn",
+          "lesson": "Watch the two dark uprights in front of the light. Check the lower hoop against the line where the opal enters the cup.",
+          "decision": "The uprights frame the light and the fine hoop survives. The emitting opal still looks nearly white. In the fitted harbour the same guard surrounds an enclosed mantle.",
+          "control": "plates/reader-dawn-control.webp",
+          "field": "plates/reader-dawn-field.webp",
+          "settings": "Isolated dawn study · 320 × 240 px · 10 samples · 424 mm field · Same camera and light"
+        },
+        {
+          "key": "reader-source",
+          "label": "Mantle",
+          "title": "Compare two light sources",
+          "labels": {
+            "control": "Emitting opal",
+            "field": "Enclosed mantle"
+          },
+          "lesson": "Hold the guard still. Trace the glow from the centre of the lamp to its edges, then check the line of brass just below it.",
+          "decision": "The emitting opal looks almost uniform. The enclosed mantle shows a bright core and a softer rim. The guard stays legible in both views. In the harbour the lamp and gauges share a switch, so isolating Pilot shows both.",
+          "control": "plates/reader-dawn-field.webp",
+          "field": "plates/reader-source.webp",
+          "settings": "Isolated dawn study · 320 × 240 px · 10 samples · 424 mm field · Same guard, camera and exterior light"
+        }
+      ]
+    }
+  },
+  "items": {
+    "pivots": {
+      "study": "pivots",
+      "change": "A fluted barrel and a recessed screw now retain a cobalt cap on each side."
+    },
+    "cups": {
+      "study": "pivots",
+      "change": "A curved liner follows the globe under a turned lip. The stud heads now have recessed drives."
+    },
+    "bonnet": {
+      "study": "pivots",
+      "change": "An enamel drum and a rolled cap carry the brass finial."
+    },
+    "meridians": {
+      "study": "pivots",
+      "change": "The bows have separate machined shoulders and an inset enamel track."
+    },
+    "ticks": {
+      "study": "pivots",
+      "change": "Three lengths of gilt index occupy the recessed blue track."
+    },
+    "equator": {
+      "study": "pivots",
+      "change": "The median gap between the wires grew from 0.56 to 2.04 mm, measured clear of the sixteen beads."
+    },
+    "gear": {
+      "study": "pivots",
+      "change": "All four rear rail ends seat inside the trunnions. Each of the 35 pegs meets both rails."
+    },
+    "valve": {
+      "study": "valve",
+      "change": "A turned body carries a raked spindle, a deep inspection plug and an open exhaust."
+    },
+    "wheel": {
+      "study": "valve",
+      "change": "Six curved spokes meet a scalloped grip above a threaded spindle."
+    },
+    "plug": {
+      "study": "valve",
+      "change": "A real cut crosses the head above a dark seat and a cobalt washer."
+    },
+    "horn": {
+      "study": "valve",
+      "change": "A flared lip returns into a recessed copper bore at the original steam outlet."
+    },
+    "feed": {
+      "study": "valve",
+      "change": "A 48-sided copper terminal meets the gauge. The transition to the 20-sided tube sits inside the hexagonal union."
+    },
+    "staff": {
+      "study": "staff",
+      "change": "The new seat rests on the second tread. The last sleeve stops below the crown."
+    },
+    "marks": {
+      "study": "staff",
+      "change": "Alternating light and dark figures mark 15 cm intervals from mean level."
+    },
+    "buoys": {
+      "study": "buoys",
+      "change": "Three rolled shoulders carry curved braces and a lifting eye. The six sockets meet the deck."
+    },
+    "lanterns": {
+      "study": "buoys",
+      "change": "The new outer hoop clears the original chimney. The three luminous cores stay in place."
+    },
+    "stand": {
+      "study": "stand",
+      "change": "The base bolts now sit on a continuous shoulder at the foot of the bell."
+    },
+    "chart": {
+      "study": "stand",
+      "change": "The points and lines now follow the measured surface of the bell."
+    },
+    "cleat": {
+      "study": "cleat",
+      "change": "One continuous casting rises from a flared foot. The horns turn up and expose the path around the waist."
+    },
+    "posts": {
+      "study": "cleat",
+      "change": "Two fitted iron straps carry rivets on each timber. The turned cap has a dark seat and a recessed drive.",
+      "plate": 1
+    },
+    "reader": {
+      "study": "reader",
+      "change": "Six bowed rods open a clear view of the opal. The original light source and Pilot circuit stay in place."
+    },
+    "reader-base": {
+      "study": "reader",
+      "change": "A hollow seat follows the opal. A fluted foot, slotted screw and lifting ring complete the fitting."
+    }
+  },
+  "images": {
+    "plates/day.webp": "216a6abf6bbeb7cb462070ced69910a8de9ac9f065dfbb79309c5a0d2c7899c7",
+    "plates/valve-day-control.webp": "c62aac2adf06f6894001662473be708015c049ce5b7e82adfc0b082fa210fbb7",
+    "plates/valve-day-field.webp": "ad1901763912ca60b19a35dd590c5aced62a97801f6798b25b009e06b743fd17",
+    "plates/pivots-day-control.webp": "5d36d12dcecbcf3d8031cc52e9b6c2e973d243190b40e5d96cb4f9adb2f61e61",
+    "plates/pivots-day-field.webp": "d90894f0007a4629731de1859e7811e088e2717504f490199b474877a240aaa1",
+    "plates/staff-day-control.webp": "eff6141b148e73d7f1c270eb08830549140fe36bbdba7c9e3d5a3d116f00a6a6",
+    "plates/staff-day-field.webp": "095373a6ca1b7b668d0eb1bacae06b188fb83c20f4ea18e2a848335687203c69",
+    "plates/dawn.webp": "288e6a76be658ec9862893379ca175ed7a4e4bed1df3c22e2e9ae7cd91959de5",
+    "plates/night.webp": "60575a762c0eb20240fb01f95c2ed4959e971175611f38ef8823e82e2456dc16",
+    "plates/buoys-day-control.webp": "f6f52802f1958f0fe6bb4f129ee4ddc74969edaa08284683a62ebf0d8ffaf1e3",
+    "plates/buoys-day-field.webp": "81b30ca53323a04fc8eb91038da28ccfd3960d022d33a04616a0d85de7d461f0",
+    "plates/stand-day-control.webp": "e8ab95ca0ee4a73f08c369bed7332f1dfff008724475043f6781a148b4f0648d",
+    "plates/stand-day-field.webp": "db6488d3b8de8d66f8246b8d194e6cb4facf1da6ff0479a60f4dd07f99c5de0b",
+    "plates/cap-day-control.webp": "3bdc6bc2a8177891bdf9c45001f357ad8143c3cde0f4dc13849c8404c2e4bf5a",
+    "plates/cap-day-field.webp": "391264eb89ec3d5a4e9b0852f6aff2bb61358f3591d898ac4f9cc5953acaed7e",
+    "plates/cleat-day-control.webp": "a759dc837461c0337d5c06757143f19cd790b32940c4890b7f4e2d66bf7435de",
+    "plates/cleat-day-field.webp": "db002db6ecdf44fcd2b633d1b1fbdafab49cdce0bd82755b9844222e46b5f619",
+    "plates/posts-day-control.webp": "81a6f98cc23b58b3da3f4965070c0fc537cac313228bf6d276900209a3c9e4c6",
+    "plates/posts-day-field.webp": "d92345006b402b5bccf6fef0372dd1140d705c02c6ee2bad63d4168f704566d2",
+    "plates/joint-day.webp": "57da96c0559fe6e346f3f077eab46a7b9f85fa167187cd4723bf9d888a8330bd",
+    "plates/joint-dawn.webp": "590f91897cc285340bb2b07349970a9d15b0fe2b8e095374907a2f9f1a15e7b4",
+    "plates/joint-night.webp": "efbb9cd28905c531ae5d2aa9e42bf4a59ed150de4a41040bb385cda13b7285bc",
+    "plates/reader-day-control.webp": "f12006483cfd49e25d7ff0ebca1e83111a1145f873749b0d0d2bedd525295105",
+    "plates/reader-day-field.webp": "957aedf5eeeda3dcb6d9d9a4c024437e0ce917886d3a008c4757c7421b9c948f",
+    "plates/reader-dawn-control.webp": "1f016d1e1c8ff0c56f114d06160774634c8662dacd0e80083c148b819e09c800",
+    "plates/reader-dawn-field.webp": "8d03fce7b52fac91f18856865416be16e4fcd0c2e479947442483c408ff2e554",
+    "plates/later-dawn.webp": "b6391732ec31a56eef9ed2a3e8ba7379dfbf53606676c20c31c7e7040211651f",
+    "plates/later-night.webp": "38ad4d525fbaf03a662c40a97b194c96e9e3a0b57964d3e59a9e5c3f390d7a98",
+    "plates/later-day.webp": "b7a6b85ab0f6924d48218e04163c1ffa2acae7088ba75ee87b7f43d9096927f8",
+    "plates/reader-source.webp": "ac5a7c3bb37f34aca6d13383176e232f665624bb3e8b928d710a68d1ccceb826",
+    "plates/fitted-dawn.webp": "06655333e6cc6b00155fe5004d1a7a17363406f03c29e63484856421bad2cfa0",
+    "plates/fitted-night.webp": "2ec10445e6791b3b0a2b84d334f72bfcf632cdc0ded6b1d8d0b13b7d3f900c37",
+    "plates/fitted-day.webp": "6764d7d74aa1ecc6f968e9e9b36ed1070cb4d8673f7b46a803c02f7494fcc431"
+  }
+}

@@ -29,7 +29,7 @@ const {launch, file, settle} = require('../../../../../../tools/browser.cjs');
       const url = await page.getAttribute('#download','href');
       return JSON.parse(decodeURIComponent(url.slice(url.indexOf(',')+1)));
     };
-    assert.equal(await page.getAttribute('header a:last-child', 'href'), '../../inventory/index.html');
+    assert.equal(await page.getAttribute('#mx-sections [data-mx-to=roomObjects]', 'href'), '../../inventory/index.html#item=star-glass&card=1');
     const finishes = await page.evaluate(() => window.FINISH_TRIALS);
     assert(finishes?.length >= 5, 'Missing the whole register or a surface comparison in finish.js');
     assert.equal(await page.locator('#finish-choices button').count(), finishes.length);

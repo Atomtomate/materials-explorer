@@ -70,7 +70,12 @@ def sources(mode, directory):
         del files['revisions']
         files['cinzel'] = digest(FONT.read_bytes())
         files['revisions'] = {key: study_files(directory / key.replace('-', '_')) for key in TARGETS}
-        data['sourceSHA256'] = stamp(files)
+        from .patches import verify_sources
+        saved = json.loads((directory / 'plan.json').read_text('utf8'))
+        assert saved['sourceSHA256'] == stamp(saved['sources'])
+        verify_sources(saved['sources'], files)
+        assert files['revisions'] == saved['sources']['revisions']
+        data = {key: saved[key] for key in ('sources', 'sourceSHA256')}
     return data
 
 
@@ -94,7 +99,7 @@ def prepare(mode, directory):
         return capture
 
     chosen = [] if mode == 'original' else list(TARGETS)
-    with replacements(chosen, build) as defaults, ExitStack() as stack:
+    with replacements(chosen, build, edition=mode == 'live') as defaults, ExitStack() as stack:
         for label, (owner, field) in TARGETS.items():
             module = getattr(build, owner)
             stack.enter_context(patch.object(module, field, record(label, getattr(module, field))))
@@ -288,6 +293,11 @@ def main():
                  'live': ROOT / 'scenes/studies'}[mode]
     inputs = sources(mode, directory)
     scene, groups, defaults = prepare(mode, directory)
+    if mode == 'live':
+        from .quality import verify_imports
+        modules = {Path(m.__file__).resolve() for k, m in tuple(sys.modules.items())
+                   if k.startswith('scenes.studies.') and getattr(m, '__file__', None)}
+        verify_imports(directory, inputs['sources']['revisions'], modules)
     fixed = build.evidence.measure(scene)
     evaluation = match_render_geometry(scene)
     graph = bpy.context.evaluated_depsgraph_get()

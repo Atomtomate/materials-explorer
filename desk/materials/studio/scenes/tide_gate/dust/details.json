@@ -1,0 +1,18 @@
+{
+  "phone": [
+    468,
+    165,
+    648,
+    255
+  ],
+  "comparison": [
+    514,
+    172,
+    634,
+    244
+  ],
+  "ev": 2.0,
+  "script": "289fa2a10fa9a615397fc199cbc71a81135dafaba8d81f4d22f9628402e02e0d",
+  "phoneImage": "54f4ef7aa8f9c7253aa5a8a039473aea05459405a3da2ee60de7713830e302fd",
+  "comparisonImage": "d7f8d9365bca5f87fd5cde14dea0f43a4d3a63174e6b9ccf5bcd135cf49762a2"
+}

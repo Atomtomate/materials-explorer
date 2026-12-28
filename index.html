@@ -8,29 +8,22 @@
   <link rel="stylesheet" href="desk/fonts.css">
   <link rel="stylesheet" href="home.css">
   <link rel="stylesheet" href="desk/materials/studio/composer/rendering.css">
+  <link rel="stylesheet" href="desk/navigation.css">
+  <script defer src="desk/navigation.js"></script>
+  <script defer src="desk/materials/studio/workspace.js"></script>
   <script defer src="desk/materials/studio/composer/rendering.js"></script>
 </head>
 <body>
-<header>
-  <div class="brand"><svg aria-hidden="true" viewBox="0 0 42 42" width="38" height="38" fill="none" stroke="currentColor"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></svg>Materials Explorer</div>
-  <nav aria-label="Quick links">
-    <a href="desk/materials/studio/library/browse.html">Design library</a>
-    <a href="desk/materials/studio/concepts/index.html">Concepts</a>
-    <a href="desk/materials/studio/scenes/index.html">Scenes</a>
-    <a href="examples/constellate/index.html">Examples</a>
-    <a href="#placements">Scene placement</a>
-    <a href="output/nocturne/bench-study/index.html">Cuff study</a>
-    <a href="docs/getting-started.html">Guide</a>
-  </nav>
-</header>
+
 <main>
   <section class="feature" aria-labelledby="study">
     <div>
       <p class="label">Interactive material studies</p>
       <h1 id="study">Try a finish.<br><i>Move the light.</i></h1>
-      <p>See how wood, leather and metal look on a cabinet or a wrist gauge. Compare two versions and save your design.</p>
+      <p>Explore the glass, brass and paper of an observatory. Try new finishes on a music cabinet or wrist gauge and save your design.</p>
       <div class="actions">
-        <a class="open" href="desk/materials/studio/catalog/index.html">Explore materials <span aria-hidden="true">→</span></a>
+        <a class="open" href="desk/materials/studio/objects/index.html">Explore objects <span aria-hidden="true">→</span></a>
+        <a href="desk/materials/studio/catalog/index.html">Explore materials</a>
         <a href="examples/constellate/index.html">Open an example</a>
         <a href="desk/materials/studio/library/index.html">Create a design</a>
       </div>
@@ -42,7 +35,7 @@
     <h2 id="choose">Editors and studies</h2>
     <div class="links">
       <a href="desk/materials/studio/index.html?panel=surfaces">Cabinet surfaces<small>Texture, roughness and wear</small></a>
-      <a href="desk/materials/index.html" rel="noopener" target="_blank">Light and wear ↗<small>Move a light across two finishes</small></a>
+      <a href="desk/materials/index.html">Light and wear<small>Move a light across two finishes</small></a>
       <a href="desk/materials/studio/library/index.html">Instrument editor<small>Fit a gauge to a control or object</small></a>
       <a href="desk/materials/studio/patterns/index.html">Volume dial<small>Construction, detail and shading</small></a>
       <a href="desk/materials/studio/reflections/contact.html">Joints and shadows<small>Lift a pull and inspect its footing</small></a>
@@ -55,13 +48,29 @@
       <img loading="lazy" src="desk/materials/studio/scenes/atelier/0000-on.webp" width="1664" height="936" alt="">
     </a>
     <div>
-      <p class="label">Scenes · Mood</p>
+      <p class="label">Indoor scene</p>
       <h2 id="room-heading">The Star Glass</h2>
-      <p>Follow the light across an observatory from dawn to midnight. Hold the hour still and see what the reading lamp does to the paper, glass and brass.</p>
+      <p>Follow the light across an observatory from dawn to midnight. <a href="desk/materials/studio/scenes/index.html#time=00:00&amp;ref=00:00,off&amp;view=atlas">Isolate the reading lamp</a> to see what it does to the paper, glass and brass.</p>
       <div class="actions">
-        <a href="desk/materials/studio/scenes/index.html">Explore the room <span aria-hidden="true">→</span></a>
-        <a href="desk/materials/studio/scenes/index.html#time=00:00&amp;ref=00:00,off&amp;view=atlas">Isolate the lamp</a>
-        <a href="desk/materials/studio/scenes/inventory/index.html#item=star-glass" title="Inspect the globe, lamp and atlas in the study room">Object studies</a>
+        <a data-mx-resume data-mx-to="scenes" href="desk/materials/studio/scenes/index.html">Lightroom</a>
+        <a data-mx-resume data-mx-to="roomObjects" href="desk/materials/studio/scenes/inventory/index.html">Scene objects</a>
+        <a data-mx-resume data-mx-to="lighting" href="desk/materials/studio/scenes/lighting/index.html">Notebook</a>
+      </div>
+    </div>
+  </section>
+  <section class="room-study" aria-labelledby="harbour-heading">
+    <a class="room-view" href="desk/materials/studio/scenes/tide_gate/index.html#view=harbour&amp;mood=day&amp;format=split&amp;ref=dawn&amp;at=50" aria-label="Compare the Tide Gate at dawn and in daylight">
+      <img loading="lazy" src="desk/materials/studio/scenes/tide_gate/inventory/plates/dawn.webp" width="1024" height="576" alt="">
+      <img loading="lazy" src="desk/materials/studio/scenes/tide_gate/inventory/plates/day.webp" width="1024" height="576" alt="">
+    </a>
+    <div>
+      <p class="label">Outdoor scene</p>
+      <h2 id="harbour-heading">The Tide Gate</h2>
+      <p>Watch the harbour change from dawn to night. Pick a part from the <a href="desk/materials/studio/scenes/tide_gate/inventory/index.html#inventory">object table</a> or <a href="desk/materials/studio/scenes/tide_gate/inventory/index.html#item=valve&amp;view=compare">compare the steam valve</a> before and after refitting.</p>
+      <div class="actions">
+        <a data-mx-resume data-mx-to="tidegate" href="desk/materials/studio/scenes/tide_gate/index.html">Lightroom</a>
+        <a data-mx-resume data-mx-to="harbour" href="desk/materials/studio/scenes/tide_gate/inventory/index.html">Scene objects</a>
+        <a data-mx-resume data-mx-to="harbourBook" href="desk/materials/studio/scenes/tide_gate/index.html#study=dust">Notebook</a>
       </div>
     </div>
   </section>

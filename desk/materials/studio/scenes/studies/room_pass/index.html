@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First room pass · The Star Glass</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../../../fonts.css">
+<link rel="stylesheet" href="room.css">
+<script defer src="entries.js"></script>
+<script defer src="room.js"></script>
+</head>
+<body>
+<main>
+<nav><a href="../../inventory/index.html#inventory">← Scene inventory</a><a href="objects.csv" download>Export 150 rows ↓</a></nav>
+<header><div class="label">The Star Glass &nbsp; / &nbsp; Study notes &nbsp; / &nbsp; 28 Dec 2026</div>
+<h1>Beyond the three studies</h1>
+<p>One pass through the rest of the observatory. The globe, lamp, book and light settings stay fixed. Move the divider to compare the same view before and after.</p></header>
+<div class="bar"><div role="group" aria-label="View" id="views"><button data-view="dawn" aria-pressed="true">First light</button><button data-view="night" aria-pressed="false">Midnight</button><button data-view="press" aria-pressed="false">Press · 2×</button></div><a id="open" href="evidence/dawn-pass.webp">Full resolution ↗</a></div>
+<figure>
+<div id="picture"><img id="after" alt="First light after the room pass" src="evidence/dawn-pass.webp" width="1664" height="936"><img id="before" alt="First light with the three studies in place" src="evidence/dawn-base.webp" width="1664" height="936"><div id="divider"></div><input id="cut" type="range" min="0" max="100" step="1" value="50" aria-label="Percentage of earlier image shown"></div>
+<figcaption><button id="left">Before</button><span id="hint" aria-live="polite"></span><button id="right">After</button></figcaption>
+</figure>
+<section aria-labelledby="selected"><h2 id="selected">Three designs held steady</h2>
+<p>Open each image for the 18× detail from the selected room. These visual ratings are provisional. The full room release is pending.</p>
+<div class="trio">
+<div><a href="evidence/star-glass-18.webp"><img src="evidence/star-glass-18.webp" alt="Cobalt and silver scale at 18×"></a><a href="../../inventory/index.html#item=star-glass&amp;method=end-star"><b>Globe · 8/10</b>Two star depths and a clear last point. Fine links fade at phone size.</a></div>
+<div><a href="evidence/reading-lamp-18.webp"><img src="evidence/reading-lamp-18.webp" alt="Brushed shoulder of the shade at 18×"></a><a href="../../inventory/index.html#item=reading-lamp&amp;method=beam"><b>Lamp · 8/10</b>One broad window reflection and a rounded opal bulb. Less spill reaches the paper.</a></div>
+<div><a href="evidence/atlas-18.webp"><img src="evidence/atlas-18.webp" alt="Page fibres and overlapping corners at 18×"></a><a href="../../inventory/index.html#item=atlas"><b>Atlas · 8/10</b>Two lifted sheets and a woven marker. Some lower edges remain too regular.</a></div>
+</div></section>
+<section aria-labelledby="records"><h2 id="records">Object notes</h2>
+<p id="summary"></p>
+<p>Importance, detail and target use the <a href="../../inventory/index.html#inventory">inventory scale</a> from 1 to 5. The arrow shows the original detail and my provisional assessment after this pass. A change to a part does not automatically raise its score. Controls keep the comparison consistent.</p>
+<div class="bar filters">
+<input type="search" id="search" placeholder="Find an object or change" aria-label="Find an object or change">
+<select id="group" aria-label="Group"><option value="">All groups</option></select>
+<select id="status" aria-label="Result"><option value="">All results</option><option>Reworked</option><option>Control</option><option>Below target</option><option>Higher detail</option></select>
+<output id="count" aria-live="polite"></output>
+</div>
+<table><thead><tr><th>Object</th><th>Importance</th><th>Detail</th><th>Target</th><th>Result</th><th>Inspection note</th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+<nav><a href="../../inventory/index.html#inventory">← Scene inventory</a><a href="README.md">Study record ↗</a></nav>
+</main></body></html>

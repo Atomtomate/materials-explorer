@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
   <link rel="stylesheet" href="comparison.css">
   <link rel="stylesheet" href="references.css">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
   <script defer src="../patterns/references.js"></script>
   <script defer src="scenes/data.js"></script>
   <script defer src="scenes/engine.js"></script>
@@ -45,17 +48,10 @@
       <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
     </defs>
   </svg>
-  <header>
-    <div class="shell mast">
-      <a class="brand" id="home" href="index.html"><svg aria-hidden="true"><use href="#mark"/></svg>Nocturne</a>
-      <span class="byline">Materials studio</span>
-      <nav aria-label="Studio">
-        <a href="../index.html">Music cabinet</a>
-        <a id="comparison" href="comparison.html">Compare 20</a>
-        <a id="return" href="index.html">Instrument editor<svg aria-hidden="true"><use href="#right"/></svg></a>
-      </nav>
-    </div>
-  </header>
+  <header id="mx-context" role="group">
+  <a data-mx-link="instrument" id="return" href="index.html">Instrument editor</a>
+  <a data-mx-link="compare" id="comparison" href="comparison.html">Compare designs</a>
+</header>
   <main class="shell">
     <div class="intro">
       <div>

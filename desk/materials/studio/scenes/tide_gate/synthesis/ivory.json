@@ -1,0 +1,254 @@
+{
+  "geometry": "af4b35797dec4b9c9d8e25a83c02fab573da2305bd292bfe6e141a2d71bef087",
+  "sites": "a947bb5ae50461ee33beb4cc85f1b834fea10c195521278577315c695f86bd46",
+  "rows": [
+    {
+      "run": "model-9",
+      "tag": "day",
+      "receipt": "2f7212b0d7c99f647ac261feac769b0a2dc0193c5b8c753cc66fa18a27189cd2",
+      "weighted": {
+        "near": {
+          "n": 153,
+          "blue": 0
+        },
+        "far": {
+          "n": 150,
+          "blue": 0
+        },
+        "ratio": null
+      },
+      "unique": {
+        "near": {
+          "n": 49,
+          "blue": 0
+        },
+        "far": {
+          "n": 44,
+          "blue": 0
+        },
+        "ratio": null
+      },
+      "native": {
+        "near": {
+          "n": 32,
+          "blue": 0
+        },
+        "far": {
+          "n": 38,
+          "blue": 0
+        },
+        "ratio": null
+      }
+    },
+    {
+      "run": "model-9",
+      "tag": "dawn",
+      "receipt": "5e8d13c73378d3d84983efa83de74ce6a4aa5bdfa793d2ea7f1cac5e1c73bf73",
+      "weighted": {
+        "near": {
+          "n": 153,
+          "blue": 0.20119
+        },
+        "far": {
+          "n": 150,
+          "blue": 0.1018592
+        },
+        "ratio": 1.975178
+      },
+      "unique": {
+        "near": {
+          "n": 49,
+          "blue": 0.1957156
+        },
+        "far": {
+          "n": 44,
+          "blue": 0.1028941
+        },
+        "ratio": 1.902108
+      },
+      "native": {
+        "near": {
+          "n": 32,
+          "blue": 0.2039693
+        },
+        "far": {
+          "n": 38,
+          "blue": 0.1029506
+        },
+        "ratio": 1.981235
+      },
+      "radii": [
+        1.953687,
+        1.956016,
+        2.017443
+      ]
+    },
+    {
+      "run": "model-9",
+      "tag": "night",
+      "receipt": "a2b6d0d2c7e244031347326a551ccfc6c4af2b9eb3b596667df8334c093cf5ad",
+      "weighted": {
+        "near": {
+          "n": 153,
+          "blue": 0.2025294
+        },
+        "far": {
+          "n": 150,
+          "blue": 0.09914711
+        },
+        "ratio": 2.042716
+      },
+      "unique": {
+        "near": {
+          "n": 49,
+          "blue": 0.1983661
+        },
+        "far": {
+          "n": 44,
+          "blue": 0.09850307
+        },
+        "ratio": 2.013806
+      },
+      "native": {
+        "near": {
+          "n": 32,
+          "blue": 0.2065943
+        },
+        "far": {
+          "n": 38,
+          "blue": 0.09789892
+        },
+        "ratio": 2.110282
+      },
+      "radii": [
+        2.012767,
+        2.033833,
+        2.081056
+      ]
+    },
+    {
+      "run": "model-10",
+      "tag": "day",
+      "receipt": "2e070b140abcb2c134250ac748a555660bc73fc0dd17b119fcf6f05e6af174c9",
+      "weighted": {
+        "near": {
+          "n": 153,
+          "blue": 0
+        },
+        "far": {
+          "n": 150,
+          "blue": 0
+        },
+        "ratio": null
+      },
+      "unique": {
+        "near": {
+          "n": 49,
+          "blue": 0
+        },
+        "far": {
+          "n": 44,
+          "blue": 0
+        },
+        "ratio": null
+      },
+      "native": {
+        "near": {
+          "n": 32,
+          "blue": 0
+        },
+        "far": {
+          "n": 38,
+          "blue": 0
+        },
+        "ratio": null
+      }
+    },
+    {
+      "run": "model-10",
+      "tag": "dawn",
+      "receipt": "3e9910265ea83fcd5d280769e42b0096c957e714b5cf186bc41ad71fc20960ea",
+      "weighted": {
+        "near": {
+          "n": 153,
+          "blue": 0.2109662
+        },
+        "far": {
+          "n": 150,
+          "blue": 0.1012803
+        },
+        "ratio": 2.082993
+      },
+      "unique": {
+        "near": {
+          "n": 49,
+          "blue": 0.2027794
+        },
+        "far": {
+          "n": 44,
+          "blue": 0.1004127
+        },
+        "ratio": 2.019461
+      },
+      "native": {
+        "near": {
+          "n": 32,
+          "blue": 0.217152
+        },
+        "far": {
+          "n": 38,
+          "blue": 0.1018986
+        },
+        "ratio": 2.131059
+      },
+      "radii": [
+        2.037606,
+        2.123337,
+        2.111421
+      ]
+    },
+    {
+      "run": "model-10",
+      "tag": "night",
+      "receipt": "5d230d2f887d5b975f3335bb27d7a1cc608ca91b1607c392d1f0ba090f54af56",
+      "weighted": {
+        "near": {
+          "n": 153,
+          "blue": 0.1975866
+        },
+        "far": {
+          "n": 150,
+          "blue": 0.1014035
+        },
+        "ratio": 1.94852
+      },
+      "unique": {
+        "near": {
+          "n": 49,
+          "blue": 0.1958089
+        },
+        "far": {
+          "n": 44,
+          "blue": 0.1005206
+        },
+        "ratio": 1.947949
+      },
+      "native": {
+        "near": {
+          "n": 32,
+          "blue": 0.1986039
+        },
+        "far": {
+          "n": 38,
+          "blue": 0.1001501
+        },
+        "ratio": 1.983062
+      },
+      "radii": [
+        2.230796,
+        1.852112,
+        1.948711
+      ]
+    }
+  ]
+}

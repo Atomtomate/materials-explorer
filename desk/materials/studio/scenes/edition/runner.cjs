@@ -51,7 +51,21 @@ function revision(id){
   if(!fs.existsSync(path.join(directory,'study.py')))throw Error('Missing '+prefix+'study.py');
   // Exclude the standalone viewer and its comparisons. Include the geometry,
   // optional local data inputs and any typefaces used in the actual edition.
-  const inputs=fs.readdirSync(directory,{recursive:true}).map(s=>s.replaceAll('\\','/'))
+  // Only dependencies loaded by the selected default builds belong here.
+  // The live geometry census checks these against the actual Python imports.
+  const modules={
+    'star-glass':[
+      'celestial','enamel','glaze','lettering','machined','optics','parts','study','trunnion',
+      ...['form','reading','seats','silver','study','trims'].map(name=>'examples/vitreous/'+name)
+    ],
+    'reading-lamp':[
+      'forming','glaze','machining','spindle','study','surfaces',
+      ...['__init__','arch','barrel','caps','die','drawing','drum','enamelling','engraving',
+        'graduations','hardware','laminate','metal','optics','pedestal','poise','shoulder',
+        'study','sweep','touch','trial','turning','vitreous'].map(name=>'examples/fitting/'+name)
+    ]
+  }[id];
+  const inputs=modules?modules.map(name=>name+'.py').sort():fs.readdirSync(directory,{recursive:true}).map(s=>s.replaceAll('\\','/'))
     // The atlas writes its fit results here after a build. Other JSON files
     // remain inputs so that any change to an authored definition invalidates the batch.
     .filter(s=>id!=='atlas'||s!=='measurements.json')

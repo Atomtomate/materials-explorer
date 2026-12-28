@@ -1,21 +1,16 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
 <title>Materials Explorer · Light and wear</title><link rel="stylesheet" href="../fonts.css"><link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="../navigation.css">
+  <script defer src="../navigation.js"></script>
+  <script defer src="studio/workspace.js"></script>
 </head>
-<body><main>
-<header>
- <svg class="seal" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="32" cy="32" r="29"/><circle cx="32" cy="32" r="24" stroke-dasharray="1 3"/><ellipse cx="32" cy="32" rx="13" ry="27" transform="rotate(42 32 32)"/><path fill="currentColor" d="M32 10 34 29 50 32 34 34 32 54 30 34 14 32 30 29Z"/><circle cx="21" cy="47" r="3" fill="currentColor"/></svg>
- <div><small>Materials Explorer</small><h1>Materials <i>workshop</i></h1></div>
- <nav><a href="#stocks">Surfaces <span>↓</span></a><a href="#findings">Findings <span>↓</span></a><a class="desk" href="studio/library/browse.html" target="_blank" rel="noopener">Library ↗</a></nav>
+<body>
+<header id="mx-context" role="group">
+  <nav class="mx-extra" aria-label="On this page"><a href="#stocks">Surfaces</a><a href="#findings">Findings</a><a href="studio/index.html?panel=surfaces">Edit surfaces</a></nav>
 </header>
-<div class="studio-routes" role="navigation" aria-label="Materials explorer" data-full-workspace>
- <a href="studio/library/browse.html">Design library</a>
- <a href="studio/index.html">Cabinet</a>
- <a href="studio/library/index.html">Instrument</a>
- <a href="studio/index.html?panel=surfaces">Edit surfaces</a>
- <span aria-current="page">Light direction &amp; wear</span>
- <a href="studio/studies.html#textures">Texture maps</a>
-</div>
+<main>
+ <h1 class="mx-page-title">Light and wear</h1>
 <section class="compare" aria-label="Compare the Music instruments">
  <div class="toolbar">
  <div class="pair" id="view"><button value="both" aria-pressed="true" class="both">Both</button><button value="a">A</button><button value="b">B</button></div>

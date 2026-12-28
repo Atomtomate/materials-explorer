@@ -16,4 +16,19 @@ async function settle(page){
   await page.evaluate(async()=>{await document.fonts.ready; await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));});
   await page.waitForTimeout(100);
 }
-module.exports={launch,file,dependency,settle};
+// Follow the same disclosures as a visitor. Never force a click on hidden
+// links, especially in the phone layout or from a sticky toolbar.
+async function navigationLink(page,selector){
+  const link=page.locator(selector).first();
+  await link.waitFor({state:'attached'});
+  if(!await link.isVisible()){
+    const menu=await link.evaluate(el=>{
+      const choices=el.closest('.mx-choices');
+      return choices?'#mx-primary button[aria-controls="'+choices.id+'"]':'#mx-toggle';
+    });
+    await page.click(menu);
+  }
+  await link.waitFor({state:'visible'});
+  return link;
+}
+module.exports={launch,file,dependency,settle,navigationLink};

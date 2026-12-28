@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="An illustrated harbour field study. Explore three times of day and eight light circuits, from a luminous compass to the far tower.">
+  <title>The Tide Gate · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../fonts.css">
+  <link rel="stylesheet" href="lookout.css">
+  <link rel="stylesheet" href="../../../../navigation.css">
+  <script defer src="../../../../navigation.js"></script>
+  <script defer src="../../workspace.js"></script>
+  <script defer src="guide.js"></script>
+  <script defer src="review.js"></script>
+  <script defer src="desk.js"></script>
+  <script defer src="lookout.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="tg-rose" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><path d="M12 .5l1.48 9.84L23.5 12l-10.02 1.53L12 23.5l-1.6-9.97L.5 12l9.9-1.66zM4.6 4.6L9 9m6 6 4.4 4.4m0-14.8L15 9m-6 6-4.4 4.4"/><circle cx="12" cy="12" r="1.5"/></symbol>
+    <symbol id="tg-star" viewBox="0 0 24 24"><path d="M12 1l1.7 7.3L19 5l-3.3 5.3L23 12l-7.3 1.7L19 19l-5.3-3.3L12 23l-1.7-7.3L5 19l3.3-5.3L1 12l7.3-1.7L5 5l5.3 3.3z"/></symbol>
+    <symbol id="tg-rise" viewBox="0 0 24 24"><path d="M1 15h22M7 18.5h10M10 22h4M5.5 15a6.5 6.5 0 0 1 13 0M12 2v3M3.3 5.2l2.2 2.2m15.2-2.2-2.2 2.2"/></symbol>
+    <symbol id="tg-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3 20 4"/></symbol>
+    <symbol id="tg-moon" viewBox="0 0 24 24"><path d="M20.9 15.8A9.1 9.1 0 0 1 8.3 3C6.5 10 14 17.5 20.9 15.8zM15 2v6m-3-3h6m2.5 4v3M19 10.5h3"/></symbol>
+    <symbol id="tg-lamp" viewBox="0 0 24 24"><path d="M8 5h8m-7 0a3 3 0 1 1 6 0M7 8h10l2 9H5l2-9m-3 12h16M9 17l1-9m5 9-1-9m-2 12v2"/></symbol>
+    <symbol id="tg-sail" viewBox="0 0 24 24"><path d="M2 16h20l-4 4H7l-5-4m3-3L11 3v10zm9-11 5.5 11H14zM6 22h11"/></symbol>
+    <symbol id="tg-buoy" viewBox="0 0 24 24"><path d="M10 4h4l1 5H9l1-5m2-3v3m-2 5v4l-3 5h10l-3-5V9M2 21q2-2 5 0t5 0 5 0 5 0M3 5h2m14 0h2"/></symbol>
+    <symbol id="tg-gate" viewBox="0 0 24 24"><path d="M2 21V8h4v13M18 21V8h4v13M4 8V3m16 5V3M6 14a10 10 0 0 1 4-9m8 9a10 10 0 0 0-4-9M6 14h12"/><circle cx="12" cy="14" r="2"/></symbol>
+    <symbol id="tg-tower" viewBox="0 0 24 24"><path d="M6 22h12M9 22l1-12h4l1 12M8 10h8m-7-1V5l3-3 3 3v4M2 3l4 2m-5 5 5-2m16-5-4 2m5 5-5-2M9.6 16l4.8-2"/></symbol>
+    <symbol id="tg-dome" viewBox="0 0 24 24"><path d="M3 20h18M5 20v-9a7 7 0 0 1 14 0v9m-16-9h18M12 1v3m0 0q-3 2-3 7m3-7q3 2 3 7m-6 4v5m6-5v5"/></symbol>
+    <symbol id="tg-mist" viewBox="0 0 24 24"><path d="M1 9h15a3 3 0 1 0-3-3M5 13h15a2 2 0 1 0-2-2M2 17h12a2.5 2.5 0 1 1-2.5 2.5"/></symbol>
+    <symbol id="tg-waves" viewBox="0 0 24 24"><path d="M2 6q2-2 5 0t5 0 5 0 5 0M2 12q2-2 5 0t5 0 5 0 5 0M2 18q2-2 5 0t5 0 5 0 5 0"/></symbol>
+    <symbol id="tg-glass" viewBox="0 0 24 24"><circle cx="12" cy="11" r="8.4"/><path d="M12 3a5 8 0 0 0 0 16M2 11h20M6 22h12"/></symbol>
+    <symbol id="tg-levels" viewBox="0 0 24 24"><path d="M4 4h5v16H4zm11 0h5v16h-5zM4 13h5m6-5h5m-8 1v1m0 4v1M6.5 2v2m11-2v2"/></symbol>
+    <symbol id="tg-louvre" viewBox="0 0 24 24"><path d="M2 5h20v14H2zm1 9L21 6M8 18l13-8M7 8h.1m6 2h.1M6 15h.1m10 0h.1"/></symbol>
+    <symbol id="tg-open" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="tg-forward" viewBox="0 0 24 24"><path d="M2 12h20m-7-7 7 7-7 7"/></symbol>
+    <symbol id="tg-back" viewBox="0 0 24 24"><path d="M22 12H2m7-7-7 7 7 7"/></symbol>
+    <symbol id="tg-expand" viewBox="0 0 24 24"><path d="M3 9V3h6M3 15v6h6M15 3h6v6m0 6v6h-6"/></symbol>
+    <symbol id="tg-close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="tg-map" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="1.7"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></symbol>
+    <symbol id="tg-pull" viewBox="0 0 24 24"><path d="M3 12h18m-14-4-4 4 4 4m10-8 4 4-4 4"/></symbol>
+    <symbol id="tg-swap" viewBox="0 0 24 24"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></symbol>
+    <symbol id="tg-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v8m-4-4h8m-3 0h1m3 5 7 7"/></symbol>
+  </svg>
+  <header id="mx-context" role="group"></header>
+  <div class="page mast">
+    <a class="wordmark" href="#view=harbour"><svg aria-hidden="true"><use href="#tg-rose"/></svg>The Tide Gate</a>
+    <nav id="route" aria-label="Field guide">
+      <a data-route="harbour" href="#view=harbour">Harbour</a>
+      <a data-route="study" href="#study=dust">Studies</a>
+      <a data-route="art" href="#view=art">Paintings</a>
+      <a data-route="ledger" href="#view=ledger">Ledger</a>
+    </nav>
+    <a data-local class="bench-link" href="../../concepts/transport/index.html#view=table">Light in matter <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+  </div>
+  <noscript><div class="page"><h1>The Tide Gate</h1><p>Open the harbour at <a href="plates/dawn.webp">dawn</a>, by <a href="plates/day.webp">day</a> or at <a href="plates/night.webp">night</a>. Enable JavaScript for the lighting controls and comparisons.</p><img src="plates/dawn.webp" alt="The brass signal catching the first light beside a misty harbour."></div></noscript>
+  <main class="page">
+    <section id="harbour" hidden aria-labelledby="watch">
+      <div class="board">
+        <div class="plate-area">
+          <div class="toolbar">
+            <div class="right-tools">
+              <div class="seg" role="group" id="format" aria-label="Image source"><button data-choice="model" aria-pressed="false">Render</button><button data-choice="art" aria-pressed="false">Painting</button><button data-choice="split" aria-pressed="false">Compare</button></div>
+              <button id="pins" class="square" title="Study locations" aria-label="Study locations" aria-pressed="false"><svg aria-hidden="true"><use href="#tg-map"/></svg></button>
+              <button class="square expand" title="Expand image" aria-label="Expand image"><svg aria-hidden="true"><use href="#tg-expand"/></svg></button>
+            </div>
+          </div>
+          <div class="frame" id="panorama" aria-busy="true">
+            <div class="reel">
+              <div class="plane right"></div><div class="plane left"></div>
+              <canvas aria-label="Interactive mix of the light passes" hidden></canvas>
+              <div class="seam" hidden><span><svg aria-hidden="true"><use href="#tg-pull"/></svg></span></div>
+              <input aria-label="Comparison position" type="range" min="0" max="100" step="1" value="50" hidden>
+              <span class="stamp from" hidden></span><span class="stamp to" hidden></span>
+              <label id="compare-light" hidden>A
+                <select id="against-light" aria-label="Choose a reference light or painting">
+                  <option value="art">Painting</option><option value="dawn">Dawn</option>
+                  <option value="day">Day</option><option value="night">Night</option>
+                </select>
+              </label>
+              <div class="pins" hidden></div>
+            </div>
+            <p class="error" role="alert" hidden></p>
+          </div>
+          <div class="transport">
+            <div class="playback" role="group" aria-label="Playback">
+              <button id="earlier" title="Previous time" aria-label="Previous time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+              <button id="play" title="Play the day" aria-label="Play the day" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></svg></button>
+              <button id="later" title="Next time" aria-label="Next time"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+            </div>
+            <div class="seg" role="group" id="clock" aria-label="Time of day"><button data-choice="dawn" aria-pressed="false"><svg aria-hidden="true"><use href="#tg-rise"/></svg>Dawn</button><button data-choice="day" aria-pressed="false"><svg aria-hidden="true"><use href="#tg-sun"/></svg>Day</button><button data-choice="night" aria-pressed="false"><svg aria-hidden="true"><use href="#tg-moon"/></svg>Night</button></div>
+          </div>
+          <div class="caption">
+            <div><h1 id="watch" tabindex="-1"></h1><p id="observe"></p></div>
+            <a class="original" id="open-print" target="_blank" rel="noopener">Full image <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+          </div>
+        </div>
+        <aside class="lights" aria-labelledby="local-title">
+          <div class="lights-title"><h2 id="local-title">Harbour lights</h2><span id="count" class="mono"></span></div>
+          <div id="mix">
+            <div class="reset">
+              <button id="natural">Natural light</button><button id="all">All lights</button>
+              <button id="isolate" aria-pressed="false">Solo</button>
+            </div>
+            <div id="circuits"></div>
+            <label id="base"><input type="checkbox" checked> Include natural light</label>
+            <div id="lens" role="group" aria-label="Fraction of light scattered inside the lens" hidden>
+              <span>Lens scatter</span>
+              <button data-choice="0" aria-pressed="true">Clear</button>
+              <button data-choice="1" aria-pressed="false">1%</button>
+              <button data-choice="4" aria-pressed="false">4%</button>
+              <button data-choice="12" aria-pressed="false">12%</button>
+            </div>
+          </div>
+          <p id="feedback" aria-live="polite"></p>
+          <div class="aside-note" id="onpaper" hidden>
+            <h3>A study in paint</h3>
+            <p>These five illustrations set the direction for the model. The shoreline, glass and lighting were built again in 3D.</p>
+            <a href="#view=art">See the paintings <svg aria-hidden="true"><use href="#tg-forward"/></svg></a>
+          </div>
+        </aside>
+      </div>
+      <details class="proof">
+        <summary>How the lighting desk works</summary>
+        <p id="desk-note"></p><p id="limits"></p>
+        <p id="lens-note" hidden>Lens scatter spreads a fraction of the incoming light across the image before the display curve. It affects every source, including bright water. No extra light reaches the harbour. <a href="#detail=lens">Inspect the night test</a></p>
+        <a href="#view=ledger">See the measurements <svg aria-hidden="true"><use href="#tg-forward"/></svg></a>
+      </details>
+      <section class="crossings" aria-labelledby="close-title">
+        <div class="divider"><h2 id="close-title">Closer to the water</h2><span class="mono">Field comparisons</span></div>
+        <div id="close-list"></div>
+      </section>
+      <section aria-labelledby="index-title">
+        <div class="divider"><h2 id="index-title">Seven investigations</h2><button id="locate">Locate on the harbour <svg aria-hidden="true"><use href="#tg-map"/></svg></button></div>
+        <div id="shelves"></div>
+        <a href="#view=blind" id="blind-link">Choose the glass without seeing the labels <svg aria-hidden="true"><use href="#tg-forward"/></svg></a>
+      </section>
+    </section>
+    <section id="study" hidden aria-labelledby="question">
+      <nav class="tabs" aria-label="Studies at the gate" id="stops"></nav>
+      <div class="study-heading">
+        <div><div class="mono" id="series"></div><h1 id="question" tabindex="-1"></h1></div>
+        <div class="turn"><a id="previous" class="square" aria-label="Previous study"><svg aria-hidden="true"><use href="#tg-back"/></svg></a><a id="next" class="square" aria-label="Next study"><svg aria-hidden="true"><use href="#tg-forward"/></svg></a></div>
+      </div>
+      <div class="board log">
+        <div class="plate-area">
+          <div class="toolbar">
+            <div class="seg" role="group" id="mode" aria-label="Comparison"><button data-choice="a" aria-pressed="false">A</button><button data-choice="split" aria-pressed="false">Split</button><button data-choice="b" aria-pressed="false">B</button></div>
+            <div class="right-tools">
+              <button class="square" id="enlarge-area" hidden aria-pressed="false" title="Magnify the measuring area" aria-label="Magnify the measuring area"><svg aria-hidden="true"><use href="#tg-zoom"/></svg></button>
+              <button class="square" id="swap" title="Swap exposures" aria-label="Swap exposures"><svg aria-hidden="true"><use href="#tg-swap"/></svg></button>
+              <button class="square expand" title="Expand image" aria-label="Expand image"><svg aria-hidden="true"><use href="#tg-expand"/></svg></button>
+            </div>
+          </div>
+          <div class="frame" id="study-frame" aria-busy="true">
+            <div class="reel">
+              <div class="plane right"></div><div class="plane left"></div>
+              <canvas aria-label="Interactive mix of the light passes" hidden></canvas>
+              <div class="seam" hidden><span><svg aria-hidden="true"><use href="#tg-pull"/></svg></span></div>
+              <input aria-label="Comparison position" type="range" min="0" max="100" step="1" value="50" hidden>
+              <span class="stamp from" hidden></span><span class="stamp to" hidden></span>
+              <svg id="locations" aria-hidden="true"></svg>
+            </div>
+            <p class="error" role="alert" hidden></p>
+          </div>
+          <div id="pickers">
+            <label><span>A</span><select id="left" aria-label="Left exposure"></select></label>
+            <label><span>B</span><select id="right" aria-label="Right exposure"></select></label>
+          </div>
+          <div id="presets" role="group" aria-label="Matched pairs"></div>
+          <div id="sampling" hidden>
+            <div role="group" aria-label="Show measurement locations">
+              <span class="mono">Measurements</span>
+              <button data-mark="off" aria-pressed="true">Off</button>
+              <button data-mark="strips" aria-pressed="false">Two strips</button>
+              <button data-mark="centres" aria-pressed="false">Direct rays</button>
+              <button data-mark="203" aria-pressed="false">Fleck 203</button>
+              <button data-mark="132" aria-pressed="false">Fleck 132</button>
+              <button data-mark="treads" data-water aria-pressed="false" hidden>All areas</button>
+              <button data-mark="step1" data-water aria-pressed="false" hidden>0.14 m</button>
+              <button data-mark="step2" data-water aria-pressed="false" hidden>0.35 m</button>
+              <button data-mark="step3" data-water aria-pressed="false" hidden>0.61 m</button>
+              <button data-mark="step4" data-water aria-pressed="false" hidden>0.93 m</button>
+              <button data-mark="step5" data-water aria-pressed="false" hidden>Open water</button>
+            </div>
+            <p id="readout" aria-live="polite"></p>
+          </div>
+          <section id="pair-reading" hidden aria-label="Comparison readings">
+            <table><caption></caption><thead></thead><tbody></tbody></table>
+            <p></p>
+          </section>
+        </div>
+        <aside id="reading">
+          <h2 id="result-heading">What changed</h2><p id="result"></p>
+          <h3>Where to look</h3><p id="look"></p>
+          <div id="related"></div>
+          <a data-local id="record" href="LEDGER.md">Open the study record <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+        </aside>
+      </div>
+      <div class="detail-grid">
+        <section><h2>How to read the test</h2><dl id="method"></dl></section>
+        <section><h2>References</h2><div id="refs"></div></section>
+      </div>
+    </section>
+    <section id="blind" hidden aria-labelledby="blind-title">
+      <div class="study-heading">
+        <div><div class="mono">Glass · Unlabelled comparison</div><h1 id="blind-title">One globe, four finishes</h1></div>
+        <a href="#study=glass">Glass study <svg aria-hidden="true"><use href="#tg-forward"/></svg></a>
+      </div>
+      <div id="sittings" class="seg" role="group" aria-label="Time of day">
+        <button data-choice="day">Day</button><button data-choice="dawn">Dawn</button><button data-choice="night">Night</button>
+      </div>
+      <div class="jury">
+        <div class="specimen">
+          <div class="frame" id="blind-frame" aria-busy="true">
+            <div class="reel">
+              <div class="plane right"></div><div class="plane left"></div>
+              <canvas aria-label="Single glass treatment" hidden></canvas>
+              <div class="seam" hidden></div>
+              <input aria-label="Comparison position" type="range" min="0" max="100" step="1" value="50" hidden>
+              <span class="stamp from" hidden></span><span class="stamp to" hidden></span>
+            </div>
+            <p class="error" role="alert" hidden></p>
+          </div>
+          <div class="turn-crown">
+            <div class="seg" id="specimen-letters" role="group" aria-label="Exposure">
+              <button data-choice="A">A</button><button data-choice="B">B</button><button data-choice="C">C</button><button data-choice="D">D</button>
+            </div>
+            <button id="vote" aria-pressed="false"></button>
+          </div>
+        </div>
+        <div id="four-crowns" aria-label="All four prints"></div>
+        <aside id="ballot">
+          <h2>Which would you keep?</h2>
+          <p>Check the light on the rim, the colour behind the star and the small marks on the ivory. Try each hour before opening the key.</p>
+          <p>Pick one or several in a tie. Letters change with the hour.</p>
+          <div id="ballot-box" aria-live="polite"></div>
+          <button id="reveal">Show the key</button>
+          <p class="ballot-note">Choices stay on this page until you reload it.</p>
+        </aside>
+      </div>
+      <div id="key-sheet" hidden>
+        <h2>Behind the letters</h2>
+        <div id="ballot-tables"></div>
+      </div>
+    </section>
+    <section id="art" hidden aria-labelledby="painting-title">
+      <div class="study-heading"><div><div class="mono">Concept paintings</div><h1 id="painting-title" tabindex="-1"></h1></div>
+        <button class="square expand" title="Expand image" aria-label="Expand image"><svg aria-hidden="true"><use href="#tg-expand"/></svg></button></div>
+      <div class="art-panel">
+        <figure><div class="frame" id="painting" aria-busy="true">
+            <div class="reel">
+              <div class="plane right"></div><div class="plane left"></div>
+              <canvas aria-label="Interactive mix of the light passes" hidden></canvas>
+              <div class="seam" hidden><span><svg aria-hidden="true"><use href="#tg-pull"/></svg></span></div>
+              <input aria-label="Comparison position" type="range" min="0" max="100" step="1" value="50" hidden>
+              <span class="stamp from" hidden></span><span class="stamp to" hidden></span>
+              
+            </div>
+            <p class="error" role="alert" hidden></p>
+          </div><figcaption id="painting-note"></figcaption></figure>
+        <div class="easel"><nav id="paint-list" aria-label="Five paintings"></nav>
+          <p>Made with the built-in ImageGen tool. These illustrations guided the 3D work. All light measurements use separate renders.</p>
+          <a id="compare-art" href="#view=harbour">Compare with the model <svg aria-hidden="true"><use href="#tg-forward"/></svg></a>
+          <a data-local href="art/PROMPTS.md">Original prompts <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="ledger" hidden aria-labelledby="ledger-title">
+      <div class="study-heading"><div><div class="mono">Methods and decisions</div><h1 id="ledger-title" tabindex="-1">The experiment ledger</h1></div>
+        <a data-local href="LEDGER.md">Full decision record <svg aria-hidden="true"><use href="#tg-open"/></svg></a></div>
+      <div id="lineup"></div>
+      <div class="divider"><h2>Decisions by study</h2><span class="mono">Finding and limit</span></div>
+      <div id="register"></div>
+      <div class="detail-grid"><section><h2>Light in the harbour</h2><div id="audit"></div></section>
+        <section><h2>Limits and next steps</h2><div id="caveats"></div></section></div>
+      <div id="ledger-links">
+        <a data-local href="synthesis/index.html">Field notes <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+        <a data-local href="synthesis/README.md">Findings across studies <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+        <a data-local href="synthesis/AGENT-GUIDE.md">Investigation guide <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+        <a data-local href="synthesis/INVESTIGATION.md">Calculations and sources <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+        <a data-local href="BRIEF.md">Scene specification <svg aria-hidden="true"><use href="#tg-open"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="page">
+    <div><a href="#view=harbour">The Tide Gate</a><span>Constellate · Materials Explorer</span></div>
+    <div><a href="#view=ledger">Ledger</a><a data-local href="../../concepts/transport/index.html">Light in matter</a><a data-local href="../index.html">The Star Glass</a></div>
+  </footer>
+</body>
+</html>

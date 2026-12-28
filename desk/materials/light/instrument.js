@@ -11,7 +11,11 @@
    if(!request)request=requestAnimationFrame(()=>{request=0;update()});
  };
  window.addEventListener('message',e=>{if(e.data?.type==='light'){if(Number.isFinite(e.data.wear))wear=clamp(e.data.wear);input(e.data.x??x,e.data.y??y)}});
- for(const evt of ['pointermove','pointerdown'])window.addEventListener(evt,e=>input(e.clientX/innerWidth,e.clientY/innerHeight));
+ for(const evt of ['pointermove','pointerdown'])window.addEventListener(evt,e=>{
+   const box=canvas.getBoundingClientRect();
+   if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)return;
+   input((e.clientX-box.left)/box.width,(e.clientY-box.top)/box.height);
+ });
  const status=k=>{mode=k;document.documentElement.dataset.render=k;parent.postMessage({type:'light-mode',mode:k},'*')};
  function staticFallback(){
    if(mode==='baked')return;
@@ -22,7 +26,7 @@
    const layers=ids.flatMap((id,index)=>(index%2?['','1']:['','6','1']).map(level=>{
      const image=new Image();image.alt='';image.style.opacity=0;
      image.onload=()=>input(x,y);
-     document.body.appendChild(image);return {id:id+level,index,image,level};
+     canvas.parentElement.appendChild(image);return {id:id+level,index,image,level};
    }));
    update=()=>{
     const w=clamp((x-.14)/.72)*2,h=clamp((y-.14)/.72)*2;

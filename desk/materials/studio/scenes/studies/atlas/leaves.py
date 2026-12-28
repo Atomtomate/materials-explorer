@@ -113,6 +113,23 @@ def bed(x, side):
             + (12.6+1.3*side)*np.sin(np.pi*s**(.66+.055*side))*(1.12-.46*s))
 
 
+def outer_pressure(x,z):
+    # A quiet transition into the handled corner. Reach full pressure
+    # before the last grid row so the offset ends land on the same bed.
+    def ease(t):
+        q = np.clip(t,0.,1.)
+        return q*q*(3.-2.*q)
+    return ease((x-100.)/60.)*ease((z-87.)/45.)
+
+
+def settle_offsets(d,load):
+    # Transfer lateral pressure gradually from leaf to leaf across a fold.
+    # A residual displacement keeps each cut distinct, including the corners.
+    padded = np.pad(d,((9,9),(0,0),(0,0)),mode='edge')
+    broad = sum((10-abs(i))*padded[9+i:9+i+PACK] for i in range(-9,10))*.01
+    return d + load*(broad-d)
+
+
 def pack(side, mat, count, step):
     """114 closed, individually trimmed leaves. Space and paper are distributed
     separately so opening one part of a gathering closes its neighbours."""
@@ -135,7 +152,8 @@ def pack(side, mat, count, step):
     air = np.broadcast_to(air,(PACK,*x.shape)).copy()
     top = bed(x,side)
     usable = top-9.56
-    thick = np.minimum(.168,usable*.93/PACK)
+    pressure_tip = outer_pressure(x,z) if side>0 else 0.
+    thick = np.minimum(.168,usable*(.93+.018*pressure_tip)/PACK)
     free = usable-PACK*thick
     air *= free/air.sum(axis=0)
     upper = 9.56 + thick*(k+1) + np.cumsum(air,axis=0)
@@ -184,8 +202,18 @@ def pack(side, mat, count, step):
     # Rub back the exposed corners of the older sections. Both axes of
     # the cut can move here because all the layers have landed flat.
     wear = (.84+1.6*(1-f)+.34*np.cos(phase)+.35*section)
-    X = x + np.where(x==174,roll+nick-wear*np.clip((abs(z)-135)/8,0,1)**2,0)
-    foot -= wear*np.clip((x-165)/9,0,1)**2
+    if side>0:
+        load = pressure_tip*(.535+.097*np.sin(.29*k+.041*x+.037*z))
+        # Remove most of the packet-wide offset at the corner. Let residual
+        # drift vary across the sewn sections rather than at their boundary.
+        foot = settle_offsets(foot-.66*section*pressure_tip,load)
+        roll = settle_offsets(roll+nick-.77*section*pressure_tip,load)-nick
+        tip = settle_offsets(wear-.23*section,load[:,-1:,-1:])
+        abrasion = np.where(z>0,tip,wear)
+    else:
+        abrasion = wear
+    X = x + np.where(x==174,roll+nick-abrasion*np.clip((abs(z)-135)/8,0,1)**2,0)
+    foot -= abrasion*np.clip((x-165)/9,0,1)**2
     Z = z + np.where(abs(z)==143,np.sign(z)*foot,0)
     def fan(y):
         t = (y-9.56)/usable
@@ -208,7 +236,7 @@ def pack(side, mat, count, step):
         patch = coords[:,:,-6:,-6:]
         ex = patch[:,:,0:1,-1:,0]
         ez = patch[:,:,-1:,0:1,2]
-        w = wear[:,None,:,:]
+        w = tip[:,None,:,:]
         fx = patch[:,:,-1:,-1:,0]+w
         fz = patch[:,:,-1:,-1:,2]+w
         # Different dimensions along the two cuts. Preserve positive area
@@ -220,7 +248,11 @@ def pack(side, mat, count, step):
         patch[...,0] = 169+sx*((ex-169)+sz*(fx-ex))-scuff
         patch[...,2] = 135+sz*((ez-135)+sx*(fz-ez))-scuff
     tint = .615 + rng.uniform(-.165,.14,k.shape) + section*.22
-    obj = sheets(side,coords,mat,tint[:,None,:,:],'Atlas · Gatherings')
+    tint = tint[:,None,:,:]
+    if side>0:
+        pressure = outer_pressure(coords[...,0],coords[...,2])
+        tint = tint + pressure*(.603 + .79*(tint-.615) - .094*section[:,None,:,:] - tint)
+    obj = sheets(side,coords,mat,tint,'Atlas · Gatherings')
     obj['gatherings'] = count
     return obj
 
@@ -282,6 +314,13 @@ def lifted(side, mat, paper):
     upper = first + np.cumsum(air+h,axis=0)
     upper[-1] = top
     low = upper - h
+    if side>0:
+        # Pare the underside only. Nothing moves on the printed surface.
+        exposed = ((x==174)|(z==143))*outer_pressure(x,z)
+        along = X-Z
+        pull = .018+.005*np.sin(1.47*along+t)+.008*np.sin(4.5*along+1.6*t)
+        pull += .009*np.cos(7.7*along-1.11*t)+.019*(t==5)
+        low += exposed*np.clip(pull,0,.055)*np.clip((t-2)*.48,0,1)
     # Extend the underlying sheets out from the common grid, without moving
     # their surface over the adjacent page. Trim irregularities die out at
     # the sewing, and on the turn into a corner.
@@ -301,8 +340,9 @@ def lifted(side, mat, paper):
         xx,zz = np.array([[stations(a,b) for a,b in zip(u,v)] for u,v in zip(x,z)]).transpose(2,0,1)
         w = ease((x-155)/14)*ease((z-118)/15)*((x==174)|(z==143))
         v = (2.19/4.55)*np.exp((xx+zz-317)/4.55)
-        shift = np.array([3.11,2.50,1.81,1.53,1.06,0])[:,None,None]
-        shift = shift*(1+.07*np.sin((xx-zz)*.74+t*1.73))
+        shift = np.array([2.74,2.49,2.18,1.98,1.06,0])[:,None,None]
+        shift = shift*(1+.039*np.sin((xx-zz)*.74+t*1.73))
+        shift += .019*np.sin(4.37*(xx-zz)+1.4*t)+.014*np.sin(8.13*(xx-zz)+3*t)
         h1 = np.where(x==174,1-v,v)
         h2 = np.where(x==174,v,1-v)
         size = shift/np.hypot(h1,h2)
@@ -312,4 +352,8 @@ def lifted(side, mat, paper):
     xx, zz = np.broadcast_to(X,upper.shape),np.broadcast_to(Z,upper.shape)
     coords = np.stack([np.stack((xx,y,zz),axis=-1) for y in (low,upper)],axis=1)
     tint = np.array([.59,.725,.68,.77,.824,.785])[:,None,None,None]
+    if side>0:
+        # A few fibres are darker inside the cut than on the face. Keep the
+        # original bright stock elsewhere, preserving the ink and its outline.
+        tint = tint - exposed*(.081+.037*np.sin(4.9*along+t)+.021*np.sin(2.4*along-t))[:,None]
     return sheets(side,coords,mat,tint,'Atlas · Loose leaves',extension)

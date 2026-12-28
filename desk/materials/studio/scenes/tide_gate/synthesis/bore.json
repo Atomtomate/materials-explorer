@@ -1,0 +1,227 @@
+{
+  "inputs": {
+    "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+    "intercepts.py": "b13f15a0219efbc84eb4a1eab87252609c15c7a99f118d8fb879b1e3fd685e7b",
+    "candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0"
+  },
+  "n": 20000,
+  "checkOrder": 80000,
+  "maxDrift": 0.0000375,
+  "glass": 1.473,
+  "tubes": {
+    "oil": [
+      247,
+      -290,
+      32,
+      28,
+      1.46945
+    ],
+    "aqua": [
+      161,
+      -287,
+      21,
+      18,
+      1.33299
+    ]
+  },
+  "columns": [
+    "stock",
+    "near_flat",
+    "equal_length_arc",
+    "candidate"
+  ],
+  "views": {
+    "oil -30": {
+      "liquid": {
+        "internalReflection": 0,
+        "coverage": [
+          0.4323,
+          0.9175,
+          0.9946,
+          0.99795
+        ],
+        "firstPass": [
+          0.3792828,
+          0.8265376,
+          0.8831668,
+          0.8840378
+        ]
+      },
+      "gas": {
+        "internalReflection": 0.125,
+        "coverage": [
+          0.42775,
+          0.51435,
+          0.5542,
+          0.59935
+        ],
+        "firstPass": [
+          0.3523824,
+          0.4268417,
+          0.4639089,
+          0.5006684
+        ]
+      }
+    },
+    "oil +0": {
+      "liquid": {
+        "internalReflection": 0,
+        "coverage": [
+          0.9535,
+          0.9942,
+          1,
+          1
+        ],
+        "firstPass": [
+          0.8623213,
+          0.8832109,
+          0.8842397,
+          0.8842397
+        ]
+      },
+      "gas": {
+        "internalReflection": 0.125,
+        "coverage": [
+          0.6691,
+          0.7002,
+          0.6784,
+          0.72405
+        ],
+        "firstPass": [
+          0.572486,
+          0.5981673,
+          0.5805581,
+          0.6176625
+        ]
+      }
+    },
+    "oil +30": {
+      "liquid": {
+        "internalReflection": 0,
+        "coverage": [
+          0.69125,
+          0.93345,
+          0.99635,
+          0.9989
+        ],
+        "firstPass": [
+          0.619606,
+          0.8402074,
+          0.8836867,
+          0.884174
+        ]
+      },
+      "gas": {
+        "internalReflection": 0.125,
+        "coverage": [
+          0.4553,
+          0.53675,
+          0.57025,
+          0.61545
+        ],
+        "firstPass": [
+          0.3770489,
+          0.447059,
+          0.4787832,
+          0.5154505
+        ]
+      }
+    },
+    "aqua -30": {
+      "liquid": {
+        "internalReflection": 0,
+        "coverage": [
+          0.1107,
+          0.89295,
+          0.8181,
+          1
+        ],
+        "firstPass": [
+          0.08175998,
+          0.7928225,
+          0.717351,
+          0.8788113
+        ]
+      },
+      "gas": {
+        "internalReflection": 0.1429,
+        "coverage": [
+          0.2889,
+          0.4814,
+          0.51345,
+          0.60785
+        ],
+        "firstPass": [
+          0.2354475,
+          0.4013454,
+          0.4310899,
+          0.5081467
+        ]
+      }
+    },
+    "aqua +0": {
+      "liquid": {
+        "internalReflection": 0,
+        "coverage": [
+          0.93545,
+          1,
+          1,
+          1
+        ],
+        "firstPass": [
+          0.8452111,
+          0.8788113,
+          0.8788113,
+          0.8788113
+        ]
+      },
+      "gas": {
+        "internalReflection": 0.1429,
+        "coverage": [
+          0.5851,
+          0.6523,
+          0.63625,
+          0.73
+        ],
+        "firstPass": [
+          0.5023552,
+          0.5588255,
+          0.5455299,
+          0.6219968
+        ]
+      }
+    },
+    "aqua +30": {
+      "liquid": {
+        "internalReflection": 0,
+        "coverage": [
+          0.1043,
+          0.8211,
+          0.79665,
+          1
+        ],
+        "firstPass": [
+          0.07609008,
+          0.7275605,
+          0.6984266,
+          0.8788113
+        ]
+      },
+      "gas": {
+        "internalReflection": 0.1429,
+        "coverage": [
+          0.28115,
+          0.476,
+          0.50925,
+          0.6037
+        ],
+        "firstPass": [
+          0.2285016,
+          0.3964461,
+          0.4272334,
+          0.5043736
+        ]
+      }
+    }
+  }
+}

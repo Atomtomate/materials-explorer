@@ -9,6 +9,9 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../../../../fonts.css">
   <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
   <script defer src="trials.js"></script>
   <script defer src="finish.js"></script>
   <script defer src="study.js"></script>
@@ -27,11 +30,8 @@
   <symbol id="adjust" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10m-18 10h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
   <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
 </defs></svg>
-<header>
-  <div class="page row">
-    <a class="brand" href="../../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
-    <a href="../../inventory/index.html"><svg aria-hidden="true"><use href="#back"/></svg>Object inventory</a>
-  </div>
+<header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="inventory" href="../../inventory/index.html">Room objects</a>
 </header>
 <main class="page">
   <div class="lead row">
@@ -72,7 +72,7 @@
       <div class="actions">
         <button id="edit" aria-haspopup="dialog" class="button primary"><svg aria-hidden="true"><use href="#adjust"/></svg>Edit a copy</button>
         <a id="settings" href="examples/transit.json" class="button" download><svg aria-hidden="true"><use href="#save"/></svg>Save JSON</a>
-        <a id="stock" href="../../trial/instrument.py" hidden>Original builder<svg aria-hidden="true"><use href="#open"/></svg></a>
+        <a id="stock" href="INVESTIGATION.md" hidden>Original build notes<svg aria-hidden="true"><use href="#open"/></svg></a>
       </div>
     </div>
   </section>

@@ -1,0 +1,40 @@
+{
+  "key": "dawn-part-arcgold",
+  "box": {
+    "left": 623,
+    "top": 651,
+    "width": 322,
+    "height": 139
+  },
+  "source": "2aca9dd9592f1f9d018e9579e72a66525804f7982242461d64b4fa271dbb2378",
+  "seed": 23,
+  "samples": 28,
+  "clips": {
+    "Noisy": {
+      "linear": "5bab7f8181f4c7cb1cf8f69e822e6f4d3940cc3c0c302e76dd7ef9494dd4ef52",
+      "rgb": "c6e12ac12850e27ab9164777f329211e9220d2d3e9bfe4e77feb64aad18456f2",
+      "webp": "d37fd12c34a96ad3573232a6b8d42806c0267e669c48c149e2a9c712e26e6317",
+      "webpMAE": 1.03127,
+      "structure": 11.7906
+    },
+    "Clean": {
+      "linear": "89e00383e612fd5d12d69e13f16c65e2178629e3825f5681567e780636617d7a",
+      "rgb": "96fa36102c8f650cc2c2414db93474a3a0315e18fac586459e51969031f38346",
+      "webp": "2b1e1dfea1461129f0cd753b15d9a872039ae358f415163336c721ca6e3f387f",
+      "webpMAE": 0.7287,
+      "structure": 1.02686
+    },
+    "Glow": {
+      "linear": "a8b4951aa0528ff06a7e7df3bc302dd9a62900ba255b9256d9c03656c07d3990",
+      "rgb": "4694369053bd77dcf0344b909d05dcea6cdc76032e6b0f4bd135763bc2d5623d",
+      "webp": "7586310dd13e74d456b056ded7ca601c7dc64ac3ee274e934834a815c6d4436f",
+      "webpMAE": 0.72537,
+      "structure": 0.99691
+    }
+  },
+  "metrics": {
+    "denoising": 9.97077,
+    "bloom": 1.22783,
+    "control": 0.27515
+  }
+}

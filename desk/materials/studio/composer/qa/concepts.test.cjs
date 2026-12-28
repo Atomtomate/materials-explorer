@@ -11,24 +11,32 @@ const query = p => execute('catalog', {concepts:p});
 const ids = result => result.items.map(c => c.id);
 const finishes = require('./concepts-finishes.json');
 
-test('named flat finishes open the exact reviewed pairs in search, task and CLI results', () => {
+test('named finishes and material layers open the reviewed pairs and their investigation sections', () => {
   const {studies} = require('../../scenes/inventory/reviews.json');
   const methods = {'reading-lamp':'pbr','star-glass':'roughness'};
-  for (const {task,subjects} of finishes) {
+  for (const {task,subjects,trial='roughness'} of finishes) {
     for (const p of [{task},{q:task}]) {
       const {items,checks} = query(p);
       assert.deepEqual(checks.map(check=>check.id),subjects,task);
       assert.deepEqual(items.slice(0,subjects.length).map(c=>c.id),subjects.map(id=>methods[id]));
-      for (const {id,href,comparison,methods:chosen} of checks) {
+      for (const {id,href,comparison,evidence,methods:chosen} of checks) {
         const study = studies.find(s=>s.id===id);
         assert.deepEqual(chosen,[methods[id]]);
         assert(study.methods.some(m=>m.id===methods[id]));
-        assert.equal(href,'scenes/inventory/index.html#item='+id+'&method=roughness');
-        assert.equal(comparison.id,'roughness');
+        assert.equal(href,'scenes/inventory/index.html#item='+id+'&method='+trial);
+        assert.equal(comparison.id,trial);
         const {left,right} = study.comparisons.find(p=>p.id===comparison.id);
         assert.deepEqual(comparison.labels,[left.label,right.label]);
         assert.deepEqual(comparison.images,[left,right].map(side=>path.posix.join('scenes/inventory',side.src)));
-        for (const file of comparison.images) assert(fs.existsSync(path.resolve(__dirname,'../..',file)));
+        const report = execute('catalog',evidence);
+        assert(report.available && report.guide==='section' && report.study===id,task);
+        for (const file of comparison.images) {
+          assert(fs.existsSync(path.resolve(__dirname,'../..',file)));
+          // The lamp roughness control is linked via the two-up viewer in the section.
+          if (id==='reading-lamp' && trial==='roughness' && file===comparison.images[0]) continue;
+          const relative = path.posix.relative('scenes/'+path.posix.dirname(report.path),file);
+          assert(report.text.includes('('+relative+')'),task+' → '+file);
+        }
       }
     }
   }
@@ -36,6 +44,26 @@ test('named flat finishes open the exact reviewed pairs in search, task and CLI 
   const cli = require('node:child_process').execFileSync(process.execPath,[require.resolve('../cli.cjs'),'catalog','-'],
     {input:JSON.stringify({concepts}),windowsHide:true,encoding:'utf8'});
   assert.deepEqual(JSON.parse(cli),query(concepts));
+});
+
+test('material comparisons require the layer relationship and respect exclusions and filters', () => {
+  for (const key of ['task','q']) {
+    const trials = (phrase,filters) => (query({[key]:phrase,...filters}).checks || [])
+      .map(c=>c.comparison?.id).filter(Boolean).sort();
+    const dial = 'machined silver beneath blue enamel', band = 'the star band has blue glass';
+    const both = dial+'. '+band;
+    assert.deepEqual(trials(both),['silver','tint']);
+    assert.deepEqual(trials(both,{group:'world'}),[]);
+    assert.deepEqual(trials(both,{collection:'rally'}),['silver']);
+    assert.deepEqual(trials(both,{collection:'jet'}),['tint']);
+    assert.deepEqual(trials('Keep '+dial+' fixed. Compare tint on a glass surface.'),['tint']);
+    assert.deepEqual(trials('Skip tint on a glass surface. Compare '+dial),['silver']);
+    for (const phrase of ['glass','blue glass','tinted glass','engraved silver','glare hides the stars behind the glass',
+      'glass beside engraved silver','enamel over brass','blue glass on a watch band','tint on a brass surface',
+      'This is not cobalt glass over machined silver.', 'Not blue glass on the star band.',
+      'No enamel over engraved silver.','Keep the tint on a glass surface fixed.','blue glass on the star band, no PBR'])
+      assert.deepEqual(trials(phrase),[],phrase);
+  }
 });
 
 test('flat finish trials respect the named feature, exclusions, limits and collection', () => {
@@ -261,11 +289,12 @@ test('host controls come from the selected model and respect explicit and inheri
 });
 
 test('invalid selectors, IDs, filters, contexts and edits fail before returning a partial plan', () => {
+  assert.equal(query({limit:byId.size}).items.length,byId.size);
   for (const [concepts,code,at] of [
     [null,'EXPECTED_OBJECT',''],[[],'EXPECTED_OBJECT',''],
     [{task:' '},'INVALID_VALUE','/task'],[{q:'x'.repeat(241)},'INVALID_VALUE','/q'],
     [{task:'x'.repeat(4097)},'INVALID_VALUE','/task'],[{limit:0},'INVALID_VALUE','/limit'],
-    [{limit:32},'INVALID_VALUE','/limit'],[{limit:0.5},'INVALID_VALUE','/limit'],
+    [{limit:byId.size + 1},'INVALID_VALUE','/limit'],[{limit:0.5},'INVALID_VALUE','/limit'],
     [{ids:[]},'INVALID_VALUE','/ids'],[{ids:'pbr'},'INVALID_VALUE','/ids'],
     [{ids:['pbr','pbr']},'DUPLICATE_ID','/ids'],[{id:'missing'},'UNKNOWN_ID','/id'],
     [{ids:['pbr','missing']},'UNKNOWN_ID','/ids/1'],[{id:'pbr',limit:1},'ARGUMENTS',''],

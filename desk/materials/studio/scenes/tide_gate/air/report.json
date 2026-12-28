@@ -1,0 +1,74 @@
+{
+  "id": "air",
+  "ready": true,
+  "status": "verified",
+  "title": "Sea smoke in the lantern channel",
+  "control": "High near drift at Z = 1.156 m with HG g = 0.68 in the drift and two channel strands.",
+  "field": "Lower the near drift to Z = 0.796 m and narrow the forward lobe to g = 0.87. Keep the cool spring bank, gate patch and breaks clear of the foreground.",
+  "held": "Seven isolated plates with a fixed camera, sample count, seed, ferry and three striped lanterns. Dawn mist states share a 25° sun, blue fill and mid-hull τ = 0.07659. Phase-only pairs preserve direct transmission everywhere. At night only the test spot changes.",
+  "result": "At 92.63% direct transmission on the mid-hull ray, angle alone raises hull contrast from 0.417 to 0.517. Height alone raises cabin contrast from 0.644 to 0.813. Together hull contrast reaches 0.525 and ribbon brightness rises from 0.550 to 1.046 in scene-linear units. At night the test beam raises patch brightness from 0.00756 to 0.01172. Separately, the hatch-3 study at 22.5° gives 0.658 to 0.932 dawn hull contrast with wall D. See reach/report.json for the real lamps, two-seed markers and opt-in Drift F.",
+  "limits": "The original plates use a proxy ferry and authored droplets. The height change matches one hull ray. The isolated night spot has a different bearing from the host light. In the fitted view the blue shaft reduces distant night stripe contrast. F has a softer daylight crest and a small night contrast cost beside the amber marker.",
+  "next": "Use air.drift.build(scene, 'field') in a clean T1 slot at each hour. Check the far stripe, first strand and dry chamber on the chosen arch and sun direction. The 21° alternatives in reach/TRANSFER.md are geometry checks only.",
+  "plates": [
+    {
+      "label": "High drift · g 0.68",
+      "file": "plates/control.webp"
+    },
+    {
+      "label": "Low drift · g 0.87",
+      "file": "plates/field.webp"
+    },
+    {
+      "label": "Angle only · high, g 0.87",
+      "file": "plates/angle.webp"
+    },
+    {
+      "label": "Height only · low, g 0.68",
+      "file": "plates/height.webp"
+    },
+    {
+      "label": "No marine air",
+      "file": "plates/clear.webp"
+    },
+    {
+      "label": "Night · test beam off",
+      "file": "plates/unlit.webp"
+    },
+    {
+      "label": "Night · test beam on",
+      "file": "plates/beam.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering · Transmittance",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Transmittance",
+      "use": "Path-integrated extinction and the surviving direct fraction."
+    },
+    {
+      "title": "Physically Based Rendering · Phase Functions",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Phase_Functions",
+      "use": "The Henyey–Greenstein phase function and two outgoing vectors."
+    },
+    {
+      "title": "Blender 5.2 · Cycles phase evaluation",
+      "url": "https://github.com/blender/blender/blob/v5.2.0/intern/cycles/kernel/closure/volume_henyey_greenstein.h#L28-L39",
+      "use": "The viewer direction is negated before the dot product."
+    },
+    {
+      "title": "Blender 5.2 · Volume closures",
+      "url": "https://github.com/blender/blender/blob/v5.2.0/intern/cycles/kernel/svm/closure.h#L1126-L1144",
+      "use": "Scatter and absorption pair to preserve neutral extinction."
+    },
+    {
+      "title": "WMO · Evaporation fog",
+      "url": "https://cloudatlas.wmo.int/en/evaporation-fog.html",
+      "use": "Broad condensation over warmer water beneath cold air."
+    },
+    {
+      "title": "Margaret Webster · Smoke on the Water",
+      "url": "https://cloudappreciationsociety.org/january-2018/",
+      "use": "Photographic reference for broken wisps and colour near sunrise. No optical parameters were inferred."
+    }
+  ]
+}

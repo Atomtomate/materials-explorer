@@ -1,0 +1,70 @@
+{
+  "old": {
+    "normal": {
+      "pitchMm": 1.1111111111111112,
+      "edgeYmm": 0.0,
+      "upperAndLowerMM2": 6397.323899520911,
+      "alignedMM2": 6397.3238995209085
+    },
+    "tilt": {
+      "pitchMm": 1.1111111111111112,
+      "edgeYmm": -54.35480089917981,
+      "upperAndLowerMM2": 11436.011735581174,
+      "alignedMM2": 5993.703722847951,
+      "sweep": [
+        {
+          "upMm": -1,
+          "blockedMM2": 1117.3441677322494,
+          "totalFraction": 0.9113159228877161,
+          "lowerIfNoUpperBlocked": 0.8139992240499316
+        },
+        {
+          "upMm": 0,
+          "blockedMM2": 1168.040064144316,
+          "totalFraction": 0.9072921682411877,
+          "lowerIfNoUpperBlocked": 0.8055600373226526
+        },
+        {
+          "upMm": 1,
+          "blockedMM2": 1222.399307995464,
+          "totalFraction": 0.902977652165765,
+          "lowerIfNoUpperBlocked": 0.7965110246474503
+        }
+      ]
+    }
+  },
+  "prism": {
+    "normal": {
+      "pitchMm": 1.1111111111111112,
+      "edgeYmm": 0.0,
+      "upperAndLowerMM2": 7995.518963486024,
+      "alignedMM2": 7995.518963486028
+    },
+    "tilt": {
+      "pitchMm": 1.1111111111111112,
+      "edgeYmm": -54.35480089917981,
+      "upperAndLowerMM2": 13714.608009647389,
+      "alignedMM2": 7164.543140590033,
+      "sweep": [
+        {
+          "upMm": -1,
+          "blockedMM2": 1576.1065878431928,
+          "totalFraction": 0.8973910619091123,
+          "lowerIfNoUpperBlocked": 0.7900016486996705
+        },
+        {
+          "upMm": 0,
+          "blockedMM2": 1653.0660961201868,
+          "totalFraction": 0.8923807831112136,
+          "lowerIfNoUpperBlocked": 0.7797476658918399
+        },
+        {
+          "upMm": 1,
+          "blockedMM2": 1734.6037168587043,
+          "totalFraction": 0.8870724564136608,
+          "lowerIfNoUpperBlocked": 0.7688837014518004
+        }
+      ]
+    }
+  }
+}

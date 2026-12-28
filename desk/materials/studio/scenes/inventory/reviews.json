@@ -20,8 +20,8 @@
       "id": "star-glass",
       "name": "Star Glass",
       "path": "star_glass",
-      "status": "Review",
-      "assessment": "The closed glass layer reveals the silver cuts behind 40. The small satin rule carries a separate glint. Verify how the two stars, the scale near 70° and the zero read together at night.",
+      "status": "Revise",
+      "assessment": "Keep the two depths and the angled end fitting. The blue and amber stars stay distinct at night. Changing sides shows the arc crossing a light behind it. At 2× and 6× the final blue light clears the window without touching its neighbour.",
       "criterion": "Show a celestial instrument at room scale. Keep both main stars legible through faceted glass, distinguish the nested rings and seat their bearings throughout adjustment.",
       "history": [
         {
@@ -124,6 +124,87 @@
           "date": "2026-12-27",
           "event": "Dial selection",
           "note": "At 64 samples under the same first light, the 20 µm cuts and clear outer reflection remain distinct at 390 px. The separate glass measures 0.426–0.691 mm over the silver. Try this construction in the combined room. Check legibility around the sides of the dial."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Choice of polish",
+          "note": "Keep the curved lip and the first cut silver under the glass. Recutting the number seats and reducing the ripple helps at a shallow angle. At first light in the 18× room camera, just 0.081% of pixels differ by more than ten brightness levels. The original marks remain readable at midnight."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Interior reopened",
+          "note": "The cobalt scale and silver rule now show distinct surfaces. The larger problem is behind them. At desk size the two bright stars read, but the smaller lights, lines and blue haze seem to share a plane. The overall draft scores 6/10. The next study keeps the dial and isolates the interior.",
+          "proof": "proofs/globe-field-2.webp"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Depth test",
+          "note": "Compare the original and a layered sky at the same hour and camera. Check whether enough depth remains at desk and phone size. A second angle should show relative motion between the foreground, the stars and the distant field."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Distant stars",
+          "note": "At 2× and 390 pixels wide, removing the bright constellation outlines lets the smaller stars recede behind the two main stars. The two bright discs on dark shafts resemble signal lamps. Adding a brass ring inside the glass leaves the same problem. Keep the distant points. Test smaller shaped stars, lighter supports and a path with gaps. All three views used the same first light, lens and 28 samples."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Shared star carrier",
+          "note": "A small tilted carrier now holds both stars. The black posts disappear and the warm and cool centres stay distinct at 390 pixels. The oval still leads the eye. Try hiding the supports behind the lights and breaking up the white line across the middle."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Fluted reflectors",
+          "note": "Keep the warm and cool centres and the open space above the scale. The smaller points sit behind the line. At 390 px the two stars still look like matching badges and it is hard to recognise the two figures inside the glass. Compare the sizes and watch where a nearer rim hides a distant light."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Close view and full room",
+          "note": "At 6× the old dark patches beside the distant lights are gone. At room size the warm and cool stars are distinct, but it is hard to trace the two original figures among the smaller points. Keep the clean edges, try a clear overlap and see if both figures can be recognised by eye."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Translucent star centres",
+          "note": "The alternative to white spokes has a softer centre and a ring of reflections. It looks deeper at 6×. At phone size the star shape is lost. Try a different size and rim on each star."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Reading the sky at phone size",
+          "note": "Keep the tapered amber and blue points. At 2× the short metal lines around the smaller stars look like little Vs. At 390 px the two groups are hard to trace. Try longer connections with a few gaps and keep the smaller stars behind the main pair."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Two figures at the desk",
+          "note": "Keep the longer links with a few gaps. The upper and lower figures follow two paths from the printed strip. At 2× and 390 px they are clear without overpowering the pair. The brass around the warm star stands out more than the rim of the blue one. Check whether the lower figure disappears into the reflection at its right end."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Reading the figures from the room",
+          "note": "At native room size the lower path meets a bright window reflection at its last point. At phone width the two main stars and the arc remain distinct. Open the 2× view to read the figures. At 6× the warm point behind the arc is clear. The lower rays in the cool star spread into a bright fan. Inspect the glass and reflector more closely."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Reading depth from both sides",
+          "note": "Keep these separate depths. From left to right the warm star moves 49 pixels left and the cooler star 26. The amber light behind the path moves 61 pixels right. The path crosses it. Both main stars stay distinct against the smaller points. Check the last point in front view and the cool star under stronger magnification."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Inside the cool star",
+          "note": "Keep the dark lip and the shaped reflector. Fine spokes remain separate at the top. The fan below is bright at room size, 2×, 3×, 6× and 18×. At midnight I can tell the stars apart by colour and shape. At 390 px across the whole room, the small figures fade. Use the 2× view to read them."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Moving the last point",
+          "note": "Turn the final fibre 15° towards its neighbour. At dawn and midnight I can see a gap between the last point and the reflection. The gap nearly vanishes at 240 px across the whole room. Check the two lights together in a closer view before committing to the new spacing."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "End fitting selected",
+          "note": "Keep the last fibre turned 15° towards its neighbour. At 2× the blue figure reads clearly at dawn and midnight. At 6× in daylight I can still distinguish the last two lights and the short metal link. Only six pieces move. Check this fitting with the revised lamp and the printed book."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Midnight check",
+          "note": "At 6× the final blue light is clear of the narrow reflection. The last two stars still read as separate points. The latest room build moves only the six pieces at the end of the line. Retain the tilted fitting."
         }
       ],
       "userVisual": {
@@ -154,7 +235,12 @@
           "check": "Inspect the shoulder of each bearing for a small, continuous shadow where the parts actually meet."
         }
       ],
-      "reviewVisual": null,
+      "reviewVisual": {
+        "score": 6,
+        "outOf": 10,
+        "date": "2026-12-28",
+        "proof": "proofs/globe-field-2.webp"
+      },
       "comparisons": [
         {
           "id": "mesh",
@@ -259,17 +345,240 @@
             "label": "Glass over cut silver"
           },
           "note": "First light, 64 samples per pixel on both sides. Under 40 the cut silver produces narrow glints beneath a smoother reflection. The sliding rule below also changes to satin silver. The Tint comparison isolates absorption."
+        },
+        {
+          "id": "field",
+          "title": "Star field",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/held-0615-off-desk.webp",
+            "label": "Chart"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/vault-0615-off-desk.webp",
+            "label": "Pierced bowl"
+          },
+          "note": "A trial at 2×, first light, 28 samples on each side. The two main centres stay fixed. The smaller points on the curved, pierced bowl recede into the glass. At phone size the pair still looks like two signal lamps on posts. Keep the distant field and revise the pair."
+        },
+        {
+          "id": "rail",
+          "title": "Inner ring",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/vault-0615-off-desk.webp",
+            "label": "Open field"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/rete-0615-off-desk.webp",
+            "label": "Inclined ring"
+          },
+          "note": "A second trial at 2×. Compare the dark stems below both stars. The narrow ring carries extra points, but the two stems still stand out and the ring cuts across the distant field. We set this version aside. Both images use the same camera, dawn light and 28 samples."
+        },
+        {
+          "id": "spokes",
+          "title": "Star pair",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/held-0615-off-desk.webp",
+            "label": "First chart"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/flute-0615-off-desk.webp",
+            "label": "Fluted cups"
+          },
+          "note": "At 2×, find the two bright centres and then the small lights behind them. The new star points stand clear of the deep blue and the dark posts are hidden. The two rims and their white spokes still look very similar at phone size. Both renders use first light, 28 samples and the same camera."
+        },
+        {
+          "id": "figures",
+          "title": "Figures",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/held-0615-off-desk.webp",
+            "label": "First chart"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/almanac-0615-off-desk.webp",
+            "label": "Linked stars"
+          },
+          "note": "At 2×, follow the gold crown above the curved line and the blue figure below it. The gaps leave room to see smaller lights behind them. The dark rim of the cool star and the gold rim of the warm one give the pair different weights. The interior, points and connections all change. The camera, dawn light and 28 samples stay fixed."
+        },
+        {
+          "id": "depth",
+          "title": "Depth",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/almanac-0615-off-left.webp",
+            "label": "From the left"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/almanac-0615-off-right.webp",
+            "label": "From the right"
+          },
+          "note": "At 3×, find the tiny amber light near the middle of the arc. It sits above the arc from the left and below it from the right. From the right, the numbered rim hides four points in the lower blue figure. The two large stars stay in view. Only the viewpoint changes, from −8° to +8° at dawn."
+        },
+        {
+          "id": "blue-star",
+          "title": "Blue star",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/held-0615-off-fan.webp",
+            "label": "Glowing bead"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/almanac-0615-off-fan.webp",
+            "label": "Fluted cup"
+          },
+          "note": "At 18×, locate the four pointed clips. The old centre is a white disc. The new one has dark gaps between rays, with a broad patch of blue light below. The entire interior changes. Both views use the same camera at dawn with 28 samples."
+        },
+        {
+          "id": "end-star",
+          "title": "Last star",
+          "left": {
+            "src": "../studies/star_glass/examples/orrery/plates/almanac-0615-off-pair.webp",
+            "label": "Straight fitting"
+          },
+          "right": {
+            "src": "../studies/star_glass/examples/orrery/plates/terminal-0615-off-pair.webp",
+            "label": "15° fitting"
+          },
+          "note": "At 6×, follow the lower blue line to the gold reflection on the right. Turning the last fibre 15° leaves a gap between the star and the reflection. The last two stars stay separate. Only the end assembly and its short link move. Both views use the same dawn light, camera and 28 samples."
         }
       ],
-      "takeaway": "Find both stars through the glass. Follow a groove behind the zero in 40. Compare clear and blue glass, then check whether the silver cuts and the numeral still read at a smaller size."
+      "takeaway": "Find both main stars. Trace the smaller stars past a reflection. Can you tell which lights are close to the glass and which are deep inside?",
+      "score": 4,
+      "findings": {
+        "binary-stars": {
+          "score": 4,
+          "assessment": "Both bright centres and their four-prong seats are legible, but their relation to the more distant lights is hard to read at the desk. Keep the two centres and test depth behind them.",
+          "revise": true
+        },
+        "star-rays": {
+          "score": 3,
+          "assessment": "The points still read as bright symbols. Compare a shaped metal edge against the sky and check it with the window reflection crossing it.",
+          "revise": true
+        },
+        "transit-path": {
+          "score": 3,
+          "assessment": "The raised route crosses the view between the two reticles. Its constant brightness makes it hard to separate from the figures beyond. Keep the endpoints clear.",
+          "revise": true
+        },
+        "minute-marks": {
+          "score": 3,
+          "assessment": "The beads are different sizes along the route. From the front their highlights and the distant pinpoints read as a single layer. Check both the spacing and separation in the room.",
+          "revise": true
+        },
+        "glass-inclusions": {
+          "score": 3,
+          "assessment": "The smaller lights have different physical depths. Under fixed lighting their outlines have similar weight, giving the impression of one printed surface. Compare the front view with an oblique one.",
+          "revise": true
+        },
+        "graduated-armilla": {
+          "score": 4,
+          "assessment": "A separate layer of cobalt glass follows the patterned silver behind the numbers. The shallow hollow returns a broader highlight beside the short marks. Glare still affects the region near 70°.",
+          "revisedIdentity": {
+            "name": "Graduated ring with cobalt glass",
+            "role": "Holds the patterned silver behind the numbers and the guide beneath the scale."
+          }
+        },
+        "crossing-armilla": {
+          "score": 4,
+          "assessment": "The split outer hoop ends on a pair of stepped hubs. Its fasteners and dark inset leave the neighbouring hoops clear."
+        },
+        "inner-armilla": {
+          "score": 4,
+          "assessment": "Three inner pairs have separate radii and share the bearing centres. The lower oblique view shows the space between them."
+        },
+        "armilla-divisions": {
+          "score": 4,
+          "assessment": "The 360 marks, recessed numerals and 36 gold diamonds have distinct seats. Use the close camera to read tenths against the moving scale.",
+          "revisedIdentity": {
+            "name": "Degree marks and gold markers",
+            "role": "Separate single degrees from the ten-degree intervals along the blue ring."
+          }
+        },
+        "armilla-lips": {
+          "score": 4,
+          "assessment": "The two rolled edges frame the scale with separate highlights. The recessed bronze band remains darker than either edge."
+        },
+        "meridian": {
+          "score": 4,
+          "assessment": "The lower shoe seats on a fork above the press. The cobalt arc clears the brass hoops that crossed the earlier version."
+        },
+        "meridian-rails": {
+          "score": 3,
+          "assessment": "The polished outlines follow the curve past the junction with the fork."
+        },
+        "meridian-pins": {
+          "score": 3,
+          "assessment": "The heads sit in distinct rims on the blue arc. Their slots catch a separate reflection."
+        },
+        "transit-axis": {
+          "score": 4,
+          "assessment": "The stay ends at the hinge of the counterpoise. The oblique view distinguishes it from the neighbouring ring."
+        },
+        "bearing-axles": {
+          "score": 4,
+          "assessment": "The opposing journals stop at machined shoulders and carry the half hoops clear of the glass.",
+          "revisedIdentity": {
+            "name": "Opposed bearing journals",
+            "role": "Carry the half rings on either side while keeping their shafts clear of the glass."
+          }
+        },
+        "bearing-buttons": {
+          "score": 4,
+          "assessment": "The centre stone sits in a stepped seat with three curved retaining fingers and slotted screws."
+        },
+        "vernier": {
+          "score": 4,
+          "assessment": "At 34.6° the sixth line on the satin silver rule meets 40°. The red pointer stops 0.25 mm short of the zero stroke. The moving carriage clears the fixed parts by at least 0.298 mm across its travel.",
+          "revisedIdentity": {
+            "name": "Sliding vernier",
+            "role": "Reads tenths of a degree against the main scale. The red pointer marks the start of the short silver rule."
+          }
+        },
+        "knurled-nuts": {
+          "score": 4,
+          "assessment": "The crown shows a stepped jewel end, a threaded shank and a fluted grip. The bearing seat remains visible below the screw.",
+          "revisedIdentity": {
+            "name": "Winding head and collars",
+            "role": "Seat the grip on the threaded shaft at the left bearing."
+          }
+        },
+        "knurl-ridges": {
+          "score": 4,
+          "assessment": "The twenty milled lands show a change of finish between their crowns and grooves. Fine turning is visible at bench scale.",
+          "revisedIdentity": {
+            "name": "Milled grip ridges",
+            "role": "Give the winding head twenty raised lands that catch light around its rim."
+          }
+        },
+        "counterpoise-arm": {
+          "score": 4,
+          "assessment": "The angled shaft meets the hinge and the weighted end through separate fittings."
+        },
+        "counterpoise-lock": {
+          "score": 4,
+          "assessment": "The red-centred locking detail has a surrounding ring and fasteners. The default view separates it from the arm."
+        },
+        "counterweight": {
+          "score": 4,
+          "assessment": "The weight has a cobalt barrel, stepped brass ends and a distinct collar on the shaft.",
+          "revisedIdentity": {
+            "name": "Tracking counterweight",
+            "role": "Hangs from the curved stay opposite the winding head."
+          }
+        },
+        "pole-cap": {
+          "score": 3,
+          "assessment": "A fluted gold cap and red stone close the upper end of the blue meridian. A short brass collar seats the cap."
+        }
+      },
+      "experiment": {
+        "path": "examples/orrery",
+        "title": "Star trials"
+      }
     },
     {
       "id": "reading-lamp",
       "name": "Reading lamp",
       "path": "reading_lamp",
-      "status": "Review",
-      "assessment": "The beam reaches the pages at the centre and both tested tilt limits. Inspect the glass with power off, then check whether the revised fittings and lining change the light on the paper.",
-      "criterion": "Connect the bulb, articulate the joint and show that the reading light follows the socket.",
+      "status": "Revise",
+      "assessment": "Keep the rounded brass and the opal edge. Transmitting more light through the white face barely changed the glow under the rim. Test whether directing some light sideways into the lining helps the shade read as lit.",
+      "criterion": "Follow the window reflection across the curved brass. Check the joint at the bulb, the moving arm and the light it casts on the atlas.",
       "history": [
         {
           "date": "2026-12-27",
@@ -361,6 +670,118 @@
           "date": "2026-12-27",
           "event": "Colour and depth",
           "note": "At first light, with the lamp off, four 28-sample trials used the same camera, lights, seed and CUDA device. At phone size the star shadows and dark edge survive. At 1:1 the silver ripples become visible through the glass. Use the clear surface with colour in the glass for the room test."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Neck and grip",
+          "note": "The earlier tube broke through its collar by 3.04 mm. The new lower bend stays inside with 0.329 mm to spare across the seat. The curved highlight and the grooves of the blue grip read separately. Inspect the remaining bend above the joint."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Upper bend",
+          "note": "Keep the 19.84 mm turn in the 9.18 mm tube. At 17.48 mm the orange pinch disappears. The wider turn carries the highlight the rest of the way over the crest and keeps the opening clear against the window at 390 px."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Grip and finish",
+          "note": "Keep the fluted slider and the directional brushing on the lower bend. A rougher casting looked frosted beside the collars. The flutes soften before reaching the two bright wires."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Rear cover",
+          "note": "A reverse bench view exposed a step where the socket cut through the back of the joint. The rounded housing removes it. At the nearest sampled pose there is still 0.608 mm between the housing and ferrule."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Selection for the room",
+          "note": "The 0.310 mm fold catches a warmer edge than the 0.268 mm trial. The first star loses a little contrast. Keep the deeper fold over colourless glass with absorption below the surface. Keep the narrower, directionally brushed offset. The pale cast version lost the drawing marks."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Shade reopened",
+          "note": "The pale window reflection crosses the blue band above the silver grooves. At 6× the unlit bulb looks like a bubble against a broad, nearly uniform band of pink. The transition into the socket is hard to read. Keep the outside of the shade and revisit the return and the envelope.",
+          "proof": "proofs/lamp-lining-6.webp"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Midnight light",
+          "note": "With the lamp on, the bulb becomes a white disc against a peach surround. The black lettering and the curled page remain visible in the light. The draft scores 7/10. Compare a shaped lining and a graduated bulb at unchanged room exposure. Check both pages and the tilted beam again.",
+          "proof": "proofs/lamp-bulb-18.webp"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Bulb profile",
+          "note": "The 6× fitting image has 3,672 near-white pixels out of 3,672 in the centre at midnight. Six strips down the glass differ by only 0.09 levels out of 255. The unlit dawn view varies by 26.50. Use each hour as its own control. Look for a curved shoulder and a visible recess around the bulb, and check the seat from below."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Outer brass reopened",
+          "note": "At 6× the outside of the bell above the star band looks stretched. The reflected window bars spread out and change direction near the shoulder. Test the curvature, brush direction and ray depth separately under the same light. Preserve the blue band as a reference."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "First opal cover",
+          "note": "The new retaining ring and inner lip show where the bulb sits. No pixels in the 3,672-pixel centre sample reach 254 at midnight, but the glass still looks flat. Six strips from the top to the bottom vary by just 1.45 levels out of 255. This trial leaves the outer finish unchanged. Keep the seat and continue the surface tests."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Dawn ray depth",
+          "note": "The outer streaks survive raising the total path limit from 6 to 16. The two measured window bars change contrast by less than 0.01 levels out of 255. Next isolate subdivisions, the shape of the flutes and the direction of brushing."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Dome geometry",
+          "note": "Increasing the shade from 405,504 to 771,840 triangles leaves both dark bars in the same places at 6×. More bounces at midnight brighten the inner lining while the outside barely changes. Keep the lighter mesh for this comparison and test the shape of the flutes independently."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Window and light source",
+          "note": "Remapping the brush on the fluted brass softens the two bars by only 6–8% at first light. In the midnight trial with a smooth satin shade and a downward disc, the repeated bars disappear. The right reflection still bends sharply. The first row sampled two pixels of the new rim. Moving it three pixels down onto the glass gives a spread of 3.43 out of 255 levels, up from 1.45. The bulb still looks too even. Separate the effects of curve, finish and light source before choosing."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Same mesh density and finish",
+          "note": "Take the smooth brass as the reference for the next shoulder. At 6×, removing the shallow ribs clears the repeated reflections. Both shades have 771,840 triangles, the same brushed material and the same bulb. The satin version loses the golden colour. The etched cover looks more like opal than the smoky first trial, though its lower edge is hard to distinguish from the lining."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Light under the socket",
+          "note": "An internal guard gives the top of the opal a visible curve. At 6× the six brightness samples span 18 levels at midnight, compared with 3.5 in the previous trial. At 390 px the new reading is still 17.3. Keep the guard for the next comparison. In daylight the lower glass edge nearly disappears against the lining. Check the glow closer and the light on the atlas before changing the grade."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Outer curve in daylight",
+          "note": "Keep the fuller brass shoulder. Follow the warm reflection on the right down to the blue band at 6×. The sharp turn near the edge has gone. A fine upright mark survives just above the band. It disappears at phone width. The unlit bulb still blends into the lining."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Opal glass under two lights",
+          "note": "Keep the new cover for the room test. In daylight its centre is darker, the lower edge is distinct and the window is visible on the glass. At midnight six strips across the glass span 19.5 levels at 6× and 19.0 at 390 px. None of the 1,224 central pixels reaches 254. The shorter polishing stroke also makes the upright scratch less conspicuous."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Brass finish for the room test",
+          "note": "Keep the shorter polishing strokes on the fuller dome. At 18× in daylight the reflected window stays broad while fine marks follow the brass around the curve. At 6× the glow below the keeper has the same 19.5-level spread as in the earlier glass trial. The Glow comparison now shows this finish."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Window reflection at 18×",
+          "note": "At dawn and midnight the three bright bars become one broad reflection, even before denoising. In the dawn highlight the near-white area shrinks from 1,222 to 15 pixels out of 124,800. The right edge keeps its fine turning marks. At 2× the shadow under the socket separates the lit glass from the lining."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Power in the combined room",
+          "note": "The new cover keeps a rounded edge. The light on the right page rises by 52.8 levels out of 255 and on the left by 16.4. The glow around the mouth is much weaker. The shelf lanterns look brighter than the desk lamp. Keep the beam fixed and compare the opal transmission."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Inner opal trial",
+          "note": "Reject the change from 0.56 to 0.84 in the blend between reflection and transmission. At 2× the source gained only 5 brightness levels, with less than one level gained just below the rim. More pixels reached the red channel limit. The beam and all four paper samples stayed close to the control."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Lamp head selected",
+          "note": "Keep the original disk inside the guarded opal cover. Spreading light sideways flattened the glass. A brighter disk gained less than one level below the rim. The overhead test showed 10.8% less light at the centre of the right page. The aimed beam stayed steady and both charts remain clear."
         }
       ],
       "methods": [
@@ -385,8 +806,13 @@
           "check": "Look for a tight edge at the foot that softens as the shadow moves away from the support."
         }
       ],
-      "reviewVisual": null,
-      "takeaway": "Switch the lamp off and trace the reflected window across the blue star band. Compare a rougher finish with a slight curve in the enamel. Check the light on the atlas when you switch it back on.",
+      "reviewVisual": {
+        "score": 7,
+        "outOf": 10,
+        "date": "2026-12-28",
+        "proof": "proofs/lamp-lining-6.webp"
+      },
+      "takeaway": "Follow the bright window bars from the neck down the outside of the shade. Do they bend smoothly over the brass? Then check the bulb, its seat and the pool of light on the atlas.",
       "comparisons": [
         {
           "id": "mesh",
@@ -465,15 +891,216 @@
             "label": "Colour within glass"
           },
           "note": "Follow the reflected window across the middle star. Tint on the surface turns the reflection bright blue. Colour inside the glass keeps the window pale while the left edge deepens to navy."
+        },
+        {
+          "id": "bend",
+          "title": "Bend",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/dawn-part-archfit.webp",
+            "label": "8.44 mm radius"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/fitting/dawn-part-loopfit.webp",
+            "label": "19.84 mm radius"
+          },
+          "note": "At 6×, follow the warm reflection under the arch above the socket. Opening the bend turns the pinched patch into a continuous band of light. Both end seats, the finish, light and camera stay fixed."
+        },
+        {
+          "id": "weight",
+          "title": "Weight",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/pilot-bench-poise-mixed-poise-silk-domed.webp",
+            "label": "Smooth grip"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/fitting/pilot-bench-poise-mixed-poise-silk-fluted.webp",
+            "label": "Fluted grip"
+          },
+          "note": "In this bench view, follow the pale patch on the blue grip. Twenty-four shallow flutes break it into shorter reflections. Both versions use the same end caps, wires, light and finish."
+        },
+        {
+          "id": "pivot",
+          "title": "Pivot",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/pilot-bench-rear-mixed-sweep-silk-poise-draw.webp",
+            "label": "Flat back"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/evidence/fitting/pilot-bench-rear-mixed-sweep-silk-poise-draw-hood.webp",
+            "label": "Rounded back"
+          },
+          "note": "Follow the top of the collar at six o’clock. It sticks through the flat cover by 0.8 mm. The turned back encloses it with over 0.4 mm to spare, keeping the diameter and front face fixed."
+        },
+        {
+          "id": "seat",
+          "title": "Bulb seat",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/night-part-revised.webp",
+            "label": "First lining"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/night-part-opal.webp",
+            "label": "Cover and ring"
+          },
+          "note": "At midnight the new rim and metal ring separate the glass from the lining. At 6× the centre avoids clipping but changes too little across the glass. The off-state cover also looks smoked. Keep the hardware and test the distribution of light. Both images use 28 samples at the same exposure."
+        },
+        {
+          "id": "rays",
+          "title": "Ray depth",
+          "left": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-part-opal.webp",
+            "label": "6 bounces"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/deep-dawn-part-opal.webp",
+            "label": "16 bounces"
+          },
+          "note": "Watch the window bars above the blue band at 6×. More bounces leave them stretched. The average change in the three brass patches stays below 0.03 RGB levels out of 255 in the source renders. Both use the same head, light, exposure, seed and 28 samples. Small differences in the compressed previews can hide the effect."
+        },
+        {
+          "id": "dome",
+          "title": "Dome",
+          "left": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-part-dense.webp",
+            "label": "Fluted brass"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-part-plain.webp",
+            "label": "Smooth brass"
+          },
+          "note": "Follow the window above the blue band at 6×. The flutes reflect the same light several times. Smoothing just these shallow ribs leaves a broad reflection and keeps the warm brass. Both shades have 771,840 triangles and use the same material, camera, light and 28 samples."
+        },
+        {
+          "id": "curve",
+          "title": "Shoulder",
+          "left": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-part-arcgold.webp",
+            "label": "Earlier curve"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-part-broadgold.webp",
+            "label": "Fuller curve"
+          },
+          "note": "At 6×, follow the bright window on the right down to the star band. On the first shade it turns towards the edge in a sharp hook. On the fuller dome the light curves smoothly over the brass. Both use the same warm finish, glass, dawn light and camera at 28 samples."
+        },
+        {
+          "id": "glow",
+          "title": "Glow",
+          "left": {
+            "src": "../studies/reading_lamp/evidence/fitting/night-part-revised.webp",
+            "label": "First fitting"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/night-part-dressed.webp",
+            "label": "Guarded opal"
+          },
+          "note": "At midnight, look just below the socket. A shadow rolls into warm light across the glass. The close view on the left has 1,224 near-white pixels in a 36 × 34 centre sample. The right has none. The guard, glass, lining and outer dome all change. Both use the same light controls, 6× camera and 28 samples."
+        },
+        {
+          "id": "brass",
+          "title": "Brass",
+          "left": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-flare-fitting.webp",
+            "label": "Fluted dome"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/dawn-flare-dressed.webp",
+            "label": "Spun dome"
+          },
+          "note": "At 18×, look above the blue band. Three bright bars become one broad window reflection. Follow the short polishing marks along the right edge. Both use the same dawn camera and 56 samples. The shape and finish change together. Open the Dome comparison to isolate the ribs."
+        },
+        {
+          "id": "beam",
+          "title": "Reading beam",
+          "left": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/atlas-night-beam-fitting.webp",
+            "label": "Earlier fitting"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/reflector/evidence/atlas-night-beam-dressed.webp",
+            "label": "Guarded bulb"
+          },
+          "note": "Follow the right page under the lamp. The new guard and lining reduce stray light. The aimed beam contributes almost exactly as much as before. At its centre the page is 10.8% dimmer in linear light and still 3.32 times as bright as it is with the lamp off."
+        },
+        {
+          "id": "distribution",
+          "title": "Light spread",
+          "left": {
+            "src": "../studies/reading_lamp/examples/distribution/evidence/night-whole-axial.webp",
+            "label": "Brighter disk"
+          },
+          "right": {
+            "src": "../studies/reading_lamp/examples/distribution/evidence/night-whole-side.webp",
+            "label": "Glowing sides"
+          },
+          "note": "Look at the right edge of the bulb. Letting light out sideways makes this edge almost as bright as the centre. The glass loses its curve and the dark space below the rim barely changes. These are two tests. The selected lamp keeps the original disk and the opaque guard."
         }
-      ]
+      ],
+      "score": 4,
+      "findings": {
+        "lamp-foot": {
+          "score": 4,
+          "assessment": "The base sits on the desk clear of the saucer. Its red switch, slotted screws and blue star band can be inspected separately."
+        },
+        "lamp-upright": {
+          "score": 4,
+          "assessment": "The enamel grip has vertical flutes. A directional polish follows the lower curve of the brass up into the joint."
+        },
+        "lamp-ferrules": {
+          "score": 3,
+          "assessment": "The turned collars interrupt the column at the foot and below the joint."
+        },
+        "lamp-hinge": {
+          "score": 4,
+          "assessment": "The pivot has a slotted screw head, opposed stops and a red indicator that follows the arm through 24°. A rounded back gives the socket over 0.4 mm of cover.",
+          "revisedIdentity": {
+            "name": "Indexed friction joint",
+            "role": "Carries the shade and counterweight and shows the arm angle on a fitted scale."
+          }
+        },
+        "lamp-counterbalance": {
+          "score": 4,
+          "assessment": "The fluted grip breaks the reflection into short bands between two wires. The moving arm and weight clear the collar at both tested reach and tilt limits."
+        },
+        "lamp-neck": {
+          "score": 4,
+          "assessment": "The 9.18 mm tube follows a 19.84 mm minimum bend radius above the shade. The warm reflection continues over its crest and both ends sit in collars."
+        },
+        "lamp-socket": {
+          "score": 3,
+          "assessment": "The envelope meets the socket in the section view. From the desk the top disappears into the reflector with little visible transition. Check the recess from below.",
+          "revise": true
+        },
+        "lamp-lining": {
+          "score": 3,
+          "assessment": "A wide step crosses the ivory inside the lip. The surface turns nearly uniform peach at full power. Rework the return where it catches the light from the bulb.",
+          "revise": true
+        },
+        "lamp-beads": {
+          "score": 4,
+          "assessment": "The edge mouldings share surfaces with the turned fittings and shade. The rolled profile remains legible around the mouth."
+        },
+        "lamp-bulb": {
+          "score": 3,
+          "assessment": "The window reflects in the opal surface when the lamp is off. At midnight all 10,800 pixels in the central test patch reach at least 254 on the 0–255 brightness scale. Keep the light on the book and restore the shape of the glowing glass.",
+          "revisedIdentity": {
+            "name": "Opal glass bulb",
+            "role": "Reflects the window when unlit and glows inside the lined shade when powered."
+          },
+          "revise": true
+        }
+      },
+      "experiment": {
+        "path": "examples/reflector",
+        "title": "Shade trials"
+      }
     },
     {
       "id": "atlas",
       "name": "Celestial atlas",
       "path": "atlas",
       "status": "Review",
-      "assessment": "The turned corner and print hold up in the assembled room. The lower edges still form several similar bright ledges. Check a variation in compression and cut before deciding.",
+      "assessment": "Keep the current book. The two charts read across the desk. A fine edge curls over a second, shorter shadow and the blue ribbon lies against the pages. A few rows low in the stack are still very regular.",
       "criterion": "Show a bound stack of separate, thin leaves at desk scale. Individual leaves must overlap, curl and cast shadows, with natural gaps near the folded sections and under the silk. Check the engraved figures in daylight and under the lamp.",
       "history": [
         {
@@ -577,6 +1204,32 @@
           "date": "2026-12-27",
           "event": "Combined corner review",
           "note": "R keeps the printed margin clear in the combined 18× view. Some compressed sections below the top leaves form repeating bright ledges. Test a lighter variation at the cut without losing the narrow folds, the fine rule or the contact shadows."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Paper edge comparison",
+          "note": "At dawn and midnight, the lighter adjustment retained the fine margin and two page shadows. Of 113 adjacent pairs at the lower right, 56 had jumped more than half a millimetre. Three do now. Reject the smoother trial because the sections look fused."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Revision requested",
+          "note": "At 42× individual fibres on the printed page look like white teeth against the shadow below. Keep the new spacing and try shorter, finer ends. Compare them in the same window and return to 18× before deciding."
+        },
+        {
+          "date": "2026-12-27",
+          "event": "Fibre comparison",
+          "note": "Keep the shorter, finer fringe. Among 4,500 pixels in the shadow below the cut, the number over 30 brightness levels above the nearby paper fell from 55 to one. This counts bright pixels. A final short section near the tip still looks smooth."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Book retained",
+          "note": "The current book is the reference for the next light test. The two charts stay distinct, a single corner lifts and separate leaves cast unequal shadows. The silk bends over the edge of the desk. The lower sheets still run in regular bands. The draft scores 8/10. Keep the paper and binding fixed while the lamp changes.",
+          "proof": "proofs/atlas-volume-2.webp"
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Reading by the new lamp",
+          "note": "At midnight I can trace both charts. The lamp raises the contrast between ink and nearby paper by about 9 levels on the left and 29 on the right. At dawn the two shadows at the raised corner keep their separate edges in the new room at 18×."
         }
       ],
       "userVisual": {
@@ -607,8 +1260,13 @@
           "check": "Look for fine paper fibres and ink following the fold. Repeated streaks or a dark line continuing through every exposed section weaken the illusion of separate leaves."
         }
       ],
-      "reviewVisual": null,
-      "takeaway": "Look along the spine for a hollow that closes at both hinges. Then follow one lifted page to where its shadow tapers away.",
+      "reviewVisual": {
+        "score": 8,
+        "outOf": 10,
+        "date": "2026-12-28",
+        "proof": "proofs/atlas-volume-2.webp"
+      },
+      "takeaway": "Follow the printed margin around one raised corner, then look for the shorter shadow of the second leaf. Trace the woven ribbon back toward the gutter beside the striped binding.",
       "comparisons": [
         {
           "id": "mesh",
@@ -674,8 +1332,130 @@
             "label": "One raised corner"
           },
           "note": "At the same 18× camera and light, the earlier tips lift together. In the later version, one corner turns up, the next casts a shorter shadow and the printed border stays readable. Look at the ledges farther down the stack."
+        },
+        {
+          "id": "edges",
+          "title": "Edges",
+          "left": {
+            "src": "../studies/atlas/evidence/edge-r-18-0615-off.webp",
+            "label": "Wide offsets"
+          },
+          "right": {
+            "src": "../studies/atlas/evidence/edge-t-18-0615-off.webp",
+            "label": "Closer sheets"
+          },
+          "note": "Look down the right edge, below the two shadows. Shorter offsets break up the repeating ledges. The lower sheets keep separate highlights. The trim, edge colour and exposed fibres change together."
+        },
+        {
+          "id": "night",
+          "title": "Night",
+          "left": {
+            "src": "../studies/atlas/evidence/edge-r-18-0000-on.webp",
+            "label": "Wide offsets"
+          },
+          "right": {
+            "src": "../studies/atlas/evidence/edge-t-18-0000-on.webp",
+            "label": "Closer sheets"
+          },
+          "note": "The same paper test at midnight. Trace the right edge against the lit wood, then follow the shadow under the upper sheet. The lower pages still separate at the turn. The two versions use the same light and triangle count."
+        },
+        {
+          "id": "fibres",
+          "title": "Fibres",
+          "left": {
+            "src": "../studies/atlas/evidence/edge-t-cut-0615-off.webp",
+            "label": "Long fibre ends"
+          },
+          "right": {
+            "src": "../studies/atlas/evidence/edge-u-cut-0615-off.webp",
+            "label": "Finer fringe"
+          },
+          "note": "At 42×, follow the pale ends under the little gold arrow. Shorter, thinner ends break the edge without a row of white teeth. The paper shape, print, light and camera are unchanged."
         }
-      ]
+      ],
+      "score": 4,
+      "findings": {
+        "atlas-boards": {
+          "score": 4,
+          "assessment": "Both boards rest on the writing surface. The cover wraps around the rounded tips and returns toward the hollow on the inside."
+        },
+        "atlas-fillet": {
+          "score": 4,
+          "assessment": "The gold rules follow the corners and stop short of the hinge. The surface around each line remains visible below the page stack."
+        },
+        "atlas-spine": {
+          "score": 4,
+          "assessment": "The leather and lining span the gap between the boards. The hollow beneath the folded leaves closes at the two flexible joints."
+        },
+        "atlas-headband": {
+          "score": 4,
+          "assessment": "Alternating blue and pale turns follow the arch at both ends of the book. Each has a separate circular highlight.",
+          "revisedIdentity": {
+            "name": "Striped endbands",
+            "role": "Finish the folded leaves with alternating threads at the head and tail of the spine."
+          }
+        },
+        "atlas-cords": {
+          "score": 3,
+          "assessment": "The former gilt loops are replaced by two cores under the striped endbands. The stitches follow each core through the arch.",
+          "revisedIdentity": {
+            "name": "Endband cores",
+            "role": "Support the stitched bands along the two end arches."
+          }
+        },
+        "atlas-edges": {
+          "score": 4,
+          "assessment": "The exposed paper at the tip tapers to about 0.10 mm. With the cut offsets reduced, the lower leaves still cast short, separate shadows against the wood."
+        },
+        "atlas-gatherings": {
+          "score": 4,
+          "assessment": "One sheet curls upwards and the next casts a shorter shadow. Of the 113 adjacent pairs at the lower right, three differ in reach by more than half a millimetre. Some long edges still run parallel."
+        },
+        "atlas-rules": {
+          "score": 4,
+          "assessment": "The border follows each warped sheet. In the revised right corner the blue and gold lines still turn separately as the paper rises."
+        },
+        "atlas-grid": {
+          "score": 4,
+          "assessment": "The pole, concentric guides and labelled hour divisions bend with the paper on the left leaf."
+        },
+        "atlas-triangulation": {
+          "score": 4,
+          "assessment": "The connecting lines land on the large stars above a finer engraved image. The points stay registered across the warped sheet."
+        },
+        "atlas-stars": {
+          "score": 4,
+          "assessment": "The large blue symbols have pale centres. Fainter stars, ornament and the smaller sky diagrams remain separate at reading distance.",
+          "revisedIdentity": {
+            "name": "Chart stars",
+            "role": "Identify the principal stars and the labelled positions on the left plate."
+          }
+        },
+        "atlas-stipple": {
+          "score": 3,
+          "assessment": "Isolated printed points break up the spiral and surround the larger marks. They share the paper shader with the rest of the plate.",
+          "revisedIdentity": {
+            "name": "Printed star fields",
+            "role": "Set fainter points behind the main figures on both leaves."
+          }
+        },
+        "atlas-galaxy": {
+          "score": 4,
+          "assessment": "Two engraved arms emerge from a central knot. Their dense strokes open into a looser field of stars on the right page."
+        },
+        "atlas-plate": {
+          "score": 3,
+          "assessment": "Degree figures on the right plate follow the compass ring and stay within the page border."
+        },
+        "atlas-notes": {
+          "score": 4,
+          "assessment": "Both leaves have legible headings and observations at reading distance. The chart and notes share the page surface and change together with the plate choice."
+        },
+        "atlas-bookmark": {
+          "score": 4,
+          "assessment": "A woven blue marker turns over the headband, runs between the leaves and bends over the edge of the desk. Both selvages follow the ribbon."
+        }
+      }
     }
   ]
 }

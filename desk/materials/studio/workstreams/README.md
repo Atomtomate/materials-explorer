@@ -1,5 +1,7 @@
 # Materials Explorer implementation plan
 
+[28 December handoff · verified work, missing views and where to resume each study](PAUSE-2026-12-28.md)
+
 [Purpose and scope](../README.md) · [Product roadmap](../ROADMAP.md)
 
 [Design library](../library/browse.html) · [Instrument editor](../library/index.html) · [Live mechanism](../library/mechanism/index.html) · [Example gallery](../../../../examples/constellate/index.html) · [Guide](../library/README.md) · [Agent commands](../library/AGENTS-API.md) · [Instrument interface](BUILD.md)
@@ -34,6 +36,7 @@ Start in the [design library](../library/browse.html) or use the [same search fr
 1. **Find a starting point.** Record the closest library ID and the intended use. Try a preset and a change to an existing control. Keep an individual experiment as a design file.
 2. **Describe the change.** State what stays fixed, what varies and which assembly uses it. For each new control give a stable path, type, unit, range or options, default, inheritance and lock behaviour. Keep construction detail independent of shading and wear.
 3. **Register it once.** Update the owning model and its examples. The [shared index](../library/collection.js) derives entries from the three installed editors. For a new part or stock family, connect its definition and relationships in the index or [stock adapter](../library/collection-stock.js). Keep the [source studies](../catalog/index.html) and [seven references](../library/references.html) linked separately.
+   When changing instrument or station definitions, rebuild the affected browser data from Studio with `node library/scenes/compile.js` or `node library/station/compile.js`. Run the same command with `--check` to verify it. For geometry changes, rebuild the relevant [live meshes](../composer/RENDERER.md) with `.\run.ps1 library/mechanism/extract.py` or `.\run.ps1 library/station/extract.py` and check those too.
 4. **Prove reuse.** Save a default and a contrasting example. Test one isolated edit, a rejected locked edit and an editor round trip. Replay the browser’s **Agent request** and compare the resulting design. Add the item link, examples and check results to the relevant workstream card.
 
 The library indexes built-in definitions. A local cabinet recipe, downloaded design or rendered image stays separate. Publishing a reusable preset currently means adding it to the owning model’s recipe catalog.
@@ -93,7 +96,7 @@ The standalone [Materials Explorer repository](https://github.com/Atomtomate/mat
 
 ## Resume in a fresh session
 
-The four Markdown files above are the live record. The [status command](status.cjs) reads them directly and works with Node alone. Run from the repository root.
+The [status command](status.cjs) reads the four stream cards and [Integration](INTEGRATION.md) with Node alone. A checkpoint lists dependencies at the end of its task, with the exact spelling and punctuation of `Needs S9, S11.` Run these commands from the repository root.
 
 ~~~powershell
 node desk/materials/studio/workstreams/status.cjs
@@ -104,10 +107,10 @@ The first command shows owners, verified baselines, implementation counts, next 
 
 1. **Pick up work.** Read your stream and its next shared checkpoint. Check the owner before editing. Set your name or session label, the date and `In progress` on your own card. The four working directories are relative to `desk/materials/studio/`.
 2. **Work independently.** Use the current card’s scope and a local fixture for any missing dependency. Keep cross-stream decisions in [Integration](INTEGRATION.md) so competing versions of a contract do not accumulate. Coordinate shared-file changes through the scene stream.
-3. **Leave a handoff.** Check a task only after verifying its result. Add a dated entry below the queue with the task ID, changed paths, command or visual proof, and any remaining risk. Update the date, owner and blocker. Use `Ready` and `Unassigned` when returning an open task to the pool, `Blocked` with a concrete dependency when no work can proceed, or `Complete` when accepted.
+3. **Leave a handoff.** Check a task only after verifying its result. End the checklist with a separate level-two heading such as `## Evidence`. Under that heading add a dated entry with the task ID, changed paths, command or visual proof, and any remaining risk. Update the date, owner and blocker. Use `Ready` and `Unassigned` when returning an open task to the pool, `Blocked` with a concrete dependency when no work can proceed, or `Complete` when accepted.
 4. **Review together.** Rerun the status command. When a checkpoint has all its inputs, one integrator verifies the combined result, adds the evidence and checks that item in the integration record. A checked set of inputs alone does not establish that the combination works.
 
-For a new worker, a short starting instruction is enough. “Read `desk/materials/studio/ROADMAP.md`, take stream C, and resume at its first open task. Verify the result and update the same card before handing it back.” Substitute the relevant stream letter.
+For a new worker, start with the roadmap and status report. Pick an open task whose dependencies are satisfied and check its owner. Verify the result and update the same card before handing it back. A completed stream needs no further work unless a new task is agreed.
 
 ## Completed test of reuse across different components
 

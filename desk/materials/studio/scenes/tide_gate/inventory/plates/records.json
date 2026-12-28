@@ -1,0 +1,2811 @@
+{
+  "day": {
+    "receipt": "0294cb04a27c0f67d3821f91e9e10edc0d41917bef47839456e9ddebc0276c3b",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "7f5c7f04140d43ed501a23b3e0ed189f895b756ba01e7159e837fd270fbe6e32",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+    },
+    "images": {
+      "plates/day.webp": {
+        "origin": "day.png",
+        "input": "d3ef9d9b6709a937f89e26520585d12a733d034e34e080606d2c9ab094b41851",
+        "sha256": "216a6abf6bbeb7cb462070ced69910a8de9ac9f065dfbb79309c5a0d2c7899c7"
+      }
+    }
+  },
+  "valve-day": {
+    "receipt": "85f94f59daee06e66d3cdf3a787354f7ee35895f42cd241b7b7af09c72d0e29c",
+    "mood": "day",
+    "view": "valve",
+    "size": [
+      416,
+      312
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -1.4052296876907349,
+      -1.5761899948120117,
+      1.940000057220459
+    ],
+    "target": [
+      -1.3059031963348389,
+      -0.4917272925376892,
+      1.4700000286102295
+    ],
+    "lens": 71.52340698242188,
+    "field": 0.597,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 10,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "feb4ab2733ccc4c4e49b19febae22aa05523f03455d6728dc3c061e0afafa4ba",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "c25d5417bc868d932300bf42b890711b7179dea038b59328a6ad31a5ac7d9a15",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "valve": {
+              "object": "T0 · Hydraulic lines",
+              "originalFaces": 5598,
+              "faces": 5598,
+              "vertices": 6200
+            }
+          }
+        },
+        "file": "valve-day-control.png",
+        "sha256": "aa1ca4cc9bb1d693b4a824a95e7e0f88796fe6161790129624e1f1035bd3de74",
+        "seconds": 100.76
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "valve": {
+              "object": "T0 · Hydraulic lines",
+              "originalFaces": 5598,
+              "faces": 18182,
+              "vertices": 20226
+            }
+          }
+        },
+        "file": "valve-day-field.png",
+        "sha256": "25636a61d67dda914fd749589862d939a8aebb3a6f7da2f66be0578ff7cb8433",
+        "seconds": 46.96
+      }
+    },
+    "images": {
+      "plates/valve-day-control.webp": {
+        "origin": "valve-day-control.png",
+        "input": "aa1ca4cc9bb1d693b4a824a95e7e0f88796fe6161790129624e1f1035bd3de74",
+        "sha256": "c62aac2adf06f6894001662473be708015c049ce5b7e82adfc0b082fa210fbb7"
+      },
+      "plates/valve-day-field.webp": {
+        "origin": "valve-day-field.png",
+        "input": "25636a61d67dda914fd749589862d939a8aebb3a6f7da2f66be0578ff7cb8433",
+        "sha256": "ad1901763912ca60b19a35dd590c5aced62a97801f6798b25b009e06b743fd17"
+      }
+    }
+  },
+  "pivots-day": {
+    "receipt": "df266d125a9a7eafebbe8f8adb8e94486273beec2ca4459b8ff74ec572d9ea94",
+    "mood": "day",
+    "view": "pivots",
+    "size": [
+      384,
+      288
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      0.43276363611221313,
+      -0.6168771982192993,
+      2.2850000858306885
+    ],
+    "target": [
+      -0.5350368022918701,
+      -0.11156699061393738,
+      2.0250000953674316
+    ],
+    "lens": 133.7851104736328,
+    "field": 0.302,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 8,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "feb4ab2733ccc4c4e49b19febae22aa05523f03455d6728dc3c061e0afafa4ba",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "c25d5417bc868d932300bf42b890711b7179dea038b59328a6ad31a5ac7d9a15",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "pivots": {
+              "object": "T0 · Polar mounts",
+              "originalFaces": 16318,
+              "faces": 16318,
+              "vertices": 17650
+            },
+            "meridians": {
+              "object": "T0 · Meridians",
+              "originalFaces": 14268,
+              "faces": 14268,
+              "vertices": 14940
+            }
+          }
+        },
+        "file": "pivots-day-control.png",
+        "sha256": "532c7006f41b7501f330098579ea7a97da902b0292bce451b060fe5bf2fea93e",
+        "seconds": 87.45
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "pivots": {
+              "object": "T0 · Polar mounts",
+              "originalFaces": 16318,
+              "faces": 20958,
+              "vertices": 23446
+            },
+            "meridians": {
+              "object": "T0 · Meridians",
+              "originalFaces": 14268,
+              "faces": 16436,
+              "vertices": 17294
+            }
+          }
+        },
+        "file": "pivots-day-field.png",
+        "sha256": "b70b1af5df23bad093f73ef40736cd5da14df693797b1bacb5bdd10d32c38310",
+        "seconds": 194.09
+      }
+    },
+    "images": {
+      "plates/pivots-day-control.webp": {
+        "origin": "pivots-day-control.png",
+        "input": "532c7006f41b7501f330098579ea7a97da902b0292bce451b060fe5bf2fea93e",
+        "sha256": "5d36d12dcecbcf3d8031cc52e9b6c2e973d243190b40e5d96cb4f9adb2f61e61"
+      },
+      "plates/pivots-day-field.webp": {
+        "origin": "pivots-day-field.png",
+        "input": "b70b1af5df23bad093f73ef40736cd5da14df693797b1bacb5bdd10d32c38310",
+        "sha256": "d90894f0007a4629731de1859e7811e088e2717504f490199b474877a240aaa1"
+      }
+    }
+  },
+  "staff-day": {
+    "receipt": "18dd741353cefaa6da7b336e21581b2a1cf415c0d5655ebcabae4a5557a038aa",
+    "mood": "day",
+    "view": "staff",
+    "size": [
+      352,
+      264
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      1.7999999523162842,
+      2.259999990463257,
+      1.2799999713897705
+    ],
+    "target": [
+      2.119999885559082,
+      3.9800000190734863,
+      1.1799999475479126
+    ],
+    "lens": 84.67827606201172,
+    "field": 0.745,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 8,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "feb4ab2733ccc4c4e49b19febae22aa05523f03455d6728dc3c061e0afafa4ba",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "c25d5417bc868d932300bf42b890711b7179dea038b59328a6ad31a5ac7d9a15"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "staff": {
+              "object": "T0 · Tide staff",
+              "originalFaces": 1586,
+              "faces": 1586,
+              "vertices": 2578
+            }
+          }
+        },
+        "file": "staff-day-control.png",
+        "sha256": "00d23177b212f11a455a301ad78d12c61002cab47e7f08bb4a56502d497a2643",
+        "seconds": 40.07
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "staff": {
+              "object": "T0 · Tide staff",
+              "originalFaces": 1586,
+              "faces": 14905,
+              "vertices": 17002
+            }
+          }
+        },
+        "file": "staff-day-field.png",
+        "sha256": "6beaee4da1251cf7eb19c7dc1184b2ed4a52b90d82b080e31fe489e7ad3d292a",
+        "seconds": 267.66
+      }
+    },
+    "images": {
+      "plates/staff-day-control.webp": {
+        "origin": "staff-day-control.png",
+        "input": "00d23177b212f11a455a301ad78d12c61002cab47e7f08bb4a56502d497a2643",
+        "sha256": "eff6141b148e73d7f1c270eb08830549140fe36bbdba7c9e3d5a3d116f00a6a6"
+      },
+      "plates/staff-day-field.webp": {
+        "origin": "staff-day-field.png",
+        "input": "6beaee4da1251cf7eb19c7dc1184b2ed4a52b90d82b080e31fe489e7ad3d292a",
+        "sha256": "095373a6ca1b7b668d0eb1bacae06b188fb83c20f4ea18e2a848335687203c69"
+      }
+    }
+  },
+  "dawn": {
+    "receipt": "3d4ccde24a341480a8a8cc01df16252ecff42f5786798518e28b6c437acd767c",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "7f5c7f04140d43ed501a23b3e0ed189f895b756ba01e7159e837fd270fbe6e32",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+    },
+    "images": {
+      "plates/dawn.webp": {
+        "origin": "dawn.png",
+        "input": "eb6cbe68b0165e6486be0794b971718d62d154c85382ab4c33ef9a0a31b920da",
+        "sha256": "288e6a76be658ec9862893379ca175ed7a4e4bed1df3c22e2e9ae7cd91959de5"
+      }
+    }
+  },
+  "night": {
+    "receipt": "6522795a166e45edb66ed4ab32ef08fff15451c86acb218c386f9a04d3fe0633",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 119,
+      "elevation": 29,
+      "energy": 1.75,
+      "angle": 1.56,
+      "colour": [
+        0.217,
+        0.376,
+        1
+      ],
+      "source": "T0 · Moon",
+      "direction": [
+        0.7649596333503723,
+        -0.4240240454673767,
+        0.48480960726737976
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "7f5c7f04140d43ed501a23b3e0ed189f895b756ba01e7159e837fd270fbe6e32",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+    },
+    "images": {
+      "plates/night.webp": {
+        "origin": "night.png",
+        "input": "e54f7a73e3d59f499a2907d1c6e6168a3e0c67f3b2f91d8fd35f60f5d698409a",
+        "sha256": "60575a762c0eb20240fb01f95c2ed4959e971175611f38ef8823e82e2456dc16"
+      }
+    }
+  },
+  "buoys-day": {
+    "receipt": "89cb2f5382c2fcbd3d07bc2c862175f5cea2bb72e4acb94db36ed408501c3404",
+    "mood": "day",
+    "view": "buoys",
+    "size": [
+      368,
+      276
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      6.179999828338623,
+      9.789999961853027,
+      1.5299999713897705
+    ],
+    "target": [
+      7.400000095367432,
+      12.399999618530273,
+      0.9300000071525574
+    ],
+    "lens": 38.66547775268555,
+    "field": 2.74,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 8,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "0e82ef5dec837c4c80693c72f03a18685005b41395af2399ec50c0d562337130",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "buoys": {
+              "object": "T0 · Mooring lights",
+              "originalFaces": 5154,
+              "faces": 5154,
+              "vertices": 6336
+            }
+          }
+        },
+        "file": "buoys-day-control.png",
+        "sha256": "4be6752ec8f03a86e232cdebcebb29853d4cf23145aa8ddb4769f99aeb0729df",
+        "seconds": 111.82
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "buoys": {
+              "object": "T0 · Mooring lights",
+              "originalFaces": 5154,
+              "faces": 21064,
+              "vertices": 22366
+            }
+          }
+        },
+        "file": "buoys-day-field.png",
+        "sha256": "9d5b45decb2594a7fdc9d9a7354c59ce19fdd612332752a29cf499629c828754",
+        "seconds": 123.63
+      }
+    },
+    "images": {
+      "plates/buoys-day-control.webp": {
+        "origin": "buoys-day-control.png",
+        "input": "4be6752ec8f03a86e232cdebcebb29853d4cf23145aa8ddb4769f99aeb0729df",
+        "sha256": "f6f52802f1958f0fe6bb4f129ee4ddc74969edaa08284683a62ebf0d8ffaf1e3"
+      },
+      "plates/buoys-day-field.webp": {
+        "origin": "buoys-day-field.png",
+        "input": "9d5b45decb2594a7fdc9d9a7354c59ce19fdd612332752a29cf499629c828754",
+        "sha256": "81b30ca53323a04fc8eb91038da28ccfd3960d022d33a04616a0d85de7d461f0"
+      }
+    }
+  },
+  "stand-day": {
+    "receipt": "6518adf31b759017dfeb07d2275ec0b4d5a32de98fb4fc571ddb124285e61818",
+    "mood": "day",
+    "view": "stand",
+    "size": [
+      400,
+      300
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -1.1113669872283936,
+      -1.7162142992019653,
+      1.5099999904632568
+    ],
+    "target": [
+      -1.0064176321029663,
+      -0.47814708948135376,
+      1.3890000581741333
+    ],
+    "lens": 103.31463623046875,
+    "field": 0.435,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 8,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "0e82ef5dec837c4c80693c72f03a18685005b41395af2399ec50c0d562337130",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "stand": {
+              "object": "T0 · Enamel stand",
+              "originalFaces": 11176,
+              "faces": 11176,
+              "vertices": 13288
+            }
+          }
+        },
+        "file": "stand-day-control.png",
+        "sha256": "4816da4b40aca180a24265fe60d69a118d6e09007283597ff71b77ee8a886b48",
+        "seconds": 63.76
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "stand": {
+              "object": "T0 · Enamel stand",
+              "originalFaces": 11176,
+              "faces": 14204,
+              "vertices": 15862
+            }
+          }
+        },
+        "file": "stand-day-field.png",
+        "sha256": "3f8df7fc3c4e256aab66995cf0b126c4cdf288e34812e0a5054aa0f85481a598",
+        "seconds": 43.55
+      }
+    },
+    "images": {
+      "plates/stand-day-control.webp": {
+        "origin": "stand-day-control.png",
+        "input": "4816da4b40aca180a24265fe60d69a118d6e09007283597ff71b77ee8a886b48",
+        "sha256": "e8ab95ca0ee4a73f08c369bed7332f1dfff008724475043f6781a148b4f0648d"
+      },
+      "plates/stand-day-field.webp": {
+        "origin": "stand-day-field.png",
+        "input": "3f8df7fc3c4e256aab66995cf0b126c4cdf288e34812e0a5054aa0f85481a598",
+        "sha256": "db6488d3b8de8d66f8246b8d194e6cb4facf1da6ff0479a60f4dd07f99c5de0b"
+      }
+    }
+  },
+  "cap-day": {
+    "receipt": "d2cd45eb1685223f8720ebd5db4f97ec9385155eb5edcaf98af24e8973e974c1",
+    "mood": "day",
+    "view": "cap",
+    "size": [
+      352,
+      264
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      1.75,
+      2.2300000190734863,
+      0.9570000171661377
+    ],
+    "target": [
+      2.119999885559082,
+      3.9800000190734863,
+      1.4240000247955322
+    ],
+    "lens": 92.81900024414062,
+    "field": 0.717,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 6,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "0e82ef5dec837c4c80693c72f03a18685005b41395af2399ec50c0d562337130",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "staff": {
+              "object": "T0 · Tide staff",
+              "originalFaces": 1586,
+              "faces": 1586,
+              "vertices": 2578
+            }
+          }
+        },
+        "file": "cap-day-control.png",
+        "sha256": "eea67115ab764e5e2432bfc1a76f47d150b72d3fa537d553b10eefcc21917067",
+        "seconds": 53.93
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "staff": {
+              "object": "T0 · Tide staff",
+              "originalFaces": 1586,
+              "faces": 14905,
+              "vertices": 17002
+            }
+          }
+        },
+        "file": "cap-day-field.png",
+        "sha256": "d6d9911806f25d8c6084598a85ba5674d160bab31087e30218abd082f6891633",
+        "seconds": 31.6
+      }
+    },
+    "images": {
+      "plates/cap-day-control.webp": {
+        "origin": "cap-day-control.png",
+        "input": "eea67115ab764e5e2432bfc1a76f47d150b72d3fa537d553b10eefcc21917067",
+        "sha256": "3bdc6bc2a8177891bdf9c45001f357ad8143c3cde0f4dc13849c8404c2e4bf5a"
+      },
+      "plates/cap-day-field.webp": {
+        "origin": "cap-day-field.png",
+        "input": "d6d9911806f25d8c6084598a85ba5674d160bab31087e30218abd082f6891633",
+        "sha256": "391264eb89ec3d5a4e9b0852f6aff2bb61358f3591d898ac4f9cc5953acaed7e"
+      }
+    }
+  },
+  "cleat-day": {
+    "receipt": "a8b9ca1b2cfeee7c18d87238ab852e4f77f9fd275c891ec22ab7dd80beb91c67",
+    "mood": "day",
+    "view": "cleat",
+    "size": [
+      368,
+      276
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -0.5149999856948853,
+      -0.593999981880188,
+      1.2760000228881836
+    ],
+    "target": [
+      -0.38999998569488525,
+      0.3490000069141388,
+      0.8759999871253967
+    ],
+    "lens": 76.28209686279297,
+    "field": 0.487,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 8,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "066c0de14939e04b829b97648e54117f43785b4a30d8a1143781ed457fc518a6",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "128f76a8e628899af1b0decb36621014e59cdd408861e2095210251819122ebe"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "cleat": {
+              "object": "T0 · Fenders",
+              "originalFaces": 864,
+              "faces": 864,
+              "vertices": 1246
+            }
+          }
+        },
+        "file": "cleat-day-control.png",
+        "sha256": "4037ae8119afed0bbbbd91ef8185ae45b81b341e98134c1dff5e01d611d90fe0",
+        "seconds": 55.5
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "cleat": {
+              "object": "T0 · Fenders",
+              "originalFaces": 864,
+              "faces": 12016,
+              "vertices": 13454
+            }
+          }
+        },
+        "file": "cleat-day-field.png",
+        "sha256": "0c07ba0def77342f160a84867741e0592326f6142d73c96acdc986b04b93af3f",
+        "seconds": 239.45
+      }
+    },
+    "images": {
+      "plates/cleat-day-control.webp": {
+        "origin": "cleat-day-control.png",
+        "input": "4037ae8119afed0bbbbd91ef8185ae45b81b341e98134c1dff5e01d611d90fe0",
+        "sha256": "a759dc837461c0337d5c06757143f19cd790b32940c4890b7f4e2d66bf7435de"
+      },
+      "plates/cleat-day-field.webp": {
+        "origin": "cleat-day-field.png",
+        "input": "0c07ba0def77342f160a84867741e0592326f6142d73c96acdc986b04b93af3f",
+        "sha256": "db002db6ecdf44fcd2b633d1b1fbdafab49cdce0bd82755b9844222e46b5f619"
+      }
+    }
+  },
+  "posts-day": {
+    "receipt": "44cc4f7abb55d4b65425286b709ec1729f18b0aa533761fc34a38663d577f768",
+    "mood": "day",
+    "view": "posts",
+    "size": [
+      320,
+      240
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -1.8769999742507935,
+      -0.4020000100135803,
+      1.4509999752044678
+    ],
+    "target": [
+      -2.319999933242798,
+      0.972000002861023,
+      1.156999945640564
+    ],
+    "lens": 74.70164489746094,
+    "field": 0.71,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 6,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "066c0de14939e04b829b97648e54117f43785b4a30d8a1143781ed457fc518a6",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "128f76a8e628899af1b0decb36621014e59cdd408861e2095210251819122ebe"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "cleat": {
+              "object": "T0 · Fenders",
+              "originalFaces": 864,
+              "faces": 864,
+              "vertices": 1246
+            }
+          }
+        },
+        "file": "posts-day-control.png",
+        "sha256": "6670dfe308dcc162d50c31fb2c5dc7c9480cb672695b033224e87f282e6aa5ad",
+        "seconds": 71.47
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "cleat": {
+              "object": "T0 · Fenders",
+              "originalFaces": 864,
+              "faces": 12016,
+              "vertices": 13454
+            }
+          }
+        },
+        "file": "posts-day-field.png",
+        "sha256": "57c8ae0f35336f5b9a14f2eebe682ccbe67b0aaa5e3d85928fdc4ba06a08eb3c",
+        "seconds": 61.73
+      }
+    },
+    "images": {
+      "plates/posts-day-control.webp": {
+        "origin": "posts-day-control.png",
+        "input": "6670dfe308dcc162d50c31fb2c5dc7c9480cb672695b033224e87f282e6aa5ad",
+        "sha256": "81a6f98cc23b58b3da3f4965070c0fc537cac313228bf6d276900209a3c9e4c6"
+      },
+      "plates/posts-day-field.webp": {
+        "origin": "posts-day-field.png",
+        "input": "57c8ae0f35336f5b9a14f2eebe682ccbe67b0aaa5e3d85928fdc4ba06a08eb3c",
+        "sha256": "d92345006b402b5bccf6fef0372dd1140d705c02c6ee2bad63d4168f704566d2"
+      }
+    }
+  },
+  "joint-day": {
+    "receipt": "c84ff2f816d3dc1c49b36dd2469d18f00e31e0b0e2f9baa7e133ec64fa9e74b8",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wind.py": "1ebac624c1835bec67bf5c6bbb7195a7356b7f00362b8f0ae3fa501251b63249",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "7f811d78835ee4f3ddf80a5041bae7fdca98dd4d78b5e7fe6769dcbfbbcbc744",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fitting.py": "b550c35466aa1791beff23f655d9a9f288c49c25981911be7cad5310489af0e5",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "images": {
+      "plates/joint-day.webp": {
+        "origin": "day.png",
+        "input": "9872d18630ce3d9a92904a4b8ba75ab714fe0b7fb62f68b3fba847cb410884be",
+        "sha256": "57da96c0559fe6e346f3f077eab46a7b9f85fa167187cd4723bf9d888a8330bd"
+      }
+    },
+    "fit": {
+      "air": "wind",
+      "sky": "crown",
+      "water": "shoal",
+      "glass": "rim55",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand"
+    ],
+    "objects": 249
+  },
+  "joint-dawn": {
+    "receipt": "483bd541298430bac32edf06f5b230012d4045fb0f57ea4f32d0985b50e1f1c7",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wind.py": "1ebac624c1835bec67bf5c6bbb7195a7356b7f00362b8f0ae3fa501251b63249",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "7f811d78835ee4f3ddf80a5041bae7fdca98dd4d78b5e7fe6769dcbfbbcbc744",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fitting.py": "b550c35466aa1791beff23f655d9a9f288c49c25981911be7cad5310489af0e5",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "images": {
+      "plates/joint-dawn.webp": {
+        "origin": "dawn.png",
+        "input": "09b964ebbe0d781aa25023e9f2a8d80889044a13b8aae6ef05b37528dc3f6fe2",
+        "sha256": "590f91897cc285340bb2b07349970a9d15b0fe2b8e095374907a2f9f1a15e7b4"
+      }
+    },
+    "fit": {
+      "air": "wind",
+      "sky": "crown",
+      "water": "shoal",
+      "glass": "rim55",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand"
+    ],
+    "objects": 249
+  },
+  "joint-night": {
+    "receipt": "9123afadd5673c55928af4265e965d3a507e840c907e16f61ea5288861099545",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 119,
+      "elevation": 29,
+      "energy": 1.75,
+      "angle": 1.56,
+      "colour": [
+        0.217,
+        0.376,
+        1
+      ],
+      "source": "T0 · Moon",
+      "direction": [
+        0.7649596333503723,
+        -0.4240240454673767,
+        0.48480960726737976
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wind.py": "1ebac624c1835bec67bf5c6bbb7195a7356b7f00362b8f0ae3fa501251b63249",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "7f811d78835ee4f3ddf80a5041bae7fdca98dd4d78b5e7fe6769dcbfbbcbc744",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fitting.py": "b550c35466aa1791beff23f655d9a9f288c49c25981911be7cad5310489af0e5",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "images": {
+      "plates/joint-night.webp": {
+        "origin": "night.png",
+        "input": "300f3b3e3a449310c9d6e2c243e7ace7c6c253ca27cf24d0484b0dc29db95148",
+        "sha256": "efbb9cd28905c531ae5d2aa9e42bf4a59ed150de4a41040bb385cda13b7285bc"
+      }
+    },
+    "fit": {
+      "air": "wind",
+      "sky": "crown",
+      "water": "shoal",
+      "glass": "rim55",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand"
+    ],
+    "objects": 249
+  },
+  "reader-day": {
+    "receipt": "636515d5fc0e4f7697fe9d3de051d0289344a9bd4b59407cb568e107533ae665",
+    "mood": "day",
+    "view": "reader",
+    "size": [
+      320,
+      240
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -1.0557732582092285,
+      -1.295716643333435,
+      1.5160000324249268
+    ],
+    "target": [
+      -1.1322041749954224,
+      -0.6460958123207092,
+      1.343999981880188
+    ],
+    "lens": 57.4249153137207,
+    "field": 0.424,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 8,
+    "threads": 1,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "3cce27a1e69cd62340231168d73781fcd9c2ba963561347a3d7f838c905e5949",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "vault.py": "c1816656981190ca1f83e7cad9a502f927733a3508524e4e09873f8d835ab43a",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "reader": {
+              "object": "T0 · Oil reader",
+              "originalFaces": 4302,
+              "faces": 4302,
+              "vertices": 4584
+            }
+          }
+        },
+        "file": "reader-day-control.png",
+        "sha256": "d1b693ef06438201b24703b577ba6abecf58c16a18749ebe4479edd917c9e26f",
+        "seconds": 34.97
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "reader": {
+              "object": "T0 · Oil reader",
+              "originalFaces": 4302,
+              "faces": 11126,
+              "vertices": 11786
+            }
+          }
+        },
+        "file": "reader-day-field.png",
+        "sha256": "6a0fd8ae72a2ce04af04a891b2d2b8c72e17b13409e943861571d4f370c84019",
+        "seconds": 27.39
+      }
+    },
+    "images": {
+      "plates/reader-day-control.webp": {
+        "origin": "reader-day-control.png",
+        "input": "d1b693ef06438201b24703b577ba6abecf58c16a18749ebe4479edd917c9e26f",
+        "sha256": "f12006483cfd49e25d7ff0ebca1e83111a1145f873749b0d0d2bedd525295105"
+      },
+      "plates/reader-day-field.webp": {
+        "origin": "reader-day-field.png",
+        "input": "6a0fd8ae72a2ce04af04a891b2d2b8c72e17b13409e943861571d4f370c84019",
+        "sha256": "957aedf5eeeda3dcb6d9d9a4c024437e0ce917886d3a008c4757c7421b9c948f"
+      }
+    }
+  },
+  "reader-dawn": {
+    "receipt": "65ada553c573f165b3cb9ca42381edfe711962e4026c39764e3b49919d02a714",
+    "mood": "dawn",
+    "view": "reader",
+    "size": [
+      320,
+      240
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -1.0557732582092285,
+      -1.295716643333435,
+      1.5160000324249268
+    ],
+    "target": [
+      -1.1322041749954224,
+      -0.6460958123207092,
+      1.343999981880188
+    ],
+    "lens": 57.4249153137207,
+    "field": 0.424,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 10,
+    "threads": 1,
+    "light": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "3cce27a1e69cd62340231168d73781fcd9c2ba963561347a3d7f838c905e5949",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "vault.py": "c1816656981190ca1f83e7cad9a502f927733a3508524e4e09873f8d835ab43a",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a"
+    },
+    "states": {
+      "control": {
+        "fit": {
+          "state": "control",
+          "carriers": {
+            "reader": {
+              "object": "T0 · Oil reader",
+              "originalFaces": 4302,
+              "faces": 4302,
+              "vertices": 4584
+            }
+          }
+        },
+        "file": "reader-dawn-control.png",
+        "sha256": "ae555149cf5180b6f456877d53dc53fc16711045073964347db1907501643896",
+        "seconds": 66.62
+      },
+      "field": {
+        "fit": {
+          "state": "field",
+          "carriers": {
+            "reader": {
+              "object": "T0 · Oil reader",
+              "originalFaces": 4302,
+              "faces": 11126,
+              "vertices": 11786
+            }
+          }
+        },
+        "file": "reader-dawn-field.png",
+        "sha256": "02a4c4b6817b0b3d48eafe3b6ea4df8d8ec345db15dc56c0d8aab145b7574543",
+        "seconds": 44.68
+      }
+    },
+    "images": {
+      "plates/reader-dawn-control.webp": {
+        "origin": "reader-dawn-control.png",
+        "input": "ae555149cf5180b6f456877d53dc53fc16711045073964347db1907501643896",
+        "sha256": "1f016d1e1c8ff0c56f114d06160774634c8662dacd0e80083c148b819e09c800"
+      },
+      "plates/reader-dawn-field.webp": {
+        "origin": "reader-dawn-field.png",
+        "input": "02a4c4b6817b0b3d48eafe3b6ea4df8d8ec345db15dc56c0d8aab145b7574543",
+        "sha256": "8d03fce7b52fac91f18856865416be16e4fcd0c2e479947442483c408ff2e554"
+      }
+    }
+  },
+  "later-dawn": {
+    "receipt": "6b7f42652492541baf2af719054b0052f113259ec308f0337eb498ea8a991dec",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world with high streaks, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "bench/photons.py": "70d643226548c2af46db6f5a789d50865c1484616e454d9610e1c0bcf5516419",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "ca2dafe4674f2e57ca7be28a7c38f51c8444632387f4c9736dfd07a5c1dc2251",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fitting.py": "b4897af92f30eb29585d85606524e95631a70061c4ae47b2e9f3f0be5c916f4c",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "high_air.py": "c44df597abc4ca88ae9bc773bf44a478a1c743b535dd406f6cb0982a33a8d7bb",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "73022a9f684fecb3d3529b736372e8cb0d5c01776c60bcf17caa4a115a96ca53",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "transit.py": "0bce667dd918e440612497c5346bd49ea157c2f64ec55408c580f1853c1938c3",
+      "vault.py": "c1816656981190ca1f83e7cad9a502f927733a3508524e4e09873f8d835ab43a",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "images": {
+      "plates/later-dawn.webp": {
+        "origin": "dawn.png",
+        "input": "14475b56b895f55509d7ec367c7a063886c218ed3350e63932da65737d8bec1c",
+        "sha256": "b6391732ec31a56eef9ed2a3e8ba7379dfbf53606676c20c31c7e7040211651f"
+      }
+    },
+    "fit": {
+      "air": "wind",
+      "sky": "spire",
+      "water": "shoal",
+      "glass": "rim55",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand",
+      "cleat"
+    ],
+    "objects": 258,
+    "craft": [
+      "transit",
+      "sockets",
+      "high"
+    ]
+  },
+  "later-night": {
+    "receipt": "90346bac420fbeaa7305c63a14710f2957b2a2704ff313620cc492f53d4a0926",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 119,
+      "elevation": 29,
+      "energy": 1.75,
+      "angle": 1.56,
+      "colour": [
+        0.217,
+        0.376,
+        1
+      ],
+      "source": "T0 · Moon",
+      "direction": [
+        0.7649596333503723,
+        -0.4240240454673767,
+        0.48480960726737976
+      ],
+      "environment": "Analytic world with high streaks, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "bench/photons.py": "70d643226548c2af46db6f5a789d50865c1484616e454d9610e1c0bcf5516419",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "ca2dafe4674f2e57ca7be28a7c38f51c8444632387f4c9736dfd07a5c1dc2251",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fitting.py": "b4897af92f30eb29585d85606524e95631a70061c4ae47b2e9f3f0be5c916f4c",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "high_air.py": "c44df597abc4ca88ae9bc773bf44a478a1c743b535dd406f6cb0982a33a8d7bb",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "73022a9f684fecb3d3529b736372e8cb0d5c01776c60bcf17caa4a115a96ca53",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "transit.py": "0bce667dd918e440612497c5346bd49ea157c2f64ec55408c580f1853c1938c3",
+      "vault.py": "c1816656981190ca1f83e7cad9a502f927733a3508524e4e09873f8d835ab43a",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "images": {
+      "plates/later-night.webp": {
+        "origin": "night.png",
+        "input": "690bbd85a7ded7b0cd2c558d29fef2a704395509e7f14c12af46a3bbd9adcf01",
+        "sha256": "38ad4d525fbaf03a662c40a97b194c96e9e3a0b57964d3e59a9e5c3f390d7a98"
+      }
+    },
+    "fit": {
+      "air": "wind",
+      "sky": "spire",
+      "water": "shoal",
+      "glass": "rim55",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand",
+      "cleat"
+    ],
+    "objects": 258,
+    "craft": [
+      "transit",
+      "sockets",
+      "high"
+    ]
+  },
+  "later-day": {
+    "receipt": "7dfb786bbcd9c8879ed4bab209fe7409836f653c6352809797a7e21cc7f109ad",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world with high streaks, RGB"
+    },
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "bench/photons.py": "70d643226548c2af46db6f5a789d50865c1484616e454d9610e1c0bcf5516419",
+      "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "ca2dafe4674f2e57ca7be28a7c38f51c8444632387f4c9736dfd07a5c1dc2251",
+      "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+      "fitting.py": "b4897af92f30eb29585d85606524e95631a70061c4ae47b2e9f3f0be5c916f4c",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "high_air.py": "c44df597abc4ca88ae9bc773bf44a478a1c743b535dd406f6cb0982a33a8d7bb",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "73022a9f684fecb3d3529b736372e8cb0d5c01776c60bcf17caa4a115a96ca53",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "transit.py": "0bce667dd918e440612497c5346bd49ea157c2f64ec55408c580f1853c1938c3",
+      "vault.py": "c1816656981190ca1f83e7cad9a502f927733a3508524e4e09873f8d835ab43a",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493"
+    },
+    "images": {
+      "plates/later-day.webp": {
+        "origin": "day.png",
+        "input": "7eeb3cefccf6c7dd6cc658c56105021f96114fb1e44bd104d1c7c40898ae4957",
+        "sha256": "b7a6b85ab0f6924d48218e04163c1ffa2acae7088ba75ee87b7f43d9096927f8"
+      }
+    },
+    "fit": {
+      "air": "wind",
+      "sky": "spire",
+      "water": "shoal",
+      "glass": "rim55",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand",
+      "cleat"
+    ],
+    "objects": 258,
+    "craft": [
+      "transit",
+      "sockets",
+      "high"
+    ]
+  },
+  "reader-source": {
+    "receipt": "e7868cae9d68fe0f94297e8d2a4af0660034f43ba6f604a4ff94610bcf34d74a",
+    "mood": "dawn",
+    "view": "reader",
+    "size": [
+      320,
+      240
+    ],
+    "version": "5.2.6 LTS",
+    "eye": [
+      -1.0557732582092285,
+      -1.295716643333435,
+      1.5160000324249268
+    ],
+    "target": [
+      -1.1322041749954224,
+      -0.6460958123207092,
+      1.343999981880188
+    ],
+    "lens": 57.4249153137207,
+    "field": 0.424,
+    "device": {
+      "backend": "CPU",
+      "device": "CPU"
+    },
+    "seed": 1827,
+    "samples": 10,
+    "threads": 1,
+    "light": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "source": {
+      "inventory/proof.py": "3cce27a1e69cd62340231168d73781fcd9c2ba963561347a3d7f838c905e5949",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "vault.py": "c1816656981190ca1f83e7cad9a502f927733a3508524e4e09873f8d835ab43a",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a"
+    },
+    "images": {
+      "plates/reader-source.webp": {
+        "origin": "reader-source.png",
+        "input": "9fac7d44be249b4524232aedf90059ba7d2eb303c8127ba950645462670fc23c",
+        "sha256": "ac5a7c3bb37f34aca6d13383176e232f665624bb3e8b928d710a68d1ccceb826"
+      }
+    },
+    "matched": "reader-dawn",
+    "control": "02a4c4b6817b0b3d48eafe3b6ea4df8d8ec345db15dc56c0d8aab145b7574543",
+    "fit": {
+      "state": "field",
+      "carriers": {
+        "reader": {
+          "object": "T0 · Oil reader",
+          "originalFaces": 4302,
+          "faces": 11126,
+          "vertices": 11786
+        }
+      }
+    },
+    "observed": {
+      "mood": "dawn",
+      "pilot": true,
+      "lit": true,
+      "strength": 35.237,
+      "areaStrength": 0.5002263,
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "centreMm": [
+        -1132.2042,
+        -646.0958,
+        1383
+      ],
+      "mantleOriginMm": [
+        -1132.2042,
+        -646.0958,
+        1383
+      ],
+      "offsetMm": 0,
+      "vertices": 1348,
+      "footBelowMm": 46,
+      "outside": 0,
+      "closestVertexMm": 0.1898,
+      "minRadialGapMm": 0.1899,
+      "opalCrossings": 0,
+      "guardCrossings": 0
+    },
+    "emitter": {
+      "controlArea": 0.03651286855892977,
+      "controlStrength": 13.699999809265137,
+      "mantleArea": 0.014196052893566957,
+      "strength": 35.23699834337346,
+      "colour": [
+        1,
+        0.5590000152587891,
+        0.16500000655651093
+      ],
+      "bareAreaStrength": 0.5002262922930608,
+      "lit": true,
+      "circuit": "Pilot",
+      "shell": "Thin opal, mixed diffuse and straight transmission"
+    },
+    "added": {
+      "wick.py": "272be68b4df0bc995df8796e5f5a40157fe846956563d0befd174156de05b52d",
+      "inventory/mantle.py": "399028780e1e79e84fd8a5ac4ae4f52a8a42dbc9e34bf748742d82a21bfb4a71",
+      "inventory/lamp_test.py": "8b66b86093c1c16541d1ff66146904b56167b5e14537e29099f568d1d03922cd"
+    }
+  },
+  "fitted-dawn": {
+    "receipt": "b34cc03382068d650c788dc149bcdd7a38388e0ba398ef8e564d32a62e0d513d",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.37877097725868225,
+        0.914434015750885,
+        0.14262893795967102
+      ],
+      "environment": "Analytic world with western cloud and high streaks, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "f62cc476ad928f264ccace9604c6ce1e52ce732896f814c49f3cf5d8c3ea584a",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "bench/photons.py": "a0ef9b84b679b9c11b1d247956dcfecfd51c2606df874f2504e6b1f5e60abf11",
+      "cascade.py": "c92c57bc6bd1f4c8c71b1ebef7fcb5e1e1e887a4037b0c1e3a8a296966719024",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "dff3fcc7ed73846f8de00a5fbc5ba72926495c25943d6ff16b261cb7f4686563",
+      "ferry.py": "3aa2f716841b876dd3eac1884e0ec943e679283d02fc05ee15465022e26d80b6",
+      "fitting.py": "e8dc1abe5290e3af6b57aa97e70c818dbbea193d80c2eb69e77f50c71a8f588a",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "high_air.py": "6fdff6539e1c5210c2544786c6d731ca311ceef305aee76bce532c93c36eb986",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/lamp_test.py": "8b66b86093c1c16541d1ff66146904b56167b5e14537e29099f568d1d03922cd",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/mantle.py": "399028780e1e79e84fd8a5ac4ae4f52a8a42dbc9e34bf748742d82a21bfb4a71",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "8c3433a4bf2f6de718a12eec91fa0c94a75c5ccff11fd6d2a2b2cd99a3be0298",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "quay.py": "0086af29a3928698ea9d0559e4c65883314220a4ad76cfe8a381be9d1ca1a576",
+      "rain.py": "f34476dc26e5fae6f5573435b07814f2d531139821b8e930ddf845fde51c428d",
+      "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "spillway.py": "c9c3ddc50baffcffd8c3c88084a94064e66c360dfda56253fc79c50efa9a7b09",
+      "spindrift.py": "7377520deee5154e52959183963979bd14086dddcd47495c1b974cacf3bf7310",
+      "transit.py": "0bce667dd918e440612497c5346bd49ea157c2f64ec55408c580f1853c1938c3",
+      "vault.py": "1fe11ab36f301b474c9fe44c7e59ce98c633dda0e1f11399f9d1f490cb42d9a4",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "wick.py": "272be68b4df0bc995df8796e5f5a40157fe846956563d0befd174156de05b52d"
+    },
+    "images": {
+      "plates/fitted-dawn.webp": {
+        "origin": "dawn.png",
+        "input": "c453303747c584cc8c371a7231c79d83cd4c2c36705827d74f588e34d3073502",
+        "sha256": "06655333e6cc6b00155fe5004d1a7a17363406f03c29e63484856421bad2cfa0"
+      }
+    },
+    "fit": {
+      "air": "wall",
+      "sky": "crown",
+      "water": "shoal",
+      "glass": "clear",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand",
+      "cleat",
+      "reader"
+    ],
+    "objects": 255,
+    "craft": [
+      "transit",
+      "sockets",
+      "high",
+      "spillway",
+      "wake",
+      "west",
+      "wick",
+      "rain"
+    ],
+    "wick": {
+      "controlArea": 0.03651286855892977,
+      "controlStrength": 13.699999809265137,
+      "mantleArea": 0.014196052893566957,
+      "strength": 35.23699834337346,
+      "colour": [
+        1,
+        0.5590000152587891,
+        0.16500000655651093
+      ],
+      "bareAreaStrength": 0.5002262922930608,
+      "lit": true,
+      "circuit": "Pilot",
+      "shell": "Thin opal, mixed diffuse and straight transmission",
+      "seat": {
+        "mood": "dawn",
+        "pilot": true,
+        "lit": true,
+        "strength": 35.237,
+        "areaStrength": 0.5002263,
+        "opal": {
+          "faces": 1152,
+          "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+        },
+        "centreMm": [
+          -1132.2042,
+          -646.0958,
+          1383
+        ],
+        "mantleOriginMm": [
+          -1132.2042,
+          -646.0958,
+          1383
+        ],
+        "offsetMm": 0,
+        "vertices": 1348,
+        "footBelowMm": 46,
+        "outside": 0,
+        "closestVertexMm": 0.1898,
+        "minRadialGapMm": 0.1899,
+        "opalCrossings": 0,
+        "guardCrossings": 0
+      }
+    }
+  },
+  "fitted-night": {
+    "receipt": "f251b7ffc73c44a75d71e33dee2bef3d76daa8dd96df8bbe7925645a84a0ff06",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 119,
+      "elevation": 29,
+      "energy": 1.75,
+      "angle": 1.56,
+      "colour": [
+        0.217,
+        0.376,
+        1
+      ],
+      "source": "T0 · Moon",
+      "direction": [
+        0.7649596333503723,
+        -0.4240240454673767,
+        0.48480960726737976
+      ],
+      "environment": "Analytic world with western cloud and high streaks, RGB"
+    },
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "f62cc476ad928f264ccace9604c6ce1e52ce732896f814c49f3cf5d8c3ea584a",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "bench/photons.py": "a0ef9b84b679b9c11b1d247956dcfecfd51c2606df874f2504e6b1f5e60abf11",
+      "cascade.py": "c92c57bc6bd1f4c8c71b1ebef7fcb5e1e1e887a4037b0c1e3a8a296966719024",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "dff3fcc7ed73846f8de00a5fbc5ba72926495c25943d6ff16b261cb7f4686563",
+      "ferry.py": "3aa2f716841b876dd3eac1884e0ec943e679283d02fc05ee15465022e26d80b6",
+      "fitting.py": "e8dc1abe5290e3af6b57aa97e70c818dbbea193d80c2eb69e77f50c71a8f588a",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "high_air.py": "6fdff6539e1c5210c2544786c6d731ca311ceef305aee76bce532c93c36eb986",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/lamp_test.py": "8b66b86093c1c16541d1ff66146904b56167b5e14537e29099f568d1d03922cd",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/mantle.py": "399028780e1e79e84fd8a5ac4ae4f52a8a42dbc9e34bf748742d82a21bfb4a71",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "8c3433a4bf2f6de718a12eec91fa0c94a75c5ccff11fd6d2a2b2cd99a3be0298",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "quay.py": "0086af29a3928698ea9d0559e4c65883314220a4ad76cfe8a381be9d1ca1a576",
+      "rain.py": "f34476dc26e5fae6f5573435b07814f2d531139821b8e930ddf845fde51c428d",
+      "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "spillway.py": "c9c3ddc50baffcffd8c3c88084a94064e66c360dfda56253fc79c50efa9a7b09",
+      "spindrift.py": "7377520deee5154e52959183963979bd14086dddcd47495c1b974cacf3bf7310",
+      "transit.py": "0bce667dd918e440612497c5346bd49ea157c2f64ec55408c580f1853c1938c3",
+      "vault.py": "1fe11ab36f301b474c9fe44c7e59ce98c633dda0e1f11399f9d1f490cb42d9a4",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "wick.py": "272be68b4df0bc995df8796e5f5a40157fe846956563d0befd174156de05b52d"
+    },
+    "images": {
+      "plates/fitted-night.webp": {
+        "origin": "night.png",
+        "input": "5269aafd909e2ab260912ba86490e887c07f05c5f050fb83cf1ac5c1a1db2c0d",
+        "sha256": "2ec10445e6791b3b0a2b84d334f72bfcf632cdc0ded6b1d8d0b13b7d3f900c37"
+      }
+    },
+    "fit": {
+      "air": "wall",
+      "sky": "crown",
+      "water": "shoal",
+      "glass": "clear",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand",
+      "cleat",
+      "reader"
+    ],
+    "objects": 255,
+    "craft": [
+      "transit",
+      "sockets",
+      "high",
+      "spillway",
+      "wake",
+      "west",
+      "wick",
+      "rain"
+    ],
+    "wick": {
+      "controlArea": 0.03651286855892977,
+      "controlStrength": 13.699999809265137,
+      "mantleArea": 0.014196052893566957,
+      "strength": 35.23699834337346,
+      "colour": [
+        1,
+        0.5590000152587891,
+        0.16500000655651093
+      ],
+      "bareAreaStrength": 0.5002262922930608,
+      "lit": true,
+      "circuit": "Pilot",
+      "shell": "Thin opal, mixed diffuse and straight transmission",
+      "seat": {
+        "mood": "night",
+        "pilot": true,
+        "lit": true,
+        "strength": 35.237,
+        "areaStrength": 0.5002263,
+        "opal": {
+          "faces": 1152,
+          "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+        },
+        "centreMm": [
+          -1132.2042,
+          -646.0958,
+          1383
+        ],
+        "mantleOriginMm": [
+          -1132.2042,
+          -646.0958,
+          1383
+        ],
+        "offsetMm": 0,
+        "vertices": 1348,
+        "footBelowMm": 46,
+        "outside": 0,
+        "closestVertexMm": 0.1898,
+        "minRadialGapMm": 0.1899,
+        "opalCrossings": 0,
+        "guardCrossings": 0
+      }
+    }
+  },
+  "fitted-day": {
+    "receipt": "dc2f1374cd04bff06cc40fd2d20d6e1d040f578188f3534864eeb9d2416ca96c",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "version": "5.2.6 LTS",
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "seed": 1827,
+    "samples": 36,
+    "light": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.49168911576271057,
+        0.6293333768844604,
+        0.6018150448799133
+      ],
+      "environment": "Analytic world with western cloud and high streaks, RGB"
+    },
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "exposure": 0,
+    "source": {
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "f62cc476ad928f264ccace9604c6ce1e52ce732896f814c49f3cf5d8c3ea584a",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "bench/photons.py": "a0ef9b84b679b9c11b1d247956dcfecfd51c2606df874f2504e6b1f5e60abf11",
+      "cascade.py": "c92c57bc6bd1f4c8c71b1ebef7fcb5e1e1e887a4037b0c1e3a8a296966719024",
+      "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "dff3fcc7ed73846f8de00a5fbc5ba72926495c25943d6ff16b261cb7f4686563",
+      "ferry.py": "3aa2f716841b876dd3eac1884e0ec943e679283d02fc05ee15465022e26d80b6",
+      "fitting.py": "e8dc1abe5290e3af6b57aa97e70c818dbbea193d80c2eb69e77f50c71a8f588a",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "high_air.py": "6fdff6539e1c5210c2544786c6d731ca311ceef305aee76bce532c93c36eb986",
+      "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+      "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+      "inventory/lamp_test.py": "8b66b86093c1c16541d1ff66146904b56167b5e14537e29099f568d1d03922cd",
+      "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+      "inventory/mantle.py": "399028780e1e79e84fd8a5ac4ae4f52a8a42dbc9e34bf748742d82a21bfb4a71",
+      "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+      "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+      "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+      "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+      "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+      "inventory/valve.py": "8c3433a4bf2f6de718a12eec91fa0c94a75c5ccff11fd6d2a2b2cd99a3be0298",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "quay.py": "0086af29a3928698ea9d0559e4c65883314220a4ad76cfe8a381be9d1ca1a576",
+      "rain.py": "f34476dc26e5fae6f5573435b07814f2d531139821b8e930ddf845fde51c428d",
+      "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "spillway.py": "c9c3ddc50baffcffd8c3c88084a94064e66c360dfda56253fc79c50efa9a7b09",
+      "spindrift.py": "7377520deee5154e52959183963979bd14086dddcd47495c1b974cacf3bf7310",
+      "transit.py": "0bce667dd918e440612497c5346bd49ea157c2f64ec55408c580f1853c1938c3",
+      "vault.py": "1fe11ab36f301b474c9fe44c7e59ce98c633dda0e1f11399f9d1f490cb42d9a4",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "wick.py": "272be68b4df0bc995df8796e5f5a40157fe846956563d0befd174156de05b52d"
+    },
+    "images": {
+      "plates/fitted-day.webp": {
+        "origin": "day.png",
+        "input": "b2f155532ce29368836e13d5904e8d8bafe1798a8c330e1685bf90435c506d60",
+        "sha256": "6764d7d74aa1ecc6f968e9e9b36ed1070cb4d8673f7b46a803c02f7494fcc431"
+      }
+    },
+    "fit": {
+      "air": "wall",
+      "sky": "crown",
+      "water": "shoal",
+      "glass": "clear",
+      "signal": "prism",
+      "fluids": "cartridge"
+    },
+    "fittings": [
+      "pivots",
+      "meridians",
+      "valve",
+      "staff",
+      "buoys",
+      "stand",
+      "cleat",
+      "reader"
+    ],
+    "objects": 255,
+    "craft": [
+      "transit",
+      "sockets",
+      "high",
+      "spillway",
+      "wake",
+      "west",
+      "wick",
+      "rain"
+    ],
+    "wick": {
+      "controlArea": 0.03651286855892977,
+      "controlStrength": 0,
+      "mantleArea": 0.014196052893566957,
+      "strength": 0,
+      "colour": [
+        1,
+        0.5590000152587891,
+        0.16500000655651093
+      ],
+      "bareAreaStrength": 0,
+      "lit": false,
+      "circuit": "Pilot",
+      "shell": "Thin opal, mixed diffuse and straight transmission",
+      "seat": {
+        "mood": "day",
+        "pilot": false,
+        "lit": false,
+        "strength": 0,
+        "areaStrength": 0,
+        "opal": {
+          "faces": 1152,
+          "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+        },
+        "centreMm": [
+          -1132.2042,
+          -646.0958,
+          1383
+        ],
+        "mantleOriginMm": [
+          -1132.2042,
+          -646.0958,
+          1383
+        ],
+        "offsetMm": 0,
+        "vertices": 1348,
+        "footBelowMm": 46,
+        "outside": 0,
+        "closestVertexMm": 0.1898,
+        "minRadialGapMm": 0.1899,
+        "opalCrossings": 0,
+        "guardCrossings": 0
+      }
+    }
+  }
+}

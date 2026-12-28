@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Star glass · How the 40 is held</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../../../../../fonts.css">
+  <link rel="stylesheet" href="../../study.css">
+  <link rel="stylesheet" href="joint.css">
+  <link rel="stylesheet" href="../../../../../../../../../navigation.css">
+  <script defer src="../../../../../../../../../navigation.js"></script>
+  <script defer src="../../../../../../../workspace.js"></script>
+  <script defer src="../../../../../../inventory/study-return.js" data-item="star-glass"></script>
+  <script defer src="joint-data.js"></script>
+  <script defer src="joint-rays.js"></script>
+  <script defer src="joint.js"></script>
+</head>
+<body>
+  <header id="mx-context" role="group">
+  <nav class="mx-extra" aria-label="On this page"><a href="#cut">Cut</a><a href="#light">Light paths</a><a href="README.md">Notes</a></nav>
+</header>
+  <main class="page">
+    <section id="fit" aria-labelledby="heading">
+      <div class="lead">
+        <div><p class="label">Star glass &nbsp; / &nbsp; Enamel inlay</p><h1 id="heading">What holds the 40?</h1></div>
+        <p>The white strokes sit in shallow pockets cut into the blue glass. The design calls for firing the opaque enamel in place so that it bonds to the floor and sides. Blue glass still separates the number from the silver.</p>
+      </div>
+      <div class="row controls">
+        <div role="group" class="modes" aria-label="State of the numeral">
+          <button data-fit="empty" aria-pressed="false">Empty recess</button>
+          <button data-fit="seated" aria-pressed="true">Seated</button>
+          <button data-fit="lifted" aria-pressed="false">Lifted test</button>
+        </div>
+        <p class="technical">06:15 · 64 samples · 9.3 mm field</p>
+      </div>
+      <div class="twins">
+        <figure>
+          <figcaption class="row"><b id="state">Ivory in the pocket</b><a href="plates/reading-seated.webp" id="native" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <div class="photo">
+            <img id="image" src="plates/reading-seated.webp" width="1188" height="792" alt="The 40 seated in polished cobalt glass.">
+            <span id="spot" hidden></span>
+          </div>
+          <p class="observation" id="what" aria-live="polite"></p>
+        </figure>
+        <figure>
+          <figcaption class="row"><b id="loc">Left side of 0</b><span>Measured section</span></figcaption>
+          <svg id="slice" viewBox="0 0 720 480" role="img" aria-labelledby="summary">
+            <title id="summary">Cross-section of an ivory enamel inlay in blue glass over silver.</title>
+            <defs>
+              <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#155493"/><stop offset=".7" stop-color="#0e396b"/><stop offset="1" stop-color="#112e55"/></linearGradient>
+              <linearGradient id="silver" x2="1" y2=".35"><stop stop-color="#8798ae"/><stop offset=".5" stop-color="#e0e6ed"/><stop offset="1" stop-color="#91a2ba"/></linearGradient>
+              <linearGradient id="ivory" x2="0" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#dfceb3"/></linearGradient>
+            </defs>
+            <g id="drawing"></g>
+          </svg>
+          <div class="row choose">
+            <div class="modes" role="group" aria-label="Select a stroke in the section">
+              <button data-part="0" aria-pressed="false">4 slope</button>
+              <button data-part="1" aria-pressed="false">4 stem</button>
+              <button data-part="2" aria-pressed="true">0 left</button>
+              <button data-part="3" aria-pressed="false">0 right</button>
+            </div>
+            <button id="locate" aria-pressed="false">Locate</button>
+          </div>
+        </figure>
+      </div>
+      <dl class="facts">
+        <div><dt>Stroke width</dt><dd id="width">0.541 mm</dd></div>
+        <div><dt>Pocket depth</dt><dd>0.115 mm</dd></div>
+        <div><dt id="top-label">Below the rim</dt><dd id="top-value">0.035 mm</dd></div>
+        <div><dt>Glass below</dt><dd id="under">0.472 mm</dd></div>
+      </dl>
+      <p class="note">Pick a stroke, then use Locate to find the section on the image. Both axes use the same scale. The elevated test deliberately separates the two surfaces.</p>
+    </section>
+    <section id="cut" class="section">
+      <div class="lead">
+        <div><p class="label">02 &nbsp; / &nbsp; Cross-section</p><h2>Through the left stroke of the zero</h2></div>
+        <p>Across this cut, the ivory occupies the bottom 80 µm of a 115 µm pocket. The exposed lip is just 35 µm high. The floor and both walls touch. The upright walls alone would leave the filling free to come out.</p>
+      </div>
+      <div class="cut-grid">
+        <figure id="detail">
+          <figcaption class="row"><b id="cut-title">Section · 2.16 mm field</b><a href="plates/cut-fired.webp" id="cut-file" target="_blank" rel="noopener">Full image ↗</a></figcaption>
+          <img id="cut-image" src="plates/cut-fired.webp" width="1188" height="792" alt="A cut through the left side of the zero, its recessed white fill and the blue glass over the silver." loading="lazy">
+          <div class="row choose">
+            <div class="modes" role="group" aria-label="Section camera">
+              <button data-camera="cut" aria-pressed="true">Left stroke</button>
+              <button data-camera="arch" aria-pressed="false">Wider section</button>
+            </div>
+            <a class="link" href="plates/reading-fired.webp" target="_blank" rel="noopener">Uncut 40 ↗</a>
+          </div>
+        </figure>
+        <div class="body">
+          <h3>A joint between two enamels</h3>
+          <p>At the right edge of this stroke, the 35 µm lip projects to <strong>0.32 pixels at 18×</strong> and just <strong>0.08 pixels at phone width</strong>. In the angled view above it spans 3.36 pixels. The tighter section resolves 16 pixels.</p>
+          <p>The complete 40 meets about <strong>8.69 mm²</strong> of blue glass under the figure and another <strong>3.51 mm²</strong> along the walls. The silver beneath the centre of this stroke is 0.472 mm farther in.</p>
+          <p>In the inspection copy every triangle on the underside and walls of the ivory has a matching triangle on the blue, facing the other way. The model tests contact and optical behaviour. It cannot establish the strength of the fired bond.</p>
+          <p>These two views use the same cut. The thin warm strip is the exposed end of the white enamel. The broader band below the blue is silver reflecting the room. The inspection copy gives the buried joint the same opaque finish on both sides.</p>
+          <a class="link" href="README.md#looking-through-the-glass-at-the-joint">Compare the buried finishes →</a>
+        </div>
+      </div>
+    </section>
+    <section id="light" class="section">
+      <div class="lead">
+        <div><p class="label">03 &nbsp; / &nbsp; Reflection</p><h2>Why it can look raised</h2></div>
+        <p>The dark band beside the zero sits inside the blue. In this view a ray from the camera can pass through the glass, reflect off the silver and reach the underside of the ivory.</p>
+      </div>
+      <div class="cut-grid">
+        <figure>
+          <figcaption class="row"><b>Seated numeral</b><button id="rays" aria-pressed="false">Show return paths</button></figcaption>
+          <div class="photo">
+            <img src="plates/reading-seated.webp" width="1188" height="792" alt="The dark offset band beside the seated 40 and its line of blue reflection." loading="lazy">
+            <canvas width="1188" height="792" id="map" aria-hidden="true" hidden></canvas>
+            <span id="probe"></span>
+          </div>
+          <p class="note">The gold dots mark ideal rays that reach the ivory after reflecting from the silver. The calculation uses smooth surface normals. The rendered light also responds to roughness, fine ripples and multiple reflections.</p>
+        </figure>
+        <div class="body">
+          <div class="modes" role="group" aria-label="Inspect a ray">
+            <button data-ray="647" aria-pressed="false">Ivory</button>
+            <button data-ray="703" aria-pressed="true">Dark band</button>
+            <button data-ray="751" aria-pressed="false">Open blue</button>
+            <button data-ray="927" aria-pressed="false">Far edge</button>
+          </div>
+          <div aria-live="polite" id="path-reading">
+            <p class="technical" id="pixel"></p>
+            <h3 id="description"></h3>
+            <p id="route"></p>
+            <dl class="level">
+              <div><dt>Empty</dt><dd id="vacant"></dd></div>
+              <div><dt>Seated</dt><dd id="filled"></dd></div>
+            </dl>
+            <p class="note">Display brightness on a 0–255 scale for this pixel.</p>
+          </div>
+          <p>The filled 40 darkened <strong>83%</strong> of the positions marked in gold by more than five levels. The same change appeared at <strong>4%</strong> of the sampled positions where the reflected ray returned to open blue glass.</p>
+        </div>
+      </div>
+    </section>
+    <footer class="row">
+      <a href="../index.html#one">How the 10 follows the curve</a>
+      <a href="../index.html#hours">First light and midnight</a>
+      <a href="../index.html#room">Full room</a>
+      <a href="../../../../index.html">Star glass studies</a>
+    </footer>
+  </main>
+</body>
+</html>

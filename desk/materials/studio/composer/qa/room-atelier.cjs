@@ -2,7 +2,7 @@
 // node composer/qa/room-atelier.cjs [--fixture p9 [--with-studies]]
 // The optional fixture serves a local preview and its own prints in memory.
 // Set STAR_GLASS_CACHE to the render cache used by the Atelier builder.
-const {launch,file}=require('../../../../../tools/browser.cjs');
+const {launch,file,settle}=require('../../../../../tools/browser.cjs');
 const assert=require('node:assert/strict');
 const fs=require('node:fs/promises');
 const path=require('node:path');
@@ -47,7 +47,7 @@ async function serve(context){
     if(preview)return route.fulfill({path:path.join(pack,preview[1])});
     const frame=pathname.match(/\/scenes\/atelier\/(\d{4}-(?:off|on)\.webp)$/);
     if(frame)return route.fulfill({path:path.join(frames,frame[1])});
-    assert(/^\/(?:desk\/(?:materials\/studio\/scenes\/|fonts\.css)|assets\/fonts\/)/.test(pathname),pathname);
+    assert(/^\/(?:desk\/(?:materials\/studio\/(?:scenes\/|workspace\.js$)|fonts\.css|navigation\.(?:css|js)$)|assets\/fonts\/)/.test(pathname),pathname);
     await route.fulfill({path:path.join(root,pathname)});
   });
 }
@@ -65,8 +65,16 @@ async function inspect(p,id,extra={}){
   await p.goto(url+'#'+new URLSearchParams({item:id,edition:'atelier',...extra}));
   await ready(p,'atelier');
   await p.waitForFunction(name=>document.getElementById('item-name').textContent===name,extra.part||item(id).name);
-  for(const s of ['#methods','#inspect-detail','#visual-score','#study-link','#revised-frame','#compare'])
+  for(const s of ['#methods','#inspect-detail','#visual-score','#revised-frame','#compare'])
     assert(await p.isHidden(s),s+' leaked from the study room');
+  const study=R.study(R.get(id)?.study);
+  assert.equal(await p.isVisible('#study-link'),!!study);
+  if(study){
+    const link=new URL(await p.getAttribute('#study-link','href'),url);
+    assert(link.pathname.endsWith('/studies/'+study.path+'/index.html'));
+    assert.equal(link.searchParams.get('register'),new URL(p.url()).hash.slice(1));
+    assert.match(await p.textContent('#study-link'),/Related study/);
+  }
 }
 async function csv(p,mode){
   const [download]=await Promise.all([p.waitForEvent('download'),p.click('#download')]);
@@ -124,7 +132,7 @@ async function checks(p,mood){
   await p.click('[data-edition=original]');
   await ready(p,'original');
   assert.equal(hash(p).get('item'),'star-glass');
-  assert.match(await p.textContent('#status'),/only in Atelier/);
+  assert.match(await p.textContent('#status'),/has no counterpart in Original/);
   assert.equal(await p.inputValue('#section'),'');
   assert.equal(await p.getAttribute('.full-csv','href'),'objects.csv');
   assert.equal(await p.getAttribute('#parts-csv','href'),'parts.csv');
@@ -203,7 +211,7 @@ async function run(){
     p.on('pageerror',err=>errors.push(err.message));
     p.on('requestfailed',r=>{if(r.failure().errorText!=='net::ERR_ABORTED')errors.push(r.url());});
     const mood=new URLSearchParams({time:'06:15',lamp:'off',lock:'lamp',view:'atlas',ref:'19:45,auto',match:'paintings',cut:'31'});
-    await p.goto(url+'#'+new URLSearchParams({item:'atlas',mood}));
+    await p.goto(url+'#'+new URLSearchParams({item:'atlas',mood,edition:'atelier'}));
     await ready(p,'atelier');
     assert(await p.isDisabled('#lamp'));
     assert.equal(await p.textContent('#item-name'),item('atlas').name);
@@ -224,6 +232,7 @@ async function run(){
     await ready(p,'atelier');
     for(const width of [320,390,768,1024,1440]){
       await p.setViewportSize({width,height:980});
+      await settle(p); // Measure after the context bar has fitted its controls to the new width.
       assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'overflow at '+width);
       assert(await p.locator('#edition .mode').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'clipped selector at '+width);
       await p.click('.pin[data-item=star-glass]');

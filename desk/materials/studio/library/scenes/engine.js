@@ -37,9 +37,14 @@
 
   // Native JSON parsing handles escapes and syntax. Check member names separately
   // so an earlier edit cannot disappear behind a duplicate or an escaped spelling.
-  function parse(text) {
-    if (typeof text !== 'string') fail('INVALID_JSON','','Expected JSON text.');
-    const raw = text.replace(/^\uFEFF/,'');
+  // Decode bytes before parsing so malformed labels cannot acquire replacement characters.
+  function parse(input) {
+    let raw;
+    if (typeof input === 'string') raw = input.replace(/^\uFEFF/,'');
+    else if (ArrayBuffer.isView(input) || input instanceof ArrayBuffer) {
+      try { raw = new TextDecoder('utf-8',{fatal:true}).decode(input); }
+      catch { fail('ENCODING','','Expected UTF-8 JSON text.'); }
+    } else fail('INVALID_JSON','','Expected JSON text.');
     let data;
     try { data = JSON.parse(raw); }
     catch { fail('INVALID_JSON','','Malformed JSON. Check names, commas and quotation marks.'); }
@@ -446,13 +451,20 @@
   ));
   const catalog = freeze({...dimensions,...scene,component,materials,environments,recipes,assetChanges});
 
-  function fieldSchema(a) {
+  function fieldSchema(a,override=false) {
     const common = {
-      type:a.inherits ? [a.type,'null'] : a.type,title:a.label,description:a.description,default:a.default
+      type:a.inherits && !override ? [a.type,'null'] : a.type,title:a.label,description:a.description,default:a.default
     };
     if (a.options) return {...common,enum:options(a)};
     if (a.type === 'string') return {...common,maxLength:a.maxLength,pattern:singleLine.source};
-    return {...common,minimum:a.min,maximum:a.max,multipleOf:a.step};
+    const field = {...common,minimum:a.min,maximum:a.max};
+    if (Number.isInteger(a.step)) return {...field,multipleOf:a.step};
+    // As on Station, use integer thousandths for exact decimal stops.
+    // A derived override omits inherited values instead of storing null.
+    const stops = a.inherits && !override ? [null] : [];
+    const last = Math.round(a.max*1000), step = Math.round(a.step*1000);
+    for (let n=Math.round(a.min*1000);n<=last;n+=step) stops.push(n/1000);
+    return {...field,$comment:'Step '+a.step+' from '+a.min+'.',enum:stops};
   }
   function object(properties,required=Object.keys(properties)) {
     return {type:'object',additionalProperties:false,required,properties};
@@ -465,7 +477,7 @@
   function instanceSchema(def,isHost) {
     const defaults = create({'scene.host':isHost ? def.id : 'cuff'}).instances[isHost ? 0 : 1];
     const fixed = ['id','parent','component','socket','frame','transform'];
-    const overrides = record(gaugeKeys,k => ({...fieldSchema(axes[k]),type:axes[k].type}));
+    const overrides = record(gaugeKeys,k => fieldSchema(axes[k],true));
     return object({
       ...record(fixed,k=>({const:defaults[k]})),
       bindings:object(Object.fromEntries(def.slots.map(slot => [slot.id,bindingSchema(slot)]))),

@@ -8,6 +8,9 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../../../../fonts.css">
   <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
   <script defer src="atlas.js"></script>
   <script defer src="../../inventory/study-return.js" data-item="atlas"></script>
 </head>
@@ -20,12 +23,10 @@
     <symbol id="grow" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
     <symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
   </svg>
-  <header>
-    <div class="page mast">
-      <a href="../../inventory/index.html" class="brand"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
-      <nav aria-label="Study"><a href="#detail">Close up</a><a href="#turn">Corner trials</a><a href="#size">At scale</a><a href="#recipe">Settings</a><a href="../../inventory/index.html">← Object table</a></nav>
-    </div>
-  </header>
+  <header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="inventory" href="../../inventory/index.html">Room objects</a>
+  <nav class="mx-extra" aria-label="On this page"><a href="#detail">Close up</a><a href="#turn">Corner trials</a><a href="#edges">Edges</a><a href="#size">At scale</a><a href="#recipe">Settings</a></nav>
+</header>
   <main class="page">
     <div class="intro">
       <div>
@@ -107,6 +108,22 @@
           <figure><a href="matte-q.webp" target="_blank" rel="noopener"><img src="matte-q.webp" alt="Unprinted rounded edges"></a><figcaption>Q · Settled</figcaption></figure>
         </div>
       </details>
+    </section>
+    <section id="edges" class="section">
+      <p class="kicker">Outer cut &nbsp; / &nbsp; Desk to 42×</p>
+      <h2>Which edges catch the light?</h2>
+      <p class="lede">The two loose tips keep their bend. The lower sheets sit closer together, with a different end position for each one. The last fibres turn back into the cut. Follow the small lit step below the turning page in each view.</p>
+      <div class="details">
+        <figure>
+          <a target="_blank" rel="noopener" href="evidence/edge-u-desk-0615-off.webp"><img src="evidence/edge-u-desk-0615-off.webp" width="790" height="352" alt="The settled right edge in first light"></a>
+          <figcaption><strong>06:15 · Window light</strong>A small gap remains beneath the second tip. <a href="index.html?view=edges">Compare the lower stack at 18×</a>.</figcaption>
+        </figure>
+        <figure>
+          <a target="_blank" rel="noopener" href="evidence/edge-u-desk-0000-on.webp"><img src="evidence/edge-u-desk-0000-on.webp" width="790" height="352" alt="Warm light behind the turning corner at midnight"></a>
+          <figcaption><strong>00:00 · Reading lamp</strong>The top leaf stays distinct in silhouette against the warm desk. <a href="index.html?view=midnight">Check the same change under the lamp</a>.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">At the tip, about 0.10 mm of cut projects to just over two pixels at 18×. At desk size the overlap and shadow carry the shape. <a href="index.html?view=ends">Compare the fibre ends at 42×</a> or <a href="progress.html#edges">see the rejected cuts</a>.</p>
     </section>
     <section id="craft" class="section">
       <p class="kicker">Binding &nbsp; / &nbsp; Contact</p>

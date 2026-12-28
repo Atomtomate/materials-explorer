@@ -12,6 +12,22 @@ The [first dial](../../inventory/proofs/glass-scale-early.webp) had little varia
 
 The earliest [separate layer](examples/vitreous/plates/plain.webp) was nearly black. Changing its buried interface mattered more than reducing the dye. A first tool pass also overstated the slope. The [later test sequence](examples/vitreous/README.md#controlled-observations) records each diagnosis, including the corrected slopes, the 20 µm cutter setting, satin vernier and the remaining glare near 70°. The original builder stays available. This comparison uses the isolated [flinque builder](examples/vitreous/study.py).
 
+## How do the recesses and the edge of the enamel affect the light?
+
+Compare the [polished lip](examples/vitreous/qa/index.html) with the same light, silver and glass finish. The continuous roll produced a tapered highlight. A steep straight polishing pass tripled the number of bright samples at one station, while both shallower passes lost the bright line. The [measured section](examples/vitreous/index.html#trace) follows 783 stations on the two meshes. It includes the two bevels where the glass tapers to about 0.25 mm.
+
+The [recut 10](examples/vitreous/qa/index.html#one) follows the raised face more closely. At an oblique angle the middle of the 1 moves six pixels in a 9.9 mm field. At [18× around 40](examples/vitreous/qa/index.html#figure), a rounded top on the white fill alone changes about 4% of samples by over ten display levels. The [trial record](examples/vitreous/qa/README.md) keeps the results and reproduction commands separate from the selected study.
+
+The [combined inspection](examples/vitreous/qa/index.html#together) keeps the rounded lip. The height pattern of the fired surface stays the same, with the Bump distance reduced from 0.029 to 0.0075 mm. This cleans up the [warm reflection](examples/vitreous/qa/index.html#reflection) while retaining the silver cuts and recut opening. The optional [precision example](examples/vitreous/qa/precision.py) leaves the study defaults intact.
+
+## Why does the white 40 look as if it floats above the blue?
+
+The [fit experiment](examples/vitreous/qa/joint/index.html) shows an empty pocket, the fitted enamel and the same number moved 0.18 mm outward. The real separation exposed the warm sidewall. The seated copy also had a dark band beside the zero. This band continued beyond the very short exposed lip.
+
+The [cut](examples/vitreous/qa/joint/index.html#cut) passes through the actual meshes. The 80 µm white fill sits 35 µm below the rim. A second firing is the intended bond. The design has no lock or separate glue layer. The [triangle checks](examples/vitreous/qa/joint/README.md#why-a-shared-outline-can-still-differ-inside) found a small discrepancy inside matching sidewalls and resolved it in the inspection copy by changing the shared diagonals.
+
+At the [predicted reflection](examples/vitreous/qa/joint/index.html#paths), adding the ivory to the vacant pocket darkened 83% of the sampled positions by over five display levels. In the adjacent open glass the figure was 4%. The result is consistent with the silver reflecting the underside of the number. The light paths use ideal normals. The actual room render includes roughness and absorption. See the [limits and method](examples/vitreous/qa/joint/README.md).
+
 ## How did the mount, hoop clearances and vernier change?
 
 | Evidence | Observation | Decision |
@@ -117,6 +133,16 @@ Display each 1584 × 1152 inspection at 390 px wide. [Early](../../inventory/pro
 ## What changed at the jewel and grip?
 
 [Winding head](plates/crown.webp) → [stepped jewel seat](plates/collet.webp) → [single grip land](plates/knurl.webp). A 32 mm first framing cropped both the upper screw and the lower stone. The 54 mm camera keeps all three screw heads in view. The close angle exposed a segmented chase on each jaw, corrected with a sampled cubic. Two half-head meshes originally missed the common turning frame. They now share a spindle. The garnet uses its metal cup as a backing. Very close views still show finite facets in the depths of the grip.
+
+## How can the stars sit at different depths inside the glass?
+
+The [original pair](examples/orrery/plates/held-0615-off-desk.webp) has real depth, but two bright discs and continuous trails flatten the scene. The [pierced bowl](examples/orrery/plates/vault-0615-off-desk.webp) reveals a curved back. The two main lights still look like indicators on black posts. A [pointer ring](examples/orrery/plates/rete-0615-off-desk.webp) blocks a rear aperture. A [shared carrier](examples/orrery/plates/orbit-0615-off-pair.webp) clears the stems but leaves plain centres.
+
+[Equal flutes](examples/orrery/plates/flute-0615-off-pair.webp) resemble badges. [Cut inclusions](examples/orrery/plates/spark-0615-off-pair.webp) lose colour at the core. A [shade](examples/orrery/plates/eclipse-0615-off-desk.webp) cuts into the deeper light, but [short pointers](examples/orrery/plates/chart-0615-off-desk.webp) leave the figures hard to trace.
+
+The [linked pair](examples/orrery/plates/almanac-0615-off-desk.webp) has five folds in one mirror and six in the other. Eight metal bridges and four breaks follow two runs from [the printed strip](examples/orrery/index.html#paper). Both stars and the arc survive a 390 px [room](examples/orrery/plates/almanac-0615-off-room.webp). The last blue point meets a room reflection at the right. [Inclining its support](examples/orrery/index.html#terminal) frees the point at the cost of a shorter link. The [18× panel test](examples/orrery/index.html#edge) locates the broad lower reflection on the blue star. One patch darkens from 219 to 141 out of 255 while an upper ray stays at 243.
+
+Look at the [6× return](examples/orrery/plates/almanac-0615-off-pair.webp), then [move the eye](examples/orrery/index.html#move). At 3× the marker and a light behind it move by −64.77 and +60.78 px. Two ray paths recover their depths within 0.17 mm. The brighter primary targets have more biased centres. The larger error is 1.80 mm. [Construction and failures](examples/orrery/INVESTIGATION.md) · [Recipe](examples/orrery/AGENT-GUIDE.md).
 
 ## How do the star lights sit inside the optical wall?
 

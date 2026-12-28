@@ -46,6 +46,44 @@ function issue(error) {
     ...(err.allowed?{allowed:err.allowed}:{})};
 }
 
+// Engines validate standalone documents. Add the enclosing request path only
+// at the call that consumes the parameter, preserving its original diagnosis.
+const pointer=(base,key)=>base+'/'+key.replaceAll('~','~0').replaceAll('/','~1');
+function parameter(prefix,read,relative=issue=>issue.path) {
+  try{return read()}
+  catch(error){
+    if(!error?.issue)throw error;
+    const {code,message,allowed}=error.issue;
+    fail(code,prefix+relative(error.issue),message,allowed);
+  }
+}
+function compare(p,e) {
+  const document=side=>parameter('/'+side,()=>e.canonical(p[side]),({code,path})=>{
+    // Cabinet reports unknown object keys literally. The scene engines
+    // already escape these keys and array errors already identify an index.
+    if(e===C&&code==='UNKNOWN_FIELD'){
+      if(own(p[side],path.slice(1)))return pointer('',path.slice(1));
+      if(path.startsWith('/values/'))return pointer('/values',path.slice(8));
+    }
+    return path;
+  });
+  const a=document('a');
+  if(plain(p.b)&&own(p.b,'model')&&p.b.model!==a.model)
+    fail('WRONG_MODEL','/b/model','Compare two specifications of the same model.',[a.model]);
+  return e.diff(a,document('b'));
+}
+function sweep(p,e) {
+  // Validate the design separately so a malformed document with a member
+  // literally named "vary" cannot be mistaken for an error in the axes.
+  const spec=e.canonical(p.spec);
+  return parameter('',()=>e.sweep(spec,p.axes),({code,path})=>{
+    if(path==='/vary')return '/axes';
+    if(!path.startsWith('/vary/'))return path; // Locks still name a design value.
+    if(e===C&&code==='UNKNOWN_FIELD'&&plain(p.axes))return pointer('/axes',path.slice(6));
+    return '/axes'+path.slice(5);
+  });
+}
+
 function assetInfo(engine,asset) {
   const {id,title,source,name,type,version}=asset;
   const changes=engine.catalog.assetChanges[id];
@@ -77,7 +115,7 @@ function catalog(p,e) {
   const library=require('../library/collection.js');
   if(!own(query,'id')) {
     if(own(query,'design'))fail('MISSING_FIELD','/library/id','Choose an item id to create a design.');
-    const matches=library.search(query);
+    const matches=parameter('/library',()=>library.search(query));
     // A material can be built into one assembly and selectable in another.
     const scope=Object.keys(library.hostNames).filter(host=>
       (!query.host||host===query.host)&&(!query.model||library.base(host).model===query.model));
@@ -88,12 +126,22 @@ function catalog(p,e) {
   }
   for(const key of Object.keys(query).sort()) {
     if(key!=='id'&&key!=='design')
-      fail('UNKNOWN_FIELD','/library/'+key.replace(/~/g,'~0').replace(/\//g,'~1'),
+      fail('UNKNOWN_FIELD',pointer('/library',key),
         'Use only id and optional design for an item.',['id','design']);
   }
-  if(!own(query,'design'))return library.get(query.id);
+  if(!own(query,'design'))return library.get(query.id,'/library/id');
   if(!plain(query.design))fail('EXPECTED_OBJECT','/library/design','Expected a JSON object.');
-  const spec=library.design(query.id,query.design);
+  const spec=parameter('/library',()=>library.design(query.id,query.design),({code,path,allowed})=>{
+    if(path==='/id'&&code!=='UNKNOWN_FIELD')return path;
+    if(path==='/values'&&code==='EXPECTED_OBJECT')return '/design/changes';
+    if(!path.startsWith('/values/'))return '/design'+path;
+    if(code==='UNKNOWN_FIELD'){
+      // The collection can apply edits using either key spelling convention.
+      const key=Object.keys(query.design.changes).sort().find(k=>!allowed.includes(k));
+      return pointer('/design/changes',key);
+    }
+    return '/design/changes'+path.slice(7);
+  });
   const host=spec.model===C.catalog.model?'cabinet-editor':spec.values['scene.host'];
   const selected=engine(spec.model);
   const diff=selected.diff(library.base(host),spec);
@@ -178,8 +226,8 @@ const methods={
   }),
   lock:define('spec locks','Replace locked field names. Pass an empty array to unlock all fields.',(p,e)=>e.locks(p.spec,p.locks)),
   sweep:define('spec axes','Enumerate up to 64 variants from field names or an object of explicit value arrays.',
-    (p,e)=>e.sweep(p.spec,p.axes)),
-  diff:define('a b','Compare authored values, locks and effective values of two specifications.',(p,e)=>e.diff(p.a,p.b)),
+    sweep),
+  diff:define('a b','Compare authored values, locks and effective values of two specifications.',compare),
   recipe:define('model? id? name? changes? spec?','Look up a recipe by id or define one with name and changes. Supply spec to apply it.',
     recipe),
   link:define('spec','Create a local editor link with the full specification and locks.',
@@ -199,8 +247,8 @@ function execute(method,params={}) {
     fail('EXPECTED_OBJECT','/params','Expected a JSON object.');
   const {params:fields,run}=methods[method];
   for(const name of Object.keys(params).sort()) {
-    if(!own(fields,name)) fail('UNKNOWN_FIELD','/'+name,'Unknown parameter '+name+'.',Object.keys(fields));
-    if(params[name]===undefined) fail('INVALID_VALUE','/'+name,'Expected a JSON value.');
+    if(!own(fields,name)) fail('UNKNOWN_FIELD',pointer('',name),'Unknown parameter '+name+'.',Object.keys(fields));
+    if(params[name]===undefined) fail('INVALID_VALUE',pointer('',name),'Expected a JSON value.');
   }
   for(const [name,required] of Object.entries(fields)) {
     if(required&&!own(params,name)) fail('MISSING_FIELD','/'+name,'Missing '+name+'.');
@@ -210,15 +258,13 @@ function execute(method,params={}) {
   const selected=explicit?params.model:document?.model??C.catalog.model;
   if(room&&selected===room.model)return room.execute(method,params,fail);
   if(own(params,'objects'))fail('ARGUMENTS','/objects','Use the room model to inspect objects.',[room.model]);
-  const chosen=engine(selected);
+  const chosen=method==='diff'?parameter('/a',()=>engine(selected)):engine(selected);
   if(placementModel&&selected===placementModel)
     return require('./placement-operations.cjs')(method,params,chosen,{engine,fail,run});
   for(const name of ['design','example'])if(own(params,name))
     fail('ARGUMENTS','/'+name,'This parameter requires the placement model.');
   if(explicit&&method==='recipe'&&own(params,'spec')&&document?.model!==selected)
     fail('WRONG_MODEL','/spec/model','The recipe and specification must use the same model.',[selected]);
-  if(method==='diff'&&params.b?.model!==selected)
-    fail('WRONG_MODEL','/b/model','Compare two specifications of the same model.',[selected]);
   return run(params,chosen);
 }
 module.exports={execute,issue,methods,models,placementModel,engine,shutdown,concepts,room};

@@ -79,6 +79,24 @@ test('both mounts and all four cameras preserve the original gauge and the selec
   }
 });
 
+test('shared leather controls describe face wear and the saddles on the panel',()=>{
+  for(const engine of [I,S]){
+    const wear=engine.catalog.axes['materials.wear'];
+    const leather=engine.catalog.axes['materials.leather'];
+    assert.match(wear.description,/leather faces/i);
+    assert.ok(wear.affects.includes('leather face wear'));
+    assert.ok(!wear.affects.includes('leather edge wear'));
+    assert.match(leather.description,/wrist strap/i);
+    assert.match(leather.description,/cabinet backing/i);
+    assert.match(leather.description,/Station saddles/i);
+    for(const key of ['materials.wear','materials.leather'])
+      assert.equal(engine.schema.properties.values.properties[key].description,engine.catalog.axes[key].description);
+  }
+  const dyed=S.patch(baseline,{'materials.leather':'oxblood'});
+  assert.equal(dyed.instances[0].bindings.leather.id,'oxblood');
+  assert.deepEqual(dyed.instances.slice(1),baseline.instances.slice(1));
+});
+
 test('both components inherit the stock unless their local finish is explicit',()=>{
   const all=S.patch(baseline,{'materials.alloy':'copper','materials.wear':.7,'materials.roughness':.335});
   const effective=S.resolve(all);

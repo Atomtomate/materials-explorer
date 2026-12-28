@@ -1,0 +1,106 @@
+{
+  "id": "glass",
+  "ready": true,
+  "status": "verified",
+  "title": "A clearer sight across the inlet",
+  "control": "The unmodified 50° crown, 1.38 film on the outside of its front window and 15 beads. A separate chart and unit-light bench isolate the optical changes.",
+  "field": "Optional 55° shoulder and quarter-wave index 1.23 on both front-window faces. Separate alternatives add a low-sun reflection or a cool surface fade on the rear cavity face. No new emitters.",
+  "held": "The matched inlet borders keep the frozen hatch-3 camera, full scene, jewel, switches and sky within each hour. Cycles CUDA, 36 samples, seed 1827. The 35° chart uses its own 25° dawn at 32 samples and seed 173. Glass grades use a separate CPU series with the same bare 55° shell and chart.",
+  "result": "The 55° clear AR option restored 15/15 marks on both sides at 35° with zero detected splits. Print edge contrast rose from .154 to .175 by day and .402 to .425 at dawn. The cool .080 finish reached .227 by day with half the lower foliage detail in the reference window. Raising only the bare glass index from 1.51872 to 1.79192 reduced glare contrast from .494 to .333. N-BK7 bulk loss changed the bright chart’s mean blue by .079 and .070 print levels in two matched pairs.",
+  "limits": "The cool finish is an artistic surface colour tested by day only. The bluer background reduces separation by hue. Model-5 checks cover the sockets only. The grade chart uses a scalar index and three absorption samples. All inlet images retain the hatch-3 jewel and sky.",
+  "next": "Use scenes.tide_gate.glass.option.build(scene, 'field') for clear AR. For blue beside the star tips try scenes.tide_gate.glass.quiet.build(scene, 'field', cool=True, roughness=.080) at the same construction point. Check dawn before adopting it. The optional scenes.tide_gate.glass.turn.build(scene, 'field') is sensitive to the sun bearing. See ../review.html for the matched chart and field comparisons.",
+  "plates": [
+    {
+      "label": "Day · Original",
+      "file": "plates/shift-day.original.webp"
+    },
+    {
+      "label": "Day · Clear AR",
+      "file": "plates/light-day.finish-ar.webp"
+    },
+    {
+      "label": "Day · Satin .24",
+      "file": "plates/light-day.finish-satin.webp"
+    },
+    {
+      "label": "Day · Soft .115",
+      "file": "plates/gentle-day.quiet-soft.webp"
+    },
+    {
+      "label": "Day · Cool .115",
+      "file": "plates/gentle-day.quiet-blue.webp"
+    },
+    {
+      "label": "Day · Cool .080",
+      "file": "plates/gentle-day.quiet-fine.webp"
+    },
+    {
+      "label": "Dawn · Original",
+      "file": "plates/light-dawn.original.webp"
+    },
+    {
+      "label": "Dawn · Clear AR",
+      "file": "plates/bench-dawn.pick-ar.webp"
+    },
+    {
+      "label": "Dawn · Single reflection",
+      "file": "plates/bench-dawn.trim-clear.webp"
+    },
+    {
+      "label": "Dawn · Paired bevels and satin",
+      "file": "plates/light-dawn.finish-cut.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reflection and transmission",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission",
+      "use": "Air–glass Fresnel check."
+    },
+    {
+      "title": "Edmund Optics · Anti-reflection coatings",
+      "url": "https://www.edmundoptics.com/knowledge-center/application-notes/lasers/anti-reflection-coatings/",
+      "use": "Quarter-wave optical thickness and interface losses."
+    },
+    {
+      "title": "SCHOTT N-BK7",
+      "url": "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/SCHOTT-N-BK7/c/glass-SCHOTT%20N-BK7%C2%AE",
+      "use": "Crown indices and internal transmission through 25 mm."
+    },
+    {
+      "title": "SCHOTT N-SF11",
+      "url": "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/N-SF11/c/glass-N-SF11",
+      "use": "Dense flint indices, dispersion and internal transmission."
+    },
+    {
+      "title": "SCHOTT N-LAF21",
+      "url": "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/N-LAF21/c/glass-N-LAF21",
+      "use": "High-index control with less blue absorption."
+    },
+    {
+      "title": "SCHOTT TIE-35",
+      "url": "https://media.schott.com/api/public/content/110b56518128431b9f3134627d7f4c4e?download=true&v=7661a42a#page=2",
+      "use": "Convert internal transmission from catalogue thickness to 16 mm and 32 mm."
+    },
+    {
+      "title": "Nanoporous organosilicate films",
+      "url": "https://pubs.acs.org/doi/10.1021/la070003q",
+      "use": "An effective index near 1.23 on glass."
+    },
+    {
+      "title": "Water adsorption in porous coatings",
+      "url": "https://www.nature.com/articles/srep06595",
+      "use": "A limit on the dry coating assumption in humid air."
+    },
+    {
+      "title": "Cycles 5.2 · Volume stack",
+      "url": "https://raw.githubusercontent.com/blender/blender/v5.2.0/intern/cycles/kernel/integrator/volume_stack.h#L54-L101",
+      "use": "Confirms how the renderer pairs a volume’s entry with its exit."
+    },
+    {
+      "title": "CIE standard illuminant D65",
+      "url": "https://cie.co.at/datatable/cie-standard-illuminant-d65",
+      "use": "Illuminant for the independent single-beam estimate."
+    }
+  ]
+}

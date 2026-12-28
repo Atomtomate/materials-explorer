@@ -61,4 +61,8 @@ node reflections/pack.cjs
 node reflections/readings.cjs
 ~~~
 
-The last two render arguments give width and samples per pixel. Intermediate PNGs, EXRs and the grey card record go to `.work/reflections/`. Recalibrate after changing a room. Packing creates the WebPs, the 1,120 px desk versions and both offline measurement files. To check the delivered results alone, run `node reflections/readings.cjs`. It verifies the recorded SHA-256 hashes for the HDR files and the 30 rendered views before printing the three contrast percentiles.
+The last two render arguments give width and samples per pixel. Intermediate PNGs, EXRs and the grey card record go to `.work/reflections/`. Keep each PNG with its `.png.json` receipt. The packer checks the PNG digest, room, panorama, calibration, camera, width and sample count. Recalibrate after changing a room or its panorama, then repeat all five views for that room. To resume, replace `all` in the relevant commands with the room ID, for example `alcove`.
+
+Older attempts without receipts can resume only when the original grey card record, panorama, room settings and view dimensions agree with the published comparison. Check sample counts in the original render log. A legacy PNG alone cannot establish those counts or its original calibration.
+
+Run `node reflections/pack.cjs partial` to inspect available frames in `.work/reflections/preview.html`. This preview uses its own WebPs and leaves the published comparison intact. Full packing creates the WebPs, the 1,120 px desk versions and both offline measurement files. To check the delivered results alone, run `node reflections/readings.cjs`. It verifies the recorded SHA-256 hashes for the HDR files and the 30 rendered views before printing the three contrast percentiles.

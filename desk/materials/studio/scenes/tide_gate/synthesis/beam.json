@@ -1,0 +1,312 @@
+{
+  "dawn": {
+    "on": "9a712f4a28db412f43232b4c91e5f10c81bf3b5be92315718c831311a229763d",
+    "off": "2dfe5763a92d84d3eda8a55552fd985768a265aa4df9f79e8dc37b352b7d7574",
+    "variant": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+    "pairs": {
+      "shaft": {
+        "signed": 0.1483229,
+        "absolute": 0.1981466,
+        "group": 0.1565528,
+        "residual": -0.008229914,
+        "median": 0.1629737,
+        "groupMedian": 0.1583194,
+        "groupP95": 0.3897487,
+        "brightestShare": 0.01743534
+      },
+      "waterHit": {
+        "signed": 0.01690271,
+        "absolute": 0.017821,
+        "group": 0.01784278,
+        "residual": -0.0009400746,
+        "median": 0.01019171,
+        "groupMedian": 0.01054942,
+        "groupP95": 0.05203922,
+        "brightestShare": 0.1907953
+      },
+      "darkAir": {
+        "signed": -0.002983278,
+        "absolute": 0.01121774,
+        "group": 0.00001205226,
+        "residual": -0.00299533,
+        "median": 0.002053601,
+        "groupMedian": 7.391682e-7,
+        "groupP95": 0.000040239,
+        "brightestShare": 0.3147602
+      },
+      "waterCore": {
+        "signed": 0.02296094,
+        "absolute": 0.02470464,
+        "group": 0.02260705,
+        "residual": 0.0003538952,
+        "median": 0.0107184,
+        "groupMedian": 0.01055118,
+        "groupP95": 0.05363547,
+        "brightestShare": 0.2814506
+      },
+      "waterOutside": {
+        "signed": 0.01349434,
+        "absolute": 0.01814574,
+        "group": 0.007163805,
+        "residual": 0.006330535,
+        "median": 0.002262416,
+        "groupMedian": 0.0001977273,
+        "groupP95": 0.03052965,
+        "brightestShare": 0.2345566
+      }
+    },
+    "regions": {
+      "waterCore": {
+        "n": 222,
+        "peak": {
+          "x": 1378,
+          "y": 495,
+          "group": 1.412534,
+          "delta": 1.410921
+        },
+        "trims": [
+          {
+            "remove": 0,
+            "group": 0.02260705,
+            "delta": 0.02296094
+          },
+          {
+            "remove": 1,
+            "group": 0.01631778,
+            "delta": 0.01668058
+          },
+          {
+            "remove": 12,
+            "group": 0.01228355,
+            "delta": 0.01266479
+          },
+          {
+            "remove": 23,
+            "group": 0.01042491,
+            "delta": 0.01089828
+          }
+        ],
+        "above": [
+          {
+            "limit": 0.0025,
+            "group": 146,
+            "delta": 155
+          },
+          {
+            "limit": 0.005,
+            "group": 137,
+            "delta": 138
+          },
+          {
+            "limit": 0.01,
+            "group": 115,
+            "delta": 116
+          }
+        ]
+      },
+      "waterOutside": {
+        "n": 205,
+        "peak": {
+          "x": 1340,
+          "y": 496,
+          "group": 0.3444651,
+          "delta": 0.3472566
+        },
+        "trims": [
+          {
+            "remove": 0,
+            "group": 0.007163805,
+            "delta": 0.01349434
+          },
+          {
+            "remove": 1,
+            "group": 0.005510367,
+            "delta": 0.01185825
+          },
+          {
+            "remove": 11,
+            "group": 0.001573597,
+            "delta": 0.008205344
+          },
+          {
+            "remove": 21,
+            "group": 0.000694603,
+            "delta": 0.007487263
+          }
+        ],
+        "above": [
+          {
+            "limit": 0.0025,
+            "group": 38,
+            "delta": 94
+          },
+          {
+            "limit": 0.005,
+            "group": 31,
+            "delta": 64
+          },
+          {
+            "limit": 0.01,
+            "group": 20,
+            "delta": 43
+          }
+        ]
+      }
+    }
+  },
+  "night": {
+    "on": "f47be8ae94bca8b9ff470e0d76842bd654be6336d2b6c62f184b68e2bc983494",
+    "off": "07ed2e8ef2f10da78557868c9bb4853127ccdd077c1a4d58a6fb83209036e0fb",
+    "variant": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+    "pairs": {
+      "shaft": {
+        "signed": 0.1489718,
+        "absolute": 0.1663744,
+        "group": 0.1572352,
+        "residual": -0.008263423,
+        "median": 0.1312455,
+        "groupMedian": 0.1368253,
+        "groupP95": 0.3882208,
+        "brightestShare": 0.01847253
+      },
+      "waterHit": {
+        "signed": 0.01613063,
+        "absolute": 0.0171309,
+        "group": 0.01677511,
+        "residual": -0.0006444861,
+        "median": 0.008620296,
+        "groupMedian": 0.009304567,
+        "groupP95": 0.07825057,
+        "brightestShare": 0.1474611
+      },
+      "darkAir": {
+        "signed": 0.0006408264,
+        "absolute": 0.003863837,
+        "group": 0.00001115588,
+        "residual": 0.0006296705,
+        "median": 0.0000549741,
+        "groupMedian": 0.000004893939,
+        "groupP95": 0.00002766322,
+        "brightestShare": 0.28018
+      },
+      "waterCore": {
+        "signed": 0.02197537,
+        "absolute": 0.02270089,
+        "group": 0.02232521,
+        "residual": -0.0003498397,
+        "median": 0.009773468,
+        "groupMedian": 0.01039928,
+        "groupP95": 0.05445774,
+        "brightestShare": 0.2826638
+      },
+      "waterOutside": {
+        "signed": 0.006514938,
+        "absolute": 0.007943877,
+        "group": 0.006592115,
+        "residual": -0.00007717692,
+        "median": 0.0003313728,
+        "groupMedian": 0.0002085705,
+        "groupP95": 0.03283958,
+        "brightestShare": 0.201813
+      }
+    },
+    "regions": {
+      "waterCore": {
+        "n": 222,
+        "peak": {
+          "x": 1378,
+          "y": 495,
+          "group": 1.400938,
+          "delta": 1.399964
+        },
+        "trims": [
+          {
+            "remove": 0,
+            "group": 0.02232521,
+            "delta": 0.02197537
+          },
+          {
+            "remove": 1,
+            "group": 0.01608715,
+            "delta": 0.01574013
+          },
+          {
+            "remove": 12,
+            "group": 0.01230636,
+            "delta": 0.01194655
+          },
+          {
+            "remove": 23,
+            "group": 0.01040187,
+            "delta": 0.01022419
+          }
+        ],
+        "above": [
+          {
+            "limit": 0.0025,
+            "group": 151,
+            "delta": 158
+          },
+          {
+            "limit": 0.005,
+            "group": 141,
+            "delta": 140
+          },
+          {
+            "limit": 0.01,
+            "group": 112,
+            "delta": 109
+          }
+        ]
+      },
+      "waterOutside": {
+        "n": 205,
+        "peak": {
+          "x": 1340,
+          "y": 496,
+          "group": 0.2727267,
+          "delta": 0.2765851
+        },
+        "trims": [
+          {
+            "remove": 0,
+            "group": 0.006592115,
+            "delta": 0.006514938
+          },
+          {
+            "remove": 1,
+            "group": 0.005287534,
+            "delta": 0.005191065
+          },
+          {
+            "remove": 11,
+            "group": 0.001399577,
+            "delta": 0.001328771
+          },
+          {
+            "remove": 21,
+            "group": 0.0006616139,
+            "delta": 0.0005766192
+          }
+        ],
+        "above": [
+          {
+            "limit": 0.0025,
+            "group": 38,
+            "delta": 44
+          },
+          {
+            "limit": 0.005,
+            "group": 24,
+            "delta": 30
+          },
+          {
+            "limit": 0.01,
+            "group": 20,
+            "delta": 23
+          }
+        ]
+      }
+    }
+  }
+}

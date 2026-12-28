@@ -1,0 +1,770 @@
+{
+  "0615-off-room": {
+    "almanac": {
+      "rgb": "2be88bf3e4f9c001151db71d7f7b8fe53372c75c7385f0eafaaecff863471cab",
+      "widths": {
+        "240": {
+          "panelGap": 0.0,
+          "peak": 103.46,
+          "previousGap": 13.47,
+          "span": 2.24,
+          "location": [
+            71.06,
+            37.88
+          ]
+        },
+        "320": {
+          "panelGap": 0.0,
+          "peak": 136.04,
+          "previousGap": 38.15,
+          "span": 2.98,
+          "location": [
+            94.75,
+            50.5
+          ]
+        },
+        "360": {
+          "panelGap": 0.0,
+          "peak": 135.22,
+          "previousGap": 52.22,
+          "span": 3.35,
+          "location": [
+            106.59,
+            56.68
+          ]
+        },
+        "375": {
+          "panelGap": 0.0,
+          "peak": 128.91,
+          "previousGap": 50.67,
+          "span": 3.49,
+          "location": [
+            111.03,
+            59.2
+          ]
+        },
+        "390": {
+          "panelGap": 0.0,
+          "peak": 156.69,
+          "previousGap": 51.66,
+          "span": 3.63,
+          "location": [
+            115.47,
+            61.45
+          ]
+        },
+        "412": {
+          "panelGap": 0.0,
+          "peak": 128.97,
+          "previousGap": 65.41,
+          "span": 3.84,
+          "location": [
+            121.99,
+            65.09
+          ]
+        },
+        "480": {
+          "panelGap": 0.0,
+          "peak": 142.99,
+          "previousGap": 72.28,
+          "span": 4.47,
+          "location": [
+            142.12,
+            75.76
+          ]
+        },
+        "640": {
+          "panelGap": 0.0,
+          "peak": 168.58,
+          "previousGap": 88.11,
+          "span": 5.96,
+          "location": [
+            189.49,
+            101.01
+          ]
+        },
+        "1664": {
+          "panelGap": 0.0,
+          "peak": 231.58,
+          "previousGap": 108.65,
+          "span": 15.5,
+          "location": [
+            492.68,
+            262.62
+          ]
+        }
+      }
+    },
+    "terminal": {
+      "rgb": "385e5644c1856b7b6de2cdcfa90d7ee6e96c46ee08ff32aec99384cb856869e2",
+      "widths": {
+        "240": {
+          "panelGap": 1.78,
+          "peak": 54.26,
+          "previousGap": -23.39,
+          "span": 1.6,
+          "location": [
+            70.3,
+            37.88
+          ]
+        },
+        "320": {
+          "panelGap": 21.83,
+          "peak": 90.38,
+          "previousGap": 14.01,
+          "span": 2.13,
+          "location": [
+            93.73,
+            50.5
+          ]
+        },
+        "360": {
+          "panelGap": 23.98,
+          "peak": 89.82,
+          "previousGap": 6.38,
+          "span": 2.39,
+          "location": [
+            105.45,
+            56.68
+          ]
+        },
+        "375": {
+          "panelGap": 30.7,
+          "peak": 81.39,
+          "previousGap": 0.22,
+          "span": 2.5,
+          "location": [
+            109.84,
+            59.2
+          ]
+        },
+        "390": {
+          "panelGap": 23.02,
+          "peak": 94.34,
+          "previousGap": 14.57,
+          "span": 2.59,
+          "location": [
+            114.24,
+            61.45
+          ]
+        },
+        "412": {
+          "panelGap": 50.23,
+          "peak": 92.63,
+          "previousGap": 15.07,
+          "span": 2.74,
+          "location": [
+            120.68,
+            65.09
+          ]
+        },
+        "480": {
+          "panelGap": 78.16,
+          "peak": 119.49,
+          "previousGap": 35.05,
+          "span": 3.19,
+          "location": [
+            140.6,
+            75.76
+          ]
+        },
+        "640": {
+          "panelGap": 113.96,
+          "peak": 155.1,
+          "previousGap": 62.4,
+          "span": 4.26,
+          "location": [
+            187.47,
+            101.01
+          ]
+        },
+        "1664": {
+          "panelGap": 131.05,
+          "peak": 230.02,
+          "previousGap": 108.45,
+          "span": 11.07,
+          "location": [
+            487.42,
+            262.62
+          ]
+        }
+      }
+    }
+  },
+  "0615-off-desk": {
+    "almanac": {
+      "rgb": "0603379f0eeccd27f73f29e64c4c7a25f12e02f23fe571b19358bdddfa39cb7e",
+      "widths": {
+        "240": {
+          "panelGap": 0.0,
+          "peak": 151.68,
+          "previousGap": 84.89,
+          "span": 5.57,
+          "location": [
+            170.55,
+            94.23
+          ]
+        },
+        "320": {
+          "panelGap": 0.0,
+          "peak": 190.07,
+          "previousGap": 112.12,
+          "span": 7.42,
+          "location": [
+            227.39,
+            125.65
+          ]
+        },
+        "360": {
+          "panelGap": 5.21,
+          "peak": 193.77,
+          "previousGap": 115.16,
+          "span": 8.36,
+          "location": [
+            255.82,
+            141.61
+          ]
+        },
+        "375": {
+          "panelGap": 0.0,
+          "peak": 207.49,
+          "previousGap": 124.23,
+          "span": 8.7,
+          "location": [
+            266.48,
+            147.27
+          ]
+        },
+        "390": {
+          "panelGap": 0.0,
+          "peak": 208.35,
+          "previousGap": 127.02,
+          "span": 9.05,
+          "location": [
+            277.14,
+            153.45
+          ]
+        },
+        "412": {
+          "panelGap": 3.06,
+          "peak": 195.77,
+          "previousGap": 110.69,
+          "span": 9.56,
+          "location": [
+            292.77,
+            162.21
+          ]
+        },
+        "480": {
+          "panelGap": 1.09,
+          "peak": 230.71,
+          "previousGap": 136.83,
+          "span": 11.14,
+          "location": [
+            341.09,
+            188.47
+          ]
+        },
+        "640": {
+          "panelGap": 2.74,
+          "peak": 236.13,
+          "previousGap": 131.3,
+          "span": 14.86,
+          "location": [
+            454.79,
+            251.81
+          ]
+        },
+        "1336": {
+          "panelGap": 4.07,
+          "peak": 243.36,
+          "previousGap": 107.33,
+          "span": 31.0,
+          "location": [
+            949.37,
+            525.24
+          ]
+        }
+      }
+    },
+    "terminal": {
+      "rgb": "1178d8ad2e43448cf9063b7a16f5cbe76fc561423f90db5ca344e4b5bb16cf55",
+      "widths": {
+        "240": {
+          "panelGap": 76.11,
+          "peak": 121.74,
+          "previousGap": 39.67,
+          "span": 3.98,
+          "location": [
+            168.65,
+            94.23
+          ]
+        },
+        "320": {
+          "panelGap": 135.74,
+          "peak": 151.34,
+          "previousGap": 63.66,
+          "span": 5.3,
+          "location": [
+            224.87,
+            125.65
+          ]
+        },
+        "360": {
+          "panelGap": 128.76,
+          "peak": 170.16,
+          "previousGap": 79.7,
+          "span": 5.97,
+          "location": [
+            252.98,
+            141.61
+          ]
+        },
+        "375": {
+          "panelGap": 133.76,
+          "peak": 209.12,
+          "previousGap": 116.97,
+          "span": 6.21,
+          "location": [
+            263.52,
+            147.27
+          ]
+        },
+        "390": {
+          "panelGap": 126.09,
+          "peak": 193.53,
+          "previousGap": 101.76,
+          "span": 6.47,
+          "location": [
+            274.06,
+            153.45
+          ]
+        },
+        "412": {
+          "panelGap": 130.88,
+          "peak": 213.24,
+          "previousGap": 118.34,
+          "span": 6.83,
+          "location": [
+            289.52,
+            162.21
+          ]
+        },
+        "480": {
+          "panelGap": 130.3,
+          "peak": 231.71,
+          "previousGap": 127.79,
+          "span": 7.95,
+          "location": [
+            337.3,
+            188.47
+          ]
+        },
+        "640": {
+          "panelGap": 128.17,
+          "peak": 239.48,
+          "previousGap": 124.07,
+          "span": 10.61,
+          "location": [
+            449.74,
+            251.81
+          ]
+        },
+        "1336": {
+          "panelGap": 125.63,
+          "peak": 245.5,
+          "previousGap": 103.06,
+          "span": 22.14,
+          "location": [
+            938.83,
+            525.24
+          ]
+        }
+      }
+    }
+  },
+  "0000-on-room": {
+    "almanac": {
+      "rgb": "63b7e702bcfc4629643ba142337d8619d8b212bc35f1a28f2d0cad266159e287",
+      "widths": {
+        "240": {
+          "panelGap": 0.0,
+          "peak": 61.29,
+          "previousGap": 12.96,
+          "span": 2.24,
+          "location": [
+            71.06,
+            37.88
+          ]
+        },
+        "320": {
+          "panelGap": 0.0,
+          "peak": 95.02,
+          "previousGap": 41.48,
+          "span": 2.98,
+          "location": [
+            94.75,
+            50.5
+          ]
+        },
+        "360": {
+          "panelGap": 0.0,
+          "peak": 99.72,
+          "previousGap": 57.51,
+          "span": 3.35,
+          "location": [
+            106.59,
+            56.68
+          ]
+        },
+        "375": {
+          "panelGap": 0.0,
+          "peak": 86.9,
+          "previousGap": 48.12,
+          "span": 3.49,
+          "location": [
+            111.03,
+            59.2
+          ]
+        },
+        "390": {
+          "panelGap": 0.0,
+          "peak": 123.45,
+          "previousGap": 59.85,
+          "span": 3.63,
+          "location": [
+            115.47,
+            61.45
+          ]
+        },
+        "412": {
+          "panelGap": 0.0,
+          "peak": 88.39,
+          "previousGap": 48.66,
+          "span": 3.84,
+          "location": [
+            121.99,
+            65.09
+          ]
+        },
+        "480": {
+          "panelGap": 0.0,
+          "peak": 106.6,
+          "previousGap": 63.65,
+          "span": 4.47,
+          "location": [
+            142.12,
+            75.76
+          ]
+        },
+        "640": {
+          "panelGap": 0.0,
+          "peak": 152.73,
+          "previousGap": 97.05,
+          "span": 5.96,
+          "location": [
+            189.49,
+            101.01
+          ]
+        },
+        "1664": {
+          "panelGap": 0.0,
+          "peak": 239.03,
+          "previousGap": 154.9,
+          "span": 15.5,
+          "location": [
+            492.68,
+            262.62
+          ]
+        }
+      }
+    },
+    "terminal": {
+      "rgb": "05797edaaece371eef6f3e3a275cffa6e9de72a7d4d0f625e327c380eb46f53e",
+      "widths": {
+        "240": {
+          "panelGap": 1.13,
+          "peak": 40.55,
+          "previousGap": -19.48,
+          "span": 1.6,
+          "location": [
+            70.3,
+            37.88
+          ]
+        },
+        "320": {
+          "panelGap": 32.17,
+          "peak": 73.98,
+          "previousGap": 14.34,
+          "span": 2.13,
+          "location": [
+            93.73,
+            50.5
+          ]
+        },
+        "360": {
+          "panelGap": 48.4,
+          "peak": 79.62,
+          "previousGap": 20.76,
+          "span": 2.39,
+          "location": [
+            105.45,
+            56.68
+          ]
+        },
+        "375": {
+          "panelGap": 27.06,
+          "peak": 65.67,
+          "previousGap": 4.08,
+          "span": 2.5,
+          "location": [
+            109.84,
+            59.2
+          ]
+        },
+        "390": {
+          "panelGap": 52.87,
+          "peak": 82.13,
+          "previousGap": 23.95,
+          "span": 2.59,
+          "location": [
+            114.24,
+            61.45
+          ]
+        },
+        "412": {
+          "panelGap": 48.55,
+          "peak": 78.16,
+          "previousGap": 22.76,
+          "span": 2.74,
+          "location": [
+            120.68,
+            65.09
+          ]
+        },
+        "480": {
+          "panelGap": 59.51,
+          "peak": 107.65,
+          "previousGap": 49.29,
+          "span": 3.19,
+          "location": [
+            140.6,
+            75.76
+          ]
+        },
+        "640": {
+          "panelGap": 63.76,
+          "peak": 144.56,
+          "previousGap": 82.99,
+          "span": 4.26,
+          "location": [
+            187.47,
+            101.01
+          ]
+        },
+        "1664": {
+          "panelGap": 69.19,
+          "peak": 235.28,
+          "previousGap": 161.75,
+          "span": 11.07,
+          "location": [
+            487.42,
+            262.62
+          ]
+        }
+      }
+    }
+  },
+  "0000-on-desk": {
+    "almanac": {
+      "rgb": "835e51ab6e157d22b310c8c7de11d4ae3fe98dd97659be56c682beef13149069",
+      "widths": {
+        "240": {
+          "panelGap": 0.0,
+          "peak": 127.91,
+          "previousGap": 83.72,
+          "span": 5.57,
+          "location": [
+            170.55,
+            94.23
+          ]
+        },
+        "320": {
+          "panelGap": 0.0,
+          "peak": 177.21,
+          "previousGap": 127.66,
+          "span": 7.42,
+          "location": [
+            227.39,
+            125.65
+          ]
+        },
+        "360": {
+          "panelGap": 14.91,
+          "peak": 178.93,
+          "previousGap": 125.73,
+          "span": 8.36,
+          "location": [
+            255.82,
+            141.61
+          ]
+        },
+        "375": {
+          "panelGap": 3.21,
+          "peak": 202.52,
+          "previousGap": 146.39,
+          "span": 8.7,
+          "location": [
+            266.48,
+            147.27
+          ]
+        },
+        "390": {
+          "panelGap": 2.86,
+          "peak": 196.79,
+          "previousGap": 140.61,
+          "span": 9.05,
+          "location": [
+            277.14,
+            153.45
+          ]
+        },
+        "412": {
+          "panelGap": 10.35,
+          "peak": 183.69,
+          "previousGap": 125.69,
+          "span": 9.56,
+          "location": [
+            292.77,
+            162.21
+          ]
+        },
+        "480": {
+          "panelGap": 8.04,
+          "peak": 227.46,
+          "previousGap": 167.79,
+          "span": 11.14,
+          "location": [
+            341.09,
+            188.47
+          ]
+        },
+        "640": {
+          "panelGap": 10.1,
+          "peak": 235.82,
+          "previousGap": 165.75,
+          "span": 14.86,
+          "location": [
+            454.79,
+            251.81
+          ]
+        },
+        "1336": {
+          "panelGap": 17.48,
+          "peak": 245.16,
+          "previousGap": 148.88,
+          "span": 31.0,
+          "location": [
+            949.37,
+            525.24
+          ]
+        }
+      }
+    },
+    "terminal": {
+      "rgb": "d65f95ae779e380ed11738f71121c180dcaad498be5ba47765bbcd2ad9dd2d43",
+      "widths": {
+        "240": {
+          "panelGap": 50.91,
+          "peak": 108.92,
+          "previousGap": 55.85,
+          "span": 3.98,
+          "location": [
+            168.65,
+            94.23
+          ]
+        },
+        "320": {
+          "panelGap": 79.6,
+          "peak": 142.43,
+          "previousGap": 88.29,
+          "span": 5.3,
+          "location": [
+            224.87,
+            125.65
+          ]
+        },
+        "360": {
+          "panelGap": 77.01,
+          "peak": 163.16,
+          "previousGap": 107.42,
+          "span": 5.97,
+          "location": [
+            252.98,
+            141.61
+          ]
+        },
+        "375": {
+          "panelGap": 78.39,
+          "peak": 203.11,
+          "previousGap": 146.74,
+          "span": 6.21,
+          "location": [
+            263.52,
+            147.27
+          ]
+        },
+        "390": {
+          "panelGap": 71.67,
+          "peak": 188.42,
+          "previousGap": 131.94,
+          "span": 6.47,
+          "location": [
+            274.06,
+            153.45
+          ]
+        },
+        "412": {
+          "panelGap": 75.96,
+          "peak": 208.32,
+          "previousGap": 150.05,
+          "span": 6.83,
+          "location": [
+            289.52,
+            162.21
+          ]
+        },
+        "480": {
+          "panelGap": 78.29,
+          "peak": 230.11,
+          "previousGap": 170.61,
+          "span": 7.95,
+          "location": [
+            337.3,
+            188.47
+          ]
+        },
+        "640": {
+          "panelGap": 77.21,
+          "peak": 237.93,
+          "previousGap": 171.14,
+          "span": 10.61,
+          "location": [
+            449.74,
+            251.81
+          ]
+        },
+        "1336": {
+          "panelGap": 75.25,
+          "peak": 246.61,
+          "previousGap": 166.43,
+          "span": 22.14,
+          "location": [
+            938.83,
+            525.24
+          ]
+        }
+      }
+    }
+  }
+}

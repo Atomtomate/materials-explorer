@@ -9,17 +9,18 @@ const M=require('../model.js');
 const root=path.resolve(__dirname,'../..');
 const base=path.join(root,'.work/star-glass');
 const [arg,name,...extra]=process.argv.slice(2);
-assert(!extra.length&&((arg==='--proof'&&name)||(!name&&[undefined,'--native','--atelier'].includes(arg))),
-  'Choose --native, --atelier or --proof NAME');
-const {screens:directory,picture}=require('./pictures.cjs').review(name);
+assert(!extra.length&&((arg==='--proof'&&name)||(!name&&[undefined,'--native','--atelier','--observatory'].includes(arg))),
+  'Choose --native, --atelier, --observatory or --proof NAME');
+const {screens:directory,picture,edition,width}=require('./pictures.cjs').review(name,
+  arg==='--observatory'?'observatory':'atelier');
 const native=arg==='--native';
-const atelier=arg==='--atelier'||arg==='--proof';
-const label=atelier?'New day at the window':'A day at the window';
-const section=atelier?'atelier':'frames';
+const painted=arg&&!native;
+const label=edition==='observatory'?'Observatory through the day':painted?'New day at the window':'A day at the window';
+const section=painted?edition:'frames';
 const image=id=>file(native?path.join(base,'bake/final',id+'.png'):picture(section,id).filename);
 const frames=M.entries.map(({time})=>M.resolve(M.create(time)));
 const card=f=>`<figure>
-  <img src="${image(f.frame)}" width="1664" height="936" alt="">
+  <img src="${image(f.frame)}" width="${width}" height="${width*9/16}" alt="">
   <figcaption><time>${f.spec.mood.time}</time> ${f.name}
     <span class="${f.rig.reading.on?'on':''}">Lamp ${f.rig.reading.on?'on':'off'}</span>
   </figcaption>
@@ -51,7 +52,7 @@ footer{padding-top:23px;margin-top:18px;border-top:1px solid #405068;font-size:1
 <h1>The Star Glass　<i>A day at the window</i></h1></div>
 <p>The same desk at 18 moments.<br>Camera, geometry and exposure stay fixed.</p></header>
 <main>${frames.map(card).join('')}</main>
-<footer><span>The reading lamp switches off at 06:15 and on at 19:15.</span><span>Observatory 01　 ·　 Blender Cycles　 ·　 AgX${atelier?'　 ·　 Brushwork':''}</span></footer>
+<footer><span>The reading lamp switches off at 06:15 and on at 19:15.</span><span>Observatory 01　 ·　 Blender Cycles　 ·　 AgX${painted?'　 ·　 Brushwork':''}</span></footer>
 </html>`;
 async function run(){
   fs.mkdirSync(directory,{recursive:true});
@@ -63,8 +64,8 @@ async function run(){
     await page.goto(file(pageFile));
     await page.evaluate(()=>Promise.all([...document.images].map(i=>i.decode())));
     await settle(page);
-    const ok=await page.evaluate(()=>document.images.length===18&&[...document.images].every(i=>i.naturalWidth===1664)
-      &&document.documentElement.scrollWidth===1760);
+    const ok=await page.evaluate(w=>document.images.length===18&&[...document.images].every(i=>i.naturalWidth===w)
+      &&document.documentElement.scrollWidth===1760,width);
     assert(ok,'Missing frame or clipped board');
     const capture=await page.screenshot({fullPage:true});
     const result=await sharp(capture).webp({quality:95,effort:5,smartSubsample:true}).toFile(path.join(directory,label+'.webp'));

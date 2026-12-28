@@ -1,0 +1,1007 @@
+{
+  "linked": {
+    "both": "998e3529f7b889c0cb9914a243de88ff5eb5560f852c5c4b4f6496632721fae6",
+    "excluded": "4849b9ac0de2cc2ff2fc7502ec21f761493534eee1b1af3614a6aea748ed7eaf",
+    "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+    "wet": false,
+    "straight": false,
+    "volume": 0,
+    "roughness": 0.032,
+    "right": {
+      "sky": {
+        "before": 0.3874675,
+        "after": 0.3876066,
+        "change": 0.0001390824,
+        "brighter": 1164,
+        "darker": 1140,
+        "up": 20,
+        "down": 16,
+        "median": 0.0001484812,
+        "range": [
+          -0.003122352,
+          0.002951291
+        ]
+      },
+      "sun": {
+        "before": 0.1007679,
+        "after": 0,
+        "change": -0.1007679,
+        "brighter": 0,
+        "darker": 2304,
+        "up": 0,
+        "down": 36,
+        "median": -0.1007697,
+        "range": [
+          -0.1008575,
+          -0.1006791
+        ]
+      },
+      "amber": {
+        "before": 0.004462228,
+        "after": 0.004478958,
+        "change": 0.00001673076,
+        "brighter": 1157,
+        "darker": 1147,
+        "up": 18,
+        "down": 18,
+        "median": 0.000003561308,
+        "range": [
+          -0.0004226172,
+          0.0007694492
+        ]
+      },
+      "full": {
+        "before": 0.4926976,
+        "after": 0.3920855,
+        "change": -0.1006121,
+        "brighter": 0,
+        "darker": 2304,
+        "up": 0,
+        "down": 36,
+        "median": -0.1006129,
+        "range": [
+          -0.1039759,
+          -0.09789955
+        ]
+      }
+    },
+    "left": {
+      "sky": {
+        "before": 0.3919423,
+        "after": 0.3919423,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "sun": {
+        "before": 0.1007683,
+        "after": 0.1007683,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "amber": {
+        "before": 0.004463255,
+        "after": 0.004463255,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "full": {
+        "before": 0.4971739,
+        "after": 0.4971739,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      }
+    },
+    "adjusted": {
+      "sky": 0.0001390824,
+      "sun": -0.1007679,
+      "amber": 0.00001673076,
+      "full": -0.1006121
+    },
+    "checks": {
+      "objects": {
+        "receipt": "7cbea3d226db9ee891b383dd2200cdf4edba385e2df780156c4bb6e7fb8893f7",
+        "sky": 0.0001372691,
+        "sun": -0.1007692,
+        "full": -0.1006319
+      },
+      "tree": {
+        "receipt": "d5cdb16578a9641e81d9dbbf372fb0b2b8ac200fb98cd8deecd94ac4b79db630",
+        "sky": -0.00456827,
+        "sun": -0.1007674,
+        "full": -0.1053345
+      },
+      "skyKind": {
+        "receipt": "8a0da812a57daa5395b01a575c8e8ea84e603fe38efed4e54a082b052d433a6a",
+        "sky": 0.00001332118,
+        "sun": -0.1007612,
+        "full": -0.1007624
+      }
+    },
+    "second": {
+      "seed": 954,
+      "samples": 126,
+      "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "cases": {
+        "bare": {
+          "index": 9,
+          "receipt": "e72711cd28122b08500975287560912cc051d2150e3214ee1b35d75d4e7458e1",
+          "sky": -0.00006167371,
+          "sun": -0.1007674,
+          "full": -0.1008291
+        },
+        "bareTree": {
+          "index": 10,
+          "receipt": "1d7bdc50ee1de04db17745570dff5bd75dd9250319b40d8396204078e92b348c",
+          "sky": 0.0001301192,
+          "sun": -0.1007669,
+          "full": -0.1006368
+        },
+        "amber": {
+          "index": 12,
+          "receipt": "0efe3049d4257f5cf13bcfacb39312ed7e069fbb9a35e04da174e75e8e0f8f8f",
+          "sky": -0.004678422,
+          "sun": -0.1007676,
+          "full": -0.1054492
+        },
+        "amberTree": {
+          "index": 11,
+          "receipt": "79c1bef99089f587be8cfb992d3a72515f9c67589e31189ce0aa3603a2c3f937",
+          "sky": -0.004747606,
+          "sun": -0.1007743,
+          "full": -0.1055384
+        }
+      },
+      "treeEffectWithoutAmber": 0.0001917929,
+      "treeEffectWithAmber": -0.0000691837,
+      "interaction": -0.0002609766
+    },
+    "sameLinearY": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    },
+    "identical": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    }
+  },
+  "water": {
+    "both": "6f5f96bb0ef5dc0355538e51e652826542084c871bda2b46401a22bc80c250f0",
+    "excluded": "928ab513d0477d5c382dd433ee66e4923129dc2d6e8a50675291ff72be2d91f5",
+    "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+    "wet": true,
+    "straight": true,
+    "volume": 0,
+    "roughness": 0.032,
+    "right": {
+      "sky": {
+        "before": 0.3722047,
+        "after": 0.4633748,
+        "change": 0.09117012,
+        "brighter": 2304,
+        "darker": 0,
+        "up": 36,
+        "down": 0,
+        "median": 0.09089462,
+        "range": [
+          0.08738224,
+          0.09680516
+        ]
+      },
+      "sun": {
+        "before": 0.177319,
+        "after": 0.08956876,
+        "change": -0.08775022,
+        "brighter": 0,
+        "darker": 2304,
+        "up": 0,
+        "down": 36,
+        "median": -0.08760096,
+        "range": [
+          -0.09002878,
+          -0.08572314
+        ]
+      },
+      "amber": {
+        "before": 0.006761893,
+        "after": 0.006884709,
+        "change": 0.0001228166,
+        "brighter": 1205,
+        "darker": 1099,
+        "up": 25,
+        "down": 11,
+        "median": 0.0001424892,
+        "range": [
+          -0.0003531152,
+          0.0005446739
+        ]
+      },
+      "full": {
+        "before": 0.5562856,
+        "after": 0.5598283,
+        "change": 0.003542712,
+        "brighter": 1344,
+        "darker": 960,
+        "up": 36,
+        "down": 0,
+        "median": 0.003575031,
+        "range": [
+          0.0007652151,
+          0.006764499
+        ]
+      }
+    },
+    "left": {
+      "sky": {
+        "before": 0.3751659,
+        "after": 0.3795245,
+        "change": 0.004358602,
+        "brighter": 1827,
+        "darker": 413,
+        "up": 36,
+        "down": 0,
+        "median": 0.004191349,
+        "range": [
+          0.002168566,
+          0.007025617
+        ]
+      },
+      "sun": {
+        "before": 0.177204,
+        "after": 0.1731824,
+        "change": -0.004021598,
+        "brighter": 0,
+        "darker": 2146,
+        "up": 0,
+        "down": 36,
+        "median": -0.004013837,
+        "range": [
+          -0.005544055,
+          -0.002712384
+        ]
+      },
+      "amber": {
+        "before": 0.006829619,
+        "after": 0.006820202,
+        "change": -0.000009416618,
+        "brighter": 779,
+        "darker": 797,
+        "up": 17,
+        "down": 19,
+        "median": -0.00001425454,
+        "range": [
+          -0.0001240415,
+          0.00008616675
+        ]
+      },
+      "full": {
+        "before": 0.5591995,
+        "after": 0.5595271,
+        "change": 0.0003275882,
+        "brighter": 1246,
+        "darker": 1041,
+        "up": 24,
+        "down": 12,
+        "median": 0.0003248065,
+        "range": [
+          -0.0006886007,
+          0.001984405
+        ]
+      }
+    },
+    "adjusted": {
+      "sky": 0.08681152,
+      "sun": -0.08372862,
+      "amber": 0.0001322332,
+      "full": 0.003215124
+    },
+    "checks": {
+      "objects": {
+        "receipt": "2dff64c12d7519d111a6381a0120214e2336ae12ddf34e889c3f27aa905e256a",
+        "sky": 0.09157544,
+        "sun": -0.08209257,
+        "full": 0.009482872
+      },
+      "tree": {
+        "receipt": "55a201f9187a3306927f939b2068583a7375e2ab54132ea3293421de21e29453",
+        "sky": -0.003287041,
+        "sun": -0.08639579,
+        "full": -0.08975897
+      },
+      "skyKind": {
+        "receipt": "ae9e1619670f2f352746ec777cc3ef4256bb8f8c81deee2fc0607cd7e0bacef7",
+        "sky": -0.000169155,
+        "sun": -0.08334004,
+        "full": -0.08281317
+      }
+    },
+    "second": {
+      "seed": 954,
+      "samples": 126,
+      "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "cases": {
+        "bare": {
+          "index": 9,
+          "receipt": "61b447c4d4ff8a30c10915e8051e014b7ca1e45c6dc55282262acdbca4efb9c2",
+          "sky": -0.001268041,
+          "sun": -0.08365936,
+          "full": -0.0849274
+        },
+        "bareTree": {
+          "index": 10,
+          "receipt": "2891e31b1fbe8b2171050c7d210bc22db295c851ef4b305ffbc8467359161fc8",
+          "sky": 0.0883652,
+          "sun": -0.08433415,
+          "full": 0.00403105
+        },
+        "amber": {
+          "index": 12,
+          "receipt": "aca63e4062ef9aeb9603db50a603b514d888340756ced2bd398b77ba1d839f1f",
+          "sky": -0.006269227,
+          "sun": -0.08192003,
+          "full": -0.08815453
+        },
+        "amberTree": {
+          "index": 11,
+          "receipt": "4c0020e78a2cac09d8a7238e7b3259358eefc15914af95b757f1f67ab5d3afba",
+          "sky": 0.07878281,
+          "sun": -0.08334858,
+          "full": -0.00442974
+        }
+      },
+      "treeEffectWithoutAmber": 0.08963324,
+      "treeEffectWithAmber": 0.08505204,
+      "interaction": -0.004581204
+    },
+    "sameLinearY": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    },
+    "identical": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    }
+  },
+  "sealed": {
+    "both": "30f6d95863defcf73cfd480a4add1ff072bc5a62d513de81457c2d29c5d3b297",
+    "excluded": "13a397787c7a85c49a429447a3f93ef0d93965bca4cdeaa07700a18897e5c02f",
+    "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+    "wet": true,
+    "straight": false,
+    "volume": 0,
+    "roughness": 0.032,
+    "right": {
+      "sky": {
+        "before": 0.2575202,
+        "after": 0.2575202,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "sun": {
+        "before": 0.08545377,
+        "after": 0.08545377,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "amber": {
+        "before": 0.003030647,
+        "after": 0.003030647,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "full": {
+        "before": 0.3460046,
+        "after": 0.3460046,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      }
+    },
+    "left": {
+      "sky": {
+        "before": 0.25751,
+        "after": 0.25751,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "sun": {
+        "before": 0.08542165,
+        "after": 0.08542165,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "amber": {
+        "before": 0.003078566,
+        "after": 0.003078566,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "full": {
+        "before": 0.3460102,
+        "after": 0.3460102,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      }
+    },
+    "adjusted": {
+      "sky": 0,
+      "sun": 0,
+      "amber": 0,
+      "full": 0
+    },
+    "checks": {
+      "objects": {
+        "receipt": "fae861b875ea893f643212b5056a79afb671c44e35390029819d2a62fa9f2d9a",
+        "sky": 0.001228535,
+        "sun": 0.00146203,
+        "full": 0.002690565
+      },
+      "tree": {
+        "receipt": "ff7fca4a7ae7e7d401d88cac2082dbead900c871a96667ee1ffd6e2815d17333",
+        "sky": -0.0004132491,
+        "sun": -0.002494832,
+        "full": -0.002993727
+      },
+      "skyKind": {
+        "receipt": "1ac19c1e7edd0b58740263d8f3524db1f74489b591b04d5cd300880b72d9ddca",
+        "sky": -0.000169155,
+        "sun": 0.0003348405,
+        "full": 0.0001150946
+      }
+    },
+    "second": {
+      "seed": 954,
+      "samples": 126,
+      "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "cases": {
+        "bare": {
+          "index": 9,
+          "receipt": "7bc5046259eaa3ace313a3d1486ffd7cc3a96ed955502e0113f3bca4e314cba4",
+          "sky": -0.00165217,
+          "sun": 0.00007208706,
+          "full": -0.00158008
+        },
+        "bareTree": {
+          "index": 10,
+          "receipt": "8de597c2caae5fd15060480f9909f2c5344038c4cb62dd459863d117544a561d",
+          "sky": -0.001851629,
+          "sun": -0.0005802815,
+          "full": -0.002431911
+        },
+        "amber": {
+          "index": 12,
+          "receipt": "f2703d8f14aabf0957ac66b485852320faea237544fa40516e9b294230347b4a",
+          "sky": -0.003698499,
+          "sun": 0.001742251,
+          "full": -0.001914214
+        },
+        "amberTree": {
+          "index": 11,
+          "receipt": "e961cdf00a7fc3e836cd807313c678d4f05241e4b202ee875b56535d92ca033b",
+          "sky": -0.004919379,
+          "sun": 0.0003140006,
+          "full": -0.004518894
+        }
+      },
+      "treeEffectWithoutAmber": -0.0001994593,
+      "treeEffectWithAmber": -0.001220881,
+      "interaction": -0.001021421
+    },
+    "sameLinearY": {
+      "sky": true,
+      "sun": true,
+      "amber": true,
+      "full": true
+    },
+    "identical": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    }
+  },
+  "inlet": {
+    "both": "15e529b5652e5ca219ae238d47ea3d6aabae2254bda8c8f97c10fa3b2b39cc1c",
+    "excluded": "3fee035f9844a5fe50518dc58eae10537b63688093be097daa9d1a72cfcf5e3d",
+    "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+    "wet": true,
+    "straight": true,
+    "volume": 5,
+    "roughness": 0.032,
+    "right": {
+      "sky": {
+        "before": 0.3109132,
+        "after": 0.3824172,
+        "change": 0.07150406,
+        "brighter": 2304,
+        "darker": 0,
+        "up": 36,
+        "down": 0,
+        "median": 0.0712292,
+        "range": [
+          0.06808456,
+          0.07744322
+        ]
+      },
+      "sun": {
+        "before": 0.1138195,
+        "after": 0.07540787,
+        "change": -0.03841166,
+        "brighter": 0,
+        "darker": 2304,
+        "up": 0,
+        "down": 36,
+        "median": -0.03840952,
+        "range": [
+          -0.03935246,
+          -0.03751059
+        ]
+      },
+      "amber": {
+        "before": 0.005383761,
+        "after": 0.005482217,
+        "change": 0.00009845658,
+        "brighter": 1210,
+        "darker": 1094,
+        "up": 27,
+        "down": 9,
+        "median": 0.0001286801,
+        "range": [
+          -0.0003519452,
+          0.0004972784
+        ]
+      },
+      "full": {
+        "before": 0.4301164,
+        "after": 0.4633073,
+        "change": 0.03319085,
+        "brighter": 2232,
+        "darker": 72,
+        "up": 36,
+        "down": 0,
+        "median": 0.03295891,
+        "range": [
+          0.0304198,
+          0.03812471
+        ]
+      }
+    },
+    "left": {
+      "sky": {
+        "before": 0.3131045,
+        "after": 0.3157726,
+        "change": 0.002668093,
+        "brighter": 1762,
+        "darker": 391,
+        "up": 36,
+        "down": 0,
+        "median": 0.002659466,
+        "range": [
+          0.0009649095,
+          0.004850752
+        ]
+      },
+      "sun": {
+        "before": 0.1138677,
+        "after": 0.1124859,
+        "change": -0.001381793,
+        "brighter": 0,
+        "darker": 2009,
+        "up": 0,
+        "down": 36,
+        "median": -0.001332191,
+        "range": [
+          -0.002126021,
+          -0.0008117435
+        ]
+      },
+      "amber": {
+        "before": 0.005476633,
+        "after": 0.005474185,
+        "change": -0.000002447302,
+        "brighter": 733,
+        "darker": 716,
+        "up": 19,
+        "down": 17,
+        "median": 0.000002894164,
+        "range": [
+          -0.00006343185,
+          0.00005797031
+        ]
+      },
+      "full": {
+        "before": 0.4324489,
+        "after": 0.4337327,
+        "change": 0.001283852,
+        "brighter": 1451,
+        "darker": 802,
+        "up": 36,
+        "down": 0,
+        "median": 0.001352406,
+        "range": [
+          0.0001294637,
+          0.002661295
+        ]
+      }
+    },
+    "adjusted": {
+      "sky": 0.06883597,
+      "sun": -0.03702987,
+      "amber": 0.0001009039,
+      "full": 0.031907
+    },
+    "checks": {
+      "objects": {
+        "receipt": "0b4536919d4f12f0c5ca765abb95cd879ffd57955437e1fb0a55d315c3cd4992",
+        "sky": 0.07430846,
+        "sun": -0.03684374,
+        "full": 0.03746471
+      },
+      "tree": {
+        "receipt": "32c3005f311313536b306f0e41715ac00ecaba74267feb223624661afeac9d6e",
+        "sky": -0.003404207,
+        "sun": -0.03745107,
+        "full": -0.04094255
+      },
+      "skyKind": {
+        "receipt": "36528b2828d2da87c1378b5116ef09e0a759e76c9c1ced505f3674cb8152c8e3",
+        "sky": -0.0003298809,
+        "sun": -0.03688724,
+        "full": -0.03672483
+      }
+    },
+    "second": {
+      "seed": 954,
+      "samples": 126,
+      "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "cases": {
+        "bare": {
+          "index": 9,
+          "receipt": "9a8a32def42ad9b5bb1f8b478b31c1f4cd161f90742df14d3106843e49220a6c",
+          "sky": 0.0007923616,
+          "sun": -0.03695046,
+          "full": -0.0361581
+        },
+        "bareTree": {
+          "index": 10,
+          "receipt": "670a8e8ca2ba5de729233c14ae4ddd67ddcba92b0bf69cbbf32e4d3b5ddf07c5",
+          "sky": 0.07230657,
+          "sun": -0.03718864,
+          "full": 0.03511793
+        },
+        "amber": {
+          "index": 12,
+          "receipt": "259b73207feb1bc564ebed20f6017927c2d7b0c4d8437444053b0fae188925df",
+          "sky": -0.003270176,
+          "sun": -0.03623745,
+          "full": -0.03948942
+        },
+        "amberTree": {
+          "index": 11,
+          "receipt": "319c4a2d09b6eb4a30977c1ee174b528c0663c015b24bae5af6e627ce9a5a2bd",
+          "sky": 0.06381308,
+          "sun": -0.03676039,
+          "full": 0.02722662
+        }
+      },
+      "treeEffectWithoutAmber": 0.07151421,
+      "treeEffectWithAmber": 0.06708325,
+      "interaction": -0.004430952
+    },
+    "sameLinearY": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    },
+    "identical": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    }
+  },
+  "insea": {
+    "both": "9352ae60036a774467bf4d1a3b0080482525525d2b757df6f6693dca97c37e43",
+    "excluded": "9d2cb911ee2af7fbc2d27afbe2d61565cb8127b5313e9eb6ce5c065f5f9fcc65",
+    "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+    "wet": true,
+    "straight": false,
+    "volume": 5,
+    "roughness": 0.032,
+    "right": {
+      "sky": {
+        "before": 0.2167911,
+        "after": 0.2167911,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "sun": {
+        "before": 0.06292734,
+        "after": 0.06292734,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "amber": {
+        "before": 0.002398351,
+        "after": 0.002398351,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "full": {
+        "before": 0.2821167,
+        "after": 0.2821167,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      }
+    },
+    "left": {
+      "sky": {
+        "before": 0.2169778,
+        "after": 0.2169778,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "sun": {
+        "before": 0.06295829,
+        "after": 0.06295829,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "amber": {
+        "before": 0.002479091,
+        "after": 0.002479091,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      },
+      "full": {
+        "before": 0.2824152,
+        "after": 0.2824152,
+        "change": 0,
+        "brighter": 0,
+        "darker": 0,
+        "up": 0,
+        "down": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ]
+      }
+    },
+    "adjusted": {
+      "sky": 0,
+      "sun": 0,
+      "amber": 0,
+      "full": 0
+    },
+    "checks": {
+      "objects": {
+        "receipt": "ea8ee868355c4a21fa0d62a32b341b0085049d1d1b2b45e61a47e8258007095d",
+        "sky": 0.001595941,
+        "sun": 0.0001664654,
+        "full": 0.001762405
+      },
+      "tree": {
+        "receipt": "1005dc3fedc1a6df75812892005ad99da9e642b6201f5f7f11fe391e8af8dea5",
+        "sky": -0.0003482667,
+        "sun": -0.000356033,
+        "full": -0.0008015527
+      },
+      "skyKind": {
+        "receipt": "8a7b3b84f956342b226a4332d19948994d3bbcd3a83a397e2050311a41d7736d",
+        "sky": -0.0003298809,
+        "sun": 0.00005272184,
+        "full": -0.0003766333
+      }
+    },
+    "second": {
+      "seed": 954,
+      "samples": 126,
+      "sha": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "cases": {
+        "bare": {
+          "index": 9,
+          "receipt": "67b778162da77c0a933b1cedfef2f6f378067c194ddfba0f53f2d6f919749eac",
+          "sky": 0.000150197,
+          "sun": 0.0002281549,
+          "full": 0.0003783513
+        },
+        "bareTree": {
+          "index": 10,
+          "receipt": "35662464eaf42420df0fa17a49fab0e508d758c25c1b574241d35106e8362ad6",
+          "sky": -0.00008626019,
+          "sun": -0.0001055953,
+          "full": -0.0001918546
+        },
+        "amber": {
+          "index": 12,
+          "receipt": "321c78432974857fc24ed27dc48ef629422fe1e7f166cfc68b2f8db8dc44c2a8",
+          "sky": -0.001391978,
+          "sun": 0.0007604183,
+          "full": -0.0006008628
+        },
+        "amberTree": {
+          "index": 11,
+          "receipt": "ebd430f0c26f59779279275a0d8303aa2a40c3eda09068c82886b18b865e930e",
+          "sky": -0.00283634,
+          "sun": 0.0003289741,
+          "full": -0.002381652
+        }
+      },
+      "treeEffectWithoutAmber": -0.0002364571,
+      "treeEffectWithAmber": -0.001444362,
+      "interaction": -0.001207905
+    },
+    "sameLinearY": {
+      "sky": true,
+      "sun": true,
+      "amber": true,
+      "full": true
+    },
+    "identical": {
+      "sky": false,
+      "sun": false,
+      "amber": false,
+      "full": false
+    }
+  }
+}

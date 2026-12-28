@@ -1,0 +1,96 @@
+{
+  "sourceSHA256": "dceb9dad5c032c6a91f4d6f9e002375ddf69b2e9831316d4f521243ffd9637ef",
+  "geometrySHA256": "295cc7510064a2993c93bf75ed48f9a475eec75c8b10a7e392bddbeee20cd859",
+  "samples": 28,
+  "backend": "CUDA",
+  "images": {
+    "globe-field-2.webp": {
+      "frame": "0615-off",
+      "subject": "star-glass",
+      "factor": 2,
+      "width": 1336,
+      "height": 1020,
+      "rect": [
+        18,
+        0,
+        668,
+        510
+      ],
+      "maxErrorPx": 0.0002723311861384142,
+      "rgbSHA256": "7951b9babca095f4430b9234c1ad0fd7d42dc9716a842fe0675a10e19bfb1676",
+      "webpSHA256": "bfe028a98843e0b59ad3aedeeaeb3af22399b32e89e3c43a50e3e332628487e2"
+    },
+    "lamp-lining-6.webp": {
+      "frame": "0615-off",
+      "subject": "reading-lamp",
+      "factor": 6,
+      "width": 1608,
+      "height": 1140,
+      "rect": [
+        1336,
+        266,
+        268,
+        190
+      ],
+      "maxErrorPx": 0.0006380183831972021,
+      "rgbSHA256": "a8989df6057cd3212b185b4d4a5ef2d769914fe45378bf5862ca51a4c6e0b376",
+      "webpSHA256": "b7a79a492161a6218a9a38bb27c4a6423a1e603b0e0567e6316570414d836899"
+    },
+    "lamp-bulb-18.webp": {
+      "frame": "0000-on",
+      "subject": "reading-lamp",
+      "factor": 18,
+      "width": 1584,
+      "height": 1188,
+      "rect": [
+        1378,
+        356,
+        88,
+        66
+      ],
+      "maxErrorPx": 0.002309364414383795,
+      "rgbSHA256": "a824975675258934d0329b34c6fa38753e7454d4094200a4d47dc1687b89bc6c",
+      "webpSHA256": "a7862507320814e7b5d59a4d3abd23061e90b05240ddc93c63fa095d4a7ee7d7"
+    },
+    "atlas-volume-2.webp": {
+      "frame": "0615-off",
+      "subject": "atlas",
+      "factor": 2,
+      "width": 1580,
+      "height": 704,
+      "rect": [
+        828,
+        584,
+        790,
+        352
+      ],
+      "maxErrorPx": 0.0002477204604347873,
+      "rgbSHA256": "f57bf9ee922d71df140aad2b13b7f594f6b5015646c9433718586a8c77c1267f",
+      "webpSHA256": "8ed5c94be8fbbcec955b3dae8c22396c8d1f90f84c2d01d5f43121ed8bc3e449"
+    },
+    "desk-dawn.webp": {
+      "frame": "0615-off",
+      "subject": null,
+      "factor": 1,
+      "width": 1664,
+      "height": 936,
+      "webpSHA256": "3f98b29319f0c2cd04f031d5bad4fe1d791a630b648ac0989fde7d5bcdaf3aef"
+    },
+    "desk-dark.webp": {
+      "frame": "0000-off",
+      "subject": null,
+      "factor": 1,
+      "width": 1664,
+      "height": 936,
+      "webpSHA256": "20e770e1d8fcf129bbe650c53d4aff6d2be911ea9d10d27c11e5629290974994"
+    },
+    "desk-light.webp": {
+      "frame": "0000-on",
+      "subject": null,
+      "factor": 1,
+      "width": 1664,
+      "height": 936,
+      "webpSHA256": "63eee34510890c4e6d6760efc60b1c7f87a6c3fb1bbe19af064c3db4e45b1385"
+    }
+  }
+}

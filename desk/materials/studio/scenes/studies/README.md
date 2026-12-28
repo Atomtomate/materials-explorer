@@ -10,7 +10,17 @@ An object can look convincing across a room and fail at the first close-up. Star
 | 2 · A way to build or repair an object | Open an agent guide below | Part order, parameters, comparisons to run and signs of failure. |
 | 3 · Evidence for a specific choice | List investigation topics, then read one section | Earlier attempts, controlled changes, intermediate images, measurements, decisions and limits. |
 
+## The latest room studies
+
+The [glass, lamp and atlas](room_pass/README.md) have each been selected for the next room. Inspect the same first-light view at 18× with the lamp off. Follow the [last fibre to its angled tip](room_pass/evidence/star-glass-18.webp), check the [edge of the opal shade](room_pass/evidence/reading-lamp-18.webp) and look for the [printed corner and cord on the atlas](room_pass/evidence/atlas-18.webp).
+
+The [combined model](../edition/qa/MEASUREMENTS.md#edition-u--angled-end-fitting) passed its construction checks. The remaining 36 room views and 15 close-ups still need verification before the selected versions replace the objects in the viewer. The current Observatory and earlier Atelier keep their original objects.
+
+For the surrounding room, [compare the two views](room_pass/index.html) and inspect the [150 recorded entries](room_pass/objects.csv). The first pass improved the provisional detail ratings of 28 entries. In total, 27 remain below target, including two that improved. Look at the press first. Trace the paper between the rollers and check whether the smaller gear appears to drive them.
+
 ## Choose by construction
+
+For the outdoor lighting investigation, [inspect The Tide Gate](../tide_gate/inventory/index.html) or open its [object table](../tide_gate/inventory/TABLE.md). The [harbour guide](../tide_gate/inventory/AGENT-GUIDE.md) applies the instrument and lamp checks to bearings, valve fittings, the staff and navigation lights. [Measurements and comparisons](../tide_gate/inventory/INVESTIGATION.md) belong to that assembly.
 
 | Object type | Try this first | Build | Investigate on demand |
 | --- | --- | --- | --- |
@@ -35,6 +45,8 @@ Change one thing at a time. If the smooth outline has corners, refine the releva
 
 Repeat the check under a second light and return to the room. When testing the lamp switch, hold the time fixed. Dawn with the lamp off and midnight with it on are two viewing conditions, with several differences between them.
 
+If the shape and finish hold up but the reflection is missing, use the [lighting notebook](../lighting/index.html) to study the position of a source, light bouncing back from a wall or a blocked reflection. Its [experiment log](../chamber/INVESTIGATION.md) uses a separate room. Recheck the idea under the original camera and lights before changing a study score.
+
 ## Worked example · The blue looks flat
 
 Start at the [lamp’s star band](../inventory/index.html#item=reading-lamp&method=roughness) or the [numbered dial](../inventory/index.html#item=star-glass&method=roughness). Look at what happens to the metal bordering the enamel as roughness increases. The reflected window loses its edges on the lamp. The blue beside 40 on the dial barely changes.
@@ -47,6 +59,16 @@ For a second check, try [silver under the star band](../inventory/index.html#ite
 
 To see why the originals behaved differently, compare the [12, 28 and 112 sample renders](../edition/qa/SAMPLING.md) and the [paths of the reflected rays](../edition/qa/REFLECTIONS.md). Compare the [two designs at 28 samples each](../edition/qa/MATCHED.md) to check which differences survive equal sampling. Use the investigation for each object to retrieve the individual trials.
 
+## Worked example · How many pages should stand out?
+
+Follow the [printed corner](../inventory/index.html#item=atlas&method=corners) down to the next sheet. In the first attempt several similar tips compete for attention. A single upturned corner with a smaller shadow beneath it reads clearly even at desk size. The lower stack still looks stepped.
+
+Now [compare the cut edges at 18×](../inventory/index.html#item=atlas&method=edges). In the first version 56 out of 113 adjacent pairs at the lower right differ in reach by more than 0.5 mm. Smoothing all those jumps away made some layers look fused. A lighter adjustment leaves three jumps and a series of short, irregular shadows. The upper rim tapers to roughly 0.10 mm at the tip. [Check again under the lamp](../inventory/index.html#item=atlas&method=night). The shadows under the loose leaves should still taper into the stack.
+
+The [measurements](atlas/evidence/edge-trials.json) include the projected width of the tip and camera registration. These trials used the same number of triangles. They varied the trim, edge colour and fibre position together.
+
+The [42× fibre check](../inventory/index.html#item=atlas&method=fibres) isolates a remaining problem. Under the arrow in the margin, bright strands look like tiny teeth. Keep the sheets fixed, turn the ends back towards the cut and reduce their width. [The shadow test](atlas/evidence/edge-measures.json) found one unusually bright pixel in the revised view, down from 55 in the same 4,500-pixel sample. This checks for glare along one short edge. At desk size the spacing of the sheets matters far more.
+
 ## Worked example · A hard line across a brass grip
 
 These three [winding head trials](star_glass/INVESTIGATION.md) use the same 7.8 mm field, light, camera, seed and 40 samples per pixel.
@@ -57,6 +79,14 @@ These three [winding head trials](star_glass/INVESTIGATION.md) use the same 7.8 
 | The highlight breaks partway up the grip. | With the same gilding, a denser profile rounds out the reflection. The surface still looks hammered. | Keep B’s geometry. Fine turning marks make the tool direction visible. |
 
 In the [wider instrument view](star_glass/plates/physics-detail-density.webp), the denser mesh did little for glare across the glass. That problem needed a separate [optics comparison](star_glass/PHYSICS.md).
+
+Now try the same diagnosis on the [outside of a brass shade](../inventory/index.html#item=reading-lamp&method=brass). A denser mesh worked on the grip. On the shade, [more triangles](reading_lamp/examples/reflector/index.html#test=mesh&time=dawn&view=part&cut=50) and [more bounces](../inventory/index.html#item=reading-lamp&method=rays) both left three bright bars. Keeping the same material and [smoothing the ribs](../inventory/index.html#item=reading-lamp&method=dome) brought the window back into one sweep. Before adding detail, trace one broad reflection. Does the shape turn it back towards the same light more than once?
+
+## Worked example · Lights inside glass
+
+Pick three landmarks at the [desk](../inventory/index.html#item=star-glass&method=figures). Find the numbered rim, a bead on the curved path and the small amber light behind it. Predict which one will hide another when the camera moves. Then [change sides](../inventory/index.html#item=star-glass&method=depth) without moving any parts or lights. Watch the amber point pass from above the path to below it. The front rim covers part of the blue figure.
+
+Use a [front view](star_glass/examples/orrery/plates/almanac-0615-off-centre.webp) for the final test. Can you still distinguish the three layers without the camera move? Check where a reflection competes with the last point in a figure. A useful overlap in one place can hide the design in another. When measuring depth, follow the centre of a light rather than a glint that moves across it. The [ray check](star_glass/examples/orrery/INVESTIGATION.md#can-the-light-positions-recover-actual-depth) accounts for both surfaces of the glass.
 
 ## Look up just enough
 
@@ -75,6 +105,8 @@ For a specific question such as why one opening at the spine was rejected, ask f
 Choose the relevant entry in `sections`. Pass its exact `id` as `section` with `guide` set to `section`. Open linked comparisons only when their evidence is useful. Normal object lists and the app skip the long notes.
 
 ## Leave a trail for the next study
+
+The [room runner](../edition/RENDERER.md) records the source files of each selected builder. Changing one of those files changes the room fingerprint. Keep an experiment separate while a comparison is rendering. To promote it, check the selected inputs, regenerate and verify the whole matching set, then review the resulting geometry, part map and image manifest together. A saved plate can still show the previous build even when a new builder passes a geometry check.
 
 Keep the practical check in the [review record](../inventory/reviews.json). Write the reusable steps in `AGENT-GUIDE.md`. In `INVESTIGATION.md`, add a separate `##` heading for each question. Record the first disappointing version while it is still available. Keep the decisive images and settings beside the study, including those for a rejected approach.
 

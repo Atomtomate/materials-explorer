@@ -1,0 +1,87 @@
+{
+  "id": "water",
+  "ready": true,
+  "status": "verified",
+  "title": "Under the tide gate",
+  "control": "Flat untinted dielectric boundary over the same submerged staircase. No bulk absorption or scattering.",
+  "field": "One sealed, rippled harbour with a shallow limestone flight, cobalt tesserae, submerged bubble plume and an 11.6 m channel.",
+  "held": "For each isolated pair the camera, crop, masonry, sun, sky, seed and device are fixed. The spring pair holds impact ripples and the striped witness fixed. The 25° fixture uses a different sky from the assembled harbour.",
+  "result": "Across 13 mosaic samples per tread, stone-to-rim contrast in still inlet water falls from 0.140 at 0.14 m depth to 0.059 at 0.93 m. Aeration raises luminance over the spring by 31.3% at fixed wave phase. At 3 m, the 450 nm transmission is 97.27% in pure water and 27.98% with river-mouth dissolved matter.",
+  "limits": "Field coefficients are art direction. Straight shadow transmission approximates incident light. The separate caustic test tracks displacement, with unreliable brightness overhead.",
+  "next": "Keep the registered turn and staff (4.20, 4.614, −0.35) m. Optional indigo returns improve the close view. The dock still shows two long edges and part of a third. The inward move lost 24 shared columns. See APPROACH.md for the decision, SMALT.md for the reversible facing and REGISTRATION.md for corrected image IDs.",
+  "plates": [
+    {
+      "label": "Clear · smooth interface",
+      "file": "plates/control.webp"
+    },
+    {
+      "label": "Pure water",
+      "file": "plates/pure.webp"
+    },
+    {
+      "label": "Dissolved colour",
+      "file": "plates/mouth.webp"
+    },
+    {
+      "label": "Loss only",
+      "file": "plates/loss.webp"
+    },
+    {
+      "label": "Inlet · still water",
+      "file": "plates/still.webp"
+    },
+    {
+      "label": "Dawn · tidal shelf",
+      "file": "plates/field.webp"
+    },
+    {
+      "label": "Dawn · +0.47 s",
+      "file": "plates/drift.webp"
+    },
+    {
+      "label": "Spring · no bubbles",
+      "file": "plates/quiet.webp"
+    },
+    {
+      "label": "Spring · aerated",
+      "file": "plates/spring.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pope & Fry (1997) · Table 3",
+      "url": "https://indico.nikhef.nl/event/5120/contributions/20059/attachments/7839/10911/PopeFry_AppOpt_1997.pdf#page=9",
+      "use": "Absorption of pure water at 22 °C."
+    },
+    {
+      "title": "Ambarwulan · Berau sampling, Table 3.1 and following paragraph",
+      "url": "https://ris.utwente.nl/ws/portalfiles/portal/313350827/wiwin.pdf#page=54",
+      "use": "Dissolved organic absorption and signed exponential slope at the river mouth."
+    },
+    {
+      "title": "Morel & Prieur (1977) · Table 1",
+      "url": "https://www.ldeo.columbia.edu/~ajit/Papers/Morel%26Prieur1977LO.pdf#page=5",
+      "use": "Molecular scattering coefficients for the clear natural-water comparison."
+    },
+    {
+      "title": "Bio-geo-optical modelling of natural waters",
+      "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1196352/full",
+      "use": "Exponential CDOM approximation with a 440 nm reference."
+    },
+    {
+      "title": "PBRT 4e · Transmittance",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Transmittance",
+      "use": "Direct path loss is exponential for a homogeneous medium."
+    },
+    {
+      "title": "Cycles · Shadow caustics",
+      "url": "https://docs.blender.org/manual/en/5.2/render/cycles/object_settings/object_data.html#caustics",
+      "use": "Geometric normals and omission of volumes in the caustic solve."
+    },
+    {
+      "title": "PBRT 4e · Specular reflection and transmission",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission",
+      "use": "Fresnel reflection and Snell refraction for the flat-surface path estimates."
+    }
+  ]
+}

@@ -7,27 +7,40 @@
   <link rel="stylesheet" href="../desk/fonts.css">
   <link rel="stylesheet" href="../home.css">
   <style>main{max-width:740px;margin:50px auto}h1{font-size:clamp(38px,6vw,60px)}h2{font-size:32px;margin-top:36px}main a{color:var(--gold);text-decoration:underline}details{padding:14px 0;border-top:1px solid var(--line)}summary{cursor:pointer}p,li{color:#d2ddd5}li+li{margin-top:12px}</style>
+  <link rel="stylesheet" href="../desk/navigation.css">
+  <script defer src="../desk/navigation.js"></script>
+  <script defer src="../desk/materials/studio/workspace.js"></script>
 </head>
 <body>
-<header><a class="brand" href="../index.html">Materials Explorer</a><nav><a href="../examples/constellate/index.html">Examples</a><a href="../desk/materials/studio/composer/guide.html">Cabinet guide</a></nav></header>
+<header id="mx-context" role="group"></header>
 <main>
 <p class="label">Getting started</p>
 <h1>Make your first design</h1>
 <p>Open an example, change one setting and see what happens. You can edit and save a design offline. A local renderer makes new images when there’s no matching preview.</p>
+<h2>Find an object or a scene</h2>
+<p>Open <a href="../desk/materials/studio/objects/index.html">Objects</a> to see the collection. Use the arrow beside <strong>Objects</strong> to jump straight to the reading lamp, the atlas or an editor. The row below the main bar shows the tools for your selection.</p>
+<p>Use the arrow beside <a href="../desk/materials/studio/scenes/index.html">Scenes</a> to pick <strong>The Star Glass</strong> or <strong>The Tide Gate</strong>. In the row below the scene names, choose <strong>Lightroom</strong> to change the light, <strong>Scene objects</strong> to inspect a part, or <strong>Notebook</strong> to follow an experiment. Changing the scene keeps the same view open.</p>
+<p>Search <strong>All pages</strong> with <kbd>Ctrl K</kbd> or <kbd>⌘ K</kbd>. Press Enter for the first result or Escape to close. The Materials Explorer name always leads home.</p>
 <h2>Try a finish</h2>
 <ol>
 <li>Open the <a href="../examples/constellate/index.html#cuff">wrist cuff</a>. Switch between brass and nickel. The buckles stay brass.</li>
 <li>Choose <strong>Open in editor</strong>. Select the gauge and change its finish. Use the lock beside a setting to keep it fixed.</li>
 <li>Choose <strong>Export → Save JSON</strong> to keep the editable design. Use <strong>Open</strong> to load it again.</li>
 </ol>
+<h2>Compare finishes</h2>
+<p>In <a href="../desk/materials/index.html">Light &amp; wear</a>, drag the light across either cabinet. Use the expand button beside a method to inspect it on its own. Switch methods in the row below the main bar to keep the light and wear fixed. Select <strong>Light &amp; wear</strong> to return to the original pair.</p>
 <h2>Find a technique</h2>
 <p>Open <a href="../desk/materials/studio/concepts/index.html">Concepts</a> and choose the change you want to see. If the brass looks too shiny, try <a href="../desk/materials/studio/concepts/index.html#concept=roughness">roughness</a>. Drag the divider or choose either finish to see the whole image. Follow a study link to try it or copy the prompt into a design brief. Entries marked <strong>Illustration</strong> show an effect with a drawing.</p>
+<h2>See how mist changes a light</h2>
+<p>Open <a href="../desk/materials/studio/concepts/transport/index.html#study=airlight">Mist and distance</a>. Drag the divider between clear air and mist. Watch the black face of the farthest marker brighten as its star becomes harder to see. Choose <strong>Meter</strong> to find the measured patches. The <a href="../desk/materials/studio/concepts/transport/index.html#view=table">study table</a> has 14 comparisons of air, glass, liquids and light.</p>
 <h2 id="mood">Change the hour</h2>
-<p>Open <a href="../desk/materials/studio/scenes/index.html">Scenes</a> and choose <strong>Midnight</strong>. Switch the reading lamp off. The paper darkens while the stars outside stay bright. <a href="../desk/materials/studio/scenes/index.html#time=00:00&amp;ref=00:00,off&amp;view=atlas">Drag the divider across the atlas</a> or use <strong>Inspect light</strong> to compare the same five patches of the room. All 18 times work offline.</p>
+<p>In <a href="../desk/materials/studio/scenes/index.html">The Star Glass</a>, open <strong>Lightroom</strong> and choose <strong>Midnight</strong>. Switch the reading lamp off. The paper darkens while the stars outside stay bright. <a href="../desk/materials/studio/scenes/index.html#time=00:00&amp;ref=00:00,off&amp;view=atlas">Drag the divider across the atlas</a> or use <strong>Inspect light</strong> to compare the same five patches of the room. All 18 times work offline.</p>
+<h2>Isolate a harbour light</h2>
+<p>Open <a href="../desk/materials/studio/scenes/tide_gate/index.html">The Tide Gate</a> and choose <strong>Night</strong>. Select <strong>Natural light</strong> to switch off all eight circuits. Choose <strong>Solo</strong>, then <strong>Channel buoys</strong>. Trace the three amber markers across the water. Choose <strong>All lights</strong> to bring the harbour back.</p>
 <h2 id="render">Make a new image</h2>
 <ol>
-<li>Open the installed Materials Explorer app. If you only have the website files, look for your operating system under <a href="https://github.com/Atomtomate/materials-explorer/releases">GitHub Releases</a>. A source archive provides offline previews. Preview builds are unsigned. Check the release checksums and operating system notes first.</li>
-<li>On the <a href="../index.html#renderer">home page</a> choose <strong>Enable local rendering</strong>. Check the size and confirm the download. You can keep editing while it installs.</li>
+<li>Open the desktop app. For the Windows x64 offline ZIP, extract the whole folder and launch <strong>Start Materials Explorer.cmd</strong>. If you only have website files, choose your platform on <a href="https://github.com/Atomtomate/materials-explorer/releases">GitHub Releases</a>. Previews are unsigned. Check the release checksums and operating system notes first.</li>
+<li>On the <a href="../index.html#renderer">home page</a> choose <strong>Enable local rendering</strong> and confirm setup. The offline ZIP includes the renderer. Other desktop builds download it once.</li>
 <li>Wait for <strong>Local renderer ready</strong>. Open the <a href="../desk/materials/studio/index.html">cabinet</a> and choose <strong>Render final</strong>. Use <strong>Export</strong> to save the image and design together.</li>
 </ol>
 <p>Rendering happens on your computer. Once setup finishes you can disconnect. The volume dial uses its own included images.</p>

@@ -10,6 +10,7 @@ const resolve=require('node:module').createRequire(path.join(root,composer,'pack
 const sharp=resolve('sharp');
 const {maps}=resolve('./prepare.cjs');
 const {sha}=resolve('./store.cjs');
+const {isStudyViewer}=resolve('./public-assets.cjs');
 const platform=process.platform+'-'+process.arch;
 // Git Bash's GNU tar interprets Windows drive letters as remote host names.
 const tar=process.platform==='win32'?path.join(process.env.SystemRoot,'System32','tar.exe'):'tar';
@@ -36,7 +37,7 @@ function inputFiles(){
     ...['bench','bench_light','check_cuff','placement','railway','render','window'].map(name=>'trial/'+name+'.py')
   ].map(file=>studio+'library/'+file));
   for(const name of placement)if(!files.includes(name))throw Error('Missing placement module '+name);
-  return files.filter(file=>file===studio+'scenes/trial/instrument.py'||placement.has(file)||/^(?:index\.html$|home\.css$|THIRD_PARTY\.md$|docs\/getting-started\.html$|assets\/|desk\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/)/.test(file)
+  return files.filter(file=>file===studio+'scenes/trial/instrument.py'||placement.has(file)||isStudyViewer(file)||/^(?:index\.html$|home\.css$|THIRD_PARTY\.md$|docs\/getting-started\.html$|assets\/|desk\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/)/.test(file)
     &&!/(?:^|\/)(?:\.|node_modules\/|qa\/|workstreams\/|trial\/|__pycache__\/)|(?:\.test\.|\/test_|\/AGENTS\.md|\/ROADMAP\.md)|\.(?:ps1|cmd|log|zip|blend|pyc)$/.test(file)
     &&!/(?:\/(?:bench-trial|scene-trial|bake[^/]*|compile|audit|pack|boards)\.(?:cjs|js|py))$/.test(file));
 }

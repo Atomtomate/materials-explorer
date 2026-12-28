@@ -81,9 +81,12 @@ test('same composition across editor, CLI, loopback and MCP',async()=>{
   const held=await parity('lock',{spec:dark,locks:['mood.lamp','mood.time']});
   assert.equal(new URL((await parity('link',{spec:held})).url).hash,'#time=00:00&lock=time,lamp');
   const blocked=await parity('patch',{spec:held,changes:{'mood.time':'12:00'}},'LOCKED');
-  assert.equal(blocked.path,'/mood.time');
-  const inherit=await parity('patch',{spec:M.lock(dark,'mood.lamp',true),changes:{'mood.time':'12:00'}},'LOCKED');
-  assert.equal(inherit.path,'/mood.lamp');
+  assert.equal(blocked.path,'/mood/time');
+  const auto=M.lock(dark,'mood.lamp',true);
+  const inherit=await parity('patch',{spec:auto,changes:{'mood.time':'12:00'}},'LOCKED');
+  assert.equal(inherit.path,'/mood/lamp');
+  for(const [doc,issue,expected] of [[held,blocked,'00:00'],[auto,inherit,'auto']])
+    assert.equal(issue.path.slice(1).split('/').reduce((value,k)=>value[k],doc),expected);
   const variations=await parity('sweep',{spec:dark,axes:['mood.time','mood.lamp']});
   assert.equal(variations.length,54);
   assert.equal(new Set(variations.map(d=>M.resolve(d).frame)).size,36);

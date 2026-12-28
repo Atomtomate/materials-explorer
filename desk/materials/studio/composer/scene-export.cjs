@@ -38,7 +38,7 @@ function createExporter({
     const changes=Object.fromEntries(I.keys.filter(k=>I.catalog.axes[k].group==='Surface').map(k=>[k,spec.values[k]]));
     return {'design.json':json(spec),'recipe.json':json(I.recipe(recipeName,changes))};
   }
-  function readme(settings){
+  function readme(settings,legacy=false){
     const {quality,width,views}=settings;
     const options=JSON.stringify({quality,width,...(views?{views}:{})});
     return [
@@ -48,7 +48,8 @@ function createExporter({
       '~~~powershell',
       'node verify.cjs '+filename+'.zip',
       'node cli.cjs resolve design.json',
-      "node cli.cjs export design.json '"+options+"' --out repeat.zip",
+      legacy?"node cli.cjs export design.json '"+options+"' --out repeat.zip":
+        "'"+options+"' | node cli.cjs export design.json - --out repeat.zip",
       '~~~','',
       'The manifest records resolved values, sources, the pose, the complete light recipe and surface inputs. Every view is a separate 2:1 WebP. Lettering is part of the 3D geometry. The 96 × 48 output is a lossless reduction of a 900 × 450 frame.','',
       'Paths in provenance are relative to the Studio directory. Recipe comparison renders and material maps stay in the local library. The source hashes identify the renderer and its inputs. A new render on other hardware or with other dependencies can give different pixels.',''
@@ -77,6 +78,9 @@ function createExporter({
     signal.throwIfAborted();
     const work=plan(input,options);
     const {resolved,settings,frameSettings,names,specs}=work;
+    // New packages always name their views. Verification keeps the original
+    // settings of early v1 packages that omitted the current view.
+    settings.views=names;
     const hashes=Object.fromEntries(code.map(file=>[file,source(file)]));
     const zip=new JSZip();
     const add=(name,data)=>zip.file(name,data,{date:stamp,createFolders:false,compression:'STORE'});
@@ -108,8 +112,8 @@ function createExporter({
 
   // verify.cjs validates ZIP structure, lengths and CRCs first. Locally inspected
   // paths here come exclusively from the known project inputs above.
-  async function verify({data,files,design,parse,check,shape,inspectImage}){
-    const doc=parse(files.get('manifest.json'));
+  async function verify({data,files,design,parse,check,shape,inspectImage,checkReadme}){
+    const doc=parse(files.get('manifest.json'),'manifest.json');
     const work=plan(design,doc?.settings);
     const {resolved,settings,frameSettings,specs,names}=work;
     const {spec}=resolved;
@@ -117,7 +121,6 @@ function createExporter({
     check(same([...files.keys()],['design.json','recipe.json',...names.map(n=>'views/'+n+'.webp'),
       'manifest.json','README.md']),'entry order','ENTRY');
     for(const [name,text] of Object.entries(inputs))check(files.get(name).equals(Buffer.from(text)),name,'DIGEST');
-    check(files.get('README.md').equals(Buffer.from(readme(settings))),'README.md');
     check(Array.isArray(doc.views)&&doc.views.length===names.length,'view count');
     const {renderer,provenance:p}=doc;
     const local={changed:[],missing:[],skipped:[]};
@@ -132,6 +135,7 @@ function createExporter({
       }
     }
     compare(p?.code,code,'provenance/code');
+    checkReadme(files,settings,readme,local,'composer/scene-export.cjs');
     compare(renderer?.files,R.inputs,'renderer/files');
     const current=R.build(renderer);
     shape(renderer,Object.keys(current),'renderer');

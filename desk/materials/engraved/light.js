@@ -20,7 +20,11 @@ addEventListener('message',e=>{
  if(Number.isFinite(aged))wear=clamp(aged);
  schedule();
 });
-const follow=e=>{lamp=[clamp(e.clientX/innerWidth),clamp(e.clientY/innerHeight)];schedule()};
+const follow=e=>{
+ const box=canvas.getBoundingClientRect();
+ lamp=[clamp((e.clientX-box.left)/box.width),clamp((e.clientY-box.top)/box.height)];
+ schedule();
+};
 canvas.addEventListener('pointermove',follow);canvas.addEventListener('pointerdown',follow);
 
 function pass(images,w){

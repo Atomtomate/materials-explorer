@@ -68,6 +68,9 @@ function suite({
     return {dir,where,ref,plan,task,guide,png,report,evidence,fixed,frame};
   }
   function verifyModel(job,record){
+    const saved=record.plan?.threads;
+    if(Number.isInteger(saved)&&saved>=1&&saved<=8)
+      assert.equal(job.plan.threads,saved,'Different thread count in '+job.frame+'. Use --threads '+saved+' to match the saved render.');
     assert.deepEqual(record.plan,job.plan,'Different profile or scene in '+job.frame);
     assert.deepEqual(record.pass.fixed,job.fixed,'A subject moved at '+job.frame);
     assert.deepEqual(record.pass.studyDefaults,job.ref.record.studyDefaults);

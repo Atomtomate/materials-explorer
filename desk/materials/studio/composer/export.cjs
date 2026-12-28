@@ -35,7 +35,7 @@ function provenance(values) {
   };
 }
 
-function readme(settings) {
+function readme(settings,legacy=false) {
   const {quality,width,views}=settings;
   const options=JSON.stringify({quality,width,views});
   return [
@@ -44,7 +44,8 @@ function readme(settings) {
     '## Reproduce the package','',
     'Extract design.json and place it in the studio composer directory. Use the same renderer, source files, material maps and fonts. From that directory run','',
     '~~~powershell',
-    "node cli.cjs export design.json '"+options+"' --out repeat.zip",
+    legacy?"node cli.cjs export design.json '"+options+"' --out repeat.zip":
+      "'"+options+"' | node cli.cjs export design.json - --out repeat.zip",
     '~~~','',
     'The manifest records the effective values, cameras, label placements and SHA-256 digests. Each view changes only scene.view. The raw digest covers the image before lettering. The image digest covers the WebP included here.','',
     'Lettering uses the bundled Latin EB Garamond font. Non-Latin glyphs use system fallback fonts and can vary across computers. See ../../../assets/fonts/eb-garamond.LICENSE.txt for the bundled font license.','',
@@ -57,10 +58,10 @@ async function bundle(input,settings,signal,notify=()=>{}) {
   const {spec,values,sources}=C.resolve(input);
   // Only named camera views can become archive entries. Validate every view
   // (including lock effects) before asking the renderer for the first frame.
-  const normalized=Studio.settings({quality:settings.quality,width:settings.width,
-    ...(settings.views===undefined?{}:{views:settings.views})});
   const current=values['scene.view'];
-  const {views:names=[current],...frameSettings}=normalized;
+  const normalized=Studio.settings({quality:settings.quality,width:settings.width,
+    views:settings.views===undefined?[current]:settings.views});
+  const {views:names,...frameSettings}=normalized;
   const specs=names.map(view=>view===current?spec:C.patch(spec,{'scene.view':view}));
   const changes=Object.fromEntries(C.keys.filter(k=>C.catalog.axes[k].group==='Surface')
     .map(k=>[k,spec.values[k]]));
@@ -102,4 +103,4 @@ async function bundle(input,settings,signal,notify=()=>{}) {
   return {...save(data,'zip'),model:spec.model,key:digest(manifest),settings:normalized,cached,
     views:views.map(({view,file,sha256,rawSha256})=>({view,file,sha256,rawSha256}))};
 }
-module.exports={bundle};
+module.exports={bundle,readme};

@@ -38,15 +38,31 @@ const spec=((placement||room)?z.discriminatedUnion('model',[cabinetSpec,...scene
 // Keep the editing fields discoverable in a single object. Where a path occurs
 // in multiple catalogs, accept their union and check the selected model in
 // the shared engine. The schema tool publishes the full per-model contract.
-function fieldSchema(a) {
-  let field=a.options?z.literal(a.options.map(o=>o.value)):a.type==='string'?z.string():
-    (a.type==='integer'?z.int():z.number()).min(a.min).max(a.max).multipleOf(a.step);
+function fieldSchema(a,published) {
+  let field,description=a.description;
+  if(a.options)field=z.literal(a.options.map(o=>o.value));
+  else if(a.type==='string')field=z.string();
+  else {
+    field=(a.type==='integer'?z.int():z.number()).min(a.min).max(a.max);
+    if(Number.isInteger(a.step))field=field.multipleOf(a.step);
+    else {
+      // Avoid floating multipleOf in clients. Publish the exact stops once
+      // via schema, and enforce them here without repeating them in each tool.
+      description+=' Step '+a.step+' from '+a.min+'.';
+      field=field.refine(value=>published.enum.includes(value));
+    }
+  }
   if(a.inherits) field=field.nullable();
-  return field.describe(a.description);
+  return field.describe(description);
 }
 const paths=[...new Set(engines.flatMap(e=>e.keys))];
 const fields=z.strictObject(Object.fromEntries(paths.map(k=>{
-  const choices=engines.filter(e=>e.keys.includes(k)).map(e=>fieldSchema(e.catalog.axes[k]));
+  const distinct=new Map();
+  for(const e of engines)if(e.keys.includes(k)) {
+    const axis=e.catalog.axes[k];
+    distinct.set(JSON.stringify(axis),fieldSchema(axis,e.schema.properties.values.properties[k]));
+  }
+  const choices=[...distinct.values()];
   return [k,(choices.length===1?choices[0]:z.union(choices)).optional()];
 })));
 const views=[...new Set(engines.flatMap(e=>e.catalog.axes['scene.view'].options.map(o=>o.value)))];
@@ -86,13 +102,16 @@ if(room){
 const guide=api.concepts;
 if(room?.inventory){
   const {limits}=room.inventory;
-  const {groups,atelier}=room.inventory.index();
+  const {groups,atelier,observatory}=room.inventory.index();
+  const stages=[atelier,observatory].filter(Boolean);
+  const editions=stages.map(s=>s.edition);
   const score=z.int().min(1).max(5);
   const text=z.string().min(1).max(limits.text);
   parameters.objects=z.strictObject({
-    ...(atelier?{
-      edition:z.literal('atelier').optional().describe('Read the staged Atelier table with provisional scores. Omit for the original room and its reviews.'),
-      status:z.enum(atelier.statuses).optional().describe('Atelier table only. Filter by one exact status.')
+    ...(stages.length?{
+      edition:(editions.length===1?z.literal(editions[0]):z.enum(editions)).optional()
+        .describe('Read a staged object table with provisional scores. Omit for the original room and its reviews.'),
+      status:z.enum([...new Set(stages.flatMap(s=>s.statuses))]).optional().describe('Staged tables only. Filter by one exact status.')
     }:{}),
     id:z.string().optional().describe('Use without list filters for evidence, native part names and a link to this item.'),
     guide:z.enum(['recipe','index','section']).optional().describe('Request the building recipe, list investigation topics, or read one topic on demand. Requires id in the original register.'),
@@ -101,8 +120,8 @@ if(room?.inventory){
     q:text.optional().describe('Search IDs, names, roles and parts.'),
     part:text.optional().describe('Match the owner of one exact native part name in the selected room.'),
     ...(room.inventory.edition?{revisedPart:text.optional().describe('Match one exact native part name in the revised room.')} : {}),
-    group:z.enum([...new Set([...groups,...(atelier?.groups??[])])]).optional(),
-    minImportance:score.optional(),maxDetail:score.optional().describe('Maximum verified detail in the original register or provisional detail for Atelier.'),
+    group:z.enum([...new Set([...groups,...stages.flatMap(s=>s.groups)])]).optional(),
+    minImportance:score.optional(),maxDetail:score.optional().describe('Maximum verified detail in the original register or provisional detail for a staged room.'),
     underTarget:z.boolean().optional(),reviewed:z.boolean().optional().describe('Original register only. True selects accepted reviews.'),
     offset:z.int().min(0).optional(),limit:z.int().min(1).max(limits.limit).optional()
   }).describe('Read-only '+room.model+' object register. Set offset to nextOffset until null.');
@@ -113,7 +132,7 @@ if(guide) {
     task:z.string().min(1).max(limits.task).optional().describe('Start with a short English description of the desired effects or problems. Returns a combined brief, checks and related techniques.'),
     ids:z.array(z.string()).min(1).max(limits.limit).optional().describe('Combine exactly these distinct concept IDs in order, preserving the design constraints.'),
     id:z.string().optional().describe('Inspect one ID, including its worked examples, comparison, prompt and sources.'),
-    q:z.string().min(1).max(limits.q).optional().describe('Literal library search for a term, effect or field path.'),
+    q:z.string().min(1).max(limits.q).optional().describe('Search for a term, effect or field path. Ranked suggestions set suggested to true and list matched cues on each item.'),
     group:z.enum(Object.keys(index.groups)).optional(),
     collection:z.enum(Object.keys(index.collections)).optional(),
     limit:z.int().min(1).max(limits.limit).optional().describe('Maximum matches. Tasks default to four, browsing to all.'),
@@ -148,6 +167,7 @@ function registerConcepts(server) {
   }
 }
 
+const refused=Symbol('invalid tool arguments');
 function inputSchema(name,params) {
   const shape={};
   for(const [key,required] of Object.entries(params)) {
@@ -156,7 +176,42 @@ function inputSchema(name,params) {
       schema=options.extend({views:z.array(z.enum(views)).min(1).optional()});
     shape[key]=required?schema:schema.optional();
   }
-  return z.strictObject(shape);
+  // Keep the SDK's strict Zod validation and published input schema. The SDK
+  // normally flattens validation issues into text before the handler runs.
+  // Carry failures to the handler as a marker a JSON client cannot supply.
+  const schema=z.strictObject(shape)['~standard'];
+  return {'~standard':{...schema,async validate(input){
+    const result=await schema.validate(input);
+    if(!result.issues?.length)return result;
+    return {value:{[refused]:{input,issue:result.issues[0]}}};
+  }}};
+}
+async function explainRefusal(name,{input,issue}) {
+  const {spec,options}=input;
+  const model=spec?.model;
+  const job=name==='render'||name==='export';
+  // Only fully formed envelopes for supported models could reach the job
+  // queue. Ask its validation stage alone. Malformed envelopes and commands
+  // unsupported by a room or placement are rejected by the dispatcher.
+  const checkJob=job&&Object.hasOwn(input,'spec')&&
+    Object.keys(input).every(k=>Object.hasOwn(api.methods[name].params,k))&&
+    !(room&&model===room.model)&&!(placement&&model===placement.model&&name==='export');
+  try {
+    if(checkJob) {
+      if(model!=null)api.engine(model);
+      const {default:jobs}=await import('./jobs.cjs');
+      jobs.prepare(name,spec,options);
+    } else {
+      // Status validates the same ID as cancel without changing the job.
+      await api.execute(name==='cancel'?'status':name,input);
+    }
+  } catch(error) {
+    if(error?.issue)return api.issue(error);
+  }
+  // If the SDK has a tighter constraint than the engine, still refuse it.
+  const keys=[...issue.path,...(issue.keys||[]).slice(0,1)];
+  const path=keys.map(key=>'/'+String(key).replace(/~/g,'~0').replace(/\//g,'~1')).join('');
+  return {code:'INVALID_VALUE',path,message:issue.message,...(issue.values?{allowed:issue.values}:{})};
 }
 function response(data,isError=false) {
   return {content:[{type:'text',text:JSON.stringify(data)}],structuredContent:data,isError};
@@ -183,6 +238,7 @@ serveStdio(()=>{
       annotations:{readOnlyHint,destructiveHint:name==='cancel',openWorldHint:false}
     },async input=>{
       try {
+        if(input[refused])return response({error:await explainRefusal(name,input[refused])},true);
         const result=await api.execute(name,input);
         if(name==='sweep') return response({specs:result});
         if(name==='references') return response({references:result});
@@ -198,6 +254,6 @@ serveStdio(()=>{
     });
   }
   return server;
-});
+},{onerror:error=>process.stderr.write(error.message+'\n')});
 process.stdin.once('end',api.shutdown);
 process.stdin.once('close',api.shutdown);

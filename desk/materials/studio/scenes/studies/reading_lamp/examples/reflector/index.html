@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Trace window reflections over a hand-spun reading lamp. Compare registered Cycles renders and inspect a section through its brass shade and opal cover.">
+  <title>The turned shade · Reading lamp · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../../../fonts.css">
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="../../../../../../../navigation.css">
+  <script defer src="../../../../../../../navigation.js"></script>
+  <script defer src="../../../../../workspace.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="evidence/section.js"></script>
+  <script defer src="drawing.js"></script>
+  <script defer src="evidence/rays.js"></script>
+  <script defer src="plot.js"></script>
+  <script defer src="evidence/windows.js"></script>
+  <script defer src="panels.js"></script>
+  <script defer src="evidence/returns.js"></script>
+  <script defer src="evidence/sweep.js"></script>
+  <script defer src="bend.js"></script>
+  <script defer src="evidence/passes.js"></script>
+  <script defer src="passes.js"></script>
+  <script defer src="evidence/beam.js"></script>
+  <script defer src="viewer.js" onerror="document.documentElement.classList.add('no-comparison')"></script>
+  <script defer src="../../../../inventory/study-return.js" data-item="reading-lamp"></script>
+</head>
+<body>
+  <svg aria-hidden="true" focusable="false" class="icons">
+    <symbol id="rose" viewBox="0 0 42 42">
+      <circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/>
+      <path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/>
+    </symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><path d="M12 3v18m-5-5-4-4 4-4m10 8 4-4-4-4"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5m-11 0h11v11"/></symbol>
+    <symbol id="day" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4.3"/><path d="M12 2v3M5 5l2 2M2 12h3M5 19l2-2m5 5v-3m7 0-2-2m5-5h-3m0-7-2 2"/>
+    </symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 10 11Z"/></symbol>
+  </svg>
+  <header id="mx-context" role="group">
+    <a data-mx-link="roomObjects" class="inventory" href="../../../../inventory/index.html">Room objects</a>
+  </header>
+  <main class="width">
+    <div class="mast">
+      <div>
+        <p class="eyebrow">03 &nbsp; / &nbsp; Writing table &nbsp; · &nbsp; Reading lamp</p>
+        <h1>The turned shade</h1>
+      </div>
+      <p class="lead">Follow the window across the brass. Drag the divider to compare the same view at the same time of day.</p>
+    </div>
+    <noscript>Open the <a href="INVESTIGATION.md">illustrated record</a> or enable JavaScript to compare renders.</noscript>
+    <div id="no-comparison" role="status">
+      <p>The turned shade comparison is missing from this copy.</p>
+      <a href="../../index.html#view=shade&amp;ref=unbanded&amp;frame=atlas">Compare the banded and plain shades in Reading lamp →</a>
+    </div>
+    <div class="lab">
+      <section id="window" aria-label="Matched native images">
+        <div class="bar">
+          <div class="group" id="view" role="group" aria-label="Camera"></div>
+          <div class="group" id="time" role="group" aria-label="Time of day">
+            <button type="button" value="dawn"><svg aria-hidden="true"><use href="#day"/></svg>Dawn</button>
+            <button type="button" value="night"><svg aria-hidden="true"><use href="#moon"/></svg>Night</button>
+          </div>
+        </div>
+        <figure>
+          <div class="frame" id="frame" aria-busy="true">
+            <div class="photo"></div>
+            <span class="line"><i><svg aria-hidden="true"><use href="#compare"/></svg></i></span>
+            <input id="cut" type="range" min="0" max="100" step="1" value="42" aria-label="Share of first image on the left">
+            <div class="tags" aria-hidden="true"><span></span><span></span></div>
+          </div>
+          <figcaption class="bar">
+            <div class="group" id="side" role="group" aria-label="Image side">
+              <button type="button" value="100">First</button>
+              <button type="button" value="50"><svg aria-hidden="true"><use href="#compare"/></svg>Compare</button>
+              <button type="button" value="0">Trial</button>
+            </div>
+            <button class="link" id="enlarge" type="button" aria-haspopup="dialog">
+              <svg aria-hidden="true"><use href="#open"/></svg>Full frame
+            </button>
+          </figcaption>
+        </figure>
+        <div class="meta" id="setup"></div>
+        <p role="status" id="message"></p>
+      </section>
+      <aside aria-labelledby="question">
+        <div class="selector">
+          <label for="test" class="eyebrow">Choose a comparison</label>
+          <select id="test"></select>
+        </div>
+        <article aria-live="polite">
+          <h2 id="question"></h2>
+          <p id="result"></p>
+          <dl id="readout"></dl>
+          <p id="cue"></p>
+          <a id="notes" class="link">Open trial notes<svg aria-hidden="true"><use href="#up"/></svg></a>
+        </article>
+      </aside>
+    </div>
+    <section class="section" aria-labelledby="angles-title">
+      <div class="bar">
+        <div>
+          <p class="eyebrow">Across the front 120°</p>
+          <h2 id="angles-title">Where does the reflection turn back?</h2>
+        </div>
+        <div class="group" id="ring" role="group" aria-label="Height on the brass in millimetres">
+          <button type="button" value="7.5">7.5</button>
+          <button type="button" value="11">11</button>
+          <button type="button" value="15">15</button>
+          <button type="button" value="19">19</button>
+          <button type="button" value="22.5">22.5 mm</button>
+        </div>
+      </div>
+      <div class="lab">
+        <figure class="technical">
+          <div id="chart"></div>
+          <figcaption><span>Position around the shoulder</span><span id="azimuth"></span></figcaption>
+          <div id="incidence" hidden>
+            <div class="pair"><div class="sample"></div><div class="sample"></div></div>
+            <div class="bar">
+              <ul class="legend lights"><li>Broad sky light</li><li>Narrow light</li></ul>
+              <button type="button" aria-pressed="true" id="overlay">Hide paths</button>
+            </div>
+          </div>
+        </figure>
+        <div class="key">
+          <div id="trace" class="group" role="group" aria-label="Compare the reflection with the old die">
+            <button type="button" value="dense">More faces</button>
+            <button type="button" value="plain">Smooth die</button>
+            <button type="button" value="reed">Fine ribs</button>
+          </div>
+          <h3 id="turns"></h3>
+          <p id="reversals"></p>
+          <p id="hit-count" class="muted" hidden></p>
+          <ul class="legend graph"><li>Original</li><li id="treatment"></li></ul>
+          <p class="muted">The plot uses mirror directions from the evaluated mesh. Coloured tracks on the dawn photographs mark direct paths to two room lights before a surface blocks the ray. Both tests omit grain, roughness and intensity.</p>
+        </div>
+      </div>
+      <details id="bend" hidden>
+        <summary>Trace the narrow light up the shoulder</summary>
+        <div class="lab">
+          <div class="technical">
+            <div class="pair"><div class="sample"></div><div class="sample"></div></div>
+            <div class="bar">
+              <select id="curve-view" aria-label="Left shoulder profile">
+                <option value="faircovehand">Fair curve</option>
+                <option value="cut">First satin</option>
+              </select>
+              <button type="button" aria-pressed="true" id="path-view">Hide centreline</button>
+            </div>
+          </div>
+          <div class="key">
+            <h3 id="bend-value"></h3>
+            <p>The dot marks the height on the lamp where the reflected strip reaches farthest to the right in the picture. The forming tool now turns closer to the enamel band.</p>
+            <p class="muted">Each sample bisects the direct paths to the same narrow panel on one ring of the metal. This line predicts the direction of a reflection. The grain and lacquer spread it across a wider patch.</p>
+          </div>
+        </div>
+      </details>
+      <details id="passes" hidden>
+        <summary>Follow one reflection through the denoiser</summary>
+        <div class="lab">
+          <figure class="technical">
+            <div class="bar">
+              <div id="pass-object" class="group" role="group" aria-label="Shade profile">
+                <button type="button" value="fitting">Second fitting</button>
+                <button type="button" value="new">Convex brass</button>
+              </div>
+              <div id="pass-hour" class="group" role="group" aria-label="Hour of exposure">
+                <button type="button" value="dawn">Dawn</button>
+                <button type="button" value="night">Night</button>
+              </div>
+            </div>
+            <a id="stage-photo" aria-busy="false" aria-label="Open the selected 966 by 417 pixel crop"></a>
+            <figcaption>
+              <span id="stage-description"></span>
+              <span>18× room &nbsp; / &nbsp; 56 samples &nbsp; / &nbsp; AgX</span>
+            </figcaption>
+          </figure>
+          <div class="key">
+            <div id="pass-level" class="group" role="group" aria-label="Render pass">
+              <button type="button" value="noisy">Noisy</button>
+              <button type="button" value="clean">Denoised</button>
+              <button type="button" value="glow">Glow</button>
+            </div>
+            <h3 id="stage-title"></h3>
+            <p id="stage-note"></p>
+            <dl id="stage-stats">
+              <div><dt>Local contrast</dt><dd id="stage-change"></dd></div>
+              <div><dt>Change after denoising</dt><dd id="stage-filter"></dd></div>
+              <div><dt>Change after glow</dt><dd id="stage-glow"></dd></div>
+            </dl>
+            <p class="muted">Each change is the mean absolute difference from the preceding pass. Local contrast compares a pixel with its four neighbours. Noise contributes to this number.</p>
+            <a id="stage-data" class="link">Read the crop measurements ↗</a>
+          </div>
+        </div>
+      </details>
+    </section>
+    <section class="section" aria-labelledby="section-title">
+      <div class="bar">
+        <div>
+          <p class="eyebrow">Through both axes</p>
+          <h2 id="section-title">Inside the lamp</h2>
+        </div>
+        <div class="group" id="focus" role="group" aria-label="Section detail">
+          <button type="button" value="all">Assembly</button>
+          <button type="button" value="lip">Hem</button>
+          <button type="button" value="neck">Collar</button>
+          <button type="button" value="lamp">Lamp</button>
+          <button type="button" value="land">Seat</button>
+        </div>
+      </div>
+      <div class="lab">
+        <figure class="technical">
+          <div id="diagram"></div>
+          <figcaption><span>Cut through evaluated meshes</span><span id="ruler"></span></figcaption>
+        </figure>
+        <div class="key">
+          <div id="die" class="group" role="group" aria-label="Section version">
+            <button type="button" value="fitting">Second fitting</button>
+            <button type="button" value="new">New head</button>
+          </div>
+          <h3 id="measure"></h3>
+          <p id="construction"></p>
+          <ul class="legend">
+            <li>Brass</li><li>Liner</li><li>Opal glass</li><li>Source</li>
+          </ul>
+          <p class="muted">Colours identify the parts. The drawing omits the decorative stars, the arm and the upper socket trim.</p>
+        </div>
+      </div>
+    </section>
+    <section id="beam" class="section" aria-labelledby="beam-title">
+      <div class="bar">
+        <div><p class="eyebrow">The same sky at midnight</p><h2 id="beam-title">On the page</h2></div>
+        <div class="group" id="pose" role="group" aria-label="Angle">
+          <button type="button" value="raised">−12°</button>
+          <button type="button" value="atlas">0°</button>
+          <button type="button" value="lowered">+12°</button>
+        </div>
+      </div>
+      <div class="lab">
+        <a class="beam-photo" id="exposure" target="_blank" rel="noopener" title="Open the native image without the marker"><img id="paper" alt="The book under the lamp"><span id="spot" aria-hidden="true"></span></a>
+        <div class="key">
+          <div class="group" id="beam-die" role="group" aria-label="Lamp at the book">
+            <button type="button" value="fitting" title="For comparison at the neutral angle">Second fitting</button>
+            <button type="button" value="new">Spun bell</button>
+          </div>
+          <div class="group" id="power" role="group" aria-label="Reading lamp">
+            <button type="button" value="dark">Off</button>
+            <button type="button" value="night">On</button>
+          </div>
+          <div aria-live="polite"><h3 id="target"></h3><p id="gain"></p></div>
+          <p class="muted">The circle marks the centre ray on the printed page. Choose 0° to compare the two shades from above. Open the image to remove the marker.</p>
+          <div class="beam-actions">
+            <a id="source-settings" class="link" download>Save settings <svg aria-hidden="true"><use href="#up"/></svg></a>
+            <a id="recipe" class="link">Lamp recipe <svg aria-hidden="true"><use href="#up"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <a href="../../../../inventory/index.html">Room objects</a>
+      <a href="../../fitting.html">Second fitting</a>
+      <a href="README.md">Reproduce the study</a><a href="AGENT-GUIDE.md">Build guide</a>
+      <a href="INVESTIGATION.md">Investigation</a><a href="evidence/rays.js">Reflection traces</a>
+    </footer>
+  </main>
+  <dialog id="large" aria-label="Full resolution comparison">
+    <div class="bar">
+      <div class="group" id="zoom-side" role="group" aria-label="View a complete plate">
+        <button type="button" value="left">First</button>
+        <button type="button" value="right">Trial</button>
+      </div>
+      <label>Width <select id="size">
+        <option value="fit">Fit</option><option value="native">100%</option>
+        <option value="894">894 px</option><option value="560">560 px</option>
+        <option value="390">390 px</option><option value="360">360 px</option>
+        <option value="240">240 px</option>
+      </select></label>
+      <button id="exit" type="button" aria-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="film"><img alt="" id="zoom"></div>
+    <div class="bar"><span id="title"></span><a id="native" class="link" target="_blank" rel="noopener">Open image<svg aria-hidden="true"><use href="#up"/></svg></a></div>
+  </dialog>
+</body>
+</html>

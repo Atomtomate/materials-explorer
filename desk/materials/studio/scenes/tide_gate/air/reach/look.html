@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sea smoke · The Tide Gate · Materials Explorer</title>
+<link rel="stylesheet" href="../../../../../../navigation.css">
+<script defer src="../../../../../../navigation.js"></script>
+<script defer src="../../../../workspace.js"></script>
+<style>
+:root{color-scheme:dark;--base:#0a151e;--ink:#f2eee3;--pale:#b9cbce;--line:#364956;--gold:#e4c185;--aqua:#a6e2eb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{width:min(984px,calc(100% - 44px));margin:28px auto 44px}
+header,nav,.line,figcaption,.controls,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eyebrow,small,footer,select,button,figcaption,p{font-size:13px}
+.eyebrow{letter-spacing:.16em;color:var(--gold);font-size:11px;text-transform:uppercase;font-weight:650}
+h1{font:normal clamp(31px,5vw,47px)/1.07 Georgia,serif;letter-spacing:-.025em;margin:.1em 0 .18em}
+a{color:var(--aqua);text-underline-offset:.2em}
+nav{margin:16px 0;justify-content:flex-start;gap:28px;border-bottom:1px solid var(--line)}
+nav button{padding:9px 0;background:none;color:var(--pale);border:0;border-bottom:2px solid transparent;border-radius:0;font:500 15px system-ui}
+nav button[aria-pressed=true]{color:var(--gold);border-color:currentColor}
+button,select{cursor:pointer;background:#132734;color:var(--ink);padding:.55em .85em;border:1px solid #435866;border-radius:5px}
+button:hover,select:hover{border-color:var(--pale);color:white}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.controls{justify-content:flex-start;gap:14px}
+label,button,select{font-family:inherit}
+label{display:flex;gap:8px;align-items:center;color:var(--pale);font-size:13px}
+input{accent-color:var(--gold)}
+p,small,footer{color:var(--pale)}
+#hint{margin:12px 0 15px;max-width:90ch}
+#frames{display:flex;align-items:center;margin-bottom:12px}
+#frames button{border-radius:0;min-width:40px}
+#frames button:first-child{border-radius:5px 0 0 5px}
+#frames button:last-child{border-radius:0 5px 5px 0}
+#frames button+button{border-left:0}
+#frames button[aria-pressed=true]{color:var(--base);background:var(--gold);border-color:var(--gold)}
+#frames button:focus-visible{position:relative;z-index:1}
+#frames small{margin-left:12px}
+#pair{display:grid;grid-template-columns:1fr;gap:15px}
+figure{margin:0;min-width:0}
+figcaption{font-variant-numeric:tabular-nums;padding-bottom:7px;column-gap:4px;row-gap:2px}
+figcaption b{font-weight:550;color:var(--ink);font-size:15px}
+figcaption span{color:var(--pale);text-wrap:balance}
+.print{position:relative;background:#14232e;aspect-ratio:984/294}
+img,svg{display:block;width:100%;height:100%}
+img{object-fit:contain}
+svg{position:absolute;inset:0;pointer-events:none}
+.detail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
+.detail .print{aspect-ratio:336/256}
+.detail h3{margin:0 0 5px;color:var(--pale);font-weight:450;font-size:13px}
+.detail img{image-rendering:pixelated}
+.detail p{margin:6px 0;font-variant-numeric:tabular-nums}
+#pair.scope{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#pair.scope.solo{grid-template-columns:1fr;max-width:481px;margin:auto}
+#pair.scope .print{aspect-ratio:336/256}
+#pair.shore .print{aspect-ratio:252/198}
+#pair.scope img{image-rendering:pixelated}
+#pair.scope.shore img{image-rendering:auto}
+#pair.shore.native{max-width:526px;margin-inline:auto}
+#pair.shore.native .print{max-width:252px;margin-inline:auto}
+#pair.shore.native.solo{max-width:252px}
+#pair.closer{max-width:720px;margin-inline:auto}
+#pair.closer .print{aspect-ratio:360/204;overflow:hidden}
+/* Same full-resolution source with both image and meter overlay clipped
+   to full-gate [1152,330,1512,534]. No re-render or tone change. */
+#pair.closer img,#pair.closer svg{
+ position:absolute;inset:auto;left:calc(-100% * 624 / 360);top:calc(-100% * 30 / 204);
+ width:calc(100% * 984 / 360);height:calc(100% * 294 / 204)
+}
+#pair.scope figcaption{display:grid}
+footer{border-top:1px solid var(--line);padding-top:12px;margin-top:18px}
+#key{color:var(--gold)}
+#status{color:#ffc59e}
+[hidden]{display:none!important}
+@media(max-width:680px){
+ main{width:calc(100% - 28px);margin-top:16px}
+ .controls{gap:9px}
+ .detail{gap:10px}
+ nav{gap:17px}
+ figcaption span{font-size:12px}
+ select,button{padding:.44em .52em}
+}
+@media(max-width:520px){.detail,#pair.scope{grid-template-columns:1fr}}
+</style>
+<script src="readings.js"></script>
+<script src="angles/readings.js"></script>
+<script src="shore/readings.js"></script>
+<script src="trials/readings.js"></script>
+<script src="transfer/readings.js"></script>
+</head>
+<body>
+<header id="mx-context" role="group">
+  <a data-mx-link="harbourBook" href="../../index.html#study=air">Notebook</a>
+</header>
+<main>
+<header>
+  <div><div class="eyebrow">Constellate &nbsp; / &nbsp; Tide Gate &nbsp; / &nbsp; T1</div>
+  <h1>Sea smoke in the channel</h1></div>
+  <small><a href="README.md">Findings</a> &nbsp; · &nbsp; <a href="TRANSFER.md">D and F</a> &nbsp; · &nbsp; <a href="PROTOCOL.md">Method</a></small>
+</header>
+<nav aria-label="Comparison">
+  <button data-view="air" aria-pressed="true">Sea smoke</button>
+  <button data-view="shore" aria-pressed="false">Right wall</button>
+  <button data-view="transfer" aria-pressed="false">Dawn &amp; night</button>
+  <button data-view="beam" aria-pressed="false">Beam switch</button>
+  <button data-view="stripe" aria-pressed="false">Far buoy</button>
+  <button data-view="angle" aria-pressed="false">Scattering angle</button>
+</nav>
+<div class="line">
+<div class="controls">
+  <label>Light<select id="mood"><option value="day">Day</option><option value="dawn">Dawn</option><option value="night">Night</option></select></label>
+  <label>Compare<select id="fields">
+    <option value="original,wall">Original and wall D</option>
+    <option value="wind,wall">Wind B and wall D</option>
+    <option value="original,wind">Original and Wind B</option>
+    <option value="open,original">Open and original</option>
+    <option value="open,wind">Open and Wind B</option>
+    <option value="open,wall">Open and wall D</option>
+    <option value="C,wall">Wall C and wall D</option>
+    <option value="wind,C">Wind B and wall C</option>
+    <option value="A,wind">Wind A and Wind B</option>
+    <option value="original,A">Original and Wind A</option>
+    <option value="off,on" hidden>Gate Beam off and on</option>
+  </select></label>
+  <label hidden>Air<select id="state"><option value="wall">Wall D</option><option value="original">Original</option><option value="wind">Wind B</option><option value="C">Wall C</option></select></label>
+  <label hidden>Compare<select id="edgePair">
+    <option value="D,local">Wall D and local drift</option>
+    <option value="open,D">Open and wall D</option>
+    <option value="open,local">Open and local drift</option>
+  </select></label>
+  <label hidden>View<select id="crop"><option value="inlet">Channel</option><option value="scope">Buoys at 4×</option></select></label>
+  <label hidden>Seed<select id="seed"><option>1827</option><option>3929</option></select></label>
+  <label hidden>Print<select id="print"><option value="clean">Denoised</option><option value="raw">Before denoising</option></select></label>
+  <label hidden><input id="native" type="checkbox" checked>Original size</label>
+  <label hidden><input id="closer" type="checkbox" checked>Closer view</label>
+  <label><input id="marks" type="checkbox">Meter windows</label>
+</div>
+<button id="blind" aria-pressed="false">Shuffle &amp; hide labels</button>
+</div>
+<p id="hint"></p>
+<div id="frames" role="group" aria-label="Show comparison images">
+  <button aria-pressed="true" aria-controls="pair" data-frame="both">Both</button>
+  <button aria-pressed="false" aria-controls="pair" data-frame="a">A</button>
+  <button aria-pressed="false" aria-controls="pair" data-frame="b">B</button>
+  <small>Switch between A and B to keep the view in place.</small>
+</div>
+<div id="status" role="alert"></div>
+<div id="pair" aria-live="polite"></div>
+<p id="key"></p>
+<footer><span id="settings"></span><span>AgX · Medium High Contrast · 0 EV</span></footer>
+</main>
+<script>
+'use strict';
+(function(){
+const byId=id=>document.getElementById(id);
+if(typeof readings==='undefined'||!readings.index){
+  const notice=byId('status'),link=document.createElement('a');
+  notice.textContent='This copy is missing the readings for the sea smoke comparison.';
+  link.href='../../index.html#study=air';
+  link.textContent='Open the harbour air study in Notebook →';
+  document.querySelector('main').replaceChildren(document.querySelector('main h1'),notice,link);
+  return;
+}
+const cropSelect=byId('crop');
+cropSelect.options[1].disabled=!readings.index['day-original-scope-off-1827'];
+if(readings.stage==='inlet')document.querySelector('main [data-view="stripe"]').hidden=true;
+const edgePair=byId('edgePair');
+const nativeSize=byId('native');
+const closer=byId('closer');
+if(typeof transfer!=='undefined'){
+  for(const [id,value] of Object.entries(transfer.index))
+    readings.index[id]={...readings.index[id],...value};
+}else document.querySelector('main [data-view="transfer"]').hidden=true;
+if(typeof shoreline!=='undefined')Object.assign(readings.index,shoreline.index);
+else document.querySelector('main [data-view="shore"]').hidden=true;
+if(typeof angular!=='undefined'){
+  Object.assign(readings.index,angular);
+}else{
+  document.querySelector('main [data-view="angle"]').hidden=true;
+}
+const {mood,fields,state,seed,printMode,blind,marks}=Object.fromEntries(
+  ['mood','fields','state','seed','print','blind','marks'].map(id=>[id==='print'?'printMode':id,byId(id)]));
+const names={open:'Without T1',original:'Original field',A:'Wind A',wind:'Wind B',C:'Wall C',wall:'Wall D',drift:'Drift F',broad:'Broad · g 0.68'};
+const proofs=typeof earlier!=='undefined';
+if(proofs){
+  Object.assign(readings.index,earlier.index);
+  if(typeof shoreline!=='undefined'){
+    const label='Drift '+shoreline.variant;
+    edgePair.options[0].text='Wall D and '+label;
+    edgePair.options[2].text='Open and '+label;
+    for(const [name,seeds] of Object.entries(earlier.locals)){
+      for(const [a,b,t] of [['D',name,'Wall D and Drift '+name],[name,'local','Drift '+name+' and '+label]]){
+        const opt=new Option(t,a+','+b);
+        opt.dataset.seeds=seeds.join(',');
+        edgePair.add(opt);
+      }
+    }
+  }
+}else state.options[3].hidden=state.options[3].disabled=true;
+fields.value='original,'+readings.selected;
+const text=(el,s)=>el.textContent=s;
+const make=(tag,container,cls='')=>{const el=document.createElement(tag);el.className=cls;container.append(el);return el};
+let view='air',hidden=false,reverse=false,visible='both';
+function focusPlate(){
+  const pair=byId('pair');
+  pair.classList.toggle('solo',visible!=='both');
+  for(const [i,fig] of Array.from(pair.children).entries())
+    fig.hidden=visible!=='both' && visible!==['a','b'][i];
+  for(const btn of byId('frames').querySelectorAll('button'))
+    btn.setAttribute('aria-pressed',String(btn.dataset.frame===visible));
+}
+for(const btn of byId('frames').querySelectorAll('button')){
+  btn.onclick=()=>{visible=btn.dataset.frame;focusPlate()};
+}
+function plate(container,id,label,boxes,raw=false){
+  const entry=readings.index[id],wrap=make('div',container,'print');
+  const img=make('img',wrap);
+  img.alt=label;
+  img.onerror=()=>text(byId('status'),'Cannot open the local print for '+id+'.');
+  img.src=entry.file??((id.includes('-broad-')?'angles/':'plates/')+(raw?'raw/':'')+id+'.webp');
+  if(!marks.checked)return;
+  const [x,y,r,b]=entry.rect;
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('viewBox',[0,0,r-x,b-y].join(' '));
+  svg.setAttribute('aria-hidden','true');
+  wrap.append(svg);
+  for(const [letter,rect] of boxes){
+    const [l,t,w,h]=[rect[0]-x,rect[1]-y,rect[2]-rect[0],rect[3]-rect[1]];
+    const node=(name,attrs)=>{const e=document.createElementNS(ns,name);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);svg.append(e);return e;};
+    const detail=view==='stripe'||view==='shore'||(view==='angle' && cropSelect.value==='scope');
+    const width=detail?(r-x)/310:view==='transfer'&&closer.checked?1:1.55;
+    const frame={x:l,y:t,width:w,height:h,fill:'none'};
+    node('rect',{...frame,stroke:'#091523','stroke-width':width*2.35});
+    node('rect',{...frame,stroke:'#ffe0a2','stroke-width':width});
+    if(!detail) {
+      const below=view==='transfer'&&[3,5].includes(letter);
+      const tag=node('text',{x:l+w/2,y:below?t+h+15:t-5,'text-anchor':'middle','font-size':'13','font-family':'system-ui',
+        'font-weight':700,'paint-order':'stroke',stroke:'#071824','stroke-width':3,fill:'#ffe0a2'});
+      text(tag,letter);
+    }
+  }
+}
+function draw(){
+  const stripe=view==='stripe',beam=view==='beam',angle=view==='angle',areas=readings.areas;
+  const shore=view==='shore',low=view==='transfer';
+  const night=stripe && mood.value==='night';
+  const scope=night || (angle && cropSelect.value==='scope');
+  for(const opt of fields.options){
+    const pair=opt.value.split(',');
+    const hide=opt.value==='off,on'?!night:
+               (stripe&&pair.some(k=>!['open','original',readings.selected].includes(k)))||
+               (pair.includes('A')&&(!proofs||mood.value==='night'))||
+               (pair.includes('C')&&!proofs);
+    opt.hidden=opt.disabled=hide;
+  }
+  if(fields.selectedOptions[0].disabled)fields.value='original,'+readings.selected;
+  const lamp=night&&fields.value==='off,on';
+  const wallPair=view==='air' && ['wind,wall','wind,C','C,wall'].includes(fields.value);
+  const earlierWind=view==='air' && fields.value.includes('A');
+  cropSelect.parentElement.hidden=!angle;
+  fields.parentElement.hidden=beam||angle||shore||low;
+  edgePair.parentElement.hidden=!shore;
+  nativeSize.parentElement.hidden=!shore;
+  closer.parentElement.hidden=!low;
+  mood.parentElement.hidden=shore;
+  state.parentElement.hidden=!beam;
+  seed.parentElement.hidden=shore?shoreline.seeds.length===1:!stripe&&!scope;
+  printMode.parentElement.hidden=!stripe;
+  mood.options[0].disabled=beam||low;
+  mood.options[2].disabled=angle;
+  if((beam||low) && mood.value==='day')mood.value='dawn';
+  if(angle && mood.value==='night')mood.value='dawn';
+  const light=shore?'day':mood.value;
+  if(shore){
+    for (const opt of edgePair.options) {
+      const hide=opt.dataset.seeds && !opt.dataset.seeds.split(',').includes(shoreline.seeds.length===1?'1827':seed.value);
+      opt.hidden=opt.disabled=Boolean(hide);
+    }
+    if(edgePair.selectedOptions[0].disabled)edgePair.value='D,local';
+  }
+  const keys=shore?edgePair.value.split(','):low?['wall','drift']:beam?['off','on']:angle?['broad','original']:fields.value.split(',');
+  const sample=(stripe||scope||(shore&&shoreline.seeds.length>1))?seed.value:'1827';
+  const pair=byId('pair');
+  pair.classList.toggle('scope',scope||shore);
+  pair.classList.toggle('shore',shore);
+  pair.classList.toggle('native',shore&&nativeSize.checked);
+  pair.classList.toggle('closer',low&&closer.checked);
+  pair.replaceChildren();
+  text(byId('status'),'');
+  text(byId('hint'),shore?'Follow the mist from the brass cap to the cliff. The low share measures the lowest 16 pixels of the right-hand window as a fraction of its positive brightness change from open.':
+       low?'All eight lamp circuits stay on. Compare the nearest amber lamp with the mist on its right. The separation is in stops. Buoys and Beam give the two sources’ contributions to lamp and shaft brightness.':
+       angle?'This pair holds the original low banks and their direct attenuation fixed. Only the scattering direction distribution changes in the near drift and two channel strands.':
+       lamp?'Only the gate lamp changes. Beneath the contrast readings, compare its contribution to the white and blue bands. Each band contains 60 pixels.':
+       night?'At night the far bands cover 60 pixels each at fourfold scale. Select Gate Beam off and on to test the lamp in the selected air.':
+       stripe?'Both widths cover the same view. The enlarged native crop has three pixels per band. The fourfold render has 60. Compare contrast from the linear means, the block estimator and the displayed print.':
+       beam?'The gate spot and its visible pupil switch together. The seven other lamp circuits stay on. Follow the shaft past the near tower to the water.':
+       wallPair?'The same amount of mist moves into different curls. Check the gap under the near tower and the crests to either side of the nearest brass cap.':
+       earlierWind?'Look above the copper sail and across the first lantern’s finial. These early proofs use the same camera. The rock window was added later.':
+       'Follow the blue hull from the spring to the open water between the towers. The original and wind fields use the same camera and lamps. Open removes only T1.');
+  const ids=low?['shaft','lowerHook','waterHit','nearCore','nearRight','outer']:
+           beam?['beamPupil','shaft','darkAir','nearBlue','waterHit','darkWater','outerWater']:
+           wallPair?['quiet','wallLip','lee','nearRock','windward','lowerHook']:
+           ['spring','port','lee','starboard','nearFoot','opening','windward'];
+  const caption=low?['shaft','inner curl','water','nearest lamp','right flank','cliff']:
+           beam?['pupil','shaft','clear air','cobalt wall','receiver','off-cone water','outer water']:
+           wallPair?['quiet opening','wall lip','lee','rock edge','right wall','lower hook']:
+           ['spring','left flank','lee','right flank','tower base','opening','windward'];
+  const boxes=ids.map((k,i)=>[i+1,low?transfer.boxes[k]:areas[k]]);
+  text(byId('key'),marks.checked?(shore?'The left outline checks the preserved inner curl. The right outline measures the drift at the cliff.':
+    stripe||scope?'The outlines locate the two sampled bands. Each outline straddles the boundary of its meter window.':
+    caption.map((s,i)=>(i+1)+' '+s).join('     ·     ')):'');
+  byId('key').hidden=!marks.checked;
+  text(byId('settings'),'hatch-3   /   '+light+'   /   seed '+sample+'   /   24 samples   /   5 volume bounces');
+  if(reverse)keys.reverse();
+  for(const [i,k] of keys.entries()){
+    const medium=beam?state.value:lamp?readings.selected:k;
+    const circuit=beam||lamp?k:(light==='day'?'off':'on');
+    const id=crop=>[light,medium,crop,circuit,sample].join('-');
+    const fig=make('figure',pair);
+    const cap=make('figcaption',fig);
+    if(shore){
+      const variant=k==='local'?shoreline.variant:k;
+      const key='shore-'+variant+'-'+sample,entry=readings.index[key];
+      const title=k==='D'?names.wall:k==='open'?names.open:'Drift '+variant;
+      const label=(i===0?'A':'B')+(hidden?'':'  ·  '+title);
+      text(make('b',cap),label);
+      if(!hidden)text(make('span',cap),k==='open'?'Reference for the two meter windows':
+        'Low share '+(100*entry.lower).toFixed(1)+'%  ·  peak ΔY '+entry.peak.toFixed(3));
+      plate(fig,key,label+' · daylight',[['',[1332,416,1368,488]],['',[1440,416,1504,488]]]);
+      continue;
+    }
+    const captionName=(angle&&medium==='original')?'Original · g 0.87':names[medium];
+    const label=(i===0?'A':'B')+(hidden?'':'  ·  '+captionName+(beam||lamp?'  ·  Beam '+k:''));
+    text(make('b',cap),label);
+    if(scope){
+      const e=readings.index[id('scope')];
+      const raw=night&&printMode.value==='raw';
+      if(!hidden)text(make('span',cap),'Linear mean '+e.far[0].toFixed(3)+'  ·  blocks '+e.far[1].toFixed(3)+
+        '  ·  display '+(raw?e.raw:e.code).toFixed(3));
+      plate(fig,id('scope'),label+' · '+light,[['',e.far[2]],['',e.far[3]]],raw);
+      if(night&&!hidden)text(make('p',fig),'Beam Y   ·   white '+e.beamBands[0].toFixed(4)+'   ·   blue '+e.beamBands[1].toFixed(4));
+    }else if(stripe){
+      const detail=make('div',fig,'detail');
+      const raw=printMode.value==='raw';
+      for(const size of ['float','scope']){
+        const entry=readings.index[id(size)];
+        const tile=make('div',detail);
+        const scale=size==='float'?'Native · 1,536 px gate':'Fourfold · 6,144 px gate';
+        text(make('h3',tile),scale);
+        plate(tile,id(size),label+' · '+scale,[['',entry.far[2]],['',entry.far[3]]],raw);
+        if(!hidden)text(make('p',tile),'Linear mean '+entry.far[0].toFixed(3)+'  ·  blocks '+entry.far[1].toFixed(3)+
+                    '  ·  display '+(raw?entry.raw:entry.code).toFixed(3));
+      }
+    }else{
+      const entry=readings.index[id('inlet')];
+      if(!hidden)text(make('span',cap),low?'Buoys Y '+entry.lamp.toFixed(3)+'  ·  right flank '+entry.flank.toFixed(3)+' stops  ·  Beam Y '+entry.beam.toFixed(4)+'  ·  cliff Y '+entry.cliff.toFixed(4):
+        beam?'Shaft Y '+entry.shaft.toFixed(4)+'  ·  water Y '+entry.water.toFixed(4):
+        'Hull contrast '+entry.hull.toFixed(3)+(earlierWind?'':'  ·  rock contrast '+entry.edge.toFixed(3))+'  ·  opening Y '+entry.opening.toFixed(3));
+      plate(fig,id('inlet'),label+' · '+light,boxes);
+    }
+  }
+  focusPlate();
+}
+function toggle(){
+  hidden=!hidden;
+  if(hidden)reverse=Math.random()<.5;
+  blind.setAttribute('aria-pressed',String(hidden));
+  text(blind,hidden?'Reveal labels':'Shuffle & hide labels');
+  draw();
+}
+for(const btn of document.querySelectorAll('main nav button')){
+  btn.onclick=()=>{
+    for(const q of document.querySelectorAll('main nav button'))q.setAttribute('aria-pressed',String(btn===q));
+    view=btn.dataset.view;
+    visible='both';
+    if(!hidden)reverse=false;
+    draw();
+  };
+}
+blind.onclick=toggle;
+for(const el of [mood,fields,state,seed,printMode,marks,cropSelect,edgePair,nativeSize,closer])el.onchange=draw;
+function jump(){
+  const key=location.hash.slice(1);
+  if(key==='walls'&&proofs)fields.value='C,wall';
+  const drift=/^drift-(night|dawn)$/.exec(key);
+  if(drift)mood.value=drift[1];
+  const target=Array.from(document.querySelectorAll('main nav button')).find(
+    b=>!b.hidden&&b.dataset.view===(key==='walls'?'air':drift?'transfer':key));
+  if(target)target.click();else draw();
+}
+window.addEventListener('hashchange',jump);
+jump();
+})();
+</script>
+</body>
+</html>

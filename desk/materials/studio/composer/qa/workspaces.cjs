@@ -3,7 +3,7 @@
 // on file URLs and a temporary HTTP server, including opening the surface dialog.
 const assert=require('node:assert/strict');
 const path=require('node:path');
-const {launch,file,settle}=require('../../../../../tools/browser.cjs');
+const {launch,file,settle,navigationLink}=require('../../../../../tools/browser.cjs');
 const {listen}=require('../server.cjs');
 const C=require('../design.js');
 const I=require('../../library/scenes/engine.js');
@@ -18,13 +18,13 @@ async function studyLinks(page,home){
   const design=I.create({'gauge.reading':25,'gauge.label':'LEVEL'},['gauge.reading','materials.wear']);
   await page.goto(link('library/'+I.link(design),home));
   const original=page.url();
-  for(const [area,width] of [['header',1440],['footer',320]]){
+  for(const width of [1440,320]){
     await page.setViewportSize({width,height:780});
     for(const [label,route,selector] of [
-      ['Light workshop','../index.html#moving','.studio-routes'],
+      ['Light workshop','../index.html#moving','#mx-primary'],
       ['Texture maps','studies.html#textures','#textures .texture-links']
     ]){
-      const anchor=page.locator(area).getByRole('link',{name:label+' (opens in a new tab)',exact:true});
+      const anchor=page.locator('footer').getByRole('link',{name:label+' (opens in a new tab)',exact:true});
       assert.equal(await anchor.getAttribute('target'),'_blank');
       assert.match(await anchor.getAttribute('rel'),/\bnoopener\b/);
       assert.match(await anchor.getAttribute('title'),/new tab/i);
@@ -38,29 +38,33 @@ async function studyLinks(page,home){
       assert.deepEqual(from(page,I),design);
     }
   }
+  return design;
 }
 
-async function dialLink(page,home){
+async function dialLink(page,home,design){
   await page.goto(link('patterns/index.html',home));
-  const editor=page.locator('header').getByRole('link',{name:'Instrument editor',exact:true});
+  const editor=page.locator('#mx-choices [data-mx-to=instrument]');
   await page.waitForFunction(()=>document.querySelector('#image')?.naturalWidth>0);
   for(const width of dialWidths){
     await page.setViewportSize({width,height:740});
     await settle(page);
+    await navigationLink(page,'#mx-choices [data-mx-to=instrument]');
     const layout=await editor.evaluate(a=>{
       const rect=a.getBoundingClientRect();
       const visible=rect.left>=0&&rect.right<=innerWidth&&rect.top>=0&&rect.bottom<=innerHeight&&rect.height>=40;
       const hits=a.contains(document.elementFromPoint(rect.left+rect.width/2,rect.top+rect.height/2));
-      const overflows=[...document.querySelectorAll('body,.head,.head a,.head button,nav')]
+      const overflows=[...document.querySelectorAll('body,#mx-header,#mx-choices,#mx-context,nav')]
         .some(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+1);
       return {visible,hits,overflows};
     });
     assert.deepEqual(layout,{visible:true,hits:true,overflows:false},'Volume dial header at '+width);
+    await editor.press('Escape');
   }
+  await navigationLink(page,'#mx-choices [data-mx-to=instrument]');
   await editor.press('Enter');
   await page.waitForURL(u=>u.pathname===new URL('library/index.html',home).pathname);
-  await page.waitForFunction(()=>document.querySelector('#current img')?.naturalWidth>0);
-  assert.deepEqual(from(page,I),I.create());
+  await page.locator('#fields button').first().waitFor({state:'attached'});
+  assert.deepEqual(from(page,I),design);
 }
 
 async function inspect(browser,home,offline){
@@ -74,7 +78,7 @@ async function inspect(browser,home,offline){
   page.setDefaultTimeout(15000);
   const switchTo=async name=>{
     const route=name==='instrument'?'library/index.html':'index.html';
-    const target=page.locator('a[data-editor="'+name+'"]');
+    const target=await navigationLink(page,'a[data-editor="'+name+'"]');
     assert.ok(await target.isVisible());
     await target.click();
     await page.waitForURL(u=>u.pathname===new URL(route,home).pathname);
@@ -100,15 +104,16 @@ async function inspect(browser,home,offline){
     // Opening the plain URL must always give a fresh start.
     await page.goto(link('library/index.html',home));
     assert.deepEqual(from(page,I),I.create());
-    await studyLinks(page,home);
-    await dialLink(page,home);
+    const lastInstrument=await studyLinks(page,home);
+    await dialLink(page,home,lastInstrument);
     for(const route of ['studies.html#textures','../index.html#moving']){
       await page.goto(link(route,home));
-      const selector=route.startsWith('studies')?'#textures .intro+.texture-links':'.studio-routes';
+      const selector=route.startsWith('studies')?'#textures .intro+.texture-links':'#mx-context .mx-extra';
       const nav=page.locator(selector);
       for(const size of [320,390,760,1024,1440]){
         await page.setViewportSize({width:size,height:780});
         await settle(page);
+        if(!await nav.isVisible())await page.click('#mx-toggle');
         const overshoot=await nav.evaluate(e=>e.scrollWidth-e.clientWidth);
         assert.ok(overshoot<=1,route+' wraps at '+size);
       }

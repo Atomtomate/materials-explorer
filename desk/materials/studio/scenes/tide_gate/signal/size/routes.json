@@ -1,0 +1,3132 @@
+{
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "revision": "49f815209cbaa100baa95fdc8b7aa929f745f9051099511ffe7bbdfb4293d744",
+  "worker": "1af3c86950b1eac00c28e4f3f5974515b120d5cf5e2a68180b64cf3303525b33",
+  "prism": {
+    "centre": {
+      "settings": {
+        "Signal · Girdle": [
+          1.5,
+          0.2199999988079071,
+          0.11500000208616257
+        ],
+        "Signal · Deep": [
+          1.5,
+          0.12999999523162842,
+          0.15399999916553497
+        ],
+        "Signal · Table": [
+          1.5,
+          0.3100000023841858,
+          0.1550000011920929
+        ],
+        "Signal · Heart": [
+          1.5,
+          0.18000000715255737,
+          0.11500000208616257
+        ],
+        "Signal · Frost": [
+          1.5,
+          0.15000000596046448,
+          0.11500000208616257
+        ],
+        "Signal · Ice": [
+          1.5,
+          0.18000000715255737,
+          0.13500000536441803
+        ]
+      },
+      "counts": {
+        "absent": {
+          "City • Headlands": 85
+        },
+        "present": {
+          "Water · Open tide": 12,
+          "open": 59,
+          "T0 · Meridians": 1,
+          "T0 · Slippery running boards": 5,
+          "T0 · Cauldron and distant shore": 1,
+          "City • Outer caldera": 1,
+          "T0 · Stone pine over the landing": 6
+        },
+        "first": {
+          "Deep": 36,
+          "Heart": 37,
+          "Ice": 12
+        },
+        "exitFace": {
+          "Table": 85
+        }
+      },
+      "paths": [
+        {
+          "xy": [
+            224,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Meridians",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Cauldron and distant shore",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "City • Outer caldera",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        }
+      ]
+    },
+    "quadrature": {
+      "16": {
+        "near": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.0070894792702986325,
+              "direct": 0.006575629590219202,
+              "Tensioners": 4.7877571067164635e-05,
+              "Wind rose": 0.0004659721090122615
+            },
+            "Deep": {
+              "unblocked": 0.003049232280975673,
+              "Wind rose": 0.000211097921831615,
+              "direct": 0.0027669858461746777,
+              "Tensioners": 7.114851296938117e-05
+            },
+            "Table east": {
+              "unblocked": 0.0485167234585348,
+              "direct": 0.0485167234585348
+            },
+            "Table west": {
+              "unblocked": 0.14033866550538035,
+              "direct": 0.14033866550538035
+            },
+            "Heart": {
+              "unblocked": 0.0006356396953796701,
+              "Wind rose": 0.0006190695159086497,
+              "direct": 1.6570179471020194e-05
+            },
+            "Frost": {
+              "unblocked": 0.00186768969747645,
+              "Wind rose": 0.0006290405076312964,
+              "direct": 0.0012386491898451525
+            },
+            "Ice": {
+              "unblocked": 0.0018224374228230846,
+              "Wind rose": 0.0009902484403535323,
+              "direct": 0.0008321889824695536
+            }
+          },
+          "counts": {
+            "direct": 12871,
+            "Tensioners": 230,
+            "Wind rose": 4819
+          },
+          "total": {
+            "unblocked": 0.20331986733086865,
+            "direct": 0.20028541275209474,
+            "Tensioners": 0.00011902608403654581,
+            "Wind rose": 0.0029154284947373547
+          },
+          "rear": 0.18885538896391516,
+          "shift": 0.011477742755855693,
+          "adjusted": 0.21176315550795044
+        },
+        "far": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.005529425036034639,
+              "direct": 0.0050149921184483,
+              "Wind rose": 0.00047484568730907115,
+              "Tensioners": 3.958723027726615e-05
+            },
+            "Deep": {
+              "unblocked": 0.0019444650610147966,
+              "Wind rose": 0.00020729743471344754,
+              "direct": 0.0016831921427246247,
+              "Tensioners": 5.39754835767232e-05
+            },
+            "Table east": {
+              "unblocked": 0.0244406676494909,
+              "direct": 0.0244406676494909
+            },
+            "Heart": {
+              "unblocked": 0.0006175030418767583,
+              "Wind rose": 0.0005876709606952846,
+              "direct": 2.983208118147338e-05
+            },
+            "Table west": {
+              "unblocked": 0.06356093109742736,
+              "direct": 0.06356093109742736
+            },
+            "Frost": {
+              "unblocked": 0.0018865317930402202,
+              "Wind rose": 0.0006671320454947933,
+              "direct": 0.0012193997475454296
+            },
+            "Ice": {
+              "unblocked": 0.0019367899755363968,
+              "Wind rose": 0.0010036121451056782,
+              "direct": 0.0009331778304307181
+            }
+          },
+          "counts": {
+            "direct": 13614,
+            "Wind rose": 5865,
+            "Tensioners": 233
+          },
+          "total": {
+            "unblocked": 0.09991631365442107,
+            "direct": 0.0968821926672488,
+            "Wind rose": 0.0029405582733182745,
+            "Tensioners": 9.356271385398934e-05
+          },
+          "rear": 0.08800159874691826,
+          "shift": 0.004890032930992057,
+          "adjusted": 0.10177222559824087
+        }
+      },
+      "40": {
+        "near": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.007089444260078676,
+              "direct": 0.006558219527252451,
+              "Tensioners": 4.606688293178484e-05,
+              "Wind rose": 0.0004851578498944586
+            },
+            "Deep": {
+              "unblocked": 0.003049339867270586,
+              "Wind rose": 0.00021568901967129958,
+              "direct": 0.002768448809553423,
+              "Tensioners": 6.519666173549522e-05,
+              "boundary": 5.376310354096748e-09
+            },
+            "Table east": {
+              "unblocked": 0.0485207547292781,
+              "direct": 0.0485207547292781
+            },
+            "Table west": {
+              "unblocked": 0.1403574683890504,
+              "direct": 0.1403574683890504
+            },
+            "Heart": {
+              "unblocked": 0.0006356378422813757,
+              "Wind rose": 0.0006190868569602989,
+              "direct": 1.65509853210766e-05
+            },
+            "Frost": {
+              "unblocked": 0.0018676744567912638,
+              "Wind rose": 0.0006215264348641416,
+              "direct": 0.0012461480219271262
+            },
+            "Ice": {
+              "unblocked": 0.0018224239388540103,
+              "Wind rose": 0.0009928665828867662,
+              "direct": 0.0008295573559672413
+            }
+          },
+          "counts": {
+            "direct": 80503,
+            "Tensioners": 1360,
+            "Wind rose": 30136,
+            "boundary": 1
+          },
+          "total": {
+            "unblocked": 0.2033427434836044,
+            "direct": 0.2002971478183498,
+            "Tensioners": 0.00011126354466728006,
+            "Wind rose": 0.002934326744276965,
+            "boundary": 5.376310354096748e-09
+          },
+          "rear": 0.1888782231183285,
+          "shift": 0.011479589207471535,
+          "adjusted": 0.21177673702582134
+        },
+        "far": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.005529403524853303,
+              "direct": 0.004996683712188869,
+              "Wind rose": 0.0004941742837418894,
+              "Tensioners": 3.85455289225358e-05
+            },
+            "Deep": {
+              "unblocked": 0.001944557619105164,
+              "Wind rose": 0.00021088313659121103,
+              "direct": 0.0016818729460449293,
+              "Tensioners": 5.179699541305413e-05,
+              "boundary": 4.541055964326397e-09
+            },
+            "Table east": {
+              "unblocked": 0.024442274263986513,
+              "direct": 0.024442274263986513
+            },
+            "Heart": {
+              "unblocked": 0.000617501923963957,
+              "Wind rose": 0.0005874141407739708,
+              "direct": 3.008778318998555e-05
+            },
+            "Table west": {
+              "unblocked": 0.06357215636766951,
+              "direct": 0.06357215636766951
+            },
+            "Frost": {
+              "unblocked": 0.001886523294451077,
+              "Wind rose": 0.0006791376022066243,
+              "direct": 0.0012073856922444452
+            },
+            "Ice": {
+              "unblocked": 0.001936779341533149,
+              "Wind rose": 0.0010024206978123177,
+              "direct": 0.0009343586437208412
+            }
+          },
+          "counts": {
+            "direct": 85024,
+            "Wind rose": 36782,
+            "Tensioners": 1393,
+            "boundary": 1
+          },
+          "total": {
+            "unblocked": 0.09992919633556267,
+            "direct": 0.0968648194090451,
+            "Wind rose": 0.002974029861126013,
+            "Tensioners": 9.034252433558993e-05,
+            "boundary": 4.541055964326397e-09
+          },
+          "rear": 0.08801443063165602,
+          "shift": 0.004891235262960375,
+          "adjusted": 0.10175605467200546
+        }
+      },
+      "80": {
+        "near": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.007089439253362553,
+              "direct": 0.006556412597191758,
+              "Wind rose": 0.0004871826918776982,
+              "Tensioners": 4.584396429312761e-05
+            },
+            "Deep": {
+              "unblocked": 0.0030493552335303024,
+              "Wind rose": 0.00021854931899544777,
+              "direct": 0.0027654761209783894,
+              "Tensioners": 6.531514401554638e-05,
+              "boundary": 1.4649540944862865e-08
+            },
+            "Table east": {
+              "unblocked": 0.04852133099624788,
+              "direct": 0.04852133099624788
+            },
+            "Table west": {
+              "unblocked": 0.14036015305191418,
+              "direct": 0.14036015305191418
+            },
+            "Heart": {
+              "unblocked": 0.0006356375776843377,
+              "Wind rose": 0.0006191105501291489,
+              "direct": 1.6527027555188684e-05
+            },
+            "Frost": {
+              "unblocked": 0.0018676722832844204,
+              "Wind rose": 0.0006216834796198266,
+              "direct": 0.00124598880366459
+            },
+            "Ice": {
+              "unblocked": 0.0018224220088644033,
+              "Wind rose": 0.0009929633062703699,
+              "direct": 0.0008294587025940414
+            }
+          },
+          "counts": {
+            "direct": 321953,
+            "Wind rose": 120627,
+            "Tensioners": 5417,
+            "boundary": 3
+          },
+          "total": {
+            "unblocked": 0.20334601040488806,
+            "direct": 0.20029534730014603,
+            "Wind rose": 0.0029394893468924913,
+            "Tensioners": 0.00011115910830867398,
+            "boundary": 1.4649540944862865e-08
+          },
+          "rear": 0.18888148404816207,
+          "shift": 0.011479852756958288,
+          "adjusted": 0.21177520005710432
+        },
+        "far": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.005529400452674566,
+              "direct": 0.004994151719785,
+              "Wind rose": 0.0004966417885460405,
+              "Tensioners": 3.860694434353084e-05
+            },
+            "Deep": {
+              "unblocked": 0.0019445708418468163,
+              "Wind rose": 0.0002108747048026637,
+              "direct": 0.0016819164782428454,
+              "Tensioners": 5.176637444847422e-05,
+              "boundary": 1.3284352815432643e-08
+            },
+            "Table east": {
+              "unblocked": 0.02444250386501747,
+              "direct": 0.02444250386501747
+            },
+            "Heart": {
+              "unblocked": 0.000617501764616972,
+              "Wind rose": 0.0005873907539811092,
+              "direct": 3.01110106358626e-05
+            },
+            "Table west": {
+              "unblocked": 0.06357375972086822,
+              "direct": 0.06357375972086822
+            },
+            "Frost": {
+              "unblocked": 0.0018865220783894096,
+              "Wind rose": 0.0006788977693170224,
+              "direct": 0.0012076243090723717
+            },
+            "Ice": {
+              "unblocked": 0.0019367778189794997,
+              "Wind rose": 0.0010019925100343261,
+              "direct": 0.0009347853089451866
+            }
+          },
+          "counts": {
+            "direct": 340102,
+            "Wind rose": 147123,
+            "Tensioners": 5573,
+            "boundary": 2
+          },
+          "total": {
+            "unblocked": 0.09993103654239295,
+            "direct": 0.09686485241256695,
+            "Wind rose": 0.002975797526681162,
+            "Tensioners": 9.037331879200507e-05,
+            "boundary": 1.3284352815432643e-08
+          },
+          "rear": 0.08801626358588568,
+          "shift": 0.0048914069819813435,
+          "adjusted": 0.1017562593945483
+        }
+      }
+    }
+  },
+  "kite": {
+    "centre": {
+      "settings": {
+        "Signal · Girdle": [
+          1.5,
+          0.2199999988079071,
+          0.11500000208616257
+        ],
+        "Signal · Deep": [
+          1.5,
+          0.12999999523162842,
+          0.15399999916553497
+        ],
+        "Signal · Table": [
+          1.5,
+          0.3100000023841858,
+          0.1550000011920929
+        ],
+        "Signal · Heart": [
+          1.5,
+          0.18000000715255737,
+          0.11500000208616257
+        ],
+        "Signal · Frost": [
+          1.5,
+          0.15000000596046448,
+          0.11500000208616257
+        ],
+        "Signal · Ice": [
+          1.5,
+          0.18000000715255737,
+          0.13500000536441803
+        ]
+      },
+      "counts": {
+        "absent": {
+          "City • Headlands": 85
+        },
+        "present": {
+          "Water · Open tide": 13,
+          "open": 53,
+          "T0 · Meridians": 1,
+          "T0 · Gilded branch tips": 5,
+          "T0 · Slippery running boards": 5,
+          "T0 · Far · Tower on the rocks": 2,
+          "T0 · Stone pine over the landing": 6
+        },
+        "first": {
+          "Deep": 41,
+          "Heart": 37,
+          "Ice": 7
+        },
+        "exitFace": {
+          "Table": 85
+        }
+      },
+      "paths": [
+        {
+          "xy": [
+            224,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Meridians",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            224,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Gilded branch tips",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            225,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Gilded branch tips",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Gilded branch tips",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Gilded branch tips",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            226,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Gilded branch tips",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            227,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Far · Tower on the rocks",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Far · Tower on the rocks",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            228,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            229,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            230,
+            192
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            183
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            231,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            184
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            185
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Slippery running boards",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            190
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            232,
+            191
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            186
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            187
+          ],
+          "absent": "City • Headlands",
+          "present": "open",
+          "first": "Deep",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            188
+          ],
+          "absent": "City • Headlands",
+          "present": "Water · Open tide",
+          "first": "Ice",
+          "exitFace": "Table",
+          "shiftM": null
+        },
+        {
+          "xy": [
+            233,
+            189
+          ],
+          "absent": "City • Headlands",
+          "present": "T0 · Stone pine over the landing",
+          "first": "Heart",
+          "exitFace": "Table",
+          "shiftM": null
+        }
+      ]
+    },
+    "quadrature": {
+      "16": {
+        "near": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.006487370523981694,
+              "direct": 0.006106250075163218,
+              "Tensioners": 6.585100423251301e-05,
+              "Wind rose": 0.00031526944458596496
+            },
+            "Deep": {
+              "unblocked": 0.004282394614297702,
+              "direct": 0.0040867622592280625,
+              "Wind rose": 0.00015089506137400013,
+              "Tensioners": 4.473729369562946e-05
+            },
+            "Table east": {
+              "unblocked": 0.0485167234585348,
+              "direct": 0.0485167234585348
+            },
+            "Table west": {
+              "unblocked": 0.14033866550538035,
+              "direct": 0.14033866550538035
+            },
+            "Heart": {
+              "unblocked": 0.0004748195389375099,
+              "Wind rose": 0.0004576114145774903,
+              "direct": 1.720812436001949e-05
+            },
+            "Frost": {
+              "unblocked": 0.0012806443572392773,
+              "Wind rose": 0.0003739805735420828,
+              "direct": 0.0009066637836971965
+            },
+            "Ice": {
+              "unblocked": 0.0011803003778461116,
+              "Wind rose": 0.0007096870784552349,
+              "direct": 0.00047061329939087466
+            }
+          },
+          "counts": {
+            "direct": 13826,
+            "Tensioners": 173,
+            "Wind rose": 4689
+          },
+          "total": {
+            "unblocked": 0.20256091837621748,
+            "direct": 0.2004428865057545,
+            "Tensioners": 0.00011058829792814248,
+            "Wind rose": 0.0020074435725347733
+          },
+          "rear": 0.18885538896391516,
+          "shift": 0.011477742755855693,
+          "adjusted": 0.2119206292616102
+        },
+        "far": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.0053899343416403895,
+              "direct": 0.005058053485690199,
+              "Wind rose": 0.00027309363559224243,
+              "Tensioners": 5.878722035794978e-05
+            },
+            "Deep": {
+              "unblocked": 0.002460375407723484,
+              "Wind rose": 0.0001533354350696516,
+              "direct": 0.002271772447157534,
+              "Tensioners": 3.526752549630171e-05
+            },
+            "Table east": {
+              "unblocked": 0.0244406676494909,
+              "direct": 0.0244406676494909
+            },
+            "Heart": {
+              "unblocked": 0.0005146483195440592,
+              "Wind rose": 0.0004831572143117563,
+              "direct": 3.14911052323028e-05
+            },
+            "Table west": {
+              "unblocked": 0.06356093109742736,
+              "direct": 0.06356093109742736
+            },
+            "Frost": {
+              "unblocked": 0.0015803361406600083,
+              "Wind rose": 0.0004587780137685902,
+              "direct": 0.0011215581268914205
+            },
+            "Ice": {
+              "unblocked": 0.0015479327468861457,
+              "Wind rose": 0.0007286761893868838,
+              "direct": 0.0008192565574992631
+            }
+          },
+          "counts": {
+            "direct": 14482,
+            "Wind rose": 5573,
+            "Tensioners": 169
+          },
+          "total": {
+            "unblocked": 0.09949482570337236,
+            "direct": 0.09730373046938898,
+            "Wind rose": 0.0020970404881291245,
+            "Tensioners": 9.405474585425149e-05
+          },
+          "rear": 0.08800159874691826,
+          "shift": 0.004890032930992057,
+          "adjusted": 0.10219376340038103
+        }
+      },
+      "40": {
+        "near": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.006487255614402345,
+              "direct": 0.006076153885836154,
+              "Tensioners": 6.675687470686673e-05,
+              "Wind rose": 0.00034434485385931215
+            },
+            "Deep": {
+              "unblocked": 0.0042825231346902415,
+              "direct": 0.004083508883321246,
+              "Wind rose": 0.00015241245766659447,
+              "Tensioners": 4.660179370241319e-05
+            },
+            "Table east": {
+              "unblocked": 0.0485207547292781,
+              "direct": 0.0485207547292781
+            },
+            "Table west": {
+              "unblocked": 0.1403574683890504,
+              "direct": 0.1403574683890504
+            },
+            "Heart": {
+              "unblocked": 0.0004748181361905008,
+              "Wind rose": 0.0004580521201792784,
+              "direct": 1.6766016011222288e-05
+            },
+            "Frost": {
+              "unblocked": 0.0012806296795250527,
+              "Wind rose": 0.00037223071816078613,
+              "direct": 0.0009083989613642629
+            },
+            "Ice": {
+              "unblocked": 0.0011802874617815801,
+              "Wind rose": 0.0007095880839140555,
+              "direct": 0.0004706993778675235
+            }
+          },
+          "counts": {
+            "direct": 86342,
+            "Tensioners": 1091,
+            "Wind rose": 29367
+          },
+          "total": {
+            "unblocked": 0.2025837371449182,
+            "direct": 0.20043375024272891,
+            "Tensioners": 0.00011335866840927992,
+            "Wind rose": 0.002036628233780027
+          },
+          "rear": 0.1888782231183285,
+          "shift": 0.011479589207471535,
+          "adjusted": 0.21191333945020044
+        },
+        "far": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.005389874434998132,
+              "direct": 0.005017109812079723,
+              "Wind rose": 0.0003122210634958864,
+              "Tensioners": 6.0543559422523286e-05
+            },
+            "Deep": {
+              "unblocked": 0.0024605472996574902,
+              "Wind rose": 0.00015395855115350802,
+              "direct": 0.0022717382148306695,
+              "Tensioners": 3.485053367329106e-05
+            },
+            "Table east": {
+              "unblocked": 0.024442274263986513,
+              "direct": 0.024442274263986513
+            },
+            "Heart": {
+              "unblocked": 0.0005146476808143031,
+              "Wind rose": 0.0004831691963555534,
+              "direct": 3.147848445875011e-05
+            },
+            "Table west": {
+              "unblocked": 0.06357215636766951,
+              "direct": 0.06357215636766951
+            },
+            "Frost": {
+              "unblocked": 0.001580329160557745,
+              "Wind rose": 0.00046199316889762137,
+              "direct": 0.0011183359916601267
+            },
+            "Ice": {
+              "unblocked": 0.001547923198559996,
+              "Wind rose": 0.000728699834644567,
+              "direct": 0.000819223363915424
+            }
+          },
+          "counts": {
+            "direct": 90364,
+            "Wind rose": 34962,
+            "Tensioners": 1074
+          },
+          "total": {
+            "unblocked": 0.09950775240624368,
+            "direct": 0.09727231649860071,
+            "Wind rose": 0.002140041814547136,
+            "Tensioners": 9.539409309581434e-05
+          },
+          "rear": 0.08801443063165602,
+          "shift": 0.004891235262960375,
+          "adjusted": 0.10216355176156108
+        }
+      },
+      "80": {
+        "near": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.006487239199176883,
+              "direct": 0.006073451468434021,
+              "Tensioners": 6.620147872117103e-05,
+              "Wind rose": 0.000347586252021704
+            },
+            "Deep": {
+              "unblocked": 0.004282541476792574,
+              "direct": 0.004082891001122459,
+              "Wind rose": 0.00015266953750497783,
+              "Tensioners": 4.698093816509743e-05
+            },
+            "Table east": {
+              "unblocked": 0.04852133099624788,
+              "direct": 0.04852133099624788
+            },
+            "Table west": {
+              "unblocked": 0.14036015305191418,
+              "direct": 0.14036015305191418
+            },
+            "Heart": {
+              "unblocked": 0.00047481793508761285,
+              "Wind rose": 0.00045808841509539604,
+              "direct": 1.6729519992217764e-05
+            },
+            "Frost": {
+              "unblocked": 0.001280627587995031,
+              "Wind rose": 0.0003729701681007015,
+              "direct": 0.0009076574198943159
+            },
+            "Ice": {
+              "unblocked": 0.0011802856131569014,
+              "Wind rose": 0.0007096463182609919,
+              "direct": 0.00047063929489591337
+            }
+          },
+          "counts": {
+            "direct": 345315,
+            "Tensioners": 4370,
+            "Wind rose": 117515
+          },
+          "total": {
+            "unblocked": 0.20258699586037104,
+            "direct": 0.20043285275250097,
+            "Tensioners": 0.00011318241688626845,
+            "Wind rose": 0.002040960690983771
+          },
+          "rear": 0.18888148404816207,
+          "shift": 0.011479852756958288,
+          "adjusted": 0.21191270550945926
+        },
+        "far": {
+          "byMaterial": {
+            "Girdle": {
+              "unblocked": 0.005389865886253421,
+              "direct": 0.005014725285109427,
+              "Wind rose": 0.0003142720371217415,
+              "Tensioners": 6.086856402221077e-05
+            },
+            "Deep": {
+              "unblocked": 0.0024605718500040675,
+              "Wind rose": 0.0001540657646476843,
+              "direct": 0.0022718256187605145,
+              "Tensioners": 3.468046659585786e-05
+            },
+            "Table east": {
+              "unblocked": 0.02444250386501747,
+              "direct": 0.02444250386501747
+            },
+            "Heart": {
+              "unblocked": 0.0005146475888080089,
+              "Wind rose": 0.0004831908176827276,
+              "direct": 3.1456771125280294e-05
+            },
+            "Table west": {
+              "unblocked": 0.06357375972086822,
+              "direct": 0.06357375972086822
+            },
+            "Frost": {
+              "unblocked": 0.001580328167100333,
+              "Wind rose": 0.0004619208699006292,
+              "direct": 0.0011184072971996883
+            },
+            "Ice": {
+              "unblocked": 0.001547921830931627,
+              "Wind rose": 0.0007285285840198322,
+              "direct": 0.0008193932469117718
+            }
+          },
+          "counts": {
+            "direct": 361422,
+            "Wind rose": 139868,
+            "Tensioners": 4310
+          },
+          "total": {
+            "unblocked": 0.09950959890898314,
+            "direct": 0.09727207180499237,
+            "Wind rose": 0.0021419780733726145,
+            "Tensioners": 9.554903061806863e-05
+          },
+          "rear": 0.08801626358588568,
+          "shift": 0.0048914069819813435,
+          "adjusted": 0.10216347878697371
+        }
+      }
+    }
+  },
+  "admission": {
+    "0": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "mmExtent": 320.0,
+        "edgeCorrectionMm": 0.0,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 5258.889850503282,
+            "blade": 5258.889850503282,
+            "raised": 5258.889850503282
+          },
+          "topRight": {
+            "open": 5258.8898360122885,
+            "blade": 5258.8898360122885,
+            "raised": 5258.8898360122885
+          },
+          "baseLeft": {
+            "open": 5389.396939892068,
+            "blade": 0.0,
+            "raised": 0.0
+          },
+          "baseRight": {
+            "open": 5389.39696133211,
+            "blade": 0.0,
+            "raised": 0.0
+          }
+        },
+        "bareJewelAreaMM2": 23703.7037037037,
+        "incidentHits": {
+          "top": 2338,
+          "base": 2396
+        },
+        "bladeStops": {
+          "base": 2396
+        },
+        "wall": {
+          "filmed": 4734
+        },
+        "otherFirstHits": {
+          "Signal · Tidal divisions": 277,
+          "Signal · Witness": 1244,
+          "Glass · Hollow crown": 13601,
+          "Signal · Tensioners": 264,
+          "Signal · Polar wires": 4,
+          "T0 · Meridians": 612
+        },
+        "incidenceDeg": [
+          0.2272819425665676,
+          21.130866094157945
+        ],
+        "pathMm": [
+          15.99655741297322,
+          16.491327743088128
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 10337.929809279589,
+            "baseAreaMM2": 10594.347101664016,
+            "forwardPerHit": 0.8953920731867512,
+            "vsBareJewel": 0.8830804321804334,
+            "bladeTopAreaMM2": 10337.929809279589,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0
+          },
+          "design": {
+            "topAreaMM2": 10517.779686515583,
+            "baseAreaMM2": 10778.793901224159,
+            "forwardPerHit": 0.9109751059394376,
+            "vsBareJewel": 0.8984491982327704,
+            "bladeTopAreaMM2": 10517.779686515583,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0,
+            "alignedTop": 0.9999999999999988,
+            "alignedBase": 0.0
+          },
+          "fitLossless": {
+            "topAreaMM2": 10446.54983014177,
+            "baseAreaMM2": 10705.755031383631,
+            "forwardPerHit": 0.9048039151793186,
+            "vsBareJewel": 0.8923628613456029,
+            "bladeTopAreaMM2": 10446.54983014177,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0
+          },
+          "fit": {
+            "topAreaMM2": 10413.454957707218,
+            "baseAreaMM2": 10671.833786124189,
+            "forwardPerHit": 0.9019372561524842,
+            "vsBareJewel": 0.8895356188803876,
+            "bladeTopAreaMM2": 10413.454957707218,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "mmExtent": 320.0,
+        "edgeCorrectionMm": 0.0,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 5267.892749698996,
+            "blade": 5267.892749698996,
+            "raised": 5267.892749698996
+          },
+          "topRight": {
+            "open": 5267.892739730892,
+            "blade": 5267.892739730892,
+            "raised": 5267.892739730892
+          },
+          "baseLeft": {
+            "open": 5381.524344037553,
+            "blade": 0.0,
+            "raised": 0.0
+          },
+          "baseRight": {
+            "open": 5381.524355689343,
+            "blade": 0.0,
+            "raised": 0.0
+          }
+        },
+        "bareJewelAreaMM2": 23688.888888888887,
+        "incidentHits": {
+          "top": 9368,
+          "base": 9570
+        },
+        "bladeStops": {
+          "base": 9570
+        },
+        "wall": {
+          "filmed": 18938
+        },
+        "otherFirstHits": {
+          "Signal · Tidal divisions": 1140,
+          "Signal · Witness": 4982,
+          "Glass · Hollow crown": 54462,
+          "Signal · Tensioners": 1004,
+          "Signal · Polar wires": 8,
+          "T0 · Meridians": 2410
+        },
+        "incidenceDeg": [
+          0.11364091540157657,
+          21.387665649538285
+        ],
+        "pathMm": [
+          15.996517813434519,
+          16.493647138002213
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 10355.61013577281,
+            "baseAreaMM2": 10578.869960321319,
+            "forwardPerHit": 0.8953917455822287,
+            "vsBareJewel": 0.8837257076212344,
+            "bladeTopAreaMM2": 10355.61013577281,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0
+          },
+          "design": {
+            "topAreaMM2": 10535.785489429923,
+            "baseAreaMM2": 10763.04869972687,
+            "forwardPerHit": 0.9109755884051645,
+            "vsBareJewel": 0.8991065089231293,
+            "bladeTopAreaMM2": 10535.785489429923,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0,
+            "alignedTop": 0.9999999999999966,
+            "alignedBase": 0.0
+          },
+          "fitLossless": {
+            "topAreaMM2": 10464.428264579605,
+            "baseAreaMM2": 10690.116109272578,
+            "forwardPerHit": 0.9048041473661563,
+            "vsBareJewel": 0.8930154754440415,
+            "bladeTopAreaMM2": 10464.428264579605,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0
+          },
+          "fit": {
+            "topAreaMM2": 10431.27606650761,
+            "baseAreaMM2": 10656.244360772986,
+            "forwardPerHit": 0.9019374562307151,
+            "vsBareJewel": 0.890186134359875,
+            "bladeTopAreaMM2": 10431.27606650761,
+            "bladeBaseAreaMM2": 0.0,
+            "fractionTop": 1.0,
+            "fractionBase": 0.0
+          }
+        }
+      }
+    ],
+    "6": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          0.0,
+          0.9945219159126282,
+          -0.10452846437692642
+        ],
+        "mmExtent": 320.0,
+        "edgeCorrectionMm": 54.65420178913079,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 5146.456426629611,
+            "blade": 5146.456426629611,
+            "raised": 4764.102956164972
+          },
+          "topRight": {
+            "open": 5146.456431341335,
+            "blade": 5146.456431341335,
+            "raised": 4764.102959181386
+          },
+          "baseLeft": {
+            "open": 5007.042362360442,
+            "blade": 3382.5890352044157,
+            "raised": 0.0
+          },
+          "baseRight": {
+            "open": 5002.538841228517,
+            "blade": 3382.589029649866,
+            "raised": 0.0
+          }
+        },
+        "bareJewelAreaMM2": 23555.555555555555,
+        "incidentHits": {
+          "top": 2288,
+          "base": 2225
+        },
+        "bladeStops": {
+          "base": 721
+        },
+        "wall": {
+          "filmed": 4513
+        },
+        "otherFirstHits": {
+          "Signal · Witness": 1266,
+          "Signal · Tidal divisions": 293,
+          "Glass · Hollow crown": 13780,
+          "Signal · Tensioners": 280,
+          "Signal · Polar wires": 8,
+          "T0 · Meridians": 596
+        },
+        "incidenceDeg": [
+          0.21466359297690538,
+          21.128774631046483
+        ],
+        "pathMm": [
+          15.996144047089416,
+          16.456771480499963
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 10116.793710574011,
+            "baseAreaMM2": 9838.214094292973,
+            "forwardPerHit": 0.8953886728308362,
+            "vsBareJewel": 0.847146557753787,
+            "bladeTopAreaMM2": 10116.793710574011,
+            "bladeBaseAreaMM2": 6650.588401465985,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6759954944794209
+          },
+          "design": {
+            "topAreaMM2": 10292.912857970981,
+            "baseAreaMM2": 10009.581203588972,
+            "forwardPerHit": 0.910980511293129,
+            "vsBareJewel": 0.8618983328020736,
+            "bladeTopAreaMM2": 10292.912857970981,
+            "bladeBaseAreaMM2": 6765.178064854283,
+            "fractionTop": 1.0,
+            "fractionBase": 0.675870241447125,
+            "alignedTop": 0.9257054875352974,
+            "alignedBase": 0.0
+          },
+          "fitLossless": {
+            "topAreaMM2": 10223.17091881287,
+            "baseAreaMM2": 9941.728860616648,
+            "forwardPerHit": 0.9048066043284905,
+            "vsBareJewel": 0.8560570661078569,
+            "bladeTopAreaMM2": 10223.17091881287,
+            "bladeBaseAreaMM2": 6719.699333258227,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6759085293381688
+          },
+          "fit": {
+            "topAreaMM2": 10190.779195657995,
+            "baseAreaMM2": 9910.22521461097,
+            "forwardPerHit": 0.9019395951871184,
+            "vsBareJewel": 0.853344526851041,
+            "bladeTopAreaMM2": 10190.779195657995,
+            "bladeBaseAreaMM2": 6698.453805350279,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6759133783836243
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          0.0,
+          0.9945219159126282,
+          -0.10452846437692642
+        ],
+        "mmExtent": 320.0,
+        "edgeCorrectionMm": 54.65420178913079,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 5154.335894930397,
+            "blade": 5154.335894930397,
+            "raised": 4774.225573684299
+          },
+          "topRight": {
+            "open": 5154.335906142613,
+            "blade": 5154.335906142613,
+            "raised": 4774.225584884296
+          },
+          "baseLeft": {
+            "open": 5001.413989020825,
+            "blade": 3454.5637397257487,
+            "raised": 0.0
+          },
+          "baseRight": {
+            "open": 5001.414007261146,
+            "blade": 3454.563750310024,
+            "raised": 0.0
+          }
+        },
+        "bareJewelAreaMM2": 23555.555555555555,
+        "incidentHits": {
+          "top": 9166,
+          "base": 8894
+        },
+        "bladeStops": {
+          "base": 2750
+        },
+        "wall": {
+          "filmed": 18060
+        },
+        "otherFirstHits": {
+          "Signal · Witness": 5062,
+          "Signal · Tidal divisions": 1209,
+          "Glass · Hollow crown": 55116,
+          "Signal · Tensioners": 1093,
+          "Signal · Polar wires": 10,
+          "T0 · Meridians": 2394
+        },
+        "incidenceDeg": [
+          0.10056700201341158,
+          21.384344437258815
+        ],
+        "pathMm": [
+          15.99605351380105,
+          16.481442923787267
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 10132.253817821662,
+            "baseAreaMM2": 9831.590905260782,
+            "forwardPerHit": 0.8953883845900764,
+            "vsBareJewel": 0.8475217099421792,
+            "bladeTopAreaMM2": 10132.253817821662,
+            "bladeBaseAreaMM2": 6792.09729756495,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6908441739505832
+          },
+          "design": {
+            "topAreaMM2": 10308.671801073007,
+            "baseAreaMM2": 10002.827996281987,
+            "forwardPerHit": 0.9109808879212374,
+            "vsBareJewel": 0.8622806517745046,
+            "bladeTopAreaMM2": 10308.671801073007,
+            "bladeBaseAreaMM2": 6909.127490035776,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6907174143756017,
+            "alignedTop": 0.9262542588245671,
+            "alignedBase": 0.0
+          },
+          "fitLossless": {
+            "topAreaMM2": 10238.814140165332,
+            "baseAreaMM2": 9935.025849267062,
+            "forwardPerHit": 0.9048067769346755,
+            "vsBareJewel": 0.8564366033249602,
+            "bladeTopAreaMM2": 10238.814140165332,
+            "bladeBaseAreaMM2": 6862.68025094239,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6907561545447485
+          },
+          "fit": {
+            "topAreaMM2": 10206.371701337099,
+            "baseAreaMM2": 9903.544010917958,
+            "forwardPerHit": 0.9019397412473199,
+            "vsBareJewel": 0.8537228368410167,
+            "bladeTopAreaMM2": 10206.371701337099,
+            "bladeBaseAreaMM2": 6840.982590943184,
+            "fractionTop": 1.0,
+            "fractionBase": 0.6907610632518504
+          }
+        }
+      }
+    ]
+  },
+  "installed": {
+    "receipt": "8994264603ad3d91d904db924d9d241762957bffa0c716f8ff3e5ef31e782362",
+    "objects": 273,
+    "faces": 977117,
+    "marks": {
+      "near": {
+        "centre": [
+          355.9085998535156,
+          380.0251159667969
+        ],
+        "twiceStamp": "42bd3a3f665da2664a2b56216b7b12970220988d6cfb2f8dda1bbc07ecd3cdb1",
+        "native": 32,
+        "twice": 153
+      },
+      "far": {
+        "centre": [
+          326.02020263671875,
+          379.01580810546875
+        ],
+        "twiceStamp": "5f39c98731bf51411b799353ed8bae94f99c0104d4fc7e761d70a7b8b8aa9b2c",
+        "native": 38,
+        "twice": 150
+      }
+    },
+    "sockets": {
+      "intersections": {
+        "Glass · Hollow crown": 0,
+        "Signal · Polar wires": 0,
+        "T0 · Polar mounts": 0
+      },
+      "centralAxisMM": [
+        [
+          373.05,
+          382.0,
+          398.0,
+          399.96,
+          400.0
+        ],
+        [
+          373.05,
+          382.0,
+          398.0,
+          399.96,
+          400.0
+        ]
+      ]
+    }
+  }
+}

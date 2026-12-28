@@ -1,0 +1,1789 @@
+{
+  "frames": {
+    "field": {
+      "case": "field",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 357.52,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "f5a979673df424187346c882cd0c50782a59d8dac46fb12bff8ccd0d9696a691",
+      "plate": "5fd764d0869e2879b06fe05f5638ee3e2948540cf459a003f665fc10d6ec4ae9"
+    },
+    "control": {
+      "case": "control",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 329.03,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "bd92406f8edf36e78c860f97ff71c5173cd2105d1c4e9a8533c61ef77ba4369b",
+      "plate": "a57bbf1f4baf7f24bf2d5dbec6da3cf6e3c3690a025766356d30d4324e871bf5"
+    },
+    "off": {
+      "case": "off",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 368.51,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "a5dcaefbfe8796297ad9d891d4af7043d571adb70590992d0a244fe4ec6714ff",
+      "plate": "f21041b2d473f8c52fb7870f761a1da0eead5f2a2859ba725ae8966a8dd3c51d"
+    },
+    "day": {
+      "case": "day",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 259.51,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "a835694d9d8a08f23c357293120b399e85829d81280952954281d1273a0a1324",
+      "plate": "bceb0c8d11e07cc9930e0d1b4323f2b832f08db5a7d1daf25dd71acc6b9ffcfa"
+    },
+    "night": {
+      "case": "night",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 372.8,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "50efd2aaad3a163a211dd4bc619dd67b4f48cee72e0fa263a30edeae20929fa8",
+      "plate": "a8ce06937efb815409d3cedc5474f01e1ea9a8e2930f837f8d5ddf171fde9e5d"
+    },
+    "angle": {
+      "case": "angle",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 341.56,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "19689e14a9d2a27e3457c83ad6be416515d23a1bdb7c53b26b59c94d24255d59",
+      "plate": "c4106fdd742d3ab5aa6159d85a4e840a544df367c07e986bdfdaade1bc468f63"
+    },
+    "flat": {
+      "case": "flat",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 302.77,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "91ab8f11419e989fdad7983ff9f0dcd8895318c7bfac840749bfadffca52f3c1",
+      "plate": "e00aa0c8d8da828da0529e565778d8c0764c6d655a02b95e56639eb450d0661c"
+    },
+    "solid": {
+      "case": "solid",
+      "size": [
+        600,
+        760
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 240.94,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "687aeee4bf8d941333d832fa892330ba09fa5ab1ed382c402ed0414dab5516fd",
+      "plate": "e4138bed42bb0d8dab12df9681cb1a0867e651e3b3c211772449c0a1ecd0fb4f"
+    },
+    "native": {
+      "case": "native",
+      "size": [
+        150,
+        190
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 598.98,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "da8c255d86a7a0049465e7b6f293334642fdcea8caeb2bccc5959f92c94d4904",
+      "plate": "75a3a88a4beb7236438850745eb820e86eb2855d47ebcadec3d79be54fc85403"
+    },
+    "native-day": {
+      "case": "native-day",
+      "size": [
+        150,
+        190
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 361.56,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "909677a7da8a4408e406412707fca22cc0aacbb95a0bc0d24442072655d96105",
+      "plate": "f6b0bc873c691e4ae99908c4a277d915da3992344c2c43bdc6bc5fda114aafda"
+    },
+    "native-night": {
+      "case": "native-night",
+      "size": [
+        150,
+        190
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 381.74,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "34ae6ee2fc3c6c18d6e99a132a45c72061e53ea11084d83f42c2c027680b43f5",
+      "plate": "6649d9dd3ba3546b52bce6dd45fcb5736a78d73ef2e1a1f00c73f9935f0d27f6"
+    },
+    "square": {
+      "case": "square",
+      "size": [
+        600,
+        480
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 433.95,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "320c7e5a2ca73cb7ce9788290200ff74e91874fc072f5fb52912c75afb7cd09c",
+      "plate": "e1201d44accae19d3b8591f215d1a0b81a8146d5b6b3b12101ff1e090ebf9964"
+    },
+    "slant": {
+      "case": "slant",
+      "size": [
+        600,
+        480
+      ],
+      "samples": 48,
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "blender": "5.2.6 LTS",
+      "secondsIncludingQueue": 433.3,
+      "source": {
+        "module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+        "study.py": "1d923404cd254b691517ff940912e57916131dfc359cc310bf5243277e7a19e7",
+        "chart.py": "90c046fb95329ceeaf51b9ebf140cccf8393219faebab3adfe92b9c8bcbeaea8",
+        "../../../concepts/transport/bench/run.py": "5b661178afb45be281ad5e5fc60aec705cd92969950a3acd810516cdbef4c75d"
+      },
+      "raw": "7f2230ece6c2a98cc1cc0aadb1ff8ad4396336a2876b75dae65d3b85bced90eb",
+      "plate": "411d7870b2d3a5e303963d169946134495bf8fc92afa71d47eadc991481486cb"
+    }
+  },
+  "meter": {
+    "field": {
+      "oil": {
+        "rgb": [
+          0.74638,
+          0.17606,
+          0.02433
+        ],
+        "Y": 0.28635,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.02664,
+          0.35201,
+          0.41986
+        ],
+        "Y": 0.28773,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.50574,
+          0.00937,
+          0.02019
+        ],
+        "Y": 0.11568,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          3.3577,
+          2.3959,
+          1.47512
+        ],
+        "Y": 2.5339,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.10746,
+          0.16534,
+          0.20758
+        ],
+        "Y": 0.15608,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.57011,
+          0.28344,
+          0.16207
+        ],
+        "Y": 0.33562,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.38036,
+          0.46024,
+          0.39839
+        ],
+        "Y": 0.43879,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.38906,
+          0.10045,
+          0.02383
+        ],
+        "Y": 0.15628,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "control": {
+      "oil": {
+        "rgb": [
+          0.85803,
+          0.65062,
+          0.47962
+        ],
+        "Y": 0.68237,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.86341,
+          0.64195,
+          0.45031
+        ],
+        "Y": 0.6752,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.50665,
+          0.0103,
+          0.02185
+        ],
+        "Y": 0.11665,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          3.35776,
+          2.39594,
+          1.47517
+        ],
+        "Y": 2.53394,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.10748,
+          0.16539,
+          0.20765
+        ],
+        "Y": 0.15613,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.61483,
+          0.46688,
+          0.34806
+        ],
+        "Y": 0.48975,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.83591,
+          0.60111,
+          0.41275
+        ],
+        "Y": 0.63743,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.44343,
+          0.32379,
+          0.24951
+        ],
+        "Y": 0.34386,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "off": {
+      "oil": {
+        "rgb": [
+          0.0336,
+          0.02343,
+          0.02123
+        ],
+        "Y": 0.02543,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.00693,
+          0.02951,
+          0.08686
+        ],
+        "Y": 0.02885,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.00748,
+          0.00825,
+          0.01519
+        ],
+        "Y": 0.00859,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          0.01239,
+          0.02108,
+          0.03728
+        ],
+        "Y": 0.0204,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.1074,
+          0.16532,
+          0.20757
+        ],
+        "Y": 0.15606,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.02788,
+          0.03324,
+          0.05053
+        ],
+        "Y": 0.03335,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.01463,
+          0.037,
+          0.08459
+        ],
+        "Y": 0.03568,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.0334,
+          0.02045,
+          0.0213
+        ],
+        "Y": 0.02326,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "day": {
+      "oil": {
+        "rgb": [
+          0.09751,
+          0.04959,
+          0.03526
+        ],
+        "Y": 0.05874,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.01961,
+          0.06251,
+          0.14468
+        ],
+        "Y": 0.05932,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.02131,
+          0.01732,
+          0.02523
+        ],
+        "Y": 0.01874,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          0.03687,
+          0.04544,
+          0.06266
+        ],
+        "Y": 0.04486,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.3149,
+          0.35207,
+          0.34614
+        ],
+        "Y": 0.34374,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.08238,
+          0.07057,
+          0.08417
+        ],
+        "Y": 0.07407,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.04226,
+          0.07853,
+          0.14104
+        ],
+        "Y": 0.07534,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.09988,
+          0.04338,
+          0.03538
+        ],
+        "Y": 0.05481,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "night": {
+      "oil": {
+        "rgb": [
+          0.73682,
+          0.1642,
+          0.00686
+        ],
+        "Y": 0.27458,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.02045,
+          0.32613,
+          0.34683
+        ],
+        "Y": 0.26264,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.4991,
+          0.00211,
+          0.00738
+        ],
+        "Y": 0.10815,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          3.34858,
+          2.37993,
+          1.44729
+        ],
+        "Y": 2.51853,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.0358,
+          0.04881,
+          0.06037
+        ],
+        "Y": 0.04688,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.55953,
+          0.26698,
+          0.13276
+        ],
+        "Y": 0.31949,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.36726,
+          0.42774,
+          0.32723
+        ],
+        "Y": 0.40763,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.36496,
+          0.08499,
+          0.00607
+        ],
+        "Y": 0.13882,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "angle": {
+      "oil": {
+        "rgb": [
+          0.31073,
+          0.0937,
+          0.02375
+        ],
+        "Y": 0.13479,
+        "center": [
+          436.199,
+          377.366
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.00727,
+          0.01832,
+          0.04612
+        ],
+        "Y": 0.01798,
+        "center": [
+          299.607,
+          489.635
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.43613,
+          0.01109,
+          0.02259
+        ],
+        "Y": 0.10228,
+        "center": [
+          181.869,
+          501.091
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          2.59986,
+          1.85594,
+          1.14728
+        ],
+        "Y": 1.96293,
+        "center": [
+          195.36,
+          364.208
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.10548,
+          0.16234,
+          0.2044
+        ],
+        "Y": 0.15329,
+        "center": [
+          346.579,
+          342.527
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.09474,
+          0.07575,
+          0.07991
+        ],
+        "Y": 0.08009,
+        "center": [
+          418.092,
+          312.728
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.01314,
+          0.02114,
+          0.04179
+        ],
+        "Y": 0.02093,
+        "center": [
+          284.53,
+          431.55
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.54557,
+          0.13869,
+          0.02484
+        ],
+        "Y": 0.21697,
+        "center": [
+          433.938,
+          451.541
+        ],
+        "halfWidth": 8
+      }
+    },
+    "flat": {
+      "oil": {
+        "rgb": [
+          0.74638,
+          0.17606,
+          0.02433
+        ],
+        "Y": 0.28635,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.02664,
+          0.352,
+          0.41983
+        ],
+        "Y": 0.28772,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.50574,
+          0.00937,
+          0.02019
+        ],
+        "Y": 0.11568,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          3.3577,
+          2.39589,
+          1.47511
+        ],
+        "Y": 2.53389,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.10746,
+          0.16534,
+          0.20758
+        ],
+        "Y": 0.15608,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.75263,
+          0.46617,
+          0.32035
+        ],
+        "Y": 0.51654,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.64208,
+          0.62414,
+          0.5098
+        ],
+        "Y": 0.6197,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.3895,
+          0.10051,
+          0.02383
+        ],
+        "Y": 0.15642,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "solid": {
+      "oil": {
+        "rgb": [
+          0.74641,
+          0.17606,
+          0.02433
+        ],
+        "Y": 0.28636,
+        "center": [
+          443.411,
+          378.462
+        ],
+        "halfWidth": 16
+      },
+      "aqua": {
+        "rgb": [
+          0.02664,
+          0.352,
+          0.41987
+        ],
+        "Y": 0.28773,
+        "center": [
+          270.061,
+          497.561
+        ],
+        "halfWidth": 12
+      },
+      "jewel": {
+        "rgb": [
+          0.50574,
+          0.00936,
+          0.02019
+        ],
+        "Y": 0.11567,
+        "center": [
+          148.171,
+          506.948
+        ],
+        "halfWidth": 32
+      },
+      "pilot": {
+        "rgb": [
+          3.3577,
+          2.3959,
+          1.47512
+        ],
+        "Y": 2.53389,
+        "center": [
+          149.768,
+          355.057
+        ],
+        "halfWidth": 24
+      },
+      "scale": {
+        "rgb": [
+          0.10746,
+          0.16534,
+          0.20758
+        ],
+        "Y": 0.15608,
+        "center": [
+          343.462,
+          337.305
+        ],
+        "halfWidth": 6.2
+      },
+      "oilTop": {
+        "rgb": [
+          0.56755,
+          0.2832,
+          0.16207
+        ],
+        "Y": 0.33491,
+        "center": [
+          440.339,
+          307.54
+        ],
+        "halfWidth": 8
+      },
+      "aquaTop": {
+        "rgb": [
+          0.38036,
+          0.46024,
+          0.39839
+        ],
+        "Y": 0.43879,
+        "center": [
+          268.421,
+          433.677
+        ],
+        "halfWidth": 8
+      },
+      "bubble": {
+        "rgb": [
+          0.72466,
+          0.1748,
+          0.02456
+        ],
+        "Y": 0.28085,
+        "center": [
+          458.18,
+          462.386
+        ],
+        "halfWidth": 8
+      }
+    },
+    "native": {
+      "oil": {
+        "rgb": [
+          0.74291,
+          0.17597,
+          0.02513
+        ],
+        "Y": 0.28561,
+        "center": [
+          110.853,
+          94.616
+        ],
+        "halfWidth": 4
+      },
+      "aqua": {
+        "rgb": [
+          0.02762,
+          0.35644,
+          0.42185
+        ],
+        "Y": 0.29125,
+        "center": [
+          67.515,
+          124.39
+        ],
+        "halfWidth": 3
+      },
+      "jewel": {
+        "rgb": [
+          0.50488,
+          0.00918,
+          0.01983
+        ],
+        "Y": 0.11533,
+        "center": [
+          37.043,
+          126.737
+        ],
+        "halfWidth": 8
+      },
+      "pilot": {
+        "rgb": [
+          3.33954,
+          2.38291,
+          1.46702
+        ],
+        "Y": 2.52016,
+        "center": [
+          37.442,
+          88.764
+        ],
+        "halfWidth": 6
+      },
+      "scale": {
+        "rgb": [
+          0.10919,
+          0.16773,
+          0.20981
+        ],
+        "Y": 0.15832,
+        "center": [
+          85.865,
+          84.326
+        ],
+        "halfWidth": 1.55
+      },
+      "oilTop": {
+        "rgb": [
+          0.57205,
+          0.288,
+          0.16774
+        ],
+        "Y": 0.33971,
+        "center": [
+          110.085,
+          76.885
+        ],
+        "halfWidth": 2
+      },
+      "aquaTop": {
+        "rgb": [
+          0.52472,
+          0.53065,
+          0.42635
+        ],
+        "Y": 0.52186,
+        "center": [
+          67.105,
+          108.419
+        ],
+        "halfWidth": 2
+      },
+      "bubble": {
+        "rgb": [
+          0.39546,
+          0.11282,
+          0.02498
+        ],
+        "Y": 0.16657,
+        "center": [
+          114.545,
+          115.596
+        ],
+        "halfWidth": 2
+      }
+    },
+    "native-day": {
+      "oil": {
+        "rgb": [
+          0.09804,
+          0.05058,
+          0.0366
+        ],
+        "Y": 0.05966,
+        "center": [
+          110.853,
+          94.616
+        ],
+        "halfWidth": 4
+      },
+      "aqua": {
+        "rgb": [
+          0.02094,
+          0.06236,
+          0.14123
+        ],
+        "Y": 0.05925,
+        "center": [
+          67.515,
+          124.39
+        ],
+        "halfWidth": 3
+      },
+      "jewel": {
+        "rgb": [
+          0.02117,
+          0.01691,
+          0.02466
+        ],
+        "Y": 0.01838,
+        "center": [
+          37.043,
+          126.737
+        ],
+        "halfWidth": 8
+      },
+      "pilot": {
+        "rgb": [
+          0.03683,
+          0.04525,
+          0.06216
+        ],
+        "Y": 0.04468,
+        "center": [
+          37.442,
+          88.764
+        ],
+        "halfWidth": 6
+      },
+      "scale": {
+        "rgb": [
+          0.32062,
+          0.35727,
+          0.34989
+        ],
+        "Y": 0.34894,
+        "center": [
+          85.865,
+          84.326
+        ],
+        "halfWidth": 1.55
+      },
+      "oilTop": {
+        "rgb": [
+          0.08548,
+          0.07513,
+          0.09068
+        ],
+        "Y": 0.07846,
+        "center": [
+          110.085,
+          76.885
+        ],
+        "halfWidth": 2
+      },
+      "aquaTop": {
+        "rgb": [
+          0.05278,
+          0.08838,
+          0.14776
+        ],
+        "Y": 0.0851,
+        "center": [
+          67.105,
+          108.419
+        ],
+        "halfWidth": 2
+      },
+      "bubble": {
+        "rgb": [
+          0.10365,
+          0.04765,
+          0.03576
+        ],
+        "Y": 0.0587,
+        "center": [
+          114.545,
+          115.596
+        ],
+        "halfWidth": 2
+      }
+    },
+    "native-night": {
+      "oil": {
+        "rgb": [
+          0.73298,
+          0.16367,
+          0.00698
+        ],
+        "Y": 0.2734,
+        "center": [
+          110.853,
+          94.616
+        ],
+        "halfWidth": 4
+      },
+      "aqua": {
+        "rgb": [
+          0.02099,
+          0.33051,
+          0.3505
+        ],
+        "Y": 0.26615,
+        "center": [
+          67.515,
+          124.39
+        ],
+        "halfWidth": 3
+      },
+      "jewel": {
+        "rgb": [
+          0.49826,
+          0.0021,
+          0.00732
+        ],
+        "Y": 0.10796,
+        "center": [
+          37.043,
+          126.737
+        ],
+        "halfWidth": 8
+      },
+      "pilot": {
+        "rgb": [
+          3.32922,
+          2.36595,
+          1.4385
+        ],
+        "Y": 2.50378,
+        "center": [
+          37.442,
+          88.764
+        ],
+        "halfWidth": 6
+      },
+      "scale": {
+        "rgb": [
+          0.03631,
+          0.04944,
+          0.06094
+        ],
+        "Y": 0.04748,
+        "center": [
+          85.865,
+          84.326
+        ],
+        "halfWidth": 1.55
+      },
+      "oilTop": {
+        "rgb": [
+          0.56012,
+          0.26949,
+          0.13513
+        ],
+        "Y": 0.32158,
+        "center": [
+          110.085,
+          76.885
+        ],
+        "halfWidth": 2
+      },
+      "aquaTop": {
+        "rgb": [
+          0.50868,
+          0.49408,
+          0.35177
+        ],
+        "Y": 0.48691,
+        "center": [
+          67.105,
+          108.419
+        ],
+        "halfWidth": 2
+      },
+      "bubble": {
+        "rgb": [
+          0.37133,
+          0.09626,
+          0.00714
+        ],
+        "Y": 0.14831,
+        "center": [
+          114.545,
+          115.596
+        ],
+        "halfWidth": 2
+      }
+    }
+  },
+  "chart": {
+    "square": {
+      "air": {
+        "white": [
+          1,
+          1,
+          1
+        ],
+        "path_mm": 0,
+        "predictedShift_mm": 0,
+        "observedShift_mm": 0,
+        "stripeContrast": 1,
+        "barY": [
+          1,
+          0
+        ]
+      },
+      "oil-clear": {
+        "white": [
+          0.93038,
+          0.93038,
+          0.93038
+        ],
+        "path_mm": 50,
+        "predictedShift_mm": 0,
+        "observedShift_mm": 0.00271,
+        "stripeContrast": 1,
+        "barY": [
+          0.93038,
+          0
+        ]
+      },
+      "oil": {
+        "white": [
+          0.82057,
+          0.27982,
+          0.01325
+        ],
+        "path_mm": 50,
+        "predictedShift_mm": 0,
+        "observedShift_mm": -0.00209,
+        "stripeContrast": 1,
+        "barY": [
+          0.37565,
+          0
+        ],
+        "predictedInternal": [
+          0.8825,
+          0.30119,
+          0.01426
+        ],
+        "ratioToClear": [
+          0.88198,
+          0.30076,
+          0.01424
+        ],
+        "maxError": 0.00052
+      },
+      "aqua-clear": {
+        "white": [
+          0.96019,
+          0.96019,
+          0.96019
+        ],
+        "path_mm": 50,
+        "predictedShift_mm": 0,
+        "observedShift_mm": -0.00329,
+        "stripeContrast": 1,
+        "barY": [
+          0.96022,
+          0
+        ]
+      },
+      "aqua": {
+        "white": [
+          0.00504,
+          0.41023,
+          0.86869
+        ],
+        "path_mm": 50,
+        "predictedShift_mm": 0,
+        "observedShift_mm": 0.00191,
+        "stripeContrast": 1,
+        "barY": [
+          0.3571,
+          0
+        ],
+        "predictedInternal": [
+          0.00525,
+          0.42741,
+          0.90484
+        ],
+        "ratioToClear": [
+          0.00524,
+          0.42724,
+          0.90471
+        ],
+        "maxError": 0.00017
+      },
+      "polished": {
+        "white": [
+          0.91866,
+          0.91866,
+          0.91866
+        ],
+        "path_mm": 6,
+        "predictedShift_mm": 0,
+        "observedShift_mm": 0.00068,
+        "stripeContrast": 1,
+        "barY": [
+          0.91849,
+          0
+        ]
+      },
+      "frost": {
+        "white": [
+          0.90865,
+          0.90862,
+          0.90865
+        ],
+        "path_mm": 6,
+        "predictedShift_mm": 0,
+        "observedShift_mm": 0.01128,
+        "stripeContrast": 0.55637,
+        "barY": [
+          0.71392,
+          0.2035
+        ]
+      },
+      "ruby": {
+        "white": [
+          0.58141,
+          0.00168,
+          0.0146
+        ],
+        "path_mm": 6,
+        "predictedShift_mm": 0,
+        "observedShift_mm": -0.00159,
+        "stripeContrast": 1,
+        "barY": [
+          0.1259,
+          0
+        ],
+        "predictedInternal": [
+          0.63381,
+          0.00184,
+          0.01592
+        ],
+        "ratioToClear": [
+          0.63289,
+          0.00183,
+          0.01589
+        ],
+        "maxError": 0.00092
+      }
+    },
+    "slant": {
+      "air": {
+        "white": [
+          1,
+          1,
+          1
+        ],
+        "path_mm": 0,
+        "predictedShift_mm": 0,
+        "observedShift_mm": 0,
+        "stripeContrast": 1,
+        "barY": [
+          1,
+          0
+        ]
+      },
+      "oil-clear": {
+        "white": [
+          0.91216,
+          0.91216,
+          0.91216
+        ],
+        "path_mm": 57.03803,
+        "predictedShift_mm": 22.55301,
+        "observedShift_mm": 22.57847,
+        "stripeContrast": 0.99619,
+        "barY": [
+          0.90981,
+          0.00174
+        ]
+      },
+      "oil": {
+        "white": [
+          0.79014,
+          0.23147,
+          0.00714
+        ],
+        "path_mm": 57.03803,
+        "predictedShift_mm": 22.55301,
+        "observedShift_mm": 22.58052,
+        "stripeContrast": 0.99839,
+        "barY": [
+          0.33385,
+          0.00027
+        ],
+        "predictedInternal": [
+          0.86711,
+          0.25438,
+          0.00784
+        ],
+        "ratioToClear": [
+          0.86623,
+          0.25377,
+          0.00782
+        ],
+        "maxError": 0.00087
+      },
+      "aqua-clear": {
+        "white": [
+          0.94591,
+          0.94591,
+          0.94591
+        ],
+        "path_mm": 58.98273,
+        "predictedShift_mm": 18.71163,
+        "observedShift_mm": 18.67388,
+        "stripeContrast": 1,
+        "barY": [
+          0.94601,
+          0
+        ]
+      },
+      "aqua": {
+        "white": [
+          0.00193,
+          0.34679,
+          0.84051
+        ],
+        "path_mm": 58.98273,
+        "predictedShift_mm": 18.71163,
+        "observedShift_mm": 18.68456,
+        "stripeContrast": 1,
+        "barY": [
+          0.30904,
+          0
+        ],
+        "predictedInternal": [
+          0.00204,
+          0.36689,
+          0.88873
+        ],
+        "ratioToClear": [
+          0.00204,
+          0.36662,
+          0.88857
+        ],
+        "maxError": 0.00027
+      },
+      "polished": {
+        "white": [
+          0.89954,
+          0.89954,
+          0.89954
+        ],
+        "path_mm": 6.77809,
+        "predictedShift_mm": 2.84682,
+        "observedShift_mm": 2.83524,
+        "stripeContrast": 0.99375,
+        "barY": [
+          0.89688,
+          0.00281
+        ]
+      },
+      "frost": {
+        "white": [
+          0.81628,
+          0.81614,
+          0.81627
+        ],
+        "path_mm": 6.77809,
+        "predictedShift_mm": 2.84682,
+        "observedShift_mm": 4.99591,
+        "stripeContrast": 0.02413,
+        "barY": [
+          0.46013,
+          0.43845
+        ]
+      },
+      "ruby": {
+        "white": [
+          0.53627,
+          0.00073,
+          0.00835
+        ],
+        "path_mm": 6.77809,
+        "predictedShift_mm": 2.84682,
+        "observedShift_mm": 2.8399,
+        "stripeContrast": 0.99787,
+        "barY": [
+          0.11502,
+          0.00012
+        ],
+        "predictedInternal": [
+          0.59742,
+          0.00081,
+          0.00931
+        ],
+        "ratioToClear": [
+          0.59616,
+          0.00081,
+          0.00928
+        ],
+        "maxError": 0.00126
+      }
+    }
+  },
+  "meanAbsDeltaY": {
+    "oilRim": 0.08099,
+    "aquaRim": 0.06206,
+    "bubble": 0.05421,
+    "remotePatch": 0.00004
+  }
+}

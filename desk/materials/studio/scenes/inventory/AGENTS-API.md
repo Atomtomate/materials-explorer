@@ -2,7 +2,11 @@
 
 [Inspect the scene](index.html) · [All scores](README.md) · [Mood commands](../README.md#agent-handoff) · [Why these three studies](../../workstreams/OBSERVATORY.md)
 
-The scene is `nocturne.star-glass@1`. Its lighting document is `nocturne.room@1`. The time, lamp and locks leave object identity and review history unchanged. By default, `quantity`, `source`, `parts` and `evidence` describe the original build. Use `revisedParts`, `sharedSurface` and `reason` to inspect the reviewed construction. For the [Atelier stage](#query-the-atelier-stage), select `edition:"atelier"` inside `objects`.
+The scene is `nocturne.star-glass@1`. Its lighting document is `nocturne.room@1`. The time, lamp and locks leave object identity and review history unchanged. By default, `quantity`, `source`, `parts` and `evidence` describe the original build. When `catalog({model}).objects.revised` is available, inspect the reviewed construction with `revisedParts` and, where present, `sharedSurface` and `reason`. Inside `objects`, select `edition:"observatory"` for the [Observatory](#query-the-observatory-stage) or `edition:"atelier"` for the [Atelier](#query-the-atelier-stage).
+
+If an accepted review points to an incomplete or mismatched installation, `objects.filters` explains the fallback to the original register. Requests that depend on the missing review (`revisedPart`, `reviewed`, `maxDetail`, `underTarget` or `guide:"recipe"`) return `REVIEW_UNAVAILABLE`. Restore the matching review, picker and frames together. An installation with no accepted edition yet can still show individual study guides.
+
+The two staged tables install independently. Discover them under `catalog({model}).objects`. A mismatched publication disappears from discovery and an explicit request returns `OBSERVATORY_UNAVAILABLE` or `ATELIER_UNAVAILABLE` at `/objects/edition`. The other table and original register remain available. An unknown or uninstalled edition returns `INVALID_VALUE` with the available choices. If neither table is installed, `edition` is an unknown field.
 
 ## Find an item
 
@@ -33,9 +37,30 @@ When an accepted study changes a component’s name or function, its list and de
 | `reviewed` | True selects accepted rows. An investigation in progress cannot increase the score. |
 | `offset`, `limit` | Start at zero. The default page contains 12 entries and the maximum is 50. |
 
+## Query the Observatory stage
+
+Use `catalog({model}).objects.observatory` for the table’s `fields`, `groups`, `statuses` and `count`. The same role ID can refer to different parts in each room. For example, `star-glass` owns `SG · globe.shell` in the Observatory and `Telescope crystal` in the Atelier.
+
+| Table | Print | Named objects | Geometry SHA-256 prefix |
+| --- | ---: | ---: | --- |
+| [Observatory](observatory/README.md) | 2304 × 1296 | 3,710 | `0f7fdf1320a0` |
+| [Atelier](staged/README.md) | 1664 × 936 | 1,682 | `f998a9e82387` |
+
+~~~powershell
+'{"model":"nocturne.room@1","objects":{"edition":"observatory","id":"star-glass"}}' | node composer/cli.cjs catalog -
+'{"model":"nocturne.room@1","objects":{"edition":"observatory","part":"SG · globe.shell"}}' | node composer/cli.cjs catalog -
+'{"model":"nocturne.room@1","objects":{"edition":"observatory","group":"Star glass","limit":5}}' | node composer/cli.cjs catalog -
+~~~
+
+Match the full `geometrySHA256` on each response to `resolve({spec}).observatory.geometrySHA256` before pairing the [object record](index.html#item=star-glass&edition=observatory) with a print. The discovery entry includes the packed file hash `stageSHA256`, source digest `inputs`, geometry count `pieces` and the published print index digest `indexSHA256`. The latter is the SHA-256 of `JSON.stringify(index)`. A table can travel without its prints. In that case, the matching preview may be absent from `resolve`.
+
+Keep the edition on every request, including subsequent pages. Use the same ID to compare rooms and read `parts` separately for each. Even an exact name can change meaning. Searching `part:"Rim"` finds `rim-light` in the Observatory and `planter` in the Atelier. The two tables have their own owners, groups, shared surfaces and provisional scores. Use the original register for guides and accepted study reviews.
+
 ## Query the Atelier stage
 
-When installed, `catalog({model}).objects.atelier` lists the stage’s own `fields`, `groups`, `statuses` and `count`. Match its `geometrySHA256` to `resolve({spec}).atelier.geometrySHA256` before using a frame. Omitting `edition` keeps the original register, even when Mood opens on Atelier.
+When installed, `catalog({model}).objects.atelier` lists the stage’s own `fields`, `groups`, `statuses` and `count`. Match its `geometrySHA256` to `resolve({spec}).atelier.geometrySHA256` before using a frame. Omitting `edition` keeps the original register regardless of the room shown in Mood.
+
+On this stage, `status:"Study"` identifies parts imported from the lamp or atlas builder when the room was assembled. A study can keep changing after that date. See the [stage register](staged/README.md) for the part names and how to interpret the staged scores.
 
 ~~~powershell
 '{"model":"nocturne.room@1","objects":{"edition":"atelier","status":"Study","limit":10}}' | node composer/cli.cjs catalog -
@@ -45,7 +70,7 @@ When installed, `catalog({model}).objects.atelier` lists the stage’s own `fiel
 
 Keep `edition` on each page. The same `ids`, `q`, `group`, `offset` and `limit` rules apply to the staged rows. An exact `part` selects its sole owner. Each row gives the number of owned `objects` and a link such as [cup-transfer](index.html#item=cup-transfer&edition=atelier). With one `id`, `parts` lists the owned names and `sharedWith` lists surfaces owned by other rows. A `Shared` row uses only those surfaces. An `Absent` row has no parts or scores.
 
-Atelier returns `provisional:true`. Score filters use the stage’s own `importance`, `detail` and `target` and exclude absent rows. The original register retains its guides, revised part mapping and accepted reviews. Omit `edition` to use `guide`, `section`, `revisedPart` or `reviewed`.
+Both staged tables return `provisional:true`. Score filters use the stage’s own `importance`, `detail` and `target` and exclude absent rows. Omit `edition` to use `guide`, `section`, `revisedPart` or `reviewed`.
 
 ## Inspect the three designs
 
@@ -61,6 +86,10 @@ const comparison = execute('diff', {a:night,b:lit})
 ~~~
 
 `detail` records the original assessment. `verified` is the current score. `target` describes what is worth building for this view. The study path, when present, is relative to the `scenes` directory. The [review register](reviews.json) records the findings and decisions. The [original records](objects.json) retain the names used in the unchanged reference scene.
+
+During an investigation, `draftDetail` reports the latest proposed construction level from 1 to 5. The detail lookup includes the observation in `reason` and the original evidence in `evidence`. A part can have status `Review` while the enclosing object has status `Revise`. Use [Needs revision](index.html#item=star-glass&edition=original&filter=revise) in the table or filter the paginated results for `row.status === 'Revise'` to see the specific parts still in question. Review status and scores belong to the selected edition. Only acceptance changes `verified`, the target filters or the published identity.
+
+For example, compare `objects: {id: 'lamp-bulb'}` with `objects: {id: 'lamp-hinge'}`. Both belong to the same lamp. They have separate observations and can reach different conclusions. A draft can meet its numerical target and still need visual work.
 
 ## Choose how much to read
 
@@ -111,16 +140,20 @@ const revisedLink = room.revised?.url
 
 ## Review with the methods library
 
-The three study records include a `concepts` array of stable IDs and an ordered `methods` list of visual checks for this particular object. Pass the IDs to the [Concepts library](../../concepts/README.md#design-briefs-over-mcp) to see examples, interactions and guidance. The method lookup leaves the room and all locks unchanged.
+The three study records include a `concepts` array of stable IDs and an ordered `methods` list of visual checks for this particular object. Pass the IDs to the [Concepts library](../../concepts/README.md#design-briefs-over-mcp) for method summaries and interactions. Use an individual ID for the full entry or a material query for a relevant trial. The method lookup leaves the room and all locks unchanged.
 
 ~~~js
 const atlas = execute('catalog', {model, objects:{id:'atlas'}})
 const guidance = execute('catalog', {concepts:{ids:atlas.concepts}})
+const fullEntry = execute('catalog', {concepts:{id:atlas.concepts[0]}})
+const paper = execute('catalog', {concepts:{task:'paper'}})
 const checks = atlas.methods.map(m => [m.id, m.check])
 const pairs = atlas.comparisons.map(p => [p.id, p.view, p.left.url, p.right.url, p.note])
 ~~~
 
 The `comparisons` array contains pairs of fixed evidence images. The `mesh` pair isolates geometry and the `finish` pair isolates surface response. Each side’s `url` identifies a local image independent of the current Mood settings. An empty array indicates that no matched pairs have been registered for this study.
+
+For a single study root such as `objects:{id:'reading-lamp'}`, the optional `experiment` gives the trial’s `title` and absolute local `url`. Open it to inspect experiments discussed in `reason`, which may include later changes. The image the reviewer scored remains at `reviewVisual.proof`, relative to the inventory directory. Lists, components and painted rooms omit `experiment`.
 
 Open a pair’s `view` to see both images and the reason for comparing them. For the [lamp’s star band](index.html#item=reading-lamp&method=roughness) and the [numbered dial](index.html#item=star-glass&method=roughness), `roughness` holds the camera, shape and light fixed. Compare the [glaze over silver](index.html#item=star-glass&method=glaze) separately to see how the finish responds on a curved dial. The [sampling experiment](../edition/qa/SAMPLING.md) isolates the effect of tracing more rays.
 
@@ -138,10 +171,14 @@ When the reviewed collection is present, each primary object record includes `zo
 
 ~~~js
 const atlas = execute('catalog', {model, objects:{id:'atlas'}})
-const detail = atlas.zoom.find(view => view.factor === 18)
-const corner = detail.images.find(image => image.frame === '0615-off')
-console.log(detail.rect, detail.width, detail.height, detail.check)
-console.log(corner.image, corner.webpSHA256, corner.url)
+const detail = atlas.zoom?.find(view => view.factor === 18)
+const corner = detail?.images.find(image => image.frame === '0615-off')
+if (corner) {
+  console.log(detail.rect, detail.width, detail.height, detail.check)
+  console.log(corner.image, corner.webpSHA256, corner.url)
+} else {
+  console.log('The reviewed view is unavailable.', atlas.comparisons?.length ?? 0, 'comparison pairs')
+}
 ~~~
 
 `rect` is the left, top, width and height in whole-room pixels from the top left. The nested native image dimensions are `width` and `height`. For a point in the full room, subtract the rectangle origin and multiply by the factor to find the point in the new view. Coordinates refer to pixel edges. `image` opens the file and `url` opens the corresponding viewer state. The WebP digest verifies the selected image. The catalog query does not move the camera or change a saved design.

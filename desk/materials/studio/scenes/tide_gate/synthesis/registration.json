@@ -1,0 +1,314 @@
+{
+  "grid": 80,
+  "coarseGrid": 40,
+  "ids": [
+    7,
+    9,
+    10,
+    13,
+    15,
+    16
+  ],
+  "results": {
+    "night-left-stock": {
+      "1024": {
+        "aligned": 0,
+        "histogram": [
+          3286,
+          352,
+          2762,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          3655,
+          258,
+          2487,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 0.91812,
+        "coarseMean": 0.89875
+      },
+      "1600": {
+        "aligned": 4,
+        "histogram": [
+          0,
+          78,
+          1309,
+          1924,
+          1234,
+          1855,
+          0
+        ],
+        "eachSide": [
+          0,
+          126,
+          1467,
+          2241,
+          872,
+          1694,
+          0
+        ],
+        "mean": 3.54359,
+        "coarseMean": 3.5475
+      },
+      "png": "394e2f5d5e790ca153f451d8267d5f53b8f147d14441e8ecac1dbd913572bfe6",
+      "receipt": "c304c84f966823e8330cb4b1d06aae92012d23e9bfb8ad7c3f63e7163c9924a5"
+    },
+    "night-left-arc": {
+      "1024": {
+        "aligned": 0,
+        "histogram": [
+          731,
+          453,
+          325,
+          274,
+          247,
+          870,
+          3500
+        ],
+        "eachSide": [
+          832,
+          545,
+          345,
+          303,
+          442,
+          999,
+          2934
+        ],
+        "mean": 4.41609,
+        "coarseMean": 4.39063
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "758313c2167dc6e048a1ecad275f993e6fa0a7e08fbfdefb89139afd05c62394",
+      "receipt": "336b172f08e058b76e60f0d33d1fa9a70cbd5accbd448124039e80b6b5d7fbc8"
+    },
+    "night-front-stock": {
+      "1024": {
+        "aligned": 1,
+        "histogram": [
+          252,
+          4785,
+          1363,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          491,
+          4873,
+          1036,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.17359,
+        "coarseMean": 1.1775
+      },
+      "1600": {
+        "aligned": 5,
+        "histogram": [
+          0,
+          33,
+          376,
+          1927,
+          1615,
+          2234,
+          215
+        ],
+        "eachSide": [
+          0,
+          46,
+          606,
+          2354,
+          1678,
+          1628,
+          88
+        ],
+        "mean": 3.98219,
+        "coarseMean": 3.97313
+      },
+      "png": "ee9a580b817eaee368963464dcde1631754daba9d281890610cc6434a484ed30",
+      "receipt": "96bbb922cdcfd6be414fa5031651ad583938acb2ee5ce201b772882caf709c2e"
+    },
+    "night-front-arc": {
+      "1024": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          5,
+          217,
+          1146,
+          2348,
+          2684
+        ],
+        "eachSide": [
+          0,
+          0,
+          45,
+          463,
+          2139,
+          1770,
+          1983
+        ],
+        "mean": 5.17016,
+        "coarseMean": 5.17312
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "7bfc724c0b03045f93c880d18f41981310d8ce8de98d1b0104b94d8ecf0be9c8",
+      "receipt": "95521ea3b74b025bdfe4780c97ba14025490e5321db72594b2bc1a11ceb2af1c"
+    },
+    "night-right-stock": {
+      "1024": {
+        "aligned": 2,
+        "histogram": [
+          1828,
+          1951,
+          2621,
+          0,
+          0,
+          0,
+          0
+        ],
+        "eachSide": [
+          2036,
+          2097,
+          2267,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean": 1.12391,
+        "coarseMean": 1.125
+      },
+      "1600": {
+        "aligned": 3,
+        "histogram": [
+          0,
+          0,
+          1049,
+          2595,
+          1725,
+          1031,
+          0
+        ],
+        "eachSide": [
+          0,
+          0,
+          2100,
+          1883,
+          1572,
+          845,
+          0
+        ],
+        "mean": 3.42781,
+        "coarseMean": 3.43438
+      },
+      "png": "e44693173fe32058fff0acdc4ba18cdfb644ee27af7f2bb2fc37f88643704ed7",
+      "receipt": "ee0bdbd18625fe3b8784da9063f6ce2a65927b8fec1e2854b6bc8d965dadabe1"
+    },
+    "night-right-arc": {
+      "1024": {
+        "aligned": 6,
+        "histogram": [
+          131,
+          215,
+          358,
+          517,
+          831,
+          593,
+          3755
+        ],
+        "eachSide": [
+          155,
+          213,
+          503,
+          971,
+          692,
+          442,
+          3424
+        ],
+        "mean": 4.89078,
+        "coarseMean": 4.89938
+      },
+      "1600": {
+        "aligned": 6,
+        "histogram": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "eachSide": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6400
+        ],
+        "mean": 6,
+        "coarseMean": 6
+      },
+      "png": "268838f7e38aabdc81c6d8f7a86cbc4402b1f465fe1d372550512c7829c917d3",
+      "receipt": "929b792471539b107f2854332990d2d31df88c2cae07995cdd013d0fb91d972c"
+    }
+  }
+}

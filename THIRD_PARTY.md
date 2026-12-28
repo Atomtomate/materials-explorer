@@ -43,6 +43,10 @@ The [painting gallery](desk/materials/studio/scenes/paintings/index.json) contai
 
 The 3D room and lighting studies use Blender Cycles. The expressive version adds brushwork guided by surface normals and depth, with the project’s material maps and an engraved atlas that uses [Cinzel](assets/games/wow/fonts/OFL-Cinzel.txt). The comparison paintings are separate from the renderer. When moving the packed scenes, keep the accompanying notices with them.
 
+### The Tide Gate and Light in matter
+
+The [harbour](desk/materials/studio/scenes/tide_gate/README.md) includes five Constellate concept illustrations made with OpenAI ImageGen and separate Blender scene studies. The [optical studies](desk/materials/studio/concepts/transport/README.md) use project images. The research links in the guides point to external publications. Artwork and third-party material retain their original terms. Each standalone HTML viewer includes the typeface and code notices.
+
 ## Software
 
 The [package manifest](desk/materials/studio/composer/package.json) and [lockfile](desk/materials/studio/composer/pnpm-lock.yaml) identify the Node dependencies. Direct packages include Sharp, the Model Context Protocol client and server, and Playwright (Apache-2.0), fontkit and Zod (MIT), and JSZip (MIT or GPL-3.0-or-later). The [renderer](desk/materials/studio/composer/RENDERER.md) uses Python, Blender’s Python module and NumPy. Desktop builds download a private copy on request. Each dependency retains its own licence and notices.

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Compare two fittings of the brass reading lamp under matching window, bench and night light. Inspect the exterior glass, turned grips, blue enamel and elbow.">
+  <title>Brass, enamel and glass · Reading lamp · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="fitting.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
+  <script defer src="fitting-data.js"></script>
+  <script defer src="evidence/fitting/section.js"></script>
+  <script defer src="fitting-section.js"></script>
+  <script defer src="fitting.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="reading-lamp"></script>
+</head>
+<body>
+  <svg aria-hidden="true" focusable="false" class="icons">
+    <symbol id="rose" viewBox="0 0 42 42"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="drag" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+    <symbol id="split" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6"/></symbol>
+  </svg>
+  <header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="inventory" href="../../inventory/index.html">Room objects</a>
+</header>
+  <main class="page">
+    <div class="titles">
+      <div>
+        <p class="label">03 &nbsp; / &nbsp; Reading lamp &nbsp; · &nbsp; Second fitting</p>
+        <h1>Brass, enamel and glass</h1>
+      </div>
+      <p class="standfirst">Drag the divider to compare both fittings under the same light. At dawn or midnight, follow the window from 2× to 18×.</p>
+    </div>
+    <noscript>Enable JavaScript for the comparison or open the <a href="INVESTIGATION.md">investigation</a>.</noscript>
+    <div class="bench">
+      <section id="desk" aria-label="Compare the two fittings">
+        <div class="bar">
+          <div class="modes" role="group" aria-label="Comparison">
+            <button type="button" data-cut="100" aria-pressed="false">First</button>
+            <button type="button" data-cut="50" aria-pressed="false"><svg aria-hidden="true"><use href="#split"/></svg>Compare</button>
+            <button type="button" data-cut="0" aria-pressed="true">Revised</button>
+          </div>
+          <div id="light" role="group" aria-label="Light and view"></div>
+          <button type="button" id="full" aria-label="Open full-size inspection" title="Inspect at full size"><svg aria-hidden="true"><use href="#open"/></svg></button>
+        </div>
+        <figure>
+          <div id="stage" aria-busy="true">
+            <div class="window" id="window">
+              <img class="revised" alt="" draggable="false">
+              <img class="first" alt="" draggable="false">
+              <div class="line" aria-hidden="true"><svg><use href="#drag"/></svg></div>
+              <span id="finder" aria-hidden="true" hidden></span>
+              <input aria-label="Share of the image showing the first fitting" type="range" min="0" max="100" value="0">
+            </div>
+          </div>
+          <figcaption>
+            <span class="metre" id="setting"></span>
+            <div class="depth" id="room-steps" role="group" aria-label="Magnification from the room camera" hidden></div>
+            <span class="metre" id="resolution"></span>
+          </figcaption>
+          <div id="rake" role="group" aria-labelledby="strip-title" hidden>
+            <div class="strip-heading">
+              <h3 id="strip-title">Move the reflection</h3>
+              <button type="button" id="strip" aria-pressed="false" aria-label="Narrow strip light">Strip off</button>
+            </div>
+            <div class="strip-slider">
+              <label for="raking">−10°</label>
+              <input id="raking" type="range" min="-10" max="10" value="0" step="5" aria-label="Strip angle in degrees">
+              <label for="raking">+10°</label>
+              <output id="strip-angle" for="raking">Off</output>
+            </div>
+            <p>Slide a narrow light around the star. Each stop is a separate exposure. The lamp, camera and other bench lights stay still.</p>
+          </div>
+        </figure>
+      </section>
+      <aside aria-label="Details to inspect">
+        <nav id="places" aria-label="Lamp details"></nav>
+        <div id="note" aria-live="polite">
+          <p id="entry" class="label"></p>
+          <h2 id="title"></h2>
+          <p id="observation"></p>
+          <p id="look"></p>
+        </div>
+        <div class="recipe">
+          <a id="save" download>Save settings</a>
+          <a id="settings-editor" href="index.html" title="Open the same settings on the first fitting">Adjust on first fitting</a>
+        </div>
+      </aside>
+    </div>
+    <div id="message" role="status"></div>
+    <section class="arm" id="motion" aria-labelledby="stops">
+      <div class="arm-title">
+        <div>
+          <p class="label">Second fitting &nbsp; / &nbsp; Midnight</p>
+          <h2 id="stops">Where the light falls</h2>
+        </div>
+        <div class="arm-controls">
+          <div class="modes" id="poses" role="group" aria-label="Angle of the lamp"></div>
+          <div class="arm-actions">
+            <button type="button" id="power" aria-pressed="true" aria-label="Reading lamp power" title="Switch the reading lamp at midnight">Lamp on</button>
+            <button type="button" id="guide" aria-pressed="false">Show aim</button>
+          </div>
+        </div>
+      </div>
+      <div class="travel">
+        <a id="beam-link" target="_blank" rel="noopener" title="Open the beam view at full resolution">
+          <img id="beam" width="1440" height="960" alt="">
+          <svg id="ray" aria-hidden="true" viewBox="0 0 1500 1000" preserveAspectRatio="none" hidden>
+            <line/><circle r="5"/><circle r="15"/><circle r="3"/>
+          </svg>
+        </a>
+        <div>
+          <a id="pointer-link" target="_blank" rel="noopener" title="Open the corresponding joint at full resolution">
+            <img id="pointer" width="1440" height="1080" alt="">
+          </a>
+          <div aria-live="polite">
+            <p class="label" id="angle"></p>
+            <p id="result"></p>
+            <p class="metre" id="hit"></p>
+          </div>
+          <div class="recipe">
+            <a id="save-angle" download>Save angle</a>
+            <a id="edit-angle" href="index.html">Adjust on first fitting</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-view" id="section" aria-labelledby="line-title" hidden>
+      <div>
+        <p class="label">Through the band &nbsp; / &nbsp; 6.4 mm</p>
+        <h2 id="line-title">Under one star</h2>
+        <p>Slide the line across a gold point. The blue glass gets thicker towards the centre, where it holds the star above the engraved silver.</p>
+        <p class="explain">The dashed line traces the glass beneath the gold. Depths are radial, with the slope of the cone removed. The fine polish changes reflections only.</p>
+        <a href="#band/rose">Inspect the struck star <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="slice">
+        <div class="labels"><span>Rolled lip</span><output id="station" for="probe"></output><span>Shoulder</span></div>
+        <div id="probe-area">
+          <svg id="meridian" viewBox="0 0 640 164" aria-hidden="true">
+            <path id="section-wall"/><path id="section-back"/><path id="section-blue"/><path id="section-gold"/>
+            <path id="section-profile"/><path id="section-line"/>
+          </svg>
+          <input type="range" min="0" max="320" value="160" id="probe" aria-label="Section position, from the lip towards the shoulder">
+        </div>
+        <dl class="depths" aria-live="polite">
+          <div class="raised"><dt>Gold above glass</dt><dd id="peak"></dd></div>
+          <div class="field"><dt>Glass below</dt><dd id="vitreous"></dd></div>
+          <div class="carrier"><dt>Silver backing</dt><dd id="foil"></dd></div>
+          <div class="wall"><dt>Brass beneath</dt><dd id="support"></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="log" aria-labelledby="trails">
+      <div>
+        <p class="label">Working notes</p>
+        <h2 id="trails">What changed the result?</h2>
+        <p>Open a plate to compare the trial with its control. Some of these finishes worked on the bench and failed under the window.</p>
+        <div id="groups" role="group" aria-label="Filter the trials"></div>
+        <a class="to-top" href="#band/dawn">Return to the lamp <span aria-hidden="true">↑</span></a>
+      </div>
+      <div id="experiments"></div>
+    </section>
+    <footer>
+      <a href="../../inventory/index.html">Writing table</a>
+      <a href="index.html#view=profile&amp;ref=original&amp;frame=atlas">Original lamp</a>
+      <a href="index.html">Adjust the arm</a>
+      <a href="form.html">Geometry study</a>
+      <a href="finish.html">Earlier finishes</a>
+      <a href="INVESTIGATION.md">Investigation</a>
+      <a href="AGENT-GUIDE.md">Build guide</a>
+      <a href="evidence/fitting/measurements.json">Render records</a>
+    </footer>
+  </main>
+  <dialog id="inspection" aria-labelledby="inspected">
+    <div class="bar">
+      <h2 id="inspected">Full size</h2>
+      <div class="modes" role="group" aria-label="Full-size comparison">
+        <button type="button" data-cut="100">First</button>
+        <button type="button" data-cut="50">Compare</button>
+        <button type="button" data-cut="0">Revised</button>
+      </div>
+      <button type="button" id="fit" aria-pressed="false">Fit</button>
+      <button id="leave" type="button" aria-label="Close inspection"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div class="scroll" tabindex="0" aria-label="Scroll to inspect the full-size image">
+      <div id="zoom" class="window">
+        <img class="revised" alt="" draggable="false">
+        <img class="first" alt="" draggable="false">
+        <div class="line" aria-hidden="true"><svg><use href="#drag"/></svg></div>
+        <input aria-label="Full size share of first fitting" type="range" min="0" max="100" value="50">
+      </div>
+    </div>
+    <div class="caption">
+      <label class="preview"><span id="zoom-note"></span>
+        <select id="preview" aria-label="Preview width in CSS pixels">
+          <option value="native">100%</option>
+          <option value="fit">Fit</option>
+          <option value="894">894 px</option>
+          <option value="560">560 px</option>
+          <option value="390">390 px</option>
+          <option value="360">360 px</option>
+          <option value="240">240 px</option>
+        </select>
+      </label>
+      <a id="open-image" target="_blank" rel="noopener">Open revised image</a>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,122 @@
+{
+  "margins": [
+    0,
+    0.026,
+    0.052,
+    0.078,
+    0.104
+  ],
+  "results": [
+    {
+      "file": "dawn-quiet-4-907-13-2100-820",
+      "raw": "7f1eb58bb94c37c698ab8d2aba1bc6cfa831ac15fdb25b7b7704e1b77e102de6",
+      "meta": "7248e5747894b67436926f415009afacfe82106fdc1fe9af1a5efd728cc1b46b",
+      "azimuth": 21,
+      "elevation": 8.2,
+      "third": {
+        "margin": 0.052,
+        "n": 35533,
+        "mean": 0.07540793,
+        "dark": 0.3955759,
+        "open": 0.6284717,
+        "air": 0.3383179,
+        "wet": 0.157741
+      },
+      "fourth": {
+        "margin": 0.052,
+        "n": 28004,
+        "mean": 0.06827536,
+        "dark": 0.4600771,
+        "open": 0.6439373,
+        "air": 0.3764483,
+        "wet": 0.1663379
+      },
+      "ratio": [
+        0.9118795,
+        0.9058075,
+        0.9054135,
+        0.9010012,
+        0.8921141
+      ],
+      "horizon": {
+        "rays": 1726286,
+        "blockedUnresolved": 1,
+        "upperDeltaY": 0.00001177
+      }
+    },
+    {
+      "file": "dawn-quiet-4-907-13-2100-680",
+      "raw": "357a9259dfac273bb2cc191b050642292ccee0cde3e4c31741aae16e9fa30e3a",
+      "meta": "89be1a79de665a59814f02ef3a9d2326bec0011b15de3faa3e4c0d2c5c771f01",
+      "azimuth": 21,
+      "elevation": 6.8,
+      "third": {
+        "margin": 0.052,
+        "n": 35533,
+        "mean": 0.07769435,
+        "dark": 0.4012327,
+        "open": 0.5898364,
+        "air": 0.4118682,
+        "wet": 0.196461
+      },
+      "fourth": {
+        "margin": 0.052,
+        "n": 28004,
+        "mean": 0.07785171,
+        "dark": 0.4786102,
+        "open": 0.6043522,
+        "air": 0.4968207,
+        "wet": 0.2304825
+      },
+      "ratio": [
+        0.9628881,
+        0.9752297,
+        1.002025,
+        1.022883,
+        1.044352
+      ],
+      "horizon": {
+        "rays": 1666262,
+        "blockedUnresolved": 1,
+        "upperDeltaY": 0.00001177
+      }
+    },
+    {
+      "file": "dawn-quiet-4-907-13-1850-560",
+      "raw": "162476d2c21105501d01fc5170b735e918ca5329ba6b5b15023b886f22518501",
+      "meta": "e060a758430cb55f990b29dc6087c2c8cfe47f0e62bd5c4c9a5cc763fd2c2ee0",
+      "azimuth": 18.5,
+      "elevation": 5.6,
+      "third": {
+        "margin": 0.052,
+        "n": 35533,
+        "mean": 0.08150772,
+        "dark": 0.3893001,
+        "open": 0.5622753,
+        "air": 0.4859603,
+        "wet": 0.2519542
+      },
+      "fourth": {
+        "margin": 0.052,
+        "n": 28004,
+        "mean": 0.06986544,
+        "dark": 0.4168333,
+        "open": 0.5760589,
+        "air": 0.5666162,
+        "wet": 0.2519459
+      },
+      "ratio": [
+        0.8506335,
+        0.8520269,
+        0.8571634,
+        0.8631303,
+        0.8582536
+      ],
+      "horizon": {
+        "rays": 1594983,
+        "blockedUnresolved": 0,
+        "upperDeltaY": 0
+      }
+    }
+  ]
+}

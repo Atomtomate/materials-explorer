@@ -1,0 +1,3 @@
+Paused after comparing models 13 and 14 with the paintings and mapping first hits. Dawn turn P90–P10 fell from .352 to .213. The pale left patch is mostly the free sheet and the two broad lines include torn lengths 2 and 6.
+
+No candidate exists yet. Resume from D:/Constellate-render-cache/TideGate/joint/model-14/code with all dawn.json options. Try an optional spate.build(s, water) immediately after cataract. Vary aeration on copies of the upper sheet and lengths only, preserving the foot and grille. Use CPU checks and bench/cataract/meter.cjs for comparison. Leave the existing modules unchanged.

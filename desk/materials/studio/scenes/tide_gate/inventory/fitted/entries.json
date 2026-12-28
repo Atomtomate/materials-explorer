@@ -1,0 +1,101 @@
+{
+  "star": {
+    "change": "The signal study replaces the centre with a prism construction."
+  },
+  "crown": {
+    "change": "The clear glass trial keeps the wet shell and the shoulder cuts. Check the reflected sky against the bright prism."
+  },
+  "facets": {
+    "change": "The shoulder study applies 24 cuts to the outer profile from 55°."
+  },
+  "rails": {
+    "name": "Reflector cartridges",
+    "quantity": "2 sets",
+    "change": "An arc, two edges and a spine take the place of each straight pilot strip and reflector."
+  },
+  "scale": {
+    "quantity": "21 marks",
+    "change": "Twenty-one ink divisions cross an opal level rule. This version omits the two witness strips."
+  },
+  "sea": {
+    "change": "The shoal test adjusts water absorption and scattering along with the shelf geometry."
+  },
+  "treads": {
+    "change": "The flight changes its skew and tread positions. The second tread remains 350 mm below mean water."
+  },
+  "mosaic": {
+    "quantity": "128 tiles and 128 edge blocks",
+    "change": "A second course of dark blocks runs along four stair edges."
+  },
+  "eelgrass": {
+    "quantity": "108 blades and 35 long leaves",
+    "change": "Five groups of seven long leaves follow the new stair seams."
+  },
+  "drift": {
+    "quantity": "1 curl",
+    "change": "The nearest ferry bank curls behind the sail."
+  },
+  "sea-smoke": {
+    "quantity": "3 wisps",
+    "change": "Spring condensation spreads into the freshwater lee, spill drift and pier wash."
+  },
+  "channel-air": {
+    "quantity": "7 wisps",
+    "change": "The wall treatment changes how the air separates the near and far sides of the channel."
+  },
+  "clouds": {
+    "quantity": "34 envelopes",
+    "change": "The revised sky adds high streaks above the broken bank of cumulus."
+  },
+  "reader": {
+    "change": "A six-rod guard and brass sockets frame the globe. Only the fitted harbour puts a ceramic mantle inside the opal. Watch the lifting ring against the pipe at dawn."
+  },
+  "reader-base": {
+    "change": "A fluted blue foot now supports a hollow brass seat. Follow the seam from the lower hoop to the socket."
+  },
+  "feed": {
+    "change": "A 48-sided terminal meets the gauge union. The section measurement resolves the joint more clearly than the inlet view."
+  },
+  "suspension": {
+    "change": "The tension wires end in a pair of brass sockets at the polar mounts. Check the junction through the glass."
+  },
+  "gate": {
+    "change": "The nested arm opens a gap beside the eastern tower. At dawn the sun is visible in the gap."
+  },
+  "orrery": {
+    "change": "Follow the thin wires from the two arm tips to the centre of the suspended instrument."
+  },
+  "piers": {
+    "change": "A change in the arm profiles leaves the eastern side of the gate more open."
+  },
+  "banners": {
+    "change": "A gold chart lies in relief on the blue faces. At inlet scale use the compass and banner tails to judge the silhouette."
+  },
+  "near-tower": {
+    "change": "A painted spiral and rough stone foot break up the near lighthouse."
+  },
+  "far-tower": {
+    "change": "The distant spiral is visible through the mist above the waterline."
+  },
+  "arch": {
+    "change": "A separate weathered abutment now supports the spring bank around the masonry opening. Inspect the joins beside the fall."
+  },
+  "barrel": {
+    "change": "Thirteen vanes cross the dark opening behind the lip of the fall."
+  },
+  "fall": {
+    "change": "Eight separate tongues descend from the outlet. Check where the falling threads resolve against the receiving wall."
+  },
+  "wake": {
+    "change": "Broken crests follow the swell astern. The water and air have also changed."
+  },
+  "terraces": {
+    "change": "Thrift on the spring bank joins the planting on the rock terraces. Look for roots sitting on each ledge."
+  },
+  "planks": {
+    "change": "Small pools and 1,277 beads of brine sit on the landing. Follow the wet grain and look for points of light along the boards."
+  },
+  "foam": {
+    "change": "An extra mesh of broken foam spreads from the roller. Follow the white strands towards the wake."
+  }
+}

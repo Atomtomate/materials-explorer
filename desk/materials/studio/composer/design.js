@@ -360,7 +360,14 @@
     const common={type:a.inherits?[a.type,'null']:a.type,title:a.label,description:a.description,default:a.default};
     if(a.options) return {...common,enum:options(a)};
     if(a.type==='string') return {...common,maxLength:a.maxLength,pattern:singleLine.source};
-    return {...common,minimum:a.min,maximum:a.max,multipleOf:a.step};
+    const field={...common,minimum:a.min,maximum:a.max};
+    if(Number.isInteger(a.step)) return {...field,multipleOf:a.step};
+    // Decimal multipleOf rejects .58 in common validators. Use the same
+    // thousandth grid as checked(), including null only for inherited fields.
+    const stops=a.inherits?[null]:[];
+    const last=Math.round(a.max*1000),step=Math.round(a.step*1000);
+    for(let n=Math.round(a.min*1000);n<=last;n+=step) stops.push(n/1000);
+    return {...field,$comment:'Step '+a.step+' from '+a.min+'.',enum:stops};
   }
   const schema=freeze({
     $schema:'https://json-schema.org/draft/2020-12/schema',title:'Nocturne music cabinet',

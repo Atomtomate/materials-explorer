@@ -1,0 +1,892 @@
+{
+  "trials": {
+    "3": {
+      "procedural": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "records": {
+        "linked": "4849b9ac0de2cc2ff2fc7502ec21f761493534eee1b1af3614a6aea748ed7eaf",
+        "water": "928ab513d0477d5c382dd433ee66e4923129dc2d6e8a50675291ff72be2d91f5",
+        "sealed": "13a397787c7a85c49a429447a3f93ef0d93965bca4cdeaa07700a18897e5c02f",
+        "inlet": "3fee035f9844a5fe50518dc58eae10537b63688093be097daa9d1a72cfcf5e3d",
+        "insea": "9d2cb911ee2af7fbc2d27afbe2d61565cb8127b5313e9eb6ce5c065f5f9fcc65"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "7f8cbd7aaf8fb8ed24a38e767e6feec3ae7af565acd1d61c3029c619d5c65dc6",
+          "Source": "c5ff874e3b5690d44ee4a720f84f4aaad8dd77a9b93d6f80ad20f1e3ef5143f5",
+          "Natural": "c0dce3b0214bfd3d27bc45525728d2535d72493f7eb25c439e0880b7c5399e54",
+          "Spare": "a2ded050ce9c80872ea4ae4c21ab16961962607df7bc736e1e78ec346803b771"
+        },
+        "water": {
+          "Combined": "a120cf0e23a9a39f67984cc7773ead2b2715b15296487b68766c58cf36c312d5",
+          "Source": "0ca55413ccc72f83a8abab9ea15f68b9b6e1bb94b245fc0caa1cd4222b6381fc",
+          "Natural": "765aa7d8d652a8e17f501a76d49d2e25e34e0b489b99cdecc4ffd59943221150",
+          "Spare": "25e8ac2d0b13832943e5ee0899c387792e8a2a7350f07b3f46842b56d0095414"
+        },
+        "sealed": {
+          "Combined": "e050d79b187d4606a031c8d5657bf5f9b66dfa72f2ccf83c9bc3e297a07fc6f4",
+          "Source": "123b71dcc5f4b48cd013814cd02acd84af68c0f653b5a6d00922b1406468fe08",
+          "Natural": "a667297fdc55df0ec35903fbe6710e2bac4da4592a0ae16c6d11d6259b0c6b0d",
+          "Spare": "640f0d6777a570bac11e66905c06b60f8579b808af7649969f9bd20834f02ab1"
+        },
+        "inlet": {
+          "Combined": "ed7afd81f56579cd20e54f8e9763bc83efbd3cffe9da3ad1f3e5295517b32cec",
+          "Source": "1414228f6e6f3025278951e929b7b69d4adfefdadcb99d6144ec09dd24871e83",
+          "Natural": "ba29b60b1d91da3292ba6929aafcbea7ee3fdd2249cc96a06abe444f82e42db9",
+          "Spare": "66ba7c18fd3a4b31baa26c184dc548092b9182407c3e337238939c9bc8c3102b"
+        },
+        "insea": {
+          "Combined": "dc41d8a0bb228349b85a785a15a020393adb15fee98b16133f056b2f25af28bb",
+          "Source": "1e82aee89b89bb0994737b22ac6441f69f19ce3ec9d84adff5165942b048d079",
+          "Natural": "92f9ab6697892226f708c73eab17bb66444f1c827d394e4878eb93b3f6a16ceb",
+          "Spare": "f06ec8a8eb876a6d3e2c9af94cd2d8308c81673c461d63dc86bc9e8f565ec584"
+        }
+      },
+      "input": {
+        "sky": "port",
+        "amber": true,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": null,
+        "glossy": null,
+        "factors": null
+      }
+    },
+    "5": {
+      "procedural": "2b41bb37bb265ed435e06c44477602e6271247620aec0963d410940ddf3c16a6",
+      "records": {
+        "linked": "998e3529f7b889c0cb9914a243de88ff5eb5560f852c5c4b4f6496632721fae6",
+        "water": "6f5f96bb0ef5dc0355538e51e652826542084c871bda2b46401a22bc80c250f0",
+        "sealed": "30f6d95863defcf73cfd480a4add1ff072bc5a62d513de81457c2d29c5d3b297",
+        "inlet": "15e529b5652e5ca219ae238d47ea3d6aabae2254bda8c8f97c10fa3b2b39cc1c",
+        "insea": "9352ae60036a774467bf4d1a3b0080482525525d2b757df6f6693dca97c37e43"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "df1969f31411d363da9910237e6405360c46ba41dab3255cd4d9cc2a8c61811c",
+          "Source": "f04e199508ae972ed873bb1bd4c5e14c070307209edb51c9d884975f85ec9325",
+          "Natural": "db3930f7ccf0a3cb0e2a06405f71e2b10b66ed75451a22c6e91c445b4a551928",
+          "Spare": "584df17988ebaee638ce1d14ad5587de614a06710f1d627ea93a99285b3ae86c"
+        },
+        "water": {
+          "Combined": "9074553038907c4c49d77f138fa6e6ed2f9604f338ea3eb7bed4680c1a2a1f9a",
+          "Source": "f02cfb2dda21faee672df4eab19aa2e4583c7c66e9912b3de1bbd53f93261d81",
+          "Natural": "2abd09df582e9999ce2c17fbd7d83a07c6d6bb987b441f8d6c283b0da8fbe7de",
+          "Spare": "98c3c30b3f1cc4caa2d239d4d7d23c14c6214bb3ccc3438b2045d28e40e305ee"
+        },
+        "sealed": {
+          "Combined": "e050d79b187d4606a031c8d5657bf5f9b66dfa72f2ccf83c9bc3e297a07fc6f4",
+          "Source": "123b71dcc5f4b48cd013814cd02acd84af68c0f653b5a6d00922b1406468fe08",
+          "Natural": "a667297fdc55df0ec35903fbe6710e2bac4da4592a0ae16c6d11d6259b0c6b0d",
+          "Spare": "640f0d6777a570bac11e66905c06b60f8579b808af7649969f9bd20834f02ab1"
+        },
+        "inlet": {
+          "Combined": "ca4353644c9477da768c9c06ec3f25b7bdc2ed2e63d40681830395f5c81e1335",
+          "Source": "37542ae4b466f2b30f34e445f49ce0b736643b0678f22e83c49c08244393a218",
+          "Natural": "0f88aa10d0906310a39c7b51e59ca4c7557a913e8044a2fa1f8f858e31681fe4",
+          "Spare": "2e47bf0e2d8524183d1c7347ff0c38e9eaf59e94a39c5c56b5de98f8621ddce4"
+        },
+        "insea": {
+          "Combined": "dc41d8a0bb228349b85a785a15a020393adb15fee98b16133f056b2f25af28bb",
+          "Source": "1e82aee89b89bb0994737b22ac6441f69f19ce3ec9d84adff5165942b048d079",
+          "Natural": "92f9ab6697892226f708c73eab17bb66444f1c827d394e4878eb93b3f6a16ceb",
+          "Spare": "f06ec8a8eb876a6d3e2c9af94cd2d8308c81673c461d63dc86bc9e8f565ec584"
+        }
+      },
+      "input": {
+        "sky": "port",
+        "amber": true,
+        "both": true,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": null,
+        "glossy": null,
+        "factors": null
+      }
+    },
+    "13": {
+      "procedural": "a8a33a51b417d0ded4e36a7bef6d88691933231e500a306f00a96e3080dc616e",
+      "records": {
+        "linked": "a8998c140dea732028e9a71b04ad5b20d6193250bbf65eb17308170a6ce75e2a",
+        "water": "dc640647ac41dd26cb2f9157807c870400c9cfbaf83aee2e1f770bf74fdf9b41",
+        "sealed": "ce78bc8ba45cc4f96299644ebaa573b188b1019f46671d3d815e974e0be0ffdb",
+        "inlet": "7256fdf067cb16684147e1437eb4d44cb768621cbe28dbbe1897d1e72080c0e2",
+        "insea": "417624e63f7f41cdeea88d6ea2d7219694a1c65af87efadfdadb96eff1511d5a"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "164efd70d3215c4485d6816beb4a308b8e0d7ffc2d4ba34ec4e0746b81a2374f",
+          "Source": "41ab4edbc3cc0b9e422211d3250dbd9505f8fb96958a8f9ef54ade88198bad13",
+          "Natural": "135a8bc5137865b14db10a1473231ef3e3362c49de8c773eb7dc359cb831a92f"
+        },
+        "water": {
+          "Combined": "646eb486f2c9137353260b10a087ad51722cfa752ff5e88ef56ebfbfb5251940",
+          "Source": "cc872b82dcce11fd3abc0c4c96d88a21cf830920bf1f90ee191480035ba66adf",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "sealed": {
+          "Combined": "ab2b256417a7616018b851b732dfda0708244b7085bbce7732b73d0de06cb992",
+          "Source": "6acee46ede9024c04663bdb143ec8ac2caabedd1320ac2d86779309f260773a2",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "inlet": {
+          "Combined": "aeff445c19b2f5513103b970c7bbc63d30beac8ee276a76bf562432280639341",
+          "Source": "086c343d7805805c23d29039646d133bbc1c44c15000c7e14acf86fa1ba331ca",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        },
+        "insea": {
+          "Combined": "6b498af7386396cd2c32c726a53f788da350e8274da2ace39e4f0b35552fac49",
+          "Source": "5dbe4f46d3b955070a5ffc765870e740b41f84a0e98e8723733c8ed900e08bcf",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        }
+      },
+      "input": {
+        "sky": "flat",
+        "amber": false,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": false,
+        "glossy": true,
+        "factors": null
+      }
+    },
+    "14": {
+      "procedural": "a8a33a51b417d0ded4e36a7bef6d88691933231e500a306f00a96e3080dc616e",
+      "records": {
+        "linked": "5ab0c2c8f970b40e3855394e38c18d596b676c1f323a6bbbc27c1da64992cbfa",
+        "water": "de27f3cf8c1b638b4b272b6837c164957073a75496957dc17806a22de737f371",
+        "sealed": "f6039c379ec4eb4bc15968d5354c74fee70d3fa78b4066fe0fb2ab8b64d1aa0e",
+        "inlet": "8f2d97da26839a16586f535dcce7c7a91745a53d41e7ef7212123cc731318af1",
+        "insea": "a3ce247554a5d8f1e61a851251425c0e61e65f6fd0e22acac247a9e8637d3cbe"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "164efd70d3215c4485d6816beb4a308b8e0d7ffc2d4ba34ec4e0746b81a2374f",
+          "Source": "41ab4edbc3cc0b9e422211d3250dbd9505f8fb96958a8f9ef54ade88198bad13",
+          "Natural": "135a8bc5137865b14db10a1473231ef3e3362c49de8c773eb7dc359cb831a92f"
+        },
+        "water": {
+          "Combined": "2f0febbb2cee9269b20b986dcd39636f1046c5627a142765a82ef97a221c1c78",
+          "Source": "d35388401f6767f6af44c21b1b3ec85bb6a1767de2cb708af80f60945f5e56b9",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "sealed": {
+          "Combined": "c38372dbb26112f2e8f811a0f606dd0eee5342f16f707d83cf635e29edf79908",
+          "Source": "199bdba25d4c26bbb3de63629da773e916f5d587a45faf1ce6996973b778744a",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "inlet": {
+          "Combined": "814834eee4a80694a26550d13b5baf29e977c1a7a89ce0d8a545efed45b6c047",
+          "Source": "507215292860e3422cb90addcef6607a16d659a734bed9d2ccda1ab9f8d06b8e",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        },
+        "insea": {
+          "Combined": "fe9ce8fa3472f016eba1059ab62d19253f1572342d7d52fe2454b32dc2b1e684",
+          "Source": "7918b3617afca80a8b825c9f5299a03255bfd9e1e2b99e3fe6967df03bf9f561",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        }
+      },
+      "input": {
+        "sky": "flat",
+        "amber": false,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": true,
+        "glossy": false,
+        "factors": null
+      }
+    },
+    "15": {
+      "procedural": "a8a33a51b417d0ded4e36a7bef6d88691933231e500a306f00a96e3080dc616e",
+      "records": {
+        "linked": "6fae0e9020492dcf79a9c16b1e027bd115b375fb0c140eca06181b7dfda67ca8",
+        "water": "8595df21610e41318caef391212f4cb9435402889f7b57e9544033e8b977a5f8",
+        "sealed": "2d14cbb55995b0b27f1f46c4ad6f80c4dda0ea5594deb7ff955d5861d3352501",
+        "inlet": "8e0aa02787b52b25a5c84be66372beedb9cd0d5696d64cd8419f30824832e82d",
+        "insea": "5e4cc495f52eccfbbc271ea9fd2af27b6c0c021d1e64e614f65ccbe46123fba5"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "7f8cbd7aaf8fb8ed24a38e767e6feec3ae7af565acd1d61c3029c619d5c65dc6",
+          "Source": "c5ff874e3b5690d44ee4a720f84f4aaad8dd77a9b93d6f80ad20f1e3ef5143f5",
+          "Natural": "c0dce3b0214bfd3d27bc45525728d2535d72493f7eb25c439e0880b7c5399e54",
+          "Spare": "a2ded050ce9c80872ea4ae4c21ab16961962607df7bc736e1e78ec346803b771"
+        },
+        "water": {
+          "Combined": "f51aae1735a3bd42445c5a29b50e508eddfec85263c53ac6a1d7eae463422f78",
+          "Source": "8eacefce22804f380c2754c95e6d8fef36fce08ac7f567f8c3aca8ad9e4ceebc",
+          "Natural": "765aa7d8d652a8e17f501a76d49d2e25e34e0b489b99cdecc4ffd59943221150",
+          "Spare": "25e8ac2d0b13832943e5ee0899c387792e8a2a7350f07b3f46842b56d0095414"
+        },
+        "sealed": {
+          "Combined": "86348351c37986a2f347163d6f4d2bdc687273cf7005d777139a796a82ef2cce",
+          "Source": "08eb0801ee00f659377f7df526b024440b300b62d9e4d2a673547af30a4625b9",
+          "Natural": "a667297fdc55df0ec35903fbe6710e2bac4da4592a0ae16c6d11d6259b0c6b0d",
+          "Spare": "640f0d6777a570bac11e66905c06b60f8579b808af7649969f9bd20834f02ab1"
+        },
+        "inlet": {
+          "Combined": "8c6a65d1ef58749305c6d5d9f489cd479fb2ea5145dae4717c6e451c15ecc854",
+          "Source": "4fdd6e112d80c049f4416ed68a8b6fdb4dc32530ff0c54c6f31464b7f5754123",
+          "Natural": "ba29b60b1d91da3292ba6929aafcbea7ee3fdd2249cc96a06abe444f82e42db9",
+          "Spare": "66ba7c18fd3a4b31baa26c184dc548092b9182407c3e337238939c9bc8c3102b"
+        },
+        "insea": {
+          "Combined": "f00054839fc486a5c03acabe9ed29408e92eb90661fec1484ace4ef726e4d7c1",
+          "Source": "0b0ff5abe084344e58b3f48b2a19a1db89423e9c5ff0cdb192d8a9cb38bf9f5f",
+          "Natural": "92f9ab6697892226f708c73eab17bb66444f1c827d394e4878eb93b3f6a16ceb",
+          "Spare": "f06ec8a8eb876a6d3e2c9af94cd2d8308c81673c461d63dc86bc9e8f565ec584"
+        }
+      },
+      "input": {
+        "sky": "port",
+        "amber": true,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": false,
+        "glossy": true,
+        "factors": null
+      }
+    },
+    "16": {
+      "procedural": "a8a33a51b417d0ded4e36a7bef6d88691933231e500a306f00a96e3080dc616e",
+      "records": {
+        "linked": "d710396f27b2e542bb4fc53064cfd16dfe74b6b6dd366f41fe9686fbbef77c70",
+        "water": "f293154fecf67b85563b6897b35dd44a6b6929d55be7bf882b8c3ae365d21738",
+        "sealed": "741da8b28bd7d7b6531d38fcc2fa14752c52e59735ea5beb4a042f1af5005f3a",
+        "inlet": "e865022d9b8728ca6bb4ddff2fd6439eec016323b4755b62f50212be9337cb2a",
+        "insea": "85e46f3ad52fa04e870fd5250d261f315b620a571f55b9887a944090af7a7b8a"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "df1969f31411d363da9910237e6405360c46ba41dab3255cd4d9cc2a8c61811c",
+          "Source": "f04e199508ae972ed873bb1bd4c5e14c070307209edb51c9d884975f85ec9325",
+          "Natural": "db3930f7ccf0a3cb0e2a06405f71e2b10b66ed75451a22c6e91c445b4a551928",
+          "Spare": "584df17988ebaee638ce1d14ad5587de614a06710f1d627ea93a99285b3ae86c"
+        },
+        "water": {
+          "Combined": "c70512004e5e85adfffd4248c5295b608b64f64617f4bc00c2a6e83e4becb551",
+          "Source": "829f17188d58fdb4602cc2573f7ebc4b0fad53abf31e7847725743bd58deecbb",
+          "Natural": "2abd09df582e9999ce2c17fbd7d83a07c6d6bb987b441f8d6c283b0da8fbe7de",
+          "Spare": "98c3c30b3f1cc4caa2d239d4d7d23c14c6214bb3ccc3438b2045d28e40e305ee"
+        },
+        "sealed": {
+          "Combined": "86348351c37986a2f347163d6f4d2bdc687273cf7005d777139a796a82ef2cce",
+          "Source": "08eb0801ee00f659377f7df526b024440b300b62d9e4d2a673547af30a4625b9",
+          "Natural": "a667297fdc55df0ec35903fbe6710e2bac4da4592a0ae16c6d11d6259b0c6b0d",
+          "Spare": "640f0d6777a570bac11e66905c06b60f8579b808af7649969f9bd20834f02ab1"
+        },
+        "inlet": {
+          "Combined": "b121a21599016fc527a83df65561b364cb54103bda96fdc27149f45010c67151",
+          "Source": "508a35789cbbce14ef88aaf7da7881f9353e0ffe3b96d0b2be80a8a0594bf50e",
+          "Natural": "0f88aa10d0906310a39c7b51e59ca4c7557a913e8044a2fa1f8f858e31681fe4",
+          "Spare": "2e47bf0e2d8524183d1c7347ff0c38e9eaf59e94a39c5c56b5de98f8621ddce4"
+        },
+        "insea": {
+          "Combined": "f00054839fc486a5c03acabe9ed29408e92eb90661fec1484ace4ef726e4d7c1",
+          "Source": "0b0ff5abe084344e58b3f48b2a19a1db89423e9c5ff0cdb192d8a9cb38bf9f5f",
+          "Natural": "92f9ab6697892226f708c73eab17bb66444f1c827d394e4878eb93b3f6a16ceb",
+          "Spare": "f06ec8a8eb876a6d3e2c9af94cd2d8308c81673c461d63dc86bc9e8f565ec584"
+        }
+      },
+      "input": {
+        "sky": "port",
+        "amber": true,
+        "both": true,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": false,
+        "glossy": true,
+        "factors": null
+      }
+    },
+    "17": {
+      "procedural": "4110d452de37fa90a6ebbe0d3ca0d4bf1f1354715cf647fd3462191f9bbdbdc7",
+      "records": {
+        "linked": "904e830094734a7662b772222090b755858bc66840ca6231408377eb33cf2888",
+        "water": "fa9d8cb49578b2ac4cb692cec3f638ffd7ad95f79f252776dbf200c7289dd87b",
+        "sealed": "23a2e869a44c43502c4c37f7950905f90a4f0ea6de5f974b3a74ee97f9428801",
+        "inlet": "975bd773fbcfeb671c0a1e164a466140a9775f516def12d6a2ac146e7c1d6d05",
+        "insea": "c31b089037f6f7922d5566cd56248c963d7871a41c372ab3d66422e86bc9ca88"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "164efd70d3215c4485d6816beb4a308b8e0d7ffc2d4ba34ec4e0746b81a2374f",
+          "Source": "41ab4edbc3cc0b9e422211d3250dbd9505f8fb96958a8f9ef54ade88198bad13",
+          "Natural": "135a8bc5137865b14db10a1473231ef3e3362c49de8c773eb7dc359cb831a92f"
+        },
+        "water": {
+          "Combined": "2f0febbb2cee9269b20b986dcd39636f1046c5627a142765a82ef97a221c1c78",
+          "Source": "d35388401f6767f6af44c21b1b3ec85bb6a1767de2cb708af80f60945f5e56b9",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "sealed": {
+          "Combined": "c38372dbb26112f2e8f811a0f606dd0eee5342f16f707d83cf635e29edf79908",
+          "Source": "199bdba25d4c26bbb3de63629da773e916f5d587a45faf1ce6996973b778744a",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "inlet": {
+          "Combined": "814834eee4a80694a26550d13b5baf29e977c1a7a89ce0d8a545efed45b6c047",
+          "Source": "507215292860e3422cb90addcef6607a16d659a734bed9d2ccda1ab9f8d06b8e",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        },
+        "insea": {
+          "Combined": "fe9ce8fa3472f016eba1059ab62d19253f1572342d7d52fe2454b32dc2b1e684",
+          "Source": "7918b3617afca80a8b825c9f5299a03255bfd9e1e2b99e3fe6967df03bf9f561",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        }
+      },
+      "input": {
+        "sky": "flat",
+        "amber": false,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": true,
+        "glossy": true,
+        "factors": {
+          "diffuse": 1,
+          "specular": 1,
+          "transmission": 0,
+          "volume": 1
+        }
+      }
+    },
+    "18": {
+      "procedural": "4110d452de37fa90a6ebbe0d3ca0d4bf1f1354715cf647fd3462191f9bbdbdc7",
+      "records": {
+        "linked": "29d63d95ecab3f0a05829e50e0ac39d43cdcfcb7269f45e22c70056a26109804",
+        "water": "4cf459e4c6962d47d1dfba537b5093328370750280ac3e05143dc51ed258573d",
+        "sealed": "34a8e395e8bb76218486f436ef094a6a79d06dd87949c45f9aa66ea240ff8380",
+        "inlet": "f1e8123382a1567318e3e91154e3a5e80be4b45bfe833f71e10c609555d17efb",
+        "insea": "789c0d67e4f39caf0367c79c0b82855e3cedbb58a087a857063572e7c2ad6198"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "164efd70d3215c4485d6816beb4a308b8e0d7ffc2d4ba34ec4e0746b81a2374f",
+          "Source": "41ab4edbc3cc0b9e422211d3250dbd9505f8fb96958a8f9ef54ade88198bad13",
+          "Natural": "135a8bc5137865b14db10a1473231ef3e3362c49de8c773eb7dc359cb831a92f"
+        },
+        "water": {
+          "Combined": "2f0febbb2cee9269b20b986dcd39636f1046c5627a142765a82ef97a221c1c78",
+          "Source": "d35388401f6767f6af44c21b1b3ec85bb6a1767de2cb708af80f60945f5e56b9",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "sealed": {
+          "Combined": "c38372dbb26112f2e8f811a0f606dd0eee5342f16f707d83cf635e29edf79908",
+          "Source": "199bdba25d4c26bbb3de63629da773e916f5d587a45faf1ce6996973b778744a",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "inlet": {
+          "Combined": "814834eee4a80694a26550d13b5baf29e977c1a7a89ce0d8a545efed45b6c047",
+          "Source": "507215292860e3422cb90addcef6607a16d659a734bed9d2ccda1ab9f8d06b8e",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        },
+        "insea": {
+          "Combined": "fe9ce8fa3472f016eba1059ab62d19253f1572342d7d52fe2454b32dc2b1e684",
+          "Source": "7918b3617afca80a8b825c9f5299a03255bfd9e1e2b99e3fe6967df03bf9f561",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        }
+      },
+      "input": {
+        "sky": "flat",
+        "amber": false,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": true,
+        "glossy": true,
+        "factors": {
+          "diffuse": 1,
+          "specular": 0,
+          "transmission": 1,
+          "volume": 1
+        }
+      }
+    },
+    "19": {
+      "procedural": "4110d452de37fa90a6ebbe0d3ca0d4bf1f1354715cf647fd3462191f9bbdbdc7",
+      "records": {
+        "linked": "0e57d489629ed2b031f7d3553cebc4e67809cfdb2ea3a9af8620c2448685d655",
+        "water": "b0f718a81532b71cf62087332e3d1ce4a4367745c844f901cf24d04fe668fee7",
+        "sealed": "59d02ac50fb9dbe457894ee1d8046adf3695444c7c566a1b37ad2f3f415d324c",
+        "inlet": "8a45ce87e8285e5ec9df31c5d169dcc712284eff189532f0ad7a4f922a43afa2",
+        "insea": "9b5040966cff1758309b3b992667b5c43c9a0d12ec660666021fdbf11db2ba11"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "164efd70d3215c4485d6816beb4a308b8e0d7ffc2d4ba34ec4e0746b81a2374f",
+          "Source": "41ab4edbc3cc0b9e422211d3250dbd9505f8fb96958a8f9ef54ade88198bad13",
+          "Natural": "135a8bc5137865b14db10a1473231ef3e3362c49de8c773eb7dc359cb831a92f"
+        },
+        "water": {
+          "Combined": "2f0febbb2cee9269b20b986dcd39636f1046c5627a142765a82ef97a221c1c78",
+          "Source": "d35388401f6767f6af44c21b1b3ec85bb6a1767de2cb708af80f60945f5e56b9",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "sealed": {
+          "Combined": "c38372dbb26112f2e8f811a0f606dd0eee5342f16f707d83cf635e29edf79908",
+          "Source": "199bdba25d4c26bbb3de63629da773e916f5d587a45faf1ce6996973b778744a",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "inlet": {
+          "Combined": "814834eee4a80694a26550d13b5baf29e977c1a7a89ce0d8a545efed45b6c047",
+          "Source": "507215292860e3422cb90addcef6607a16d659a734bed9d2ccda1ab9f8d06b8e",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        },
+        "insea": {
+          "Combined": "fe9ce8fa3472f016eba1059ab62d19253f1572342d7d52fe2454b32dc2b1e684",
+          "Source": "7918b3617afca80a8b825c9f5299a03255bfd9e1e2b99e3fe6967df03bf9f561",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        }
+      },
+      "input": {
+        "sky": "flat",
+        "amber": false,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": true,
+        "glossy": true,
+        "factors": {
+          "diffuse": 0,
+          "specular": 1,
+          "transmission": 1,
+          "volume": 1
+        }
+      }
+    },
+    "20": {
+      "procedural": "4110d452de37fa90a6ebbe0d3ca0d4bf1f1354715cf647fd3462191f9bbdbdc7",
+      "records": {
+        "linked": "8aec42de0e9f55a43b92a4cea2bace49a6ead9eaffe13599011c633338fcda5e",
+        "water": "700be9b2721c4543c57113666db5e85a59cb7eace895cc52f15aec433d53bdd6",
+        "sealed": "c8efc9033d7599a1e5845f864af832024834aa2ae4c0072f664d074cdef01db7",
+        "inlet": "ab2d811fa41bf90c0b3e9d34dbf0aa22053ae847a9086b4dc5f3186e61fc64aa",
+        "insea": "caa7bb175c081074ec3b2013e5ed73b0c5ecb446a359c1464ce3442e9d8617a8"
+      },
+      "hashes": {
+        "linked": {
+          "Combined": "164efd70d3215c4485d6816beb4a308b8e0d7ffc2d4ba34ec4e0746b81a2374f",
+          "Source": "41ab4edbc3cc0b9e422211d3250dbd9505f8fb96958a8f9ef54ade88198bad13",
+          "Natural": "135a8bc5137865b14db10a1473231ef3e3362c49de8c773eb7dc359cb831a92f"
+        },
+        "water": {
+          "Combined": "2f0febbb2cee9269b20b986dcd39636f1046c5627a142765a82ef97a221c1c78",
+          "Source": "d35388401f6767f6af44c21b1b3ec85bb6a1767de2cb708af80f60945f5e56b9",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "sealed": {
+          "Combined": "c38372dbb26112f2e8f811a0f606dd0eee5342f16f707d83cf635e29edf79908",
+          "Source": "199bdba25d4c26bbb3de63629da773e916f5d587a45faf1ce6996973b778744a",
+          "Natural": "f99c5013a6acd1b415c3c9036a5e9b9fcffb37ed008e7ba297a7e8f3afdcb7db"
+        },
+        "inlet": {
+          "Combined": "814834eee4a80694a26550d13b5baf29e977c1a7a89ce0d8a545efed45b6c047",
+          "Source": "507215292860e3422cb90addcef6607a16d659a734bed9d2ccda1ab9f8d06b8e",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        },
+        "insea": {
+          "Combined": "fe9ce8fa3472f016eba1059ab62d19253f1572342d7d52fe2454b32dc2b1e684",
+          "Source": "7918b3617afca80a8b825c9f5299a03255bfd9e1e2b99e3fe6967df03bf9f561",
+          "Natural": "8317c05a836131b19c803a785faa69ca87ff9c1f00cd58ed5a834ccfcf35244a"
+        }
+      },
+      "input": {
+        "sky": "flat",
+        "amber": false,
+        "both": false,
+        "tree": true,
+        "backend": "CPU",
+        "resolution": [
+          128,
+          64
+        ],
+        "count": 80,
+        "seed": 1827,
+        "version": "5.2.6 LTS",
+        "transmission": true,
+        "glossy": true,
+        "factors": {
+          "diffuse": 1,
+          "specular": 1,
+          "transmission": 1,
+          "volume": 0
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "a": 3,
+      "b": 15,
+      "changed": [
+        [
+          "water",
+          "Combined"
+        ],
+        [
+          "water",
+          "Source"
+        ],
+        [
+          "sealed",
+          "Combined"
+        ],
+        [
+          "sealed",
+          "Source"
+        ],
+        [
+          "inlet",
+          "Combined"
+        ],
+        [
+          "inlet",
+          "Source"
+        ],
+        [
+          "insea",
+          "Combined"
+        ],
+        [
+          "insea",
+          "Source"
+        ]
+      ],
+      "metrics": [
+        {
+          "name": "water",
+          "group": "Combined",
+          "pixels": 2,
+          "meanAbsolute": 1.7292525929709275e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "water",
+          "group": "Source",
+          "pixels": 2,
+          "meanAbsolute": 1.7286462631697457e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "sealed",
+          "group": "Combined",
+          "pixels": 2,
+          "meanAbsolute": 1.7268272737661998e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "sealed",
+          "group": "Source",
+          "pixels": 2,
+          "meanAbsolute": 1.7292525929709275e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "inlet",
+          "group": "Combined",
+          "pixels": 1,
+          "meanAbsolute": 9.822542779147625e-10,
+          "maximum": 0.000009357929229736328
+        },
+        {
+          "name": "inlet",
+          "group": "Source",
+          "pixels": 1,
+          "meanAbsolute": 9.864985865230362e-10,
+          "maximum": 0.000009402632713317871
+        },
+        {
+          "name": "insea",
+          "group": "Combined",
+          "pixels": 1,
+          "meanAbsolute": 9.858922567218542e-10,
+          "maximum": 0.000009387731552124023
+        },
+        {
+          "name": "insea",
+          "group": "Source",
+          "pixels": 1,
+          "meanAbsolute": 9.868017514236271e-10,
+          "maximum": 0.000009402632713317871
+        }
+      ]
+    },
+    {
+      "a": 5,
+      "b": 16,
+      "changed": [
+        [
+          "water",
+          "Combined"
+        ],
+        [
+          "water",
+          "Source"
+        ],
+        [
+          "sealed",
+          "Combined"
+        ],
+        [
+          "sealed",
+          "Source"
+        ],
+        [
+          "inlet",
+          "Combined"
+        ],
+        [
+          "inlet",
+          "Source"
+        ],
+        [
+          "insea",
+          "Combined"
+        ],
+        [
+          "insea",
+          "Source"
+        ]
+      ],
+      "metrics": [
+        {
+          "name": "water",
+          "group": "Combined",
+          "pixels": 2,
+          "meanAbsolute": 1.7268272737661998e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "water",
+          "group": "Source",
+          "pixels": 2,
+          "meanAbsolute": 1.7286462631697457e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "sealed",
+          "group": "Combined",
+          "pixels": 2,
+          "meanAbsolute": 1.7268272737661998e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "sealed",
+          "group": "Source",
+          "pixels": 2,
+          "meanAbsolute": 1.7292525929709275e-9,
+          "maximum": 0.00001239776611328125
+        },
+        {
+          "name": "inlet",
+          "group": "Combined",
+          "pixels": 1,
+          "meanAbsolute": 9.822542779147625e-10,
+          "maximum": 0.000009357929229736328
+        },
+        {
+          "name": "inlet",
+          "group": "Source",
+          "pixels": 1,
+          "meanAbsolute": 9.868017514236271e-10,
+          "maximum": 0.000009410083293914795
+        },
+        {
+          "name": "insea",
+          "group": "Combined",
+          "pixels": 1,
+          "meanAbsolute": 9.858922567218542e-10,
+          "maximum": 0.000009387731552124023
+        },
+        {
+          "name": "insea",
+          "group": "Source",
+          "pixels": 1,
+          "meanAbsolute": 9.868017514236271e-10,
+          "maximum": 0.000009402632713317871
+        }
+      ]
+    },
+    {
+      "a": 13,
+      "b": 14,
+      "changed": [
+        [
+          "water",
+          "Combined"
+        ],
+        [
+          "water",
+          "Source"
+        ],
+        [
+          "sealed",
+          "Combined"
+        ],
+        [
+          "sealed",
+          "Source"
+        ],
+        [
+          "inlet",
+          "Combined"
+        ],
+        [
+          "inlet",
+          "Source"
+        ],
+        [
+          "insea",
+          "Combined"
+        ],
+        [
+          "insea",
+          "Source"
+        ]
+      ],
+      "metrics": [
+        {
+          "name": "water",
+          "group": "Combined",
+          "pixels": 2,
+          "meanAbsolute": 3.6986117872099083e-10,
+          "maximum": 0.0000026226043701171875
+        },
+        {
+          "name": "water",
+          "group": "Source",
+          "pixels": 2,
+          "meanAbsolute": 3.713770032239457e-10,
+          "maximum": 0.000002652406692504883
+        },
+        {
+          "name": "sealed",
+          "group": "Combined",
+          "pixels": 2,
+          "meanAbsolute": 3.716801681245367e-10,
+          "maximum": 0.000002652406692504883
+        },
+        {
+          "name": "sealed",
+          "group": "Source",
+          "pixels": 2,
+          "meanAbsolute": 3.716801681245367e-10,
+          "maximum": 0.000002644956111907959
+        },
+        {
+          "name": "inlet",
+          "group": "Combined",
+          "pixels": 1,
+          "meanAbsolute": 2.091837814077735e-10,
+          "maximum": 0.0000020116567611694336
+        },
+        {
+          "name": "inlet",
+          "group": "Source",
+          "pixels": 1,
+          "meanAbsolute": 2.1009327610954642e-10,
+          "maximum": 0.0000020116567611694336
+        },
+        {
+          "name": "insea",
+          "group": "Combined",
+          "pixels": 1,
+          "meanAbsolute": 2.1221543041368326e-10,
+          "maximum": 0.0000020116567611694336
+        },
+        {
+          "name": "insea",
+          "group": "Source",
+          "pixels": 1,
+          "meanAbsolute": 2.105480234604329e-10,
+          "maximum": 0.0000020116567611694336
+        }
+      ]
+    },
+    {
+      "a": 17,
+      "b": 18,
+      "changed": [],
+      "metrics": []
+    },
+    {
+      "a": 17,
+      "b": 19,
+      "changed": [],
+      "metrics": []
+    },
+    {
+      "a": 17,
+      "b": 20,
+      "changed": [],
+      "metrics": []
+    }
+  ]
+}

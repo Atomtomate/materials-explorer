@@ -56,6 +56,33 @@ const {launch,file,settle} = require(path.join(studio,'../../../tools/browser.cj
         }
       }
     }
+    const gauge=page.locator('#trace input');
+    const readGlass=()=>page.inputValue('#trace input').then(i=>Number(i));
+    const thickness=()=>page.locator('#glass-mm').textContent();
+    assert.equal(await readGlass(),505);
+    assert.equal(await thickness(),'0.558 mm');
+    for(const width of [1440,390,320]){
+      await page.setViewportSize({width,height:width>900?960:844});
+      await page.click('[data-station="peak"]');
+      assert.equal(await thickness(),'0.691 mm');
+      assert.equal(await page.locator('#trace button[aria-pressed=true]').count(),1);
+      await page.click('[data-station="7.645"]');
+      assert.equal(await readGlass(),782);
+      assert.equal(await thickness(),'0.254 mm');
+      await gauge.press('Home');
+      assert.equal(await readGlass(),0);
+      assert((await gauge.getAttribute('aria-valuetext')).includes('−7.995 mm'));
+      await gauge.press('ArrowRight');
+      assert.equal(await thickness(),'0.274 mm');
+      await gauge.press('End');
+      assert.equal(await readGlass(),782);
+      await page.click('[data-station="-5.25"]');
+      assert.equal(await readGlass(),137);
+      assert.equal(await thickness(),'0.570 mm');
+      await page.click('[data-station="2.1"]');
+      assert.equal(await page.locator('#metal-mm').textContent(),'0.735 mm');
+      await page.locator('#trace').screenshot({path:path.join(out,'trace-'+width+'.png')});
+    }
     for(const state of ['intact','section']){
       await page.click('[data-section="'+state+'"]');
       await decode('#reveal img');
@@ -93,7 +120,17 @@ const {launch,file,settle} = require(path.join(studio,'../../../tools/browser.cj
     await decode('.pane img');
     assert((await page.locator('.pane img').first().getAttribute('src')).endsWith('coat-dial.webp'));
     await page.locator('#pair').screenshot({path:path.join(out,'pair-18.png')});
-    console.log(images.length,'images. Five widths, four modes, local links, linked pan, section, slider and room views passed.');
+    const base=file(path.join(__dirname,'index.html'));
+    for(const [hash,ref,mode] of [['first','early','fit'],['first-phone','early','phone'],['phone','coat','phone'],['matched','coat','fit']]){
+      await page.goto(base+'#'+hash);
+      await page.waitForSelector('[data-baseline="'+ref+'"][aria-pressed=true]');
+      await page.waitForSelector('[data-mode="'+mode+'"][aria-pressed=true]');
+      await decode('.pane img');
+    }
+    await page.goto(base+'#observatory');
+    await page.waitForSelector('[data-room="room"][aria-pressed=true]');
+    assert.deepEqual(await decode('#wide img'),[[1664,936]]);
+    console.log(images.length,'images. Five widths, four modes, local links, linked pan, section gauge, slider, room and five direct views passed.');
     assert.deepEqual(faults,[]);
   } finally { await browser.close(); }
 })().catch(err=>{console.error(err);process.exitCode=1;});

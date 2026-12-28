@@ -1,0 +1,246 @@
+{
+  "common": {
+    "backend": "CUDA",
+    "device": "GPU",
+    "active": [
+      [
+        "CUDA",
+        "NVIDIA GeForce GTX 980 Ti (Display)"
+      ]
+    ],
+    "renderer": "5.2.6 LTS",
+    "rig": "8afd1d522935fa8fc8786a1ba9541512ddf4220bc13b475d0c4e2d49d6cd8cfb",
+    "clock": "06:15",
+    "lamp": "off",
+    "seed": 23,
+    "denoise": true,
+    "exposure": 1.0,
+    "look": "AgX - Medium High Contrast",
+    "transform": "AgX",
+    "transmission": 5,
+    "glossy": 3,
+    "bounces": 6,
+    "clamp": 7.0
+  },
+  "gates": {
+    "reading": {
+      "view": "reading",
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 394.8387145996094,
+      "matrix": [
+        [
+          0.3617320656776428,
+          -0.4209926724433899,
+          0.8318143486976624,
+          -160.0952911376953
+        ],
+        [
+          0.4370211362838745,
+          0.8647031784057617,
+          0.24759027361869812,
+          321.6280822753906
+        ],
+        [
+          -0.8235061764717102,
+          0.27395910024642944,
+          0.49677354097366333,
+          190.04510498046875
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "guard": 0,
+      "fieldMm": 9.3,
+      "sliceZ": 2.683
+    },
+    "cut": {
+      "view": "cut",
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 1700.0,
+      "matrix": [
+        [
+          0.832679033279419,
+          0.12690868973731995,
+          0.5390174388885498,
+          -189.4876708984375
+        ],
+        [
+          0.4908588230609894,
+          0.2814105153083801,
+          -0.8245397210121155,
+          212.7231903076172
+        ],
+        [
+          -0.25632643699645996,
+          0.9511584043502808,
+          0.17203037440776825,
+          156.72177124023438
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "guard": 0,
+      "fieldMm": 2.16,
+      "sliceZ": 2.683
+    },
+    "arch": {
+      "view": "arch",
+      "samples": 64,
+      "resolution": [
+        1188,
+        792
+      ],
+      "sensor": 36.0,
+      "shift": [
+        0.0,
+        0.0
+      ],
+      "focal": 773.0526123046875,
+      "matrix": [
+        [
+          0.9997950196266174,
+          0.01567310467362404,
+          0.012819167226552963,
+          -242.19146728515625
+        ],
+        [
+          0.0030406161677092314,
+          0.5097153186798096,
+          -0.8603377342224121,
+          210.05435180664062
+        ],
+        [
+          -0.020018288865685463,
+          0.8602003455162048,
+          0.509563148021698,
+          191.00823974609375
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "guard": 0,
+      "fieldMm": 4.75,
+      "sliceZ": 2.683
+    }
+  },
+  "files": {
+    "joint-data.js": "7a6ce63efe36426cd64b70e466a5eaed086068a8a41aef81059364fbb6d05ad4",
+    "joint-rays.js": "c60b2c8a0cf7a78db5ce5b70273fef99a542c82e4ddc0c9ffa9b5daaa2569f00"
+  },
+  "frames": {
+    "reading-empty": {
+      "stage": "empty",
+      "view": "reading",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "a9938c62ec991de31211deca544fbfe6cdf730bfbc4a330f68f5abbee2b7217d",
+      "sha256": "25270e3f6e4d344954a4815d975668815854383c7f6fa2c6c8d1884332faa8ab",
+      "outwardMm": 0.0,
+      "visible": false
+    },
+    "reading-seated": {
+      "stage": "seated",
+      "view": "reading",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "5964c058bd2493db40bbed2238226a7bcc74bbbcf08bd5749e2eb81bb15d69e4",
+      "sha256": "6bdd7ae3cdb2aca9c25e80e8acd90e9c51e3e6ffdc9450fb5887941df670127c",
+      "outwardMm": 0.0,
+      "visible": true
+    },
+    "reading-lifted": {
+      "stage": "lifted",
+      "view": "reading",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "12c88aaf96796b369387356b97831d12b73323c1cc2d316d90b8bc97c57e076a",
+      "sha256": "b3ccf4b1e0088c1b37c01223ae7edbd0fa51ac954e6586a09fd25a2422296f38",
+      "outwardMm": 0.18,
+      "visible": true
+    },
+    "reading-aligned": {
+      "stage": "aligned",
+      "view": "reading",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "cc6cb24ad7332c3c5cfccdfa47ccd9ae038b6818c38dae4408a99065fbd3fa1c",
+      "sha256": "627bdff244bd7605dbf9ca6ccd47b62df225eb1d920145dae622b5fea7e81648",
+      "outwardMm": 0.0,
+      "visible": true
+    },
+    "reading-fired": {
+      "stage": "fired",
+      "view": "reading",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "79d2167b928427ef8e4e417ecc3693f9d842e4172b2dfef0f08818724959b364",
+      "sha256": "01511aee97b98e98ff29a6be716b8d78c9fba5fdb1d11f5110439ae5b26f904c",
+      "outwardMm": 0.0,
+      "visible": true
+    },
+    "cut-fired": {
+      "stage": "fired",
+      "view": "cut",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "5982d2d13d6b3adfa98ce16d955cb304bf0ff0c36b341a94febf7b6b9db98375",
+      "sha256": "14252cc35540136542703f50835a42b1a0ea2f80c2b52f038ea74d3ab7f6dbd6",
+      "outwardMm": 0.0,
+      "visible": true
+    },
+    "arch-fired": {
+      "stage": "fired",
+      "view": "arch",
+      "size": [
+        1188,
+        792
+      ],
+      "rgb": "08013c6edce66fd80aee7ff91ff6586c53c7ec0a41a1483e7b385a42258f93ae",
+      "sha256": "fc31bb1e89337fa219fce4c5199b616d70dfd010919b31ba24d12f421457f526",
+      "outwardMm": 0.0,
+      "visible": true
+    }
+  }
+}

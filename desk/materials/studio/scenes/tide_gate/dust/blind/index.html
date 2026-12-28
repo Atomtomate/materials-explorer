@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tide Gate · Blind locker comparison</title>
+<style>
+:root { background:#10191f; color:#e7e5df; font:16px/1.5 system-ui,sans-serif; color-scheme:dark }
+body { margin:0 }
+main { max-width:1640px; margin:auto; padding:24px 16px 40px }
+h1,h2 { font:400 2.2rem/1.15 Georgia,serif; margin:9px 0 }
+h2 { font-size:1.55rem }
+p { max-width:74ch; margin:8px 0 16px; color:#ccd4db }
+small,figcaption { font-weight:650; letter-spacing:.12em; color:#f0c484 }
+figure { margin:0; max-width:100%; overflow-x:auto }
+main label { cursor:pointer; padding:6px 0; border-bottom:2px solid transparent; margin:2px 18px 4px 0; display:inline-block }
+main input { position:absolute; opacity:0 }
+input:checked+label { color:#ffd69a; border-bottom-color:currentColor }
+input:focus-visible+label { outline:2px solid white; outline-offset:3px }
+section { margin:24px 0 }
+.pair { display:flex; flex-wrap:wrap; gap:16px; align-items:flex-start }
+figcaption { margin-bottom:5px }
+img { display:none; max-width:none }
+#s:checked~section .small,#m:checked~section .medium,#l:checked~section .large { display:block }
+footer { color:#aabfcb; font-size:.85rem; border-top:1px solid #3c4850; padding-top:12px }
+</style>
+<link rel="stylesheet" href="../../../../../../navigation.css">
+<script defer src="../../../../../../navigation.js"></script>
+<script defer src="../../../../workspace.js"></script>
+<script defer src="../../../inventory/study-return.js" data-item="hoist"></script>
+<header id="mx-context" role="group">
+  <a data-mx-link="harbour" href="../../inventory/index.html#item=hoist">Harbour objects</a>
+</header>
+<main>
+<small>TIDE GATE &nbsp; / &nbsp; BLIND COMPARISON</small>
+<h1>Light above the brake</h1>
+<p>Choose A, B or a tie for the first pair and C, D or a tie for the second. Start small. Look for natural flecks and a quiet background. Check the same choice at full size. Each pair has an independent order.</p>
+<input type="radio" name="gate" id="s" checked><label for="s">360 · quarter</label>
+<input type="radio" name="gate" id="m"><label for="m">720 · half</label>
+<input type="radio" name="gate" id="l"><label for="l">1440 · natural</label>
+<section>
+<h2>Pair 1</h2>
+<div class="pair">
+<figure><figcaption>A</figcaption>
+<img class="small" src="A-360.webp" width="200" height="102" alt="A at quarter size">
+<img class="medium" src="A-720.webp" width="400" height="204" alt="A at half size">
+<img class="large" src="A-1440.webp" width="800" height="408" alt="A at natural size">
+</figure>
+<figure><figcaption>B</figcaption>
+<img class="small" src="B-360.webp" width="200" height="102" alt="B at quarter size">
+<img class="medium" src="B-720.webp" width="400" height="204" alt="B at half size">
+<img class="large" src="B-1440.webp" width="800" height="408" alt="B at natural size">
+</figure>
+</div>
+</section>
+<section>
+<h2>Pair 2</h2>
+<div class="pair">
+<figure><figcaption>C</figcaption>
+<img class="small" src="C-360.webp" width="200" height="102" alt="C at quarter size">
+<img class="medium" src="C-720.webp" width="400" height="204" alt="C at half size">
+<img class="large" src="C-1440.webp" width="800" height="408" alt="C at natural size">
+</figure>
+<figure><figcaption>D</figcaption>
+<img class="small" src="D-360.webp" width="200" height="102" alt="D at quarter size">
+<img class="medium" src="D-720.webp" width="400" height="204" alt="D at half size">
+<img class="large" src="D-1440.webp" width="800" height="408" alt="D at natural size">
+</figure>
+</div>
+</section>
+<footer>Hatch-3 &nbsp; / &nbsp; 80 mm &nbsp; / &nbsp; 112 samples &nbsp; / &nbsp; AgX Medium High Contrast &nbsp; / &nbsp; +1.75 EV
+<p>Matched raw crops shown at one display pixel per image pixel at 100% browser zoom. Scroll horizontally on small screens. Record both choices before opening the separate key.</p></footer>
+</main>
+<script>
+// A pair is only comparable when both images at the chosen size are available.
+addEventListener('load',()=>{
+  const sizes={s:'small',m:'medium',l:'large'};
+  for(const pair of document.querySelectorAll('main .pair')){
+    const message=document.createElement('p');
+    message.setAttribute('role','status');
+    pair.after(message);
+    function check(){
+      const current=sizes[document.querySelector('input[name=gate]:checked').id];
+      const missing=[...pair.querySelectorAll('img.'+current)].some(img=>!img.naturalWidth);
+      pair.style.display=missing?'none':'';
+      message.hidden=!missing;
+      message.textContent=missing?'This copy is missing a print for this pair. Try another size or return to Signal locker.':'';
+    }
+    document.querySelector('main').addEventListener('change',check);
+    check();
+  }
+});
+</script>
+</html>

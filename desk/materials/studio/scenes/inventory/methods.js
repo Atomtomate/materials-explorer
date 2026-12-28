@@ -182,17 +182,25 @@ window.StarGlassMethods=function(remember){
     if(choice==='room')compare();
   }
   function label(name,value){
-    const row=document.createElement('span'),number=document.createElement('b');
+    const row=document.createElement(value.proof?'a':'span'),number=document.createElement('b');
     number.textContent=(value.approximate?'≈':'')+value.score+'/'+value.outOf;
     row.append(name,number);
     row.title=name+' · '+value.date;
+    if(value.proof){
+      row.href=value.proof;
+      row.target='_blank';
+      row.rel='noopener';
+      row.append(' ↗');
+      row.setAttribute('aria-label',name+' '+number.textContent+' · Open the reviewed image in a new tab');
+      row.title+=' · Open the reviewed image';
+    }
     return row;
   }
   function render(active,method){
     const s=R.study(active.study);
     scores.replaceChildren();
-    if(active.primary&&s?.userVisual)scores.append(label('User visual rating',s.userVisual));
-    if(active.primary&&s?.reviewVisual)scores.append(label(s.status==='Accepted'?'Revised design review':'Draft review',s.reviewVisual));
+    if(active.primary&&s?.reviewVisual)scores.append(label(s.status==='Accepted'?'Revised visual rating':'Draft visual rating',s.reviewVisual));
+    if(active.primary&&s?.userVisual)scores.append(label('Earlier user rating',s.userVisual));
     scores.hidden=!scores.childElementCount;
     panel.hidden=!s;
     const open=panel.open;

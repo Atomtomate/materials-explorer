@@ -1,6 +1,7 @@
 """Run from studio with .\run.ps1 reflections\render.py. No changes to the editor's renderer."""
-import bpy,sys,math,json,os
+import bpy,sys,math,json,os,hashlib
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import numpy as np
 from mathutils import Vector
 import studio as s, cabinet, chasing, hardware, dial
@@ -76,16 +77,31 @@ def measure(key,gain):
     if not .00001<value<100:raise ValueError((key,mean))
     return {'rgb':mean.tolist(),'Y':value,'gain':gain}
 
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def panorama_hash(key):
+    name=rigs[key].get('map')
+    return digest(root/'rigs'/name) if name else None
+
 def calibrate(key):
+    source=panorama_hash(key)
     raw=measure(key,1)
     if key=='control':result=raw
     else:result=measure(key,meter['control']['Y']/raw['Y'])
-    meter[key]=dict(result,rawY=raw['Y'],config=rigs[key])
+    meter[key]=dict(result,rawY=raw['Y'],config=rigs[key],sourceHash=source)
     meterfile.write_text(json.dumps(meter,indent=2))
     print(key,meter[key])
 
 def comparison(key,view,width,samples,tag):
-    if meter[key]['config']!=rigs[key]:raise ValueError('Recalibrate '+key)
+    source=panorama_hash(key)
+    expected=meter[key].get('sourceHash')
+    if source and 'sourceHash' not in meter[key]:
+        # Legacy grey cards stored the panorama digest only in the published measurements.
+        published=root/'measurements.json'
+        if published.exists():
+            expected=json.loads(published.read_text(encoding='utf8'))['rooms'].get(key,{}).get('sourceHash')
+    if meter[key]['config']!=rigs[key] or expected!=source:raise ValueError('Recalibrate '+key)
     if view=='balls':
         bpy.ops.wm.read_factory_settings(use_empty=True)
         for i,(name,col,metal,r) in enumerate([('Mirror',(.8,.8,.8),1,.018),('Brass',(.910,.778,.423),1,.25),('Matte',(.18,.18,.18),0,.92)]):
@@ -106,7 +122,16 @@ def comparison(key,view,width,samples,tag):
         'angle':((600,360,0),(1168,700.8),(-.29,.10)),
     }
     cam=camera['handle' if view=='lift' else view]
-    draw(key,meter[key]['gain'],scratch/f'{tag}{key}-{view}.png',width,samples,*cam)
+    # Only a completed draw can supply the bytes for a new receipt.
+    target=scratch/f'{tag}{key}-{view}.png'
+    with TemporaryDirectory(dir=scratch) as stage:
+        image=Path(stage)/target.name
+        draw(key,meter[key]['gain'],image,width,samples,*cam)
+        receipt=image.with_suffix('.png.json')
+        receipt.write_text(json.dumps(dict(room=key,camera=view,width=width,samples=samples,
+            meter=dict(meter[key],sourceHash=source),sha256=digest(image))),encoding='utf8')
+        receipt.replace(target.with_suffix('.png.json'))
+        image.replace(target)
 
 if __name__=='__main__':
     args=sys.argv[1:]

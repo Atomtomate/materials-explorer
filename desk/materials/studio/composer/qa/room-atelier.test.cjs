@@ -84,19 +84,43 @@ test('Atelier rejects stale prints, invalid ownership, mixed selectors and guide
   assert.throws(()=>lookup({id:'atlas',limit:1}),{path:'/objects/id',code:'ARGUMENTS'});
 });
 
-test('MCP advertises and dispatches Atelier only through the catalog selector',async t=>{
-  // Replace only the staged table and its print identity in this isolated stdio process.
-  const manifest=require('node:path').resolve(__dirname,'../../scenes/atelier/index.json');
+test('a repacked Atelier isolates its stale table from cabinet edits and original lookups',t=>{
+  if(!require('node:fs').existsSync(require('node:path').resolve(__dirname,'../../scenes/atelier/index.json')))
+    return t.skip('No optional Atelier prints in this copy.');
+  // Change only the manifest and staged table in a fresh process, before Studio starts.
+  const script=`
+    const assert=require('node:assert/strict');
+    const stage=require.resolve('../../scenes/inventory/staged/room.js');
+    require(stage);
+    require.cache[stage].exports=${JSON.stringify(data)};
+    const prints=require('../../scenes/atelier/index.json');
+    const {scene,inputs,geometrySHA256,pieces}=require(stage).identity;
+    Object.assign(prints,{scene,inputs,stageSHA256:'f'.repeat(64),fixed:{geometrySHA256,pieces}});
+    const {execute}=require('../operations.cjs'),model='nocturne.room@1';
+    const cabinet='nocturne.cabinet@1';
+    assert.equal(execute('patch',{model:cabinet,changes:{'handles.left.angleDeg':35}}).model,cabinet);
+    const {objects}=execute('catalog',{model});
+    assert.equal(objects.atelier,undefined);
+    assert.equal(objects.fields.includes('edition'),!!objects.observatory);
+    if(objects.observatory)assert.equal(execute('catalog',{model,objects:{edition:'observatory'}}).geometrySHA256,
+      objects.observatory.geometrySHA256);
+    assert.throws(()=>execute('catalog',{model,objects:{edition:'atelier'}}),
+      e=>e.issue?.code==='ATELIER_UNAVAILABLE'&&e.issue.path==='/objects/edition');
+    assert.equal(execute('catalog',{model,objects:{id:'atlas'}}).id,'atlas');
+  `;
+  require('node:child_process').execFileSync(process.execPath,['-e',script],{cwd:__dirname,windowsHide:true});
+});
+
+test('MCP can dispatch a portable Atelier table without prints or a manifest',async t=>{
+  // Simulate the earlier table-only distribution in this isolated stdio process.
   const preload=`import {createRequire} from 'node:module';
     const load=createRequire(${JSON.stringify(__filename)});
     const target=load.resolve('../../scenes/inventory/staged/room.js');
     load(target);
-    const table=load.cache[target].exports=${JSON.stringify(data)};
-    const file=${JSON.stringify(manifest)};
-    if(load('node:fs').existsSync(file)){
-      const {scene,inputs,stageSHA256,geometrySHA256,pieces}=table.identity;
-      Object.assign(load(file),{scene,inputs,stageSHA256,fixed:{geometrySHA256,pieces}});
-    }`;
+    load.cache[target].exports=${JSON.stringify(data)};
+    const fs=load('node:fs'),path=load('node:path'),exists=fs.existsSync;
+    const omitted=['manifest.json','../../atelier/index.json'].map(f=>path.resolve(path.dirname(target),f));
+    fs.existsSync=file=>!omitted.includes(file)&&exists(file);`;
   const client=new Client({name:'room-atelier-tests',version:'1.0.0'});
   t.after(()=>client.close());
   await client.connect(new StdioClientTransport({command:process.execPath,

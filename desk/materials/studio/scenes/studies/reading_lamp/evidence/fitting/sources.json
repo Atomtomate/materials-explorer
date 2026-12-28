@@ -1,0 +1,55 @@
+{
+  "builder": {
+    "files": {
+      "__init__.py": "c160dab3519e82ecd3b218ef8996c68e3455f5cd64c3d3d60e0a106ccbe842e3",
+      "arch.py": "a76101e6b541e4b33d030565fea82a88cbb9ea030c575bf8dac21f61f51ff537",
+      "barrel.py": "0097c0fa1b4325cc971ecb0084a834fec448a4436002a1b51d5ac9525c753925",
+      "caps.py": "0b7f180c8d59043b07158e88ff39cc3f3893156bdf7e357fbecbb5ca71ad073c",
+      "die.py": "a256649d78a489660059df50f0ce5722c8170b9ae60f6de845f7cba60ae4d9d6",
+      "drawing.py": "19694926e6cf21a9967e15ce2fa1d9fd7b798ea8d6a44675ad9c6f445fd792a9",
+      "drum.py": "224b9e453181acbe13a906cc316c9fbde58a2959de0d6620f5cd9b2929a86f49",
+      "enamelling.py": "a207856b21ff556a8688096d8631b93897ec0272f83ed915857ba328319f79fe",
+      "engraving.py": "c80334dfd2146dba3dacafb5384f6c2732a4b8fd415bbbea02d24fc1b6601af5",
+      "graduations.py": "56238870a499de78ad0b6abdd58a0645ec2029756b7fc45323ce47cf2ee3fbc0",
+      "hardware.py": "051760d91475c778a833413b0c9a9e88fcad219612e24086ec370ed2318af690",
+      "laminate.py": "c96d4e2e16c32b60897f61902420f47afc68183818535dc99d23611abc8cafdd",
+      "metal.py": "ec8b5bacf5e7a38b79123a65fcced1829ada73fbdd34c011a3ede788e7db3a94",
+      "optics.py": "45ff37995905556cf36c5d3943cc7972544d688982f0f94e28a58c34650bdc48",
+      "pedestal.py": "fa233a310f663e3d1e7746ba82c40345cbacbe6ff9726b2e374c256863d368dd",
+      "poise.py": "0c6cfc79d8a4e86467bb9426aa846684528b48791ab90f6bcc67edf5fb70e8c9",
+      "shoulder.py": "1f88388d4d74cc9743fb25a27f0b25c870ecc084a7bd1c33a093fecca7da2092",
+      "study.py": "a149d977657498929992e7267753e3f25191a12ca187164a2d9f068fec45c195",
+      "sweep.py": "fba8a6836f68fabd781e8decd028a172234932d79291f117c7857a14ead454a6",
+      "touch.py": "9988aa5689589515cff5ec4fda09cf5daa77f8d6c1c7acfdf80e8b70e2a55e17",
+      "trial.py": "df438022b22762974bd859eb2a8b98546b78b55a12d9f2164a229fa9280a3c97",
+      "turning.py": "c7947b36e910a5b248e23672ad5f0ead28da88bc9482b3109eb26aefc2efdfd7",
+      "vitreous.py": "14b6c8d33ac46abd22ef405d0fc0b6c0d6b554c01d43af6fbb14dd6e478c2ce5"
+    },
+    "sha256": "4707801d030961991a1430e0125dd1359aec50ec8cbed7e7e28e9d7b644e4fe6"
+  },
+  "fixture": {
+    "files": {
+      "balance.py": "586f627ea263fe7fc1554fbc8fd6b5b2f024adaa79e348bc45c2b1ef69a86a6d",
+      "bearings.py": "fa0393cc32fcb3100ade29ba161ef0591aac203711a83dbbaf027676826e15db",
+      "check.py": "5dbbb3b701f769c5cf03d4ae141e8fb97281da38838dca81725d0e575a352383",
+      "fit.py": "59b062009d8fb3e1fad308a0a9472222cd8451d56eefa1da21eb36a7ac79eaaa",
+      "render.py": "960db4715f0e1c29a285e3b061ef88e266beff27d53d7eef442e14d5c1aa9c39",
+      "replay.py": "384c6cffbd12ae354995dbc17f6416989c8dae4210a8c954525fb0c5f952fe35",
+      "section.py": "e4af5dd00a5ce4874b3e8edd94c964aa307e93b907d109ba2c86cb362d044c50",
+      "switch.py": "cb0fe9a23580efc9972bbc6ca89b4405a321861dcf8b6a6b97e2c636282ccbfd"
+    },
+    "sha256": "7088d4ef800b5d18796d85b59188beaaba3ca9f5f63ff89f678d3c2acc338f0c"
+  },
+  "base": {
+    "files": {
+      "forming.py": "a029674b5da0952d6f1968aaac57af111c65a7b334d6adc52a4369468453f751",
+      "glaze.py": "653f957110e87e8ece1e752f43600b02ff222d679f9909fd5b895b29897a42f1",
+      "machining.py": "2a91e98c7433454db196d518539bf1261c1d66b7603dad61c782bb6f3f6f8b64",
+      "spindle.py": "45052c6db1de82293a24791f670a9a7c00974ce3c86ae732aa5467ebbc8cbc10",
+      "study.py": "546db5c6b410405323d527b7ff131c65f53edad5ed057008eccabea1cbcabc9d",
+      "surfaces.py": "8a5c7566d425fb4f037bf645acbaf6c8aabe579e0d678e92cce5c8e6b0adfd01"
+    },
+    "sha256": "e23ac7313d35b04f7585ba22a12f301845eebb6d75cbdc752eca2db46bac8558"
+  },
+  "combined": "06908019b6d73c3632e8ae51fae930080ee1f6c44c1fa4a034e998c1a1299340"
+}

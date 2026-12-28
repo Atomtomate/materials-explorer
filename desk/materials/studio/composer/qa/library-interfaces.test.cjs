@@ -171,7 +171,7 @@ test('search editability respects the selected host or model while preserving al
     assert.deepEqual(row.selectableHosts,['cabinet-editor']);
     assert.equal(row.editable,editable);
   }
-  await parity({id:wood,design:{host:'station'}},'INVALID_VALUE','/host');
+  await parity({id:wood,design:{host:'station'}},'INVALID_VALUE','/library/design/host');
   const result=await parity({id:wood,design:{host:'cabinet-editor'}});
   assert.equal(result.spec.values['frame.wood'],'table');
 });
@@ -225,14 +225,14 @@ test('a fresh design replays from host defaults and reopens with its exact autho
 test('unknown, incompatible, invalid and fixed choices fail without any partial result',async()=>{
   const fixed=L.items.find(i=>i.kind==='material'&&!i.editable);
   assert.ok(fixed);
-  await parity({id:fixed.id,design:{}},'NOT_EDITABLE','/id');
-  await parity({id:'missing'},'UNKNOWN_ID','/id');
-  await parity({host:'nowhere'},'INVALID_VALUE','/host');
-  await parity({id:lamp,design:{changes:{'lamp.power':2}}},'INVALID_VALUE','/values/lamp.power');
-  await parity({id:gauge,design:{host:'control',preset:'preset.ruby'}},'INCOMPATIBLE_PRESET','/preset');
+  await parity({id:fixed.id,design:{}},'NOT_EDITABLE','/library/id');
+  await parity({id:'missing'},'UNKNOWN_ID','/library/id');
+  await parity({host:'nowhere'},'INVALID_VALUE','/library/host');
+  await parity({id:lamp,design:{changes:{'lamp.power':2}}},'INVALID_VALUE','/library/design/changes/lamp.power');
+  await parity({id:gauge,design:{host:'control',preset:'preset.ruby'}},'INCOMPATIBLE_PRESET','/library/design/preset');
   await parity({design:{}},'MISSING_FIELD','/library/id');
   await parity({id:lamp,q:'test'},'UNKNOWN_FIELD','/library/q');
-  await parity({id:lamp,design:{changes:{'lamp.flash':2}}},'UNKNOWN_FIELD','/values/lamp.flash');
+  await parity({id:lamp,design:{changes:{'lamp.flash':2}}},'UNKNOWN_FIELD','/library/design/changes/lamp.flash');
   for(const library of [{editable:true},{id:lamp,extra:''},{id:lamp,design:{locks:[]}}]) {
     assert.throws(()=>execute('catalog',{library}),e=>e.issue.code==='UNKNOWN_FIELD');
   }

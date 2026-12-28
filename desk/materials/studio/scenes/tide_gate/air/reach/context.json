@@ -1,0 +1,170 @@
+{
+  "context": {
+    "model-3/day": {
+      "receipt": "0294cb04a27c0f67d3821f91e9e10edc0d41917bef47839456e9ddebc0276c3b",
+      "print": "d3ef9d9b6709a937f89e26520585d12a733d034e34e080606d2c9ab094b41851",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "azimuth": 38,
+      "elevation": 37,
+      "t1": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "port": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "matchesFrozenHost": true
+    },
+    "model-3/dawn": {
+      "receipt": "3d4ccde24a341480a8a8cc01df16252ecff42f5786798518e28b6c437acd767c",
+      "print": "eb6cbe68b0165e6486be0794b971718d62d154c85382ab4c33ef9a0a31b920da",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "t1": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "port": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "matchesFrozenHost": true
+    },
+    "model-3/night": {
+      "receipt": "6522795a166e45edb66ed4ab32ef08fff15451c86acb218c386f9a04d3fe0633",
+      "print": "e54f7a73e3d59f499a2907d1c6e6168a3e0c67f3b2f91d8fd35f60f5d698409a",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "azimuth": 119,
+      "elevation": 29,
+      "t1": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "port": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+      "matchesFrozenHost": true
+    },
+    "model-5/dawn": {
+      "receipt": "6b7f42652492541baf2af719054b0052f113259ec308f0337eb498ea8a991dec",
+      "print": "14475b56b895f55509d7ec367c7a063886c218ed3350e63932da65737d8bec1c",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "t1": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "port": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "matchesFrozenHost": false
+    },
+    "model-5/night": {
+      "receipt": "90346bac420fbeaa7305c63a14710f2957b2a2704ff313620cc492f53d4a0926",
+      "print": "690bbd85a7ded7b0cd2c558d29fef2a704395509e7f14c12af46a3bbd9adcf01",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "azimuth": 119,
+      "elevation": 29,
+      "t1": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "port": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+      "matchesFrozenHost": false
+    }
+  },
+  "chamber": {
+    "receipt": "91b87fd463d956eeea1a0d82162417179e11dfdda375803793dc5efebc7665e0",
+    "dawn": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "open": 31,
+      "blockers": {
+        "clear": 31
+      }
+    },
+    "prior": {
+      "azimuth": 25,
+      "elevation": 8.2,
+      "open": 26,
+      "blockers": {
+        "T0 · Water towers": 26
+      }
+    },
+    "sampleCount": 197,
+    "sunlit": 52,
+    "fullyOpen": 15
+  },
+  "revisedArc": {
+    "receipt": "6c7b83a728538fe5ebb953ab28bde3127d6377d8f614e9138abd26a4a8c6e9a2",
+    "sun": {
+      "eye": {
+        "total": 997,
+        "clear": 984,
+        "blocked": {
+          "T0 · Celestial gate": 13
+        },
+        "clouds": {
+          "count": 984,
+          "possible": 0,
+          "clouds": {},
+          "meanTransmittanceFloor": 1,
+          "minTransmittanceFloor": 1
+        }
+      },
+      "glint": {
+        "total": 997,
+        "clear": 348,
+        "blocked": {
+          "T0 · Celestial gate": 649
+        },
+        "clouds": {
+          "count": 348,
+          "possible": 0,
+          "clouds": {},
+          "meanTransmittanceFloor": 1,
+          "minTransmittanceFloor": 1
+        }
+      },
+      "lint": {
+        "total": 30835,
+        "clear": 30835,
+        "blocked": {},
+        "clouds": {
+          "count": 30835,
+          "possible": 0,
+          "clouds": {},
+          "meanTransmittanceFloor": 1,
+          "minTransmittanceFloor": 1
+        }
+      }
+    },
+    "spot": {
+      "hit": "Water · Open tide",
+      "metres": 18.2981
+    }
+  }
+}

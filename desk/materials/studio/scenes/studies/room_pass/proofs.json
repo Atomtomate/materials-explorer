@@ -1,0 +1,6184 @@
+{
+  "dawn-base": {
+    "base": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "changes": {},
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "document": {
+      "locks": [],
+      "model": "nocturne.room@1",
+      "mood": {
+        "lamp": "auto",
+        "time": "06:15"
+      },
+      "scene": "nocturne.star-glass@1"
+    },
+    "fixed": {
+      "contacts": {
+        "Lamp foot": {
+          "maxAbsGapMm": 0.0000019,
+          "points": 384
+        },
+        "Left board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Magnifying glass": {
+          "maxAbsGapMm": 2e-7,
+          "points": 192
+        },
+        "Right board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Saucer foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 84
+        },
+        "Spun foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 160
+        }
+      },
+      "exposureEV": 1,
+      "eyeMm": [
+        0,
+        310,
+        1200
+      ],
+      "framing": {
+        "atlas": [
+          0.711801,
+          0.805337
+        ],
+        "bulb": [
+          0.859347,
+          0.432061
+        ],
+        "cup": [
+          0.863887,
+          0.739403
+        ],
+        "glass": [
+          0.241792,
+          0.274457
+        ]
+      },
+      "geometrySHA256": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+      "lampSaucerClearanceMm": 22.7693,
+      "lensMm": 37.679424,
+      "look": "AgX - Medium High Contrast",
+      "pieces": 2207,
+      "seed": 23,
+      "shiftY": -0.1018242,
+      "transform": "AgX",
+      "vertices": 5128292
+    },
+    "height": 936,
+    "pngSHA256": "bb9d75df2c2cb69ce89da28b37a1c28edca8549cf404fdf23e4220ece7dbb551",
+    "registration": {
+      "paddingLTRB": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rgbSHA256": "9b2c3d11b317717718aaf505333bba20ff100202d53c876e55373bfc44cd4f0a",
+    "rigSHA256": "19d2b80ca9325bd0a344ecf8ceabb129412eb88e6341cb08191f4fac90cb34e5",
+    "samples": 28,
+    "seed": 23,
+    "settings": {
+      "atlas": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "reading-lamp": {
+        "angleDeg": 0,
+        "finish": "brass",
+        "reachMm": 76,
+        "shade": "bell"
+      },
+      "star-glass": {
+        "cut": "table",
+        "interior": "almanac",
+        "readingDeg": 34.6,
+        "scale": "ink",
+        "terminalDeg": -15
+      }
+    },
+    "sources": {
+      "render.py": "02a101fae59ed7c35075770e6c37716e1dafe2af490cb63e1f247de10adde69e"
+    },
+    "stage": "base",
+    "version": "5.2.6 LTS",
+    "view": "dawn",
+    "width": 1664,
+    "webpSHA256": "1922409977d30b4822f22eb0bb30e27623f42fe26be04c5ad10cbb61c5dc6629"
+  },
+  "dawn-pass": {
+    "base": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "changes": {
+      "alcove": [
+        "Alcove"
+      ],
+      "almanac-strip": [
+        "Indigo almanac"
+      ],
+      "arch-bands": [
+        "Arch band",
+        "Arch band.001",
+        "Arch band.002",
+        "Arch band.003",
+        "Arch band.004",
+        "Arch band.005",
+        "Arch band.006",
+        "Arch band.007",
+        "Arch band.008",
+        "Arch band.009",
+        "Arch band.010",
+        "Arch band.011",
+        "Arch band.012",
+        "Arch band.013",
+        "Arch band.014",
+        "Arch band.015",
+        "Arch band.016",
+        "Arch band.017",
+        "Arch band.018",
+        "Arch band.019"
+      ],
+      "arch-columns": [
+        "Rib shoe",
+        "Rib shoe.001",
+        "Rib shoe.002",
+        "Rib shoe.003"
+      ],
+      "arm-tacks": [
+        "Upholstered tack bed",
+        "Upholstered tack bed.001"
+      ],
+      "armchair": [
+        "Back"
+      ],
+      "back-tacks": [
+        "Back tack",
+        "Back tack.001",
+        "Back tack.002",
+        "Back tack.003",
+        "Back tack.004",
+        "Back tack.005",
+        "Back tack.006",
+        "Back tack.007",
+        "Back tack.008",
+        "Back tack.009",
+        "Back tack.010",
+        "Back tack.011",
+        "Back tack.012",
+        "Back tack.013",
+        "Back tack.014",
+        "Back tack.015",
+        "Back tack.016",
+        "Back tack.017",
+        "Back tack.018",
+        "Back tack.019",
+        "Back tack.020",
+        "Back tack.021",
+        "Back tack.022",
+        "Back tack.023",
+        "Back tack.024",
+        "Back tack.025"
+      ],
+      "back-wall": [
+        "Spine"
+      ],
+      "bedside-lantern": [
+        "Burner collar",
+        "Lamp cap seat",
+        "Lamp plinth neck"
+      ],
+      "bedside-table": [
+        "Bedside drawer",
+        "Bedside pull"
+      ],
+      "bookcase": [
+        "Bookshelf back"
+      ],
+      "bunk": [
+        "Bunk"
+      ],
+      "cabinet-knobs": [
+        "Pull escutcheon",
+        "Pull escutcheon.001",
+        "Pull escutcheon.002"
+      ],
+      "cabinet-panels": [
+        "Fielded panel",
+        "Fielded panel.001",
+        "Fielded panel.002"
+      ],
+      "chair-arms": [
+        "Rolled arm",
+        "Rolled arm.001",
+        "Welting",
+        "Welting.001"
+      ],
+      "chair-buttons": [
+        "Tuft",
+        "Tuft.001",
+        "Tuft.002",
+        "Tuft.003",
+        "Tuft.004",
+        "Tuft.005",
+        "Tuft.006",
+        "Tuft.007",
+        "Tuft.008",
+        "Tuft.009",
+        "Tuft.010",
+        "Tuft.011",
+        "Tuft.012",
+        "Tuft.013",
+        "Tuft.014",
+        "Tuft.015",
+        "Tuft.016",
+        "Tuft.017",
+        "Tuft.018",
+        "Tuft.019",
+        "Tuft.020",
+        "Tuft.021",
+        "Tuft.022",
+        "Tuft.023",
+        "Tuft.024",
+        "Tuft.025",
+        "Tuft.026",
+        "Tuft.027",
+        "Tuft.028",
+        "Tuft.029",
+        "Tuft.030",
+        "Tuft.031",
+        "Tuft.032",
+        "Tuft.033",
+        "Tuft.034",
+        "Tuft.035"
+      ],
+      "chair-legs": [
+        "Leg ferrule",
+        "Leg ferrule.001",
+        "Leg ferrule.002",
+        "Leg ferrule.003"
+      ],
+      "chair-quilt": [
+        "Back piping",
+        "Quilt",
+        "Quilt boxing"
+      ],
+      "chair-throw": [
+        "Throw"
+      ],
+      "cloud-banks": [
+        "Outer sky"
+      ],
+      "cobalt-press": [
+        "Fired enamel"
+      ],
+      "crystals": [
+        "Crystal",
+        "Crystal.001",
+        "Crystal.002",
+        "Crystal.003"
+      ],
+      "cup-handle": [
+        "Loop"
+      ],
+      "cup-lip": [
+        "Gilded lip",
+        "Pattern border"
+      ],
+      "cup-transfer": [
+        "Blue transfer"
+      ],
+      "curtains": [
+        "Curtain",
+        "Curtain.001"
+      ],
+      "desk-drawers": [
+        "Drawer",
+        "Drawer.001",
+        "Drawer.002",
+        "Drawer.003",
+        "Drawer.004"
+      ],
+      "desk-fillet": [
+        "Gold fillet"
+      ],
+      "desk-frieze": [
+        "Frieze"
+      ],
+      "desk-inlay": [
+        "Inlay",
+        "Inlay.001"
+      ],
+      "desk-moulding": [
+        "Bolection"
+      ],
+      "desk-pulls": [
+        "Pull",
+        "Pull.001",
+        "Pull.002",
+        "Pull.003",
+        "Pull.004",
+        "Rose",
+        "Rose.001",
+        "Rose.002",
+        "Rose.003",
+        "Rose.004"
+      ],
+      "desk-wear": [
+        "Rubbed wax"
+      ],
+      "display-niche": [
+        "Reveal ground",
+        "Reveal ground.001",
+        "Reveal jamb",
+        "Reveal jamb.001"
+      ],
+      "distant-observatory": [
+        "Outer sky"
+      ],
+      "door-head": [
+        "Door head"
+      ],
+      "drive-bushings": [
+        "Bushing",
+        "Bushing.001",
+        "Bushing.002",
+        "Bushing.003",
+        "Bushing.004",
+        "Bushing.005"
+      ],
+      "drive-screw": [
+        "Drive screw"
+      ],
+      "drive-spokes": [
+        "Spoke",
+        "Spoke.001",
+        "Spoke.002",
+        "Spoke.003",
+        "Spoke.004",
+        "Spoke.005",
+        "Spoke.006",
+        "Spoke.007"
+      ],
+      "drive-teeth": [
+        "Tooth",
+        "Tooth.001",
+        "Tooth.002",
+        "Tooth.003",
+        "Tooth.004",
+        "Tooth.005",
+        "Tooth.006",
+        "Tooth.007",
+        "Tooth.008",
+        "Tooth.009",
+        "Tooth.010",
+        "Tooth.011",
+        "Tooth.012",
+        "Tooth.013",
+        "Tooth.014",
+        "Tooth.015",
+        "Tooth.016",
+        "Tooth.017",
+        "Tooth.018",
+        "Tooth.019",
+        "Tooth.020",
+        "Tooth.021",
+        "Tooth.022",
+        "Tooth.023",
+        "Tooth.024",
+        "Tooth.025",
+        "Tooth.026",
+        "Tooth.027",
+        "Tooth.028",
+        "Tooth.029",
+        "Tooth.030",
+        "Tooth.031"
+      ],
+      "duvet": [
+        "Duvet",
+        "Linen seam"
+      ],
+      "east-screen": [
+        "East screen",
+        "East screen.001",
+        "East screen.002",
+        "East screen.003",
+        "East screen.004",
+        "East screen.005",
+        "East screen.006",
+        "East screen.007",
+        "East screen.008",
+        "East screen.009",
+        "East screen.010",
+        "East screen.011",
+        "East screen.012",
+        "East screen.013",
+        "East screen.014",
+        "East screen.015",
+        "East screen.016",
+        "East screen.017",
+        "East screen.018",
+        "East screen.019",
+        "Screen rail",
+        "Screen rail.001",
+        "Screen rail.002"
+      ],
+      "floor": [
+        "Floor"
+      ],
+      "glazing-beads": [
+        "Glazing bead",
+        "Glazing bead.001",
+        "Glazing bead.002",
+        "Glazing bead.003",
+        "Glazing bead.004",
+        "Glazing bead.005",
+        "Glazing bead.006",
+        "Glazing bead.007"
+      ],
+      "globe-base": [
+        "Post collar",
+        "Stand fillet"
+      ],
+      "globe-frame": [
+        "Great circle",
+        "Horizon"
+      ],
+      "high-cloud": [
+        "Outer sky"
+      ],
+      "ivy-leaves": [
+        "Ivy",
+        "Ivy.001",
+        "Ivy.002",
+        "Ivy.003",
+        "Ivy.004",
+        "Ivy.005",
+        "Ivy.006",
+        "Ivy.007",
+        "Ivy.008",
+        "Ivy.009",
+        "Ivy.010",
+        "Ivy.011",
+        "Ivy.012",
+        "Ivy.013",
+        "Ivy.014",
+        "Ivy.015",
+        "Ivy.016",
+        "Ivy.017",
+        "Ivy.018",
+        "Ivy.019",
+        "Ivy.020",
+        "Ivy.021",
+        "Ivy.022",
+        "Ivy.023",
+        "Ivy.024",
+        "Ivy.025",
+        "Ivy.026",
+        "Ivy.027",
+        "Ivy.028",
+        "Ivy.029",
+        "Ivy.030",
+        "Ivy.031",
+        "Ivy.032",
+        "Ivy.033",
+        "Ivy.034",
+        "Ivy.035",
+        "Ivy.036",
+        "Ivy.037",
+        "Ivy.038",
+        "Ivy.039",
+        "Ivy.040",
+        "Ivy.041",
+        "Ivy.042",
+        "Ivy.043",
+        "Ivy.044",
+        "Ivy.045",
+        "Ivy.046",
+        "Ivy.047",
+        "Ivy.048",
+        "Ivy.049",
+        "Ivy.050",
+        "Ivy.051",
+        "Ivy.052",
+        "Ivy.053",
+        "Ivy.054",
+        "Ivy.055",
+        "Ivy.056",
+        "Ivy.057",
+        "Ivy.058",
+        "Ivy.059",
+        "Ivy.060",
+        "Ivy.061",
+        "Ivy.062",
+        "Ivy.063",
+        "Ivy.064",
+        "Ivy.065",
+        "Ivy.066",
+        "Ivy.067",
+        "Ivy.068",
+        "Ivy.069",
+        "Ivy.070",
+        "Ivy.071",
+        "Ivy.072",
+        "Ivy.073",
+        "Ivy.074",
+        "Ivy.075",
+        "Ivy.076",
+        "Ivy.077",
+        "Ivy.078",
+        "Ivy.079",
+        "Ivy.080",
+        "Ivy.081",
+        "Ivy.082",
+        "Ivy.083",
+        "Ivy.084",
+        "Ivy.085",
+        "Ivy.086",
+        "Ivy.087",
+        "Ivy.088",
+        "Ivy.089",
+        "Ivy.090",
+        "Ivy.091",
+        "Ivy.092",
+        "Ivy.093",
+        "Ivy.094",
+        "Ivy.095",
+        "Ivy.096",
+        "Ivy.097",
+        "Ivy.098",
+        "Ivy.099",
+        "Ivy.100",
+        "Ivy.101",
+        "Ivy.102",
+        "Ivy.103",
+        "Ivy.104",
+        "Ivy.105",
+        "Ivy.106",
+        "Ivy.107",
+        "Ivy.108",
+        "Ivy.109",
+        "Ivy.110",
+        "Ivy.111",
+        "Ivy.112",
+        "Ivy.113",
+        "Ivy.114",
+        "Ivy.115",
+        "Ivy.116",
+        "Ivy.117",
+        "Ivy.118",
+        "Ivy.119",
+        "Ivy.120",
+        "Ivy.121",
+        "Ivy.122",
+        "Ivy.123",
+        "Ivy.124",
+        "Ivy.125",
+        "Ivy.126",
+        "Ivy.127",
+        "Ivy.128",
+        "Ivy.129",
+        "Ivy.130",
+        "Ivy.131",
+        "Ivy.132",
+        "Ivy.133",
+        "Ivy.134",
+        "Ivy.135",
+        "Ivy.136",
+        "Ivy.137",
+        "Ivy.138",
+        "Ivy.139",
+        "Ivy.140",
+        "Ivy.141",
+        "Ivy.142",
+        "Ivy.143",
+        "Ivy.144",
+        "Ivy.145",
+        "Ivy.146",
+        "Ivy.147",
+        "Ivy.148",
+        "Ivy.149",
+        "Ivy.150",
+        "Ivy.151",
+        "Ivy.152",
+        "Ivy.153",
+        "Ivy.154",
+        "Ivy.155",
+        "Ivy.156",
+        "Ivy.157",
+        "Ivy.158",
+        "Ivy.159",
+        "Ivy.160",
+        "Ivy.161",
+        "Ivy.162",
+        "Ivy.163",
+        "Ivy.164",
+        "Ivy.165",
+        "Ivy.166",
+        "Ivy.167",
+        "Ivy.168",
+        "Ivy.169",
+        "Ivy.170",
+        "Ivy.171",
+        "Ivy.172",
+        "Ivy.173",
+        "Ivy.174",
+        "Ivy.175",
+        "Ivy.176",
+        "Ivy.177",
+        "Ivy.178",
+        "Ivy.179",
+        "Ivy.180",
+        "Ivy.181",
+        "Ivy.182",
+        "Ivy.183",
+        "Ivy.184",
+        "Ivy.185",
+        "Ivy.186",
+        "Ivy.187",
+        "Ivy.188",
+        "Ivy.189",
+        "Ivy.190",
+        "Ivy.191",
+        "Ivy.192",
+        "Ivy.193",
+        "Ivy.194",
+        "Ivy.195",
+        "Ivy.196",
+        "Ivy.197",
+        "Ivy.198",
+        "Ivy.199",
+        "Ivy.200",
+        "Ivy.201",
+        "Ivy.202",
+        "Ivy.203",
+        "Ivy.204",
+        "Ivy.205",
+        "Ivy.206",
+        "Ivy.207",
+        "Ivy.208",
+        "Ivy.209",
+        "Ivy.210",
+        "Ivy.211",
+        "Ivy.212",
+        "Ivy.213",
+        "Ivy.214",
+        "Ivy.215",
+        "Ivy.216",
+        "Ivy.217",
+        "Ivy.218",
+        "Ivy.219",
+        "Ivy.220",
+        "Ivy.221",
+        "Ivy.222",
+        "Ivy.223",
+        "Ivy.224",
+        "Ivy.225",
+        "Ivy.226",
+        "Ivy.227",
+        "Ivy.228",
+        "Ivy.229",
+        "Ivy.230",
+        "Ivy.231",
+        "Ivy.232",
+        "Ivy.233",
+        "Ivy.234",
+        "Ivy.235",
+        "Ivy.236",
+        "Ivy.237",
+        "Ivy.238",
+        "Ivy.239",
+        "Ivy.240",
+        "Ivy.241",
+        "Ivy.242",
+        "Ivy.243",
+        "Ivy.244",
+        "Ivy.245",
+        "Ivy.246",
+        "Leaf midribs"
+      ],
+      "ivy-vines": [
+        "Tendril",
+        "Tendril.001",
+        "Tendril.002",
+        "Tendril.003",
+        "Tendril.004",
+        "Tendril.005",
+        "Tendril.006",
+        "Tendril.007",
+        "Tendril.008",
+        "Tendril.009",
+        "Tendril.010",
+        "Tendril.011",
+        "Tendril.012",
+        "Tendril.013",
+        "Tendril.014",
+        "Tendril.015",
+        "Tendril.016",
+        "Tendril.017",
+        "Tendril.018"
+      ],
+      "lower-cabinet": [
+        "Cabinet plinth"
+      ],
+      "lower-sashes": [
+        "Sash socket",
+        "Sash socket.001",
+        "Sash socket.002",
+        "Sash socket.003",
+        "Sash socket.004",
+        "Sash socket.005"
+      ],
+      "magnifier": [
+        "Magnifying glass"
+      ],
+      "magnifier-handle": [
+        "Collar",
+        "Collar.001",
+        "Collar.002",
+        "Collar.003",
+        "Collar.004",
+        "Loupe handle"
+      ],
+      "magnifier-lens": [
+        "Biconvex"
+      ],
+      "magnifier-retainer": [
+        "Retainer"
+      ],
+      "niche-shelf": [
+        "Shelf stay",
+        "Shelf stay.001"
+      ],
+      "pillow": [
+        "Linen seam.001",
+        "Pillow"
+      ],
+      "planet": [
+        "Outer sky"
+      ],
+      "planet-belts": [
+        "Outer sky"
+      ],
+      "planet-rings": [
+        "Outer sky"
+      ],
+      "planter": [
+        "Planter foot ring"
+      ],
+      "port-corner": [
+        "Port corner"
+      ],
+      "port-wall": [
+        "Port wall"
+      ],
+      "press-collector": [
+        "Collector"
+      ],
+      "press-drive": [
+        "Escapement housing"
+      ],
+      "press-foot": [
+        "Spun foot"
+      ],
+      "press-foot-pins": [
+        "Foot pin",
+        "Foot pin.001",
+        "Foot pin.002",
+        "Foot pin.003",
+        "Foot pin.004",
+        "Foot pin.005",
+        "Foot pin.006",
+        "Foot pin.007",
+        "Foot pin.008",
+        "Foot pin.009",
+        "Foot pin.010",
+        "Foot pin.011",
+        "Foot pin.012",
+        "Foot pin.013",
+        "Foot pin.014",
+        "Foot pin.015",
+        "Foot pin.016",
+        "Foot pin.017",
+        "Foot pin.018",
+        "Foot pin.019",
+        "Foot pin.020",
+        "Foot pin.021",
+        "Foot pin.022",
+        "Foot pin.023",
+        "Foot pin.024",
+        "Foot pin.025",
+        "Foot pin.026",
+        "Foot pin.027",
+        "Foot pin.028",
+        "Foot pin.029",
+        "Foot pin.030",
+        "Foot pin.031",
+        "Foot pin.032",
+        "Foot pin.033",
+        "Foot pin.034",
+        "Foot pin.035",
+        "Foot pin.036",
+        "Foot pin.037",
+        "Foot pin.038",
+        "Foot pin.039",
+        "Foot pin.040",
+        "Foot pin.041",
+        "Foot pin.042",
+        "Foot pin.043",
+        "Foot pin.044",
+        "Foot pin.045",
+        "Foot pin.046",
+        "Foot pin.047"
+      ],
+      "press-glaze": [
+        "Flakes in the glaze"
+      ],
+      "press-seals": [
+        "Seal",
+        "Seal.001",
+        "Seal.002",
+        "Seal.003",
+        "Seal.004",
+        "Seal.005",
+        "Seal.006"
+      ],
+      "press-seat-pegs": [
+        "Seat peg",
+        "Seat peg.001",
+        "Seat peg.002",
+        "Seat peg.003",
+        "Seat peg.004",
+        "Seat peg.005",
+        "Seat peg.006",
+        "Seat peg.007",
+        "Seat peg.008",
+        "Seat peg.009",
+        "Seat peg.010",
+        "Seat peg.011",
+        "Seat peg.012",
+        "Seat peg.013",
+        "Seat peg.014",
+        "Seat peg.015",
+        "Seat peg.016",
+        "Seat peg.017",
+        "Seat peg.018",
+        "Seat peg.019",
+        "Seat peg.020",
+        "Seat peg.021",
+        "Seat peg.022",
+        "Seat peg.023"
+      ],
+      "press-spindle": [
+        "Spindle"
+      ],
+      "press-stars": [
+        "Stars in gold leaf"
+      ],
+      "press-throat": [
+        "Throat"
+      ],
+      "press-trim": [
+        "Trim",
+        "Trim.001",
+        "Trim.002",
+        "Trim.003",
+        "Trim.004",
+        "Trim.005"
+      ],
+      "print-bezel": [
+        "Bezel"
+      ],
+      "print-die": [
+        "Die",
+        "Ink"
+      ],
+      "print-fasteners": [
+        "Clamp",
+        "Clamp.001",
+        "Clamp.002",
+        "Screw",
+        "Screw.001",
+        "Screw.002",
+        "Screw.003"
+      ],
+      "print-slot": [
+        "Throat.001"
+      ],
+      "printing-head": [
+        "Printing head"
+      ],
+      "reading-pile": [
+        "Reading binding",
+        "Reading binding.001",
+        "Reading binding.002",
+        "Reading binding.003",
+        "Reading binding.004",
+        "Reading binding.005",
+        "Reading binding.006",
+        "Reading binding.007",
+        "Reading binding.008",
+        "Reading pile",
+        "Reading pile.001",
+        "Reading pile.002"
+      ],
+      "rib-beads": [
+        "Astragal",
+        "Astragal.001",
+        "Astragal.002",
+        "Astragal.003",
+        "Astragal.004",
+        "Astragal.005",
+        "Astragal.006",
+        "Astragal.007",
+        "Astragal.008",
+        "Astragal.009",
+        "Astragal.010",
+        "Astragal.011",
+        "Astragal.012",
+        "Astragal.013",
+        "Astragal.014",
+        "Astragal.015",
+        "Inner bead",
+        "Inner bead.001"
+      ],
+      "ridge": [
+        "Outer sky"
+      ],
+      "roof-arches": [
+        "Rafter",
+        "Rafter bead",
+        "Rafter bead.001",
+        "Rafter bead.002",
+        "Rafter bead.003",
+        "Rafter.001",
+        "Rafter.002",
+        "Rafter.003"
+      ],
+      "saucer": [
+        "Coaster",
+        "Gilded saucer"
+      ],
+      "saucer-stand": [
+        "Saucer foot"
+      ],
+      "seat-cushion": [
+        "Seat",
+        "Seat welt.001"
+      ],
+      "seat-rail": [
+        "Seat rail",
+        "Seat welt"
+      ],
+      "setting-needle": [
+        "Needle",
+        "Setting pin"
+      ],
+      "shelf-flutes": [
+        "Capital",
+        "Capital.001",
+        "Capital.002",
+        "Capital.003",
+        "Capital.004",
+        "Capital.005",
+        "Capital.006",
+        "Capital.007",
+        "Capital.008"
+      ],
+      "shelf-lantern": [
+        "Burner collar.001",
+        "Lamp cap seat.001",
+        "Lamp plinth neck.001"
+      ],
+      "shelf-stiles": [
+        "Stile",
+        "Stile.001",
+        "Stile.002"
+      ],
+      "shelves": [
+        "Gold line",
+        "Gold line.001",
+        "Gold line.002",
+        "Gold line.003",
+        "Gold line.004",
+        "Gold line.005",
+        "Gold line.006",
+        "Gold line.007"
+      ],
+      "side-table": [
+        "Pedestal collar",
+        "Pedestal collar.001"
+      ],
+      "side-tray": [
+        "Tray underbead"
+      ],
+      "sill-catcher": [
+        "Light catcher"
+      ],
+      "skirting": [
+        "Skirting panel",
+        "Skirting panel.001",
+        "Skirting panel.002",
+        "Skirting panel.003",
+        "Skirting panel.004",
+        "Skirting panel.005",
+        "Skirting panel.006",
+        "Skirting panel.007"
+      ],
+      "sky-gradient": [
+        "Outer sky"
+      ],
+      "sky-plane": [
+        "Outer sky"
+      ],
+      "spine-bands": [
+        "Gold band",
+        "Gold band.001",
+        "Gold band.002",
+        "Gold band.003",
+        "Gold band.004",
+        "Gold band.005",
+        "Gold band.006",
+        "Gold band.007",
+        "Gold band.008",
+        "Gold band.009",
+        "Gold band.010",
+        "Gold band.011",
+        "Gold band.012",
+        "Gold band.013",
+        "Gold band.014",
+        "Gold band.015",
+        "Gold band.016",
+        "Gold band.017",
+        "Gold band.018",
+        "Gold band.019",
+        "Gold band.020",
+        "Gold band.021",
+        "Gold band.022",
+        "Gold band.023",
+        "Gold band.024",
+        "Gold band.025",
+        "Gold band.026",
+        "Gold band.027",
+        "Gold band.028",
+        "Gold band.029",
+        "Gold band.030",
+        "Gold band.031",
+        "Gold band.032",
+        "Gold band.033",
+        "Gold band.034",
+        "Gold band.035",
+        "Gold band.036",
+        "Gold band.037",
+        "Gold band.038",
+        "Gold band.039",
+        "Gold band.040",
+        "Gold band.041",
+        "Gold band.042",
+        "Gold band.043",
+        "Gold band.044",
+        "Gold band.045",
+        "Gold band.046",
+        "Gold band.047",
+        "Gold band.048",
+        "Gold band.049",
+        "Gold band.050",
+        "Gold band.051",
+        "Gold band.052",
+        "Gold band.053",
+        "Gold band.054",
+        "Gold band.055",
+        "Gold band.056",
+        "Gold band.057",
+        "Gold band.058",
+        "Gold band.059",
+        "Gold band.060",
+        "Gold band.061",
+        "Gold band.062",
+        "Gold band.063",
+        "Gold band.064",
+        "Gold band.065",
+        "Gold band.066",
+        "Gold band.067",
+        "Gold band.068",
+        "Gold band.069",
+        "Gold band.070",
+        "Gold band.071",
+        "Gold band.072",
+        "Gold band.073",
+        "Gold band.074",
+        "Gold band.075",
+        "Gold band.076",
+        "Gold band.077",
+        "Gold band.078",
+        "Gold band.079",
+        "Gold band.080",
+        "Gold band.081",
+        "Gold band.082",
+        "Gold band.083",
+        "Gold band.084",
+        "Gold band.085",
+        "Gold band.086",
+        "Gold band.087",
+        "Gold band.088",
+        "Gold band.089",
+        "Gold band.090",
+        "Gold band.091",
+        "Gold band.092",
+        "Gold band.093",
+        "Gold band.094",
+        "Gold band.095",
+        "Gold band.096",
+        "Gold band.097",
+        "Gold band.098",
+        "Gold band.099",
+        "Gold band.100",
+        "Gold band.101",
+        "Gold band.102",
+        "Gold band.103",
+        "Gold band.104",
+        "Gold band.105",
+        "Gold band.106",
+        "Gold band.107",
+        "Gold band.108",
+        "Gold band.109",
+        "Gold band.110",
+        "Gold band.111",
+        "Gold band.112",
+        "Gold band.113",
+        "Gold band.114",
+        "Gold band.115",
+        "Gold band.116",
+        "Gold band.117",
+        "Gold band.118",
+        "Gold band.119",
+        "Gold band.120",
+        "Gold band.121",
+        "Gold band.122",
+        "Gold band.123",
+        "Gold band.124",
+        "Gold band.125",
+        "Gold band.126",
+        "Gold band.127",
+        "Gold band.128",
+        "Gold band.129",
+        "Gold band.130",
+        "Gold band.131",
+        "Gold band.132",
+        "Gold band.133",
+        "Gold band.134",
+        "Gold band.135",
+        "Gold band.136",
+        "Gold band.137",
+        "Gold band.138",
+        "Gold band.139",
+        "Gold band.140",
+        "Gold band.141",
+        "Gold band.142",
+        "Gold band.143",
+        "Gold band.144",
+        "Gold band.145",
+        "Gold band.146",
+        "Gold band.147",
+        "Gold band.148",
+        "Gold band.149",
+        "Gold band.150",
+        "Gold band.151",
+        "Gold band.152",
+        "Gold band.153",
+        "Gold band.154",
+        "Gold band.155",
+        "Gold band.156",
+        "Gold band.157",
+        "Gold band.158",
+        "Gold band.159",
+        "Gold band.160",
+        "Gold band.161",
+        "Gold band.162",
+        "Gold band.163",
+        "Gold band.164",
+        "Gold band.165",
+        "Gold band.166",
+        "Gold band.167",
+        "Gold band.168",
+        "Gold band.169",
+        "Gold band.170",
+        "Gold band.171",
+        "Gold band.172",
+        "Gold band.173",
+        "Gold band.174",
+        "Gold band.175",
+        "Gold band.176",
+        "Gold band.177",
+        "Gold band.178",
+        "Gold band.179",
+        "Gold band.180",
+        "Gold band.181",
+        "Gold band.182",
+        "Gold band.183",
+        "Gold band.184",
+        "Gold band.185",
+        "Gold band.186",
+        "Gold band.187",
+        "Gold band.188",
+        "Gold band.189",
+        "Gold band.190",
+        "Gold band.191",
+        "Gold band.192",
+        "Gold band.193",
+        "Gold band.194",
+        "Gold band.195",
+        "Gold band.196",
+        "Gold band.197",
+        "Gold band.198",
+        "Gold band.199",
+        "Gold band.200",
+        "Gold band.201",
+        "Gold band.202",
+        "Gold band.203"
+      ],
+      "spine-labels": [
+        "Stamped line",
+        "Stamped line.001",
+        "Stamped line.002",
+        "Stamped line.003",
+        "Stamped line.004",
+        "Stamped line.005",
+        "Stamped line.006",
+        "Stamped line.007",
+        "Stamped line.008",
+        "Stamped line.009",
+        "Stamped line.010",
+        "Stamped line.011",
+        "Stamped line.012",
+        "Stamped line.013",
+        "Stamped line.014",
+        "Stamped line.015",
+        "Stamped line.016",
+        "Stamped line.017",
+        "Stamped line.018",
+        "Stamped line.019",
+        "Stamped line.020",
+        "Stamped line.021",
+        "Stamped line.022",
+        "Stamped line.023",
+        "Stamped line.024",
+        "Stamped line.025",
+        "Stamped line.026",
+        "Stamped line.027",
+        "Stamped line.028",
+        "Stamped line.029",
+        "Stamped line.030",
+        "Stamped line.031",
+        "Stamped line.032",
+        "Stamped line.033",
+        "Stamped line.034",
+        "Stamped line.035",
+        "Stamped line.036",
+        "Stamped line.037",
+        "Stamped line.038",
+        "Stamped line.039",
+        "Stamped line.040",
+        "Stamped line.041",
+        "Stamped line.042",
+        "Stamped line.043",
+        "Stamped line.044",
+        "Stamped line.045",
+        "Stamped line.046",
+        "Stamped line.047",
+        "Stamped line.048",
+        "Stamped line.049",
+        "Stamped line.050",
+        "Stamped line.051",
+        "Stamped line.052",
+        "Stamped line.053",
+        "Stamped line.054",
+        "Stamped line.055",
+        "Stamped line.056",
+        "Stamped line.057",
+        "Stamped line.058",
+        "Stamped line.059",
+        "Stamped line.060",
+        "Stamped line.061",
+        "Stamped line.062",
+        "Stamped line.063",
+        "Stamped line.064",
+        "Stamped line.065",
+        "Stamped line.066",
+        "Stamped line.067",
+        "Stamped line.068",
+        "Stamped line.069",
+        "Stamped line.070",
+        "Stamped line.071",
+        "Stamped line.072",
+        "Stamped line.073",
+        "Stamped line.074",
+        "Stamped line.075",
+        "Stamped line.076",
+        "Stamped line.077",
+        "Stamped line.078",
+        "Stamped line.079",
+        "Stamped line.080",
+        "Stamped line.081",
+        "Stamped line.082",
+        "Stamped line.083",
+        "Stamped line.084",
+        "Stamped line.085",
+        "Stamped line.086",
+        "Stamped line.087",
+        "Stamped line.088",
+        "Stamped line.089",
+        "Stamped line.090",
+        "Stamped line.091",
+        "Stamped line.092",
+        "Stamped line.093",
+        "Stamped line.094",
+        "Stamped line.095",
+        "Stamped line.096",
+        "Stamped line.097",
+        "Stamped line.098",
+        "Stamped line.099",
+        "Stamped line.100",
+        "Stamped line.101",
+        "Stamped line.102",
+        "Stamped line.103",
+        "Stamped line.104",
+        "Stamped line.105",
+        "Stamped line.106",
+        "Stamped line.107",
+        "Stamped line.108",
+        "Stamped line.109",
+        "Stamped line.110",
+        "Stamped line.111",
+        "Stamped line.112",
+        "Stamped line.113"
+      ],
+      "stacked-folios": [
+        "Folio joint",
+        "Folio joint.001",
+        "Folio joint.002",
+        "Folio joint.003",
+        "Folio joint.004",
+        "Folio joint.005",
+        "Folio joint.006",
+        "Folio joint.007",
+        "Folio joint.008",
+        "Folio joint.009",
+        "Page block",
+        "Page block.001",
+        "Page block.002",
+        "Page block.003",
+        "Page block.004",
+        "Page block.005",
+        "Page block.006",
+        "Page block.007",
+        "Page block.008",
+        "Page block.009"
+      ],
+      "star-field": [
+        "Outer sky"
+      ],
+      "steam-lines": [
+        "Steam line",
+        "Steam line.001"
+      ],
+      "steam-sleeves": [
+        "Sleeve",
+        "Sleeve.001",
+        "Sleeve.002",
+        "Sleeve.003",
+        "Sleeve.004",
+        "Sleeve.005",
+        "Sleeve.006",
+        "Sleeve.007",
+        "Sleeve.008",
+        "Sleeve.009"
+      ],
+      "stellar-dust": [
+        "Outer sky"
+      ],
+      "strip-borders": [
+        "Tape edge"
+      ],
+      "strip-charts": [
+        "Star chart",
+        "Star chart.001",
+        "Star chart.002",
+        "Star chart.003",
+        "Star chart.004"
+      ],
+      "strip-glyphs": [
+        "Glyph",
+        "Glyph.001",
+        "Glyph.002",
+        "Glyph.003",
+        "Glyph.004",
+        "Glyph.005",
+        "Glyph.006",
+        "Glyph.007",
+        "Glyph.008",
+        "Glyph.009",
+        "Glyph.010",
+        "Glyph.011",
+        "Glyph.012",
+        "Glyph.013",
+        "Glyph.014",
+        "Glyph.015",
+        "Glyph.016",
+        "Glyph.017",
+        "Glyph.018",
+        "Glyph.019",
+        "Glyph.020",
+        "Glyph.021",
+        "Glyph.022",
+        "Glyph.023",
+        "Glyph.024",
+        "Glyph.025",
+        "Glyph.026",
+        "Glyph.027",
+        "Glyph.028",
+        "Glyph.029",
+        "Glyph.030",
+        "Glyph.031",
+        "Glyph.032",
+        "Glyph.033",
+        "Glyph.034"
+      ],
+      "strip-speckles": [
+        "Star print",
+        "Star print.001",
+        "Star print.002",
+        "Star print.003",
+        "Star print.004",
+        "Star print.005",
+        "Star print.006",
+        "Star print.007",
+        "Star print.008",
+        "Star print.009",
+        "Star print.010",
+        "Star print.011",
+        "Star print.012",
+        "Star print.013",
+        "Star print.014",
+        "Star print.015",
+        "Star print.016",
+        "Star print.017",
+        "Star print.018",
+        "Star print.019",
+        "Star print.020",
+        "Star print.021",
+        "Star print.022",
+        "Star print.023",
+        "Star print.024",
+        "Star print.025",
+        "Star print.026",
+        "Star print.027",
+        "Star print.028",
+        "Star print.029",
+        "Star print.030",
+        "Star print.031",
+        "Star print.032",
+        "Star print.033",
+        "Star print.034",
+        "Star print.035",
+        "Star print.036",
+        "Star print.037",
+        "Star print.038",
+        "Star print.039",
+        "Star print.040",
+        "Star print.041",
+        "Star print.042",
+        "Star print.043",
+        "Star print.044",
+        "Star print.045",
+        "Star print.046",
+        "Star print.047",
+        "Star print.048",
+        "Star print.049",
+        "Star print.050",
+        "Star print.051",
+        "Star print.052",
+        "Star print.053",
+        "Star print.054",
+        "Star print.055",
+        "Star print.056",
+        "Star print.057",
+        "Star print.058",
+        "Star print.059",
+        "Star print.060",
+        "Star print.061",
+        "Star print.062",
+        "Star print.063",
+        "Star print.064",
+        "Star print.065",
+        "Star print.066",
+        "Star print.067",
+        "Star print.068",
+        "Star print.069",
+        "Star print.070",
+        "Star print.071",
+        "Star print.072",
+        "Star print.073",
+        "Star print.074",
+        "Star print.075",
+        "Star print.076",
+        "Star print.077",
+        "Star print.078",
+        "Star print.079",
+        "Star print.080",
+        "Star print.081",
+        "Star print.082",
+        "Star print.083",
+        "Star print.084",
+        "Star print.085",
+        "Star print.086",
+        "Star print.087",
+        "Star print.088",
+        "Star print.089",
+        "Star print.090",
+        "Star print.091",
+        "Star print.092",
+        "Star print.093",
+        "Star print.094",
+        "Star print.095",
+        "Star print.096",
+        "Star print.097",
+        "Star print.098",
+        "Star print.099",
+        "Star print.100",
+        "Star print.101",
+        "Star print.102",
+        "Star print.103",
+        "Star print.104",
+        "Star print.105",
+        "Star print.106",
+        "Star print.107",
+        "Star print.108",
+        "Star print.109",
+        "Star print.110",
+        "Star print.111",
+        "Star print.112",
+        "Star print.113",
+        "Star print.114",
+        "Star print.115",
+        "Star print.116",
+        "Star print.117",
+        "Star print.118",
+        "Star print.119"
+      ],
+      "strip-ticks": [
+        "Typeset"
+      ],
+      "sun-disc": [
+        "Outer sky"
+      ],
+      "tea": [
+        "Tea"
+      ],
+      "tea-steam": [
+        "Steam"
+      ],
+      "teacup": [
+        "Porcelain"
+      ],
+      "tellurium": [
+        "Coordinate inlay"
+      ],
+      "throw-embroidery": [
+        "Embroidery",
+        "Embroidery.001",
+        "Embroidery.002"
+      ],
+      "throw-trim": [
+        "Fringe"
+      ],
+      "transoms": [
+        "Transom",
+        "Transom.001"
+      ],
+      "upright-books": [
+        "Volume",
+        "Volume.001",
+        "Volume.002",
+        "Volume.003",
+        "Volume.004",
+        "Volume.005",
+        "Volume.006",
+        "Volume.007",
+        "Volume.008",
+        "Volume.009",
+        "Volume.010",
+        "Volume.011",
+        "Volume.012",
+        "Volume.013",
+        "Volume.014",
+        "Volume.015",
+        "Volume.016",
+        "Volume.017",
+        "Volume.018",
+        "Volume.019",
+        "Volume.020",
+        "Volume.021",
+        "Volume.022",
+        "Volume.023",
+        "Volume.024",
+        "Volume.025",
+        "Volume.026",
+        "Volume.027",
+        "Volume.028",
+        "Volume.029",
+        "Volume.030",
+        "Volume.031",
+        "Volume.032",
+        "Volume.033",
+        "Volume.034",
+        "Volume.035",
+        "Volume.036",
+        "Volume.037",
+        "Volume.038",
+        "Volume.039",
+        "Volume.040",
+        "Volume.041",
+        "Volume.042",
+        "Volume.043",
+        "Volume.044",
+        "Volume.045",
+        "Volume.046",
+        "Volume.047",
+        "Volume.048",
+        "Volume.049",
+        "Volume.050"
+      ],
+      "valve-bridge": [
+        "Cap nut",
+        "Cap nut.001",
+        "Valve bridge"
+      ],
+      "valve-feed": [
+        "Feed"
+      ],
+      "vault-ribs": [
+        "Vault rib",
+        "Vault rib.001",
+        "Vault rib.002",
+        "Vault rib.003",
+        "Vault rib.004",
+        "Vault rib.005",
+        "Vault rib.006",
+        "Vault rib.007"
+      ],
+      "vault-spandrel": [
+        "Metal lining"
+      ],
+      "wall-pilasters": [
+        "Inlay bed",
+        "Inlay bed.001",
+        "Inlay bed.002",
+        "Inlay bed.003",
+        "Inlay bed.004",
+        "Inlay bed.005",
+        "Inlay bed.006",
+        "Pilaster",
+        "Pilaster.001",
+        "Pilaster.002",
+        "Pilaster.003",
+        "Pilaster.004",
+        "Pilaster.005",
+        "Pilaster.006"
+      ],
+      "wall-rails": [
+        "Rail bed",
+        "Rail bed.001",
+        "Rail bed.002",
+        "Rail bed.003"
+      ],
+      "west-arch": [
+        "West arch",
+        "West arch.001",
+        "West arch.002"
+      ],
+      "window-rivets": [
+        "Rivet",
+        "Rivet.001",
+        "Rivet.002",
+        "Rivet.003",
+        "Rivet.004",
+        "Rivet.005",
+        "Rivet.006",
+        "Rivet.007",
+        "Rivet.008",
+        "Rivet.009",
+        "Rivet.010",
+        "Rivet.011",
+        "Rivet.012",
+        "Rivet.013",
+        "Rivet.014",
+        "Rivet.015",
+        "Rivet.016",
+        "Rivet.017",
+        "Rivet.018",
+        "Rivet.019",
+        "Rivet.020",
+        "Rivet.021",
+        "Rivet.022",
+        "Rivet.023",
+        "Rivet.024",
+        "Rivet.025",
+        "Rivet.026",
+        "Rivet.027",
+        "Rivet.028",
+        "Rivet.029",
+        "Rivet.030",
+        "Rivet.031",
+        "Rivet.032",
+        "Rivet.033",
+        "Rivet.034",
+        "Rivet.035",
+        "Rivet.036",
+        "Rivet.037",
+        "Rivet.038",
+        "Rivet.039",
+        "Rivet.040",
+        "Rivet.041",
+        "Rivet.042",
+        "Rivet.043",
+        "Rivet.044",
+        "Rivet.045",
+        "Rivet.046",
+        "Rivet.047",
+        "Rivet.048",
+        "Rivet.049",
+        "Rivet.050",
+        "Rivet.051",
+        "Rivet.052",
+        "Rivet.053",
+        "Rivet.054",
+        "Rivet.055",
+        "Rivet.056",
+        "Rivet.057",
+        "Rivet.058",
+        "Rivet.059",
+        "Rivet.060",
+        "Rivet.061",
+        "Rivet.062",
+        "Rivet.063",
+        "Rivet.064",
+        "Rivet.065",
+        "Rivet.066",
+        "Rivet.067",
+        "Rivet.068",
+        "Rivet.069",
+        "Rivet.070",
+        "Rivet.071",
+        "Rivet.072",
+        "Rivet.073",
+        "Rivet.074",
+        "Rivet.075",
+        "Rivet.076",
+        "Rivet.077",
+        "Rivet.078",
+        "Rivet.079",
+        "Rivet.080",
+        "Rivet.081",
+        "Rivet.082"
+      ],
+      "window-sill": [
+        "Sill"
+      ],
+      "window-wall": [
+        "Half wall"
+      ],
+      "writing-table": [
+        "Walnut writing surface"
+      ]
+    },
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "document": {
+      "locks": [],
+      "model": "nocturne.room@1",
+      "mood": {
+        "lamp": "auto",
+        "time": "06:15"
+      },
+      "scene": "nocturne.star-glass@1"
+    },
+    "fixed": {
+      "contacts": {
+        "Lamp foot": {
+          "maxAbsGapMm": 0.0000019,
+          "points": 384
+        },
+        "Left board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Magnifying glass": {
+          "maxAbsGapMm": 2e-7,
+          "points": 288
+        },
+        "Right board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Saucer foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 84
+        },
+        "Spun foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 160
+        }
+      },
+      "exposureEV": 1,
+      "eyeMm": [
+        0,
+        310,
+        1200
+      ],
+      "framing": {
+        "atlas": [
+          0.711801,
+          0.805337
+        ],
+        "bulb": [
+          0.859347,
+          0.432061
+        ],
+        "cup": [
+          0.863887,
+          0.739403
+        ],
+        "glass": [
+          0.241792,
+          0.274457
+        ]
+      },
+      "geometrySHA256": "0a73f56f83a73233f677a032b9c7984b6232abc5745ec85dc9f6aa7c02851be9",
+      "lampSaucerClearanceMm": 22.8057,
+      "lensMm": 37.679424,
+      "look": "AgX - Medium High Contrast",
+      "pieces": 2285,
+      "seed": 23,
+      "shiftY": -0.1018242,
+      "transform": "AgX",
+      "vertices": 5447299
+    },
+    "height": 936,
+    "pngSHA256": "e51ac5aeceeca793e2baa057f14990b5c9fc8e5558dadb3779082b7b835d000c",
+    "registration": {
+      "paddingLTRB": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rgbSHA256": "c9da8cf91a88ecc4cc8cc48fe8b10c78d77f5adce02d68f8ec9c5200911fb2cf",
+    "rigSHA256": "19d2b80ca9325bd0a344ecf8ceabb129412eb88e6341cb08191f4fac90cb34e5",
+    "samples": 28,
+    "seed": 23,
+    "settings": {
+      "atlas": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "reading-lamp": {
+        "angleDeg": 0,
+        "finish": "brass",
+        "reachMm": 76,
+        "shade": "bell"
+      },
+      "star-glass": {
+        "cut": "table",
+        "interior": "almanac",
+        "readingDeg": 34.6,
+        "scale": "ink",
+        "terminalDeg": -15
+      }
+    },
+    "sources": {
+      "desk.py": "ee7c070bf01837caaa529aab362341bc9a7071c1de87715a4e1c0f56d1b25230",
+      "interior.py": "4843c3fc733f6bb8ac90e316ff8bf8a8113806ea5111b6dbfa6556a8547d8868",
+      "render.py": "02a101fae59ed7c35075770e6c37716e1dafe2af490cb63e1f247de10adde69e",
+      "sky.py": "91a04c966a44b058c61c46b0416c324fc36a2469fdf5c0e2d877b74bfe05c270"
+    },
+    "stage": "pass",
+    "version": "5.2.6 LTS",
+    "view": "dawn",
+    "width": 1664,
+    "webpSHA256": "a313f2fabe59fd34726a723304e2f7189a0497930a23fc5a4c273f761c978eb3"
+  },
+  "night-base": {
+    "base": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "changes": {},
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "document": {
+      "locks": [],
+      "model": "nocturne.room@1",
+      "mood": {
+        "lamp": "auto",
+        "time": "00:00"
+      },
+      "scene": "nocturne.star-glass@1"
+    },
+    "fixed": {
+      "contacts": {
+        "Lamp foot": {
+          "maxAbsGapMm": 0.0000019,
+          "points": 384
+        },
+        "Left board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Magnifying glass": {
+          "maxAbsGapMm": 2e-7,
+          "points": 192
+        },
+        "Right board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Saucer foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 84
+        },
+        "Spun foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 160
+        }
+      },
+      "exposureEV": 1,
+      "eyeMm": [
+        0,
+        310,
+        1200
+      ],
+      "framing": {
+        "atlas": [
+          0.711801,
+          0.805337
+        ],
+        "bulb": [
+          0.859347,
+          0.432061
+        ],
+        "cup": [
+          0.863887,
+          0.739403
+        ],
+        "glass": [
+          0.241792,
+          0.274457
+        ]
+      },
+      "geometrySHA256": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+      "lampSaucerClearanceMm": 22.7693,
+      "lensMm": 37.679424,
+      "look": "AgX - Medium High Contrast",
+      "pieces": 2207,
+      "seed": 23,
+      "shiftY": -0.1018242,
+      "transform": "AgX",
+      "vertices": 5128292
+    },
+    "height": 936,
+    "pngSHA256": "1c740cc5dae131d465f6f27bf82460705de1e3fde6612b0706a10a7bf42b1569",
+    "registration": {
+      "paddingLTRB": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rgbSHA256": "a93f3b0770a83e33fb009e456a8fe78c41b8758e8a5dc7d5d964bd529142c4a0",
+    "rigSHA256": "96ea4814337c466f26b2e525ec170a090f6227f9d34e43f30aa2e270ed25938b",
+    "samples": 28,
+    "seed": 23,
+    "settings": {
+      "atlas": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "reading-lamp": {
+        "angleDeg": 0,
+        "finish": "brass",
+        "reachMm": 76,
+        "shade": "bell"
+      },
+      "star-glass": {
+        "cut": "table",
+        "interior": "almanac",
+        "readingDeg": 34.6,
+        "scale": "ink",
+        "terminalDeg": -15
+      }
+    },
+    "sources": {
+      "render.py": "02a101fae59ed7c35075770e6c37716e1dafe2af490cb63e1f247de10adde69e"
+    },
+    "stage": "base",
+    "version": "5.2.6 LTS",
+    "view": "night",
+    "width": 1664,
+    "webpSHA256": "b4a49460368aa021d7d3061214970550731bb668d6489e427ed412742ecec7a0"
+  },
+  "night-pass": {
+    "base": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "changes": {
+      "alcove": [
+        "Alcove"
+      ],
+      "almanac-strip": [
+        "Indigo almanac"
+      ],
+      "arch-bands": [
+        "Arch band",
+        "Arch band.001",
+        "Arch band.002",
+        "Arch band.003",
+        "Arch band.004",
+        "Arch band.005",
+        "Arch band.006",
+        "Arch band.007",
+        "Arch band.008",
+        "Arch band.009",
+        "Arch band.010",
+        "Arch band.011",
+        "Arch band.012",
+        "Arch band.013",
+        "Arch band.014",
+        "Arch band.015",
+        "Arch band.016",
+        "Arch band.017",
+        "Arch band.018",
+        "Arch band.019"
+      ],
+      "arch-columns": [
+        "Rib shoe",
+        "Rib shoe.001",
+        "Rib shoe.002",
+        "Rib shoe.003"
+      ],
+      "arm-tacks": [
+        "Upholstered tack bed",
+        "Upholstered tack bed.001"
+      ],
+      "armchair": [
+        "Back"
+      ],
+      "back-tacks": [
+        "Back tack",
+        "Back tack.001",
+        "Back tack.002",
+        "Back tack.003",
+        "Back tack.004",
+        "Back tack.005",
+        "Back tack.006",
+        "Back tack.007",
+        "Back tack.008",
+        "Back tack.009",
+        "Back tack.010",
+        "Back tack.011",
+        "Back tack.012",
+        "Back tack.013",
+        "Back tack.014",
+        "Back tack.015",
+        "Back tack.016",
+        "Back tack.017",
+        "Back tack.018",
+        "Back tack.019",
+        "Back tack.020",
+        "Back tack.021",
+        "Back tack.022",
+        "Back tack.023",
+        "Back tack.024",
+        "Back tack.025"
+      ],
+      "back-wall": [
+        "Spine"
+      ],
+      "bedside-lantern": [
+        "Burner collar",
+        "Lamp cap seat",
+        "Lamp plinth neck"
+      ],
+      "bedside-table": [
+        "Bedside drawer",
+        "Bedside pull"
+      ],
+      "bookcase": [
+        "Bookshelf back"
+      ],
+      "bunk": [
+        "Bunk"
+      ],
+      "cabinet-knobs": [
+        "Pull escutcheon",
+        "Pull escutcheon.001",
+        "Pull escutcheon.002"
+      ],
+      "cabinet-panels": [
+        "Fielded panel",
+        "Fielded panel.001",
+        "Fielded panel.002"
+      ],
+      "chair-arms": [
+        "Rolled arm",
+        "Rolled arm.001",
+        "Welting",
+        "Welting.001"
+      ],
+      "chair-buttons": [
+        "Tuft",
+        "Tuft.001",
+        "Tuft.002",
+        "Tuft.003",
+        "Tuft.004",
+        "Tuft.005",
+        "Tuft.006",
+        "Tuft.007",
+        "Tuft.008",
+        "Tuft.009",
+        "Tuft.010",
+        "Tuft.011",
+        "Tuft.012",
+        "Tuft.013",
+        "Tuft.014",
+        "Tuft.015",
+        "Tuft.016",
+        "Tuft.017",
+        "Tuft.018",
+        "Tuft.019",
+        "Tuft.020",
+        "Tuft.021",
+        "Tuft.022",
+        "Tuft.023",
+        "Tuft.024",
+        "Tuft.025",
+        "Tuft.026",
+        "Tuft.027",
+        "Tuft.028",
+        "Tuft.029",
+        "Tuft.030",
+        "Tuft.031",
+        "Tuft.032",
+        "Tuft.033",
+        "Tuft.034",
+        "Tuft.035"
+      ],
+      "chair-legs": [
+        "Leg ferrule",
+        "Leg ferrule.001",
+        "Leg ferrule.002",
+        "Leg ferrule.003"
+      ],
+      "chair-quilt": [
+        "Back piping",
+        "Quilt",
+        "Quilt boxing"
+      ],
+      "chair-throw": [
+        "Throw"
+      ],
+      "cloud-banks": [
+        "Outer sky"
+      ],
+      "cobalt-press": [
+        "Fired enamel"
+      ],
+      "crystals": [
+        "Crystal",
+        "Crystal.001",
+        "Crystal.002",
+        "Crystal.003"
+      ],
+      "cup-handle": [
+        "Loop"
+      ],
+      "cup-lip": [
+        "Gilded lip",
+        "Pattern border"
+      ],
+      "cup-transfer": [
+        "Blue transfer"
+      ],
+      "curtains": [
+        "Curtain",
+        "Curtain.001"
+      ],
+      "desk-drawers": [
+        "Drawer",
+        "Drawer.001",
+        "Drawer.002",
+        "Drawer.003",
+        "Drawer.004"
+      ],
+      "desk-fillet": [
+        "Gold fillet"
+      ],
+      "desk-frieze": [
+        "Frieze"
+      ],
+      "desk-inlay": [
+        "Inlay",
+        "Inlay.001"
+      ],
+      "desk-moulding": [
+        "Bolection"
+      ],
+      "desk-pulls": [
+        "Pull",
+        "Pull.001",
+        "Pull.002",
+        "Pull.003",
+        "Pull.004",
+        "Rose",
+        "Rose.001",
+        "Rose.002",
+        "Rose.003",
+        "Rose.004"
+      ],
+      "desk-wear": [
+        "Rubbed wax"
+      ],
+      "display-niche": [
+        "Reveal ground",
+        "Reveal ground.001",
+        "Reveal jamb",
+        "Reveal jamb.001"
+      ],
+      "distant-observatory": [
+        "Outer sky"
+      ],
+      "door-head": [
+        "Door head"
+      ],
+      "drive-bushings": [
+        "Bushing",
+        "Bushing.001",
+        "Bushing.002",
+        "Bushing.003",
+        "Bushing.004",
+        "Bushing.005"
+      ],
+      "drive-screw": [
+        "Drive screw"
+      ],
+      "drive-spokes": [
+        "Spoke",
+        "Spoke.001",
+        "Spoke.002",
+        "Spoke.003",
+        "Spoke.004",
+        "Spoke.005",
+        "Spoke.006",
+        "Spoke.007"
+      ],
+      "drive-teeth": [
+        "Tooth",
+        "Tooth.001",
+        "Tooth.002",
+        "Tooth.003",
+        "Tooth.004",
+        "Tooth.005",
+        "Tooth.006",
+        "Tooth.007",
+        "Tooth.008",
+        "Tooth.009",
+        "Tooth.010",
+        "Tooth.011",
+        "Tooth.012",
+        "Tooth.013",
+        "Tooth.014",
+        "Tooth.015",
+        "Tooth.016",
+        "Tooth.017",
+        "Tooth.018",
+        "Tooth.019",
+        "Tooth.020",
+        "Tooth.021",
+        "Tooth.022",
+        "Tooth.023",
+        "Tooth.024",
+        "Tooth.025",
+        "Tooth.026",
+        "Tooth.027",
+        "Tooth.028",
+        "Tooth.029",
+        "Tooth.030",
+        "Tooth.031"
+      ],
+      "duvet": [
+        "Duvet",
+        "Linen seam"
+      ],
+      "east-screen": [
+        "East screen",
+        "East screen.001",
+        "East screen.002",
+        "East screen.003",
+        "East screen.004",
+        "East screen.005",
+        "East screen.006",
+        "East screen.007",
+        "East screen.008",
+        "East screen.009",
+        "East screen.010",
+        "East screen.011",
+        "East screen.012",
+        "East screen.013",
+        "East screen.014",
+        "East screen.015",
+        "East screen.016",
+        "East screen.017",
+        "East screen.018",
+        "East screen.019",
+        "Screen rail",
+        "Screen rail.001",
+        "Screen rail.002"
+      ],
+      "floor": [
+        "Floor"
+      ],
+      "glazing-beads": [
+        "Glazing bead",
+        "Glazing bead.001",
+        "Glazing bead.002",
+        "Glazing bead.003",
+        "Glazing bead.004",
+        "Glazing bead.005",
+        "Glazing bead.006",
+        "Glazing bead.007"
+      ],
+      "globe-base": [
+        "Post collar",
+        "Stand fillet"
+      ],
+      "globe-frame": [
+        "Great circle",
+        "Horizon"
+      ],
+      "ivy-leaves": [
+        "Ivy",
+        "Ivy.001",
+        "Ivy.002",
+        "Ivy.003",
+        "Ivy.004",
+        "Ivy.005",
+        "Ivy.006",
+        "Ivy.007",
+        "Ivy.008",
+        "Ivy.009",
+        "Ivy.010",
+        "Ivy.011",
+        "Ivy.012",
+        "Ivy.013",
+        "Ivy.014",
+        "Ivy.015",
+        "Ivy.016",
+        "Ivy.017",
+        "Ivy.018",
+        "Ivy.019",
+        "Ivy.020",
+        "Ivy.021",
+        "Ivy.022",
+        "Ivy.023",
+        "Ivy.024",
+        "Ivy.025",
+        "Ivy.026",
+        "Ivy.027",
+        "Ivy.028",
+        "Ivy.029",
+        "Ivy.030",
+        "Ivy.031",
+        "Ivy.032",
+        "Ivy.033",
+        "Ivy.034",
+        "Ivy.035",
+        "Ivy.036",
+        "Ivy.037",
+        "Ivy.038",
+        "Ivy.039",
+        "Ivy.040",
+        "Ivy.041",
+        "Ivy.042",
+        "Ivy.043",
+        "Ivy.044",
+        "Ivy.045",
+        "Ivy.046",
+        "Ivy.047",
+        "Ivy.048",
+        "Ivy.049",
+        "Ivy.050",
+        "Ivy.051",
+        "Ivy.052",
+        "Ivy.053",
+        "Ivy.054",
+        "Ivy.055",
+        "Ivy.056",
+        "Ivy.057",
+        "Ivy.058",
+        "Ivy.059",
+        "Ivy.060",
+        "Ivy.061",
+        "Ivy.062",
+        "Ivy.063",
+        "Ivy.064",
+        "Ivy.065",
+        "Ivy.066",
+        "Ivy.067",
+        "Ivy.068",
+        "Ivy.069",
+        "Ivy.070",
+        "Ivy.071",
+        "Ivy.072",
+        "Ivy.073",
+        "Ivy.074",
+        "Ivy.075",
+        "Ivy.076",
+        "Ivy.077",
+        "Ivy.078",
+        "Ivy.079",
+        "Ivy.080",
+        "Ivy.081",
+        "Ivy.082",
+        "Ivy.083",
+        "Ivy.084",
+        "Ivy.085",
+        "Ivy.086",
+        "Ivy.087",
+        "Ivy.088",
+        "Ivy.089",
+        "Ivy.090",
+        "Ivy.091",
+        "Ivy.092",
+        "Ivy.093",
+        "Ivy.094",
+        "Ivy.095",
+        "Ivy.096",
+        "Ivy.097",
+        "Ivy.098",
+        "Ivy.099",
+        "Ivy.100",
+        "Ivy.101",
+        "Ivy.102",
+        "Ivy.103",
+        "Ivy.104",
+        "Ivy.105",
+        "Ivy.106",
+        "Ivy.107",
+        "Ivy.108",
+        "Ivy.109",
+        "Ivy.110",
+        "Ivy.111",
+        "Ivy.112",
+        "Ivy.113",
+        "Ivy.114",
+        "Ivy.115",
+        "Ivy.116",
+        "Ivy.117",
+        "Ivy.118",
+        "Ivy.119",
+        "Ivy.120",
+        "Ivy.121",
+        "Ivy.122",
+        "Ivy.123",
+        "Ivy.124",
+        "Ivy.125",
+        "Ivy.126",
+        "Ivy.127",
+        "Ivy.128",
+        "Ivy.129",
+        "Ivy.130",
+        "Ivy.131",
+        "Ivy.132",
+        "Ivy.133",
+        "Ivy.134",
+        "Ivy.135",
+        "Ivy.136",
+        "Ivy.137",
+        "Ivy.138",
+        "Ivy.139",
+        "Ivy.140",
+        "Ivy.141",
+        "Ivy.142",
+        "Ivy.143",
+        "Ivy.144",
+        "Ivy.145",
+        "Ivy.146",
+        "Ivy.147",
+        "Ivy.148",
+        "Ivy.149",
+        "Ivy.150",
+        "Ivy.151",
+        "Ivy.152",
+        "Ivy.153",
+        "Ivy.154",
+        "Ivy.155",
+        "Ivy.156",
+        "Ivy.157",
+        "Ivy.158",
+        "Ivy.159",
+        "Ivy.160",
+        "Ivy.161",
+        "Ivy.162",
+        "Ivy.163",
+        "Ivy.164",
+        "Ivy.165",
+        "Ivy.166",
+        "Ivy.167",
+        "Ivy.168",
+        "Ivy.169",
+        "Ivy.170",
+        "Ivy.171",
+        "Ivy.172",
+        "Ivy.173",
+        "Ivy.174",
+        "Ivy.175",
+        "Ivy.176",
+        "Ivy.177",
+        "Ivy.178",
+        "Ivy.179",
+        "Ivy.180",
+        "Ivy.181",
+        "Ivy.182",
+        "Ivy.183",
+        "Ivy.184",
+        "Ivy.185",
+        "Ivy.186",
+        "Ivy.187",
+        "Ivy.188",
+        "Ivy.189",
+        "Ivy.190",
+        "Ivy.191",
+        "Ivy.192",
+        "Ivy.193",
+        "Ivy.194",
+        "Ivy.195",
+        "Ivy.196",
+        "Ivy.197",
+        "Ivy.198",
+        "Ivy.199",
+        "Ivy.200",
+        "Ivy.201",
+        "Ivy.202",
+        "Ivy.203",
+        "Ivy.204",
+        "Ivy.205",
+        "Ivy.206",
+        "Ivy.207",
+        "Ivy.208",
+        "Ivy.209",
+        "Ivy.210",
+        "Ivy.211",
+        "Ivy.212",
+        "Ivy.213",
+        "Ivy.214",
+        "Ivy.215",
+        "Ivy.216",
+        "Ivy.217",
+        "Ivy.218",
+        "Ivy.219",
+        "Ivy.220",
+        "Ivy.221",
+        "Ivy.222",
+        "Ivy.223",
+        "Ivy.224",
+        "Ivy.225",
+        "Ivy.226",
+        "Ivy.227",
+        "Ivy.228",
+        "Ivy.229",
+        "Ivy.230",
+        "Ivy.231",
+        "Ivy.232",
+        "Ivy.233",
+        "Ivy.234",
+        "Ivy.235",
+        "Ivy.236",
+        "Ivy.237",
+        "Ivy.238",
+        "Ivy.239",
+        "Ivy.240",
+        "Ivy.241",
+        "Ivy.242",
+        "Ivy.243",
+        "Ivy.244",
+        "Ivy.245",
+        "Ivy.246",
+        "Leaf midribs"
+      ],
+      "ivy-vines": [
+        "Tendril",
+        "Tendril.001",
+        "Tendril.002",
+        "Tendril.003",
+        "Tendril.004",
+        "Tendril.005",
+        "Tendril.006",
+        "Tendril.007",
+        "Tendril.008",
+        "Tendril.009",
+        "Tendril.010",
+        "Tendril.011",
+        "Tendril.012",
+        "Tendril.013",
+        "Tendril.014",
+        "Tendril.015",
+        "Tendril.016",
+        "Tendril.017",
+        "Tendril.018"
+      ],
+      "lower-cabinet": [
+        "Cabinet plinth"
+      ],
+      "lower-sashes": [
+        "Sash socket",
+        "Sash socket.001",
+        "Sash socket.002",
+        "Sash socket.003",
+        "Sash socket.004",
+        "Sash socket.005"
+      ],
+      "magnifier": [
+        "Magnifying glass"
+      ],
+      "magnifier-handle": [
+        "Collar",
+        "Collar.001",
+        "Collar.002",
+        "Collar.003",
+        "Collar.004",
+        "Loupe handle"
+      ],
+      "magnifier-lens": [
+        "Biconvex"
+      ],
+      "magnifier-retainer": [
+        "Retainer"
+      ],
+      "niche-shelf": [
+        "Shelf stay",
+        "Shelf stay.001"
+      ],
+      "pillow": [
+        "Linen seam.001",
+        "Pillow"
+      ],
+      "planet": [
+        "Outer sky"
+      ],
+      "planet-belts": [
+        "Outer sky"
+      ],
+      "planet-rings": [
+        "Outer sky"
+      ],
+      "planter": [
+        "Planter foot ring"
+      ],
+      "port-corner": [
+        "Port corner"
+      ],
+      "port-wall": [
+        "Port wall"
+      ],
+      "press-collector": [
+        "Collector"
+      ],
+      "press-drive": [
+        "Escapement housing"
+      ],
+      "press-foot": [
+        "Spun foot"
+      ],
+      "press-foot-pins": [
+        "Foot pin",
+        "Foot pin.001",
+        "Foot pin.002",
+        "Foot pin.003",
+        "Foot pin.004",
+        "Foot pin.005",
+        "Foot pin.006",
+        "Foot pin.007",
+        "Foot pin.008",
+        "Foot pin.009",
+        "Foot pin.010",
+        "Foot pin.011",
+        "Foot pin.012",
+        "Foot pin.013",
+        "Foot pin.014",
+        "Foot pin.015",
+        "Foot pin.016",
+        "Foot pin.017",
+        "Foot pin.018",
+        "Foot pin.019",
+        "Foot pin.020",
+        "Foot pin.021",
+        "Foot pin.022",
+        "Foot pin.023",
+        "Foot pin.024",
+        "Foot pin.025",
+        "Foot pin.026",
+        "Foot pin.027",
+        "Foot pin.028",
+        "Foot pin.029",
+        "Foot pin.030",
+        "Foot pin.031",
+        "Foot pin.032",
+        "Foot pin.033",
+        "Foot pin.034",
+        "Foot pin.035",
+        "Foot pin.036",
+        "Foot pin.037",
+        "Foot pin.038",
+        "Foot pin.039",
+        "Foot pin.040",
+        "Foot pin.041",
+        "Foot pin.042",
+        "Foot pin.043",
+        "Foot pin.044",
+        "Foot pin.045",
+        "Foot pin.046",
+        "Foot pin.047"
+      ],
+      "press-glaze": [
+        "Flakes in the glaze"
+      ],
+      "press-seals": [
+        "Seal",
+        "Seal.001",
+        "Seal.002",
+        "Seal.003",
+        "Seal.004",
+        "Seal.005",
+        "Seal.006"
+      ],
+      "press-seat-pegs": [
+        "Seat peg",
+        "Seat peg.001",
+        "Seat peg.002",
+        "Seat peg.003",
+        "Seat peg.004",
+        "Seat peg.005",
+        "Seat peg.006",
+        "Seat peg.007",
+        "Seat peg.008",
+        "Seat peg.009",
+        "Seat peg.010",
+        "Seat peg.011",
+        "Seat peg.012",
+        "Seat peg.013",
+        "Seat peg.014",
+        "Seat peg.015",
+        "Seat peg.016",
+        "Seat peg.017",
+        "Seat peg.018",
+        "Seat peg.019",
+        "Seat peg.020",
+        "Seat peg.021",
+        "Seat peg.022",
+        "Seat peg.023"
+      ],
+      "press-spindle": [
+        "Spindle"
+      ],
+      "press-stars": [
+        "Stars in gold leaf"
+      ],
+      "press-throat": [
+        "Throat"
+      ],
+      "press-trim": [
+        "Trim",
+        "Trim.001",
+        "Trim.002",
+        "Trim.003",
+        "Trim.004",
+        "Trim.005"
+      ],
+      "print-bezel": [
+        "Bezel"
+      ],
+      "print-die": [
+        "Die",
+        "Ink"
+      ],
+      "print-fasteners": [
+        "Clamp",
+        "Clamp.001",
+        "Clamp.002",
+        "Screw",
+        "Screw.001",
+        "Screw.002",
+        "Screw.003"
+      ],
+      "print-slot": [
+        "Throat.001"
+      ],
+      "printing-head": [
+        "Printing head"
+      ],
+      "reading-pile": [
+        "Reading binding",
+        "Reading binding.001",
+        "Reading binding.002",
+        "Reading binding.003",
+        "Reading binding.004",
+        "Reading binding.005",
+        "Reading binding.006",
+        "Reading binding.007",
+        "Reading binding.008",
+        "Reading pile",
+        "Reading pile.001",
+        "Reading pile.002"
+      ],
+      "rib-beads": [
+        "Astragal",
+        "Astragal.001",
+        "Astragal.002",
+        "Astragal.003",
+        "Astragal.004",
+        "Astragal.005",
+        "Astragal.006",
+        "Astragal.007",
+        "Astragal.008",
+        "Astragal.009",
+        "Astragal.010",
+        "Astragal.011",
+        "Astragal.012",
+        "Astragal.013",
+        "Astragal.014",
+        "Astragal.015",
+        "Inner bead",
+        "Inner bead.001"
+      ],
+      "ridge": [
+        "Outer sky"
+      ],
+      "roof-arches": [
+        "Rafter",
+        "Rafter bead",
+        "Rafter bead.001",
+        "Rafter bead.002",
+        "Rafter bead.003",
+        "Rafter.001",
+        "Rafter.002",
+        "Rafter.003"
+      ],
+      "saucer": [
+        "Coaster",
+        "Gilded saucer"
+      ],
+      "saucer-stand": [
+        "Saucer foot"
+      ],
+      "seat-cushion": [
+        "Seat",
+        "Seat welt.001"
+      ],
+      "seat-rail": [
+        "Seat rail",
+        "Seat welt"
+      ],
+      "setting-needle": [
+        "Needle",
+        "Setting pin"
+      ],
+      "shelf-flutes": [
+        "Capital",
+        "Capital.001",
+        "Capital.002",
+        "Capital.003",
+        "Capital.004",
+        "Capital.005",
+        "Capital.006",
+        "Capital.007",
+        "Capital.008"
+      ],
+      "shelf-lantern": [
+        "Burner collar.001",
+        "Lamp cap seat.001",
+        "Lamp plinth neck.001"
+      ],
+      "shelf-stiles": [
+        "Stile",
+        "Stile.001",
+        "Stile.002"
+      ],
+      "shelves": [
+        "Gold line",
+        "Gold line.001",
+        "Gold line.002",
+        "Gold line.003",
+        "Gold line.004",
+        "Gold line.005",
+        "Gold line.006",
+        "Gold line.007"
+      ],
+      "side-table": [
+        "Pedestal collar",
+        "Pedestal collar.001"
+      ],
+      "side-tray": [
+        "Tray underbead"
+      ],
+      "sill-catcher": [
+        "Light catcher"
+      ],
+      "skirting": [
+        "Skirting panel",
+        "Skirting panel.001",
+        "Skirting panel.002",
+        "Skirting panel.003",
+        "Skirting panel.004",
+        "Skirting panel.005",
+        "Skirting panel.006",
+        "Skirting panel.007"
+      ],
+      "sky-gradient": [
+        "Outer sky"
+      ],
+      "sky-plane": [
+        "Outer sky"
+      ],
+      "spine-bands": [
+        "Gold band",
+        "Gold band.001",
+        "Gold band.002",
+        "Gold band.003",
+        "Gold band.004",
+        "Gold band.005",
+        "Gold band.006",
+        "Gold band.007",
+        "Gold band.008",
+        "Gold band.009",
+        "Gold band.010",
+        "Gold band.011",
+        "Gold band.012",
+        "Gold band.013",
+        "Gold band.014",
+        "Gold band.015",
+        "Gold band.016",
+        "Gold band.017",
+        "Gold band.018",
+        "Gold band.019",
+        "Gold band.020",
+        "Gold band.021",
+        "Gold band.022",
+        "Gold band.023",
+        "Gold band.024",
+        "Gold band.025",
+        "Gold band.026",
+        "Gold band.027",
+        "Gold band.028",
+        "Gold band.029",
+        "Gold band.030",
+        "Gold band.031",
+        "Gold band.032",
+        "Gold band.033",
+        "Gold band.034",
+        "Gold band.035",
+        "Gold band.036",
+        "Gold band.037",
+        "Gold band.038",
+        "Gold band.039",
+        "Gold band.040",
+        "Gold band.041",
+        "Gold band.042",
+        "Gold band.043",
+        "Gold band.044",
+        "Gold band.045",
+        "Gold band.046",
+        "Gold band.047",
+        "Gold band.048",
+        "Gold band.049",
+        "Gold band.050",
+        "Gold band.051",
+        "Gold band.052",
+        "Gold band.053",
+        "Gold band.054",
+        "Gold band.055",
+        "Gold band.056",
+        "Gold band.057",
+        "Gold band.058",
+        "Gold band.059",
+        "Gold band.060",
+        "Gold band.061",
+        "Gold band.062",
+        "Gold band.063",
+        "Gold band.064",
+        "Gold band.065",
+        "Gold band.066",
+        "Gold band.067",
+        "Gold band.068",
+        "Gold band.069",
+        "Gold band.070",
+        "Gold band.071",
+        "Gold band.072",
+        "Gold band.073",
+        "Gold band.074",
+        "Gold band.075",
+        "Gold band.076",
+        "Gold band.077",
+        "Gold band.078",
+        "Gold band.079",
+        "Gold band.080",
+        "Gold band.081",
+        "Gold band.082",
+        "Gold band.083",
+        "Gold band.084",
+        "Gold band.085",
+        "Gold band.086",
+        "Gold band.087",
+        "Gold band.088",
+        "Gold band.089",
+        "Gold band.090",
+        "Gold band.091",
+        "Gold band.092",
+        "Gold band.093",
+        "Gold band.094",
+        "Gold band.095",
+        "Gold band.096",
+        "Gold band.097",
+        "Gold band.098",
+        "Gold band.099",
+        "Gold band.100",
+        "Gold band.101",
+        "Gold band.102",
+        "Gold band.103",
+        "Gold band.104",
+        "Gold band.105",
+        "Gold band.106",
+        "Gold band.107",
+        "Gold band.108",
+        "Gold band.109",
+        "Gold band.110",
+        "Gold band.111",
+        "Gold band.112",
+        "Gold band.113",
+        "Gold band.114",
+        "Gold band.115",
+        "Gold band.116",
+        "Gold band.117",
+        "Gold band.118",
+        "Gold band.119",
+        "Gold band.120",
+        "Gold band.121",
+        "Gold band.122",
+        "Gold band.123",
+        "Gold band.124",
+        "Gold band.125",
+        "Gold band.126",
+        "Gold band.127",
+        "Gold band.128",
+        "Gold band.129",
+        "Gold band.130",
+        "Gold band.131",
+        "Gold band.132",
+        "Gold band.133",
+        "Gold band.134",
+        "Gold band.135",
+        "Gold band.136",
+        "Gold band.137",
+        "Gold band.138",
+        "Gold band.139",
+        "Gold band.140",
+        "Gold band.141",
+        "Gold band.142",
+        "Gold band.143",
+        "Gold band.144",
+        "Gold band.145",
+        "Gold band.146",
+        "Gold band.147",
+        "Gold band.148",
+        "Gold band.149",
+        "Gold band.150",
+        "Gold band.151",
+        "Gold band.152",
+        "Gold band.153",
+        "Gold band.154",
+        "Gold band.155",
+        "Gold band.156",
+        "Gold band.157",
+        "Gold band.158",
+        "Gold band.159",
+        "Gold band.160",
+        "Gold band.161",
+        "Gold band.162",
+        "Gold band.163",
+        "Gold band.164",
+        "Gold band.165",
+        "Gold band.166",
+        "Gold band.167",
+        "Gold band.168",
+        "Gold band.169",
+        "Gold band.170",
+        "Gold band.171",
+        "Gold band.172",
+        "Gold band.173",
+        "Gold band.174",
+        "Gold band.175",
+        "Gold band.176",
+        "Gold band.177",
+        "Gold band.178",
+        "Gold band.179",
+        "Gold band.180",
+        "Gold band.181",
+        "Gold band.182",
+        "Gold band.183",
+        "Gold band.184",
+        "Gold band.185",
+        "Gold band.186",
+        "Gold band.187",
+        "Gold band.188",
+        "Gold band.189",
+        "Gold band.190",
+        "Gold band.191",
+        "Gold band.192",
+        "Gold band.193",
+        "Gold band.194",
+        "Gold band.195",
+        "Gold band.196",
+        "Gold band.197",
+        "Gold band.198",
+        "Gold band.199",
+        "Gold band.200",
+        "Gold band.201",
+        "Gold band.202",
+        "Gold band.203"
+      ],
+      "spine-labels": [
+        "Stamped line",
+        "Stamped line.001",
+        "Stamped line.002",
+        "Stamped line.003",
+        "Stamped line.004",
+        "Stamped line.005",
+        "Stamped line.006",
+        "Stamped line.007",
+        "Stamped line.008",
+        "Stamped line.009",
+        "Stamped line.010",
+        "Stamped line.011",
+        "Stamped line.012",
+        "Stamped line.013",
+        "Stamped line.014",
+        "Stamped line.015",
+        "Stamped line.016",
+        "Stamped line.017",
+        "Stamped line.018",
+        "Stamped line.019",
+        "Stamped line.020",
+        "Stamped line.021",
+        "Stamped line.022",
+        "Stamped line.023",
+        "Stamped line.024",
+        "Stamped line.025",
+        "Stamped line.026",
+        "Stamped line.027",
+        "Stamped line.028",
+        "Stamped line.029",
+        "Stamped line.030",
+        "Stamped line.031",
+        "Stamped line.032",
+        "Stamped line.033",
+        "Stamped line.034",
+        "Stamped line.035",
+        "Stamped line.036",
+        "Stamped line.037",
+        "Stamped line.038",
+        "Stamped line.039",
+        "Stamped line.040",
+        "Stamped line.041",
+        "Stamped line.042",
+        "Stamped line.043",
+        "Stamped line.044",
+        "Stamped line.045",
+        "Stamped line.046",
+        "Stamped line.047",
+        "Stamped line.048",
+        "Stamped line.049",
+        "Stamped line.050",
+        "Stamped line.051",
+        "Stamped line.052",
+        "Stamped line.053",
+        "Stamped line.054",
+        "Stamped line.055",
+        "Stamped line.056",
+        "Stamped line.057",
+        "Stamped line.058",
+        "Stamped line.059",
+        "Stamped line.060",
+        "Stamped line.061",
+        "Stamped line.062",
+        "Stamped line.063",
+        "Stamped line.064",
+        "Stamped line.065",
+        "Stamped line.066",
+        "Stamped line.067",
+        "Stamped line.068",
+        "Stamped line.069",
+        "Stamped line.070",
+        "Stamped line.071",
+        "Stamped line.072",
+        "Stamped line.073",
+        "Stamped line.074",
+        "Stamped line.075",
+        "Stamped line.076",
+        "Stamped line.077",
+        "Stamped line.078",
+        "Stamped line.079",
+        "Stamped line.080",
+        "Stamped line.081",
+        "Stamped line.082",
+        "Stamped line.083",
+        "Stamped line.084",
+        "Stamped line.085",
+        "Stamped line.086",
+        "Stamped line.087",
+        "Stamped line.088",
+        "Stamped line.089",
+        "Stamped line.090",
+        "Stamped line.091",
+        "Stamped line.092",
+        "Stamped line.093",
+        "Stamped line.094",
+        "Stamped line.095",
+        "Stamped line.096",
+        "Stamped line.097",
+        "Stamped line.098",
+        "Stamped line.099",
+        "Stamped line.100",
+        "Stamped line.101",
+        "Stamped line.102",
+        "Stamped line.103",
+        "Stamped line.104",
+        "Stamped line.105",
+        "Stamped line.106",
+        "Stamped line.107",
+        "Stamped line.108",
+        "Stamped line.109",
+        "Stamped line.110",
+        "Stamped line.111",
+        "Stamped line.112",
+        "Stamped line.113"
+      ],
+      "stacked-folios": [
+        "Folio joint",
+        "Folio joint.001",
+        "Folio joint.002",
+        "Folio joint.003",
+        "Folio joint.004",
+        "Folio joint.005",
+        "Folio joint.006",
+        "Folio joint.007",
+        "Folio joint.008",
+        "Folio joint.009",
+        "Page block",
+        "Page block.001",
+        "Page block.002",
+        "Page block.003",
+        "Page block.004",
+        "Page block.005",
+        "Page block.006",
+        "Page block.007",
+        "Page block.008",
+        "Page block.009"
+      ],
+      "star-field": [
+        "Outer sky"
+      ],
+      "steam-lines": [
+        "Steam line",
+        "Steam line.001"
+      ],
+      "steam-sleeves": [
+        "Sleeve",
+        "Sleeve.001",
+        "Sleeve.002",
+        "Sleeve.003",
+        "Sleeve.004",
+        "Sleeve.005",
+        "Sleeve.006",
+        "Sleeve.007",
+        "Sleeve.008",
+        "Sleeve.009"
+      ],
+      "stellar-dust": [
+        "Outer sky"
+      ],
+      "strip-borders": [
+        "Tape edge"
+      ],
+      "strip-charts": [
+        "Star chart",
+        "Star chart.001",
+        "Star chart.002",
+        "Star chart.003",
+        "Star chart.004"
+      ],
+      "strip-glyphs": [
+        "Glyph",
+        "Glyph.001",
+        "Glyph.002",
+        "Glyph.003",
+        "Glyph.004",
+        "Glyph.005",
+        "Glyph.006",
+        "Glyph.007",
+        "Glyph.008",
+        "Glyph.009",
+        "Glyph.010",
+        "Glyph.011",
+        "Glyph.012",
+        "Glyph.013",
+        "Glyph.014",
+        "Glyph.015",
+        "Glyph.016",
+        "Glyph.017",
+        "Glyph.018",
+        "Glyph.019",
+        "Glyph.020",
+        "Glyph.021",
+        "Glyph.022",
+        "Glyph.023",
+        "Glyph.024",
+        "Glyph.025",
+        "Glyph.026",
+        "Glyph.027",
+        "Glyph.028",
+        "Glyph.029",
+        "Glyph.030",
+        "Glyph.031",
+        "Glyph.032",
+        "Glyph.033",
+        "Glyph.034"
+      ],
+      "strip-speckles": [
+        "Star print",
+        "Star print.001",
+        "Star print.002",
+        "Star print.003",
+        "Star print.004",
+        "Star print.005",
+        "Star print.006",
+        "Star print.007",
+        "Star print.008",
+        "Star print.009",
+        "Star print.010",
+        "Star print.011",
+        "Star print.012",
+        "Star print.013",
+        "Star print.014",
+        "Star print.015",
+        "Star print.016",
+        "Star print.017",
+        "Star print.018",
+        "Star print.019",
+        "Star print.020",
+        "Star print.021",
+        "Star print.022",
+        "Star print.023",
+        "Star print.024",
+        "Star print.025",
+        "Star print.026",
+        "Star print.027",
+        "Star print.028",
+        "Star print.029",
+        "Star print.030",
+        "Star print.031",
+        "Star print.032",
+        "Star print.033",
+        "Star print.034",
+        "Star print.035",
+        "Star print.036",
+        "Star print.037",
+        "Star print.038",
+        "Star print.039",
+        "Star print.040",
+        "Star print.041",
+        "Star print.042",
+        "Star print.043",
+        "Star print.044",
+        "Star print.045",
+        "Star print.046",
+        "Star print.047",
+        "Star print.048",
+        "Star print.049",
+        "Star print.050",
+        "Star print.051",
+        "Star print.052",
+        "Star print.053",
+        "Star print.054",
+        "Star print.055",
+        "Star print.056",
+        "Star print.057",
+        "Star print.058",
+        "Star print.059",
+        "Star print.060",
+        "Star print.061",
+        "Star print.062",
+        "Star print.063",
+        "Star print.064",
+        "Star print.065",
+        "Star print.066",
+        "Star print.067",
+        "Star print.068",
+        "Star print.069",
+        "Star print.070",
+        "Star print.071",
+        "Star print.072",
+        "Star print.073",
+        "Star print.074",
+        "Star print.075",
+        "Star print.076",
+        "Star print.077",
+        "Star print.078",
+        "Star print.079",
+        "Star print.080",
+        "Star print.081",
+        "Star print.082",
+        "Star print.083",
+        "Star print.084",
+        "Star print.085",
+        "Star print.086",
+        "Star print.087",
+        "Star print.088",
+        "Star print.089",
+        "Star print.090",
+        "Star print.091",
+        "Star print.092",
+        "Star print.093",
+        "Star print.094",
+        "Star print.095",
+        "Star print.096",
+        "Star print.097",
+        "Star print.098",
+        "Star print.099",
+        "Star print.100",
+        "Star print.101",
+        "Star print.102",
+        "Star print.103",
+        "Star print.104",
+        "Star print.105",
+        "Star print.106",
+        "Star print.107",
+        "Star print.108",
+        "Star print.109",
+        "Star print.110",
+        "Star print.111",
+        "Star print.112",
+        "Star print.113",
+        "Star print.114",
+        "Star print.115",
+        "Star print.116",
+        "Star print.117",
+        "Star print.118",
+        "Star print.119"
+      ],
+      "strip-ticks": [
+        "Typeset"
+      ],
+      "tea": [
+        "Tea"
+      ],
+      "tea-steam": [
+        "Steam"
+      ],
+      "teacup": [
+        "Porcelain"
+      ],
+      "tellurium": [
+        "Coordinate inlay"
+      ],
+      "throw-embroidery": [
+        "Embroidery",
+        "Embroidery.001",
+        "Embroidery.002"
+      ],
+      "throw-trim": [
+        "Fringe"
+      ],
+      "transoms": [
+        "Transom",
+        "Transom.001"
+      ],
+      "upright-books": [
+        "Volume",
+        "Volume.001",
+        "Volume.002",
+        "Volume.003",
+        "Volume.004",
+        "Volume.005",
+        "Volume.006",
+        "Volume.007",
+        "Volume.008",
+        "Volume.009",
+        "Volume.010",
+        "Volume.011",
+        "Volume.012",
+        "Volume.013",
+        "Volume.014",
+        "Volume.015",
+        "Volume.016",
+        "Volume.017",
+        "Volume.018",
+        "Volume.019",
+        "Volume.020",
+        "Volume.021",
+        "Volume.022",
+        "Volume.023",
+        "Volume.024",
+        "Volume.025",
+        "Volume.026",
+        "Volume.027",
+        "Volume.028",
+        "Volume.029",
+        "Volume.030",
+        "Volume.031",
+        "Volume.032",
+        "Volume.033",
+        "Volume.034",
+        "Volume.035",
+        "Volume.036",
+        "Volume.037",
+        "Volume.038",
+        "Volume.039",
+        "Volume.040",
+        "Volume.041",
+        "Volume.042",
+        "Volume.043",
+        "Volume.044",
+        "Volume.045",
+        "Volume.046",
+        "Volume.047",
+        "Volume.048",
+        "Volume.049",
+        "Volume.050"
+      ],
+      "valve-bridge": [
+        "Cap nut",
+        "Cap nut.001",
+        "Valve bridge"
+      ],
+      "valve-feed": [
+        "Feed"
+      ],
+      "vault-ribs": [
+        "Vault rib",
+        "Vault rib.001",
+        "Vault rib.002",
+        "Vault rib.003",
+        "Vault rib.004",
+        "Vault rib.005",
+        "Vault rib.006",
+        "Vault rib.007"
+      ],
+      "vault-spandrel": [
+        "Metal lining"
+      ],
+      "wall-pilasters": [
+        "Inlay bed",
+        "Inlay bed.001",
+        "Inlay bed.002",
+        "Inlay bed.003",
+        "Inlay bed.004",
+        "Inlay bed.005",
+        "Inlay bed.006",
+        "Pilaster",
+        "Pilaster.001",
+        "Pilaster.002",
+        "Pilaster.003",
+        "Pilaster.004",
+        "Pilaster.005",
+        "Pilaster.006"
+      ],
+      "wall-rails": [
+        "Rail bed",
+        "Rail bed.001",
+        "Rail bed.002",
+        "Rail bed.003"
+      ],
+      "west-arch": [
+        "West arch",
+        "West arch.001",
+        "West arch.002"
+      ],
+      "window-rivets": [
+        "Rivet",
+        "Rivet.001",
+        "Rivet.002",
+        "Rivet.003",
+        "Rivet.004",
+        "Rivet.005",
+        "Rivet.006",
+        "Rivet.007",
+        "Rivet.008",
+        "Rivet.009",
+        "Rivet.010",
+        "Rivet.011",
+        "Rivet.012",
+        "Rivet.013",
+        "Rivet.014",
+        "Rivet.015",
+        "Rivet.016",
+        "Rivet.017",
+        "Rivet.018",
+        "Rivet.019",
+        "Rivet.020",
+        "Rivet.021",
+        "Rivet.022",
+        "Rivet.023",
+        "Rivet.024",
+        "Rivet.025",
+        "Rivet.026",
+        "Rivet.027",
+        "Rivet.028",
+        "Rivet.029",
+        "Rivet.030",
+        "Rivet.031",
+        "Rivet.032",
+        "Rivet.033",
+        "Rivet.034",
+        "Rivet.035",
+        "Rivet.036",
+        "Rivet.037",
+        "Rivet.038",
+        "Rivet.039",
+        "Rivet.040",
+        "Rivet.041",
+        "Rivet.042",
+        "Rivet.043",
+        "Rivet.044",
+        "Rivet.045",
+        "Rivet.046",
+        "Rivet.047",
+        "Rivet.048",
+        "Rivet.049",
+        "Rivet.050",
+        "Rivet.051",
+        "Rivet.052",
+        "Rivet.053",
+        "Rivet.054",
+        "Rivet.055",
+        "Rivet.056",
+        "Rivet.057",
+        "Rivet.058",
+        "Rivet.059",
+        "Rivet.060",
+        "Rivet.061",
+        "Rivet.062",
+        "Rivet.063",
+        "Rivet.064",
+        "Rivet.065",
+        "Rivet.066",
+        "Rivet.067",
+        "Rivet.068",
+        "Rivet.069",
+        "Rivet.070",
+        "Rivet.071",
+        "Rivet.072",
+        "Rivet.073",
+        "Rivet.074",
+        "Rivet.075",
+        "Rivet.076",
+        "Rivet.077",
+        "Rivet.078",
+        "Rivet.079",
+        "Rivet.080",
+        "Rivet.081",
+        "Rivet.082"
+      ],
+      "window-sill": [
+        "Sill"
+      ],
+      "window-wall": [
+        "Half wall"
+      ],
+      "writing-table": [
+        "Walnut writing surface"
+      ]
+    },
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "document": {
+      "locks": [],
+      "model": "nocturne.room@1",
+      "mood": {
+        "lamp": "auto",
+        "time": "00:00"
+      },
+      "scene": "nocturne.star-glass@1"
+    },
+    "fixed": {
+      "contacts": {
+        "Lamp foot": {
+          "maxAbsGapMm": 0.0000019,
+          "points": 384
+        },
+        "Left board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Magnifying glass": {
+          "maxAbsGapMm": 2e-7,
+          "points": 288
+        },
+        "Right board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Saucer foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 84
+        },
+        "Spun foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 160
+        }
+      },
+      "exposureEV": 1,
+      "eyeMm": [
+        0,
+        310,
+        1200
+      ],
+      "framing": {
+        "atlas": [
+          0.711801,
+          0.805337
+        ],
+        "bulb": [
+          0.859347,
+          0.432061
+        ],
+        "cup": [
+          0.863887,
+          0.739403
+        ],
+        "glass": [
+          0.241792,
+          0.274457
+        ]
+      },
+      "geometrySHA256": "0a73f56f83a73233f677a032b9c7984b6232abc5745ec85dc9f6aa7c02851be9",
+      "lampSaucerClearanceMm": 22.8057,
+      "lensMm": 37.679424,
+      "look": "AgX - Medium High Contrast",
+      "pieces": 2285,
+      "seed": 23,
+      "shiftY": -0.1018242,
+      "transform": "AgX",
+      "vertices": 5447299
+    },
+    "height": 936,
+    "pngSHA256": "17fd6edefb34694b1506feb5f1ceb6505e97aa96f1faa9986b2aa5c6641d5909",
+    "registration": {
+      "paddingLTRB": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "rgbSHA256": "5fad79f30ae959881b30699081c9b0f3aa7ddf547bd4ec6e69d853563bb33da3",
+    "rigSHA256": "96ea4814337c466f26b2e525ec170a090f6227f9d34e43f30aa2e270ed25938b",
+    "samples": 28,
+    "seed": 23,
+    "settings": {
+      "atlas": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "reading-lamp": {
+        "angleDeg": 0,
+        "finish": "brass",
+        "reachMm": 76,
+        "shade": "bell"
+      },
+      "star-glass": {
+        "cut": "table",
+        "interior": "almanac",
+        "readingDeg": 34.6,
+        "scale": "ink",
+        "terminalDeg": -15
+      }
+    },
+    "sources": {
+      "desk.py": "ee7c070bf01837caaa529aab362341bc9a7071c1de87715a4e1c0f56d1b25230",
+      "interior.py": "4843c3fc733f6bb8ac90e316ff8bf8a8113806ea5111b6dbfa6556a8547d8868",
+      "render.py": "02a101fae59ed7c35075770e6c37716e1dafe2af490cb63e1f247de10adde69e",
+      "sky.py": "91a04c966a44b058c61c46b0416c324fc36a2469fdf5c0e2d877b74bfe05c270"
+    },
+    "stage": "pass",
+    "version": "5.2.6 LTS",
+    "view": "night",
+    "width": 1664,
+    "webpSHA256": "06382fd38fef2524ca0e7a3c7b98f27e89f351089f30c966a066213870df1ecf"
+  },
+  "press-base": {
+    "base": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "changes": {},
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "document": {
+      "locks": [],
+      "model": "nocturne.room@1",
+      "mood": {
+        "lamp": "auto",
+        "time": "06:15"
+      },
+      "scene": "nocturne.star-glass@1"
+    },
+    "factor": 2,
+    "fixed": {
+      "contacts": {
+        "Lamp foot": {
+          "maxAbsGapMm": 0.0000019,
+          "points": 384
+        },
+        "Left board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Magnifying glass": {
+          "maxAbsGapMm": 2e-7,
+          "points": 192
+        },
+        "Right board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Saucer foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 84
+        },
+        "Spun foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 160
+        }
+      },
+      "exposureEV": 1,
+      "eyeMm": [
+        0,
+        310,
+        1200
+      ],
+      "framing": {
+        "atlas": [
+          0.711801,
+          0.805337
+        ],
+        "bulb": [
+          0.859347,
+          0.432061
+        ],
+        "cup": [
+          0.863887,
+          0.739403
+        ],
+        "glass": [
+          0.241792,
+          0.274457
+        ]
+      },
+      "geometrySHA256": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+      "lampSaucerClearanceMm": 22.7693,
+      "lensMm": 37.679424,
+      "look": "AgX - Medium High Contrast",
+      "pieces": 2207,
+      "seed": 23,
+      "shiftY": -0.1018242,
+      "transform": "AgX",
+      "vertices": 5128292
+    },
+    "height": 976,
+    "pngSHA256": "a38ba0a456e10fc4cfd538e4f148896c7e9a22f9e9bb899a0e7248473e10e603",
+    "rect": [
+      48,
+      398,
+      648,
+      488
+    ],
+    "registration": {
+      "cropCamera": {
+        "resolution": [
+          1360,
+          1040
+        ],
+        "sensorWidthMm": 14.711538314819336,
+        "shiftX": -0.6764705777168274,
+        "shiftY": -0.5050520896911621
+      },
+      "fullCamera": {
+        "resolution": [
+          1664,
+          936
+        ],
+        "sensorWidthMm": 36,
+        "shiftX": 0,
+        "shiftY": -0.10182416439056396
+      },
+      "maxErrorPx": 0.0003807492747445683,
+      "paddingLTRB": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "probes": [
+        {
+          "cropPx": [
+            -0.000288158655166626,
+            -0.0000019073486328125
+          ],
+          "errorPx": 0.00028816496755547084,
+          "mappedFullPx": [
+            -0.00021648406982421875,
+            0.0000362396240234375
+          ],
+          "targetPx": [
+            0,
+            0
+          ]
+        },
+        {
+          "cropPx": [
+            -0.0003692209720611572,
+            488.00009298324585
+          ],
+          "errorPx": 0.0003807492747445683,
+          "mappedFullPx": [
+            -0.00006151199340820312,
+            488.0000071525574
+          ],
+          "targetPx": [
+            0,
+            488
+          ]
+        },
+        {
+          "cropPx": [
+            -0.00025016069412231445,
+            976.000156879425
+          ],
+          "errorPx": 0.000295282114066208,
+          "mappedFullPx": [
+            -0.0000057220458984375,
+            976.0000826716423
+          ],
+          "targetPx": [
+            0,
+            976
+          ]
+        },
+        {
+          "cropPx": [
+            647.9998378753662,
+            -0.0000019073486328125
+          ],
+          "errorPx": 0.0001621358530987046,
+          "mappedFullPx": [
+            647.9999122619629,
+            0.0000362396240234375
+          ],
+          "targetPx": [
+            648,
+            0
+          ]
+        },
+        {
+          "cropPx": [
+            647.9997973442078,
+            488.00009298324585
+          ],
+          "errorPx": 0.00022296917754627586,
+          "mappedFullPx": [
+            647.9999618530273,
+            488.0000071525574
+          ],
+          "targetPx": [
+            648,
+            488
+          ]
+        },
+        {
+          "cropPx": [
+            647.9997973442078,
+            976.000156879425
+          ],
+          "errorPx": 0.0002562821182419575,
+          "mappedFullPx": [
+            647.9999618530273,
+            976.0000826716423
+          ],
+          "targetPx": [
+            648,
+            976
+          ]
+        },
+        {
+          "cropPx": [
+            1295.9999208450317,
+            -0.0000019073486328125
+          ],
+          "errorPx": 0.00007917794503092887,
+          "mappedFullPx": [
+            1295.9999542236328,
+            0.0000362396240234375
+          ],
+          "targetPx": [
+            1296,
+            0
+          ]
+        },
+        {
+          "cropPx": [
+            1295.9999208450317,
+            488.00009298324585
+          ],
+          "errorPx": 0.0001221122148240814,
+          "mappedFullPx": [
+            1295.9999542236328,
+            488.0000071525574
+          ],
+          "targetPx": [
+            1296,
+            488
+          ]
+        },
+        {
+          "cropPx": [
+            1296.0000019073486,
+            976.000156879425
+          ],
+          "errorPx": 0.00015689101944489357,
+          "mappedFullPx": [
+            1296.0000534057617,
+            976.0000826716423
+          ],
+          "targetPx": [
+            1296,
+            976
+          ]
+        },
+        {
+          "cropPx": [
+            0.4998156726360321,
+            0.4999380111694336
+          ],
+          "errorPx": 0.00019447157175881427,
+          "mappedFullPx": [
+            0.4998908042907715,
+            0.49991416931152344
+          ],
+          "targetPx": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "cropPx": [
+            1295.4999284744263,
+            975.5001375377178
+          ],
+          "errorPx": 0.00015502429332330602,
+          "mappedFullPx": [
+            1295.4999771118164,
+            975.5000094771385
+          ],
+          "targetPx": [
+            1295.5,
+            975.5
+          ]
+        }
+      ]
+    },
+    "rgbSHA256": "0fe0d9d7dc7adf47c5b58271db90e2e98f891b791aaa4eb4e98e4e070ae7da6d",
+    "rigSHA256": "19d2b80ca9325bd0a344ecf8ceabb129412eb88e6341cb08191f4fac90cb34e5",
+    "samples": 28,
+    "seed": 23,
+    "settings": {
+      "atlas": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "reading-lamp": {
+        "angleDeg": 0,
+        "finish": "brass",
+        "reachMm": 76,
+        "shade": "bell"
+      },
+      "star-glass": {
+        "cut": "table",
+        "interior": "almanac",
+        "readingDeg": 34.6,
+        "scale": "ink",
+        "terminalDeg": -15
+      }
+    },
+    "sources": {
+      "render.py": "02a101fae59ed7c35075770e6c37716e1dafe2af490cb63e1f247de10adde69e"
+    },
+    "stage": "base",
+    "version": "5.2.6 LTS",
+    "view": "press",
+    "width": 1296,
+    "webpSHA256": "5353b37af479dd857687408370de9713136719fcfe2586c6664c6bf7a6ac9067"
+  },
+  "press-pass": {
+    "base": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "changes": {
+      "alcove": [
+        "Alcove"
+      ],
+      "almanac-strip": [
+        "Indigo almanac"
+      ],
+      "arch-bands": [
+        "Arch band",
+        "Arch band.001",
+        "Arch band.002",
+        "Arch band.003",
+        "Arch band.004",
+        "Arch band.005",
+        "Arch band.006",
+        "Arch band.007",
+        "Arch band.008",
+        "Arch band.009",
+        "Arch band.010",
+        "Arch band.011",
+        "Arch band.012",
+        "Arch band.013",
+        "Arch band.014",
+        "Arch band.015",
+        "Arch band.016",
+        "Arch band.017",
+        "Arch band.018",
+        "Arch band.019"
+      ],
+      "arch-columns": [
+        "Rib shoe",
+        "Rib shoe.001",
+        "Rib shoe.002",
+        "Rib shoe.003"
+      ],
+      "arm-tacks": [
+        "Upholstered tack bed",
+        "Upholstered tack bed.001"
+      ],
+      "armchair": [
+        "Back"
+      ],
+      "back-tacks": [
+        "Back tack",
+        "Back tack.001",
+        "Back tack.002",
+        "Back tack.003",
+        "Back tack.004",
+        "Back tack.005",
+        "Back tack.006",
+        "Back tack.007",
+        "Back tack.008",
+        "Back tack.009",
+        "Back tack.010",
+        "Back tack.011",
+        "Back tack.012",
+        "Back tack.013",
+        "Back tack.014",
+        "Back tack.015",
+        "Back tack.016",
+        "Back tack.017",
+        "Back tack.018",
+        "Back tack.019",
+        "Back tack.020",
+        "Back tack.021",
+        "Back tack.022",
+        "Back tack.023",
+        "Back tack.024",
+        "Back tack.025"
+      ],
+      "back-wall": [
+        "Spine"
+      ],
+      "bedside-lantern": [
+        "Burner collar",
+        "Lamp cap seat",
+        "Lamp plinth neck"
+      ],
+      "bedside-table": [
+        "Bedside drawer",
+        "Bedside pull"
+      ],
+      "bookcase": [
+        "Bookshelf back"
+      ],
+      "bunk": [
+        "Bunk"
+      ],
+      "cabinet-knobs": [
+        "Pull escutcheon",
+        "Pull escutcheon.001",
+        "Pull escutcheon.002"
+      ],
+      "cabinet-panels": [
+        "Fielded panel",
+        "Fielded panel.001",
+        "Fielded panel.002"
+      ],
+      "chair-arms": [
+        "Rolled arm",
+        "Rolled arm.001",
+        "Welting",
+        "Welting.001"
+      ],
+      "chair-buttons": [
+        "Tuft",
+        "Tuft.001",
+        "Tuft.002",
+        "Tuft.003",
+        "Tuft.004",
+        "Tuft.005",
+        "Tuft.006",
+        "Tuft.007",
+        "Tuft.008",
+        "Tuft.009",
+        "Tuft.010",
+        "Tuft.011",
+        "Tuft.012",
+        "Tuft.013",
+        "Tuft.014",
+        "Tuft.015",
+        "Tuft.016",
+        "Tuft.017",
+        "Tuft.018",
+        "Tuft.019",
+        "Tuft.020",
+        "Tuft.021",
+        "Tuft.022",
+        "Tuft.023",
+        "Tuft.024",
+        "Tuft.025",
+        "Tuft.026",
+        "Tuft.027",
+        "Tuft.028",
+        "Tuft.029",
+        "Tuft.030",
+        "Tuft.031",
+        "Tuft.032",
+        "Tuft.033",
+        "Tuft.034",
+        "Tuft.035"
+      ],
+      "chair-legs": [
+        "Leg ferrule",
+        "Leg ferrule.001",
+        "Leg ferrule.002",
+        "Leg ferrule.003"
+      ],
+      "chair-quilt": [
+        "Back piping",
+        "Quilt",
+        "Quilt boxing"
+      ],
+      "chair-throw": [
+        "Throw"
+      ],
+      "cloud-banks": [
+        "Outer sky"
+      ],
+      "cobalt-press": [
+        "Fired enamel"
+      ],
+      "crystals": [
+        "Crystal",
+        "Crystal.001",
+        "Crystal.002",
+        "Crystal.003"
+      ],
+      "cup-handle": [
+        "Loop"
+      ],
+      "cup-lip": [
+        "Gilded lip",
+        "Pattern border"
+      ],
+      "cup-transfer": [
+        "Blue transfer"
+      ],
+      "curtains": [
+        "Curtain",
+        "Curtain.001"
+      ],
+      "desk-drawers": [
+        "Drawer",
+        "Drawer.001",
+        "Drawer.002",
+        "Drawer.003",
+        "Drawer.004"
+      ],
+      "desk-fillet": [
+        "Gold fillet"
+      ],
+      "desk-frieze": [
+        "Frieze"
+      ],
+      "desk-inlay": [
+        "Inlay",
+        "Inlay.001"
+      ],
+      "desk-moulding": [
+        "Bolection"
+      ],
+      "desk-pulls": [
+        "Pull",
+        "Pull.001",
+        "Pull.002",
+        "Pull.003",
+        "Pull.004",
+        "Rose",
+        "Rose.001",
+        "Rose.002",
+        "Rose.003",
+        "Rose.004"
+      ],
+      "desk-wear": [
+        "Rubbed wax"
+      ],
+      "display-niche": [
+        "Reveal ground",
+        "Reveal ground.001",
+        "Reveal jamb",
+        "Reveal jamb.001"
+      ],
+      "distant-observatory": [
+        "Outer sky"
+      ],
+      "door-head": [
+        "Door head"
+      ],
+      "drive-bushings": [
+        "Bushing",
+        "Bushing.001",
+        "Bushing.002",
+        "Bushing.003",
+        "Bushing.004",
+        "Bushing.005"
+      ],
+      "drive-screw": [
+        "Drive screw"
+      ],
+      "drive-spokes": [
+        "Spoke",
+        "Spoke.001",
+        "Spoke.002",
+        "Spoke.003",
+        "Spoke.004",
+        "Spoke.005",
+        "Spoke.006",
+        "Spoke.007"
+      ],
+      "drive-teeth": [
+        "Tooth",
+        "Tooth.001",
+        "Tooth.002",
+        "Tooth.003",
+        "Tooth.004",
+        "Tooth.005",
+        "Tooth.006",
+        "Tooth.007",
+        "Tooth.008",
+        "Tooth.009",
+        "Tooth.010",
+        "Tooth.011",
+        "Tooth.012",
+        "Tooth.013",
+        "Tooth.014",
+        "Tooth.015",
+        "Tooth.016",
+        "Tooth.017",
+        "Tooth.018",
+        "Tooth.019",
+        "Tooth.020",
+        "Tooth.021",
+        "Tooth.022",
+        "Tooth.023",
+        "Tooth.024",
+        "Tooth.025",
+        "Tooth.026",
+        "Tooth.027",
+        "Tooth.028",
+        "Tooth.029",
+        "Tooth.030",
+        "Tooth.031"
+      ],
+      "duvet": [
+        "Duvet",
+        "Linen seam"
+      ],
+      "east-screen": [
+        "East screen",
+        "East screen.001",
+        "East screen.002",
+        "East screen.003",
+        "East screen.004",
+        "East screen.005",
+        "East screen.006",
+        "East screen.007",
+        "East screen.008",
+        "East screen.009",
+        "East screen.010",
+        "East screen.011",
+        "East screen.012",
+        "East screen.013",
+        "East screen.014",
+        "East screen.015",
+        "East screen.016",
+        "East screen.017",
+        "East screen.018",
+        "East screen.019",
+        "Screen rail",
+        "Screen rail.001",
+        "Screen rail.002"
+      ],
+      "floor": [
+        "Floor"
+      ],
+      "glazing-beads": [
+        "Glazing bead",
+        "Glazing bead.001",
+        "Glazing bead.002",
+        "Glazing bead.003",
+        "Glazing bead.004",
+        "Glazing bead.005",
+        "Glazing bead.006",
+        "Glazing bead.007"
+      ],
+      "globe-base": [
+        "Post collar",
+        "Stand fillet"
+      ],
+      "globe-frame": [
+        "Great circle",
+        "Horizon"
+      ],
+      "high-cloud": [
+        "Outer sky"
+      ],
+      "ivy-leaves": [
+        "Ivy",
+        "Ivy.001",
+        "Ivy.002",
+        "Ivy.003",
+        "Ivy.004",
+        "Ivy.005",
+        "Ivy.006",
+        "Ivy.007",
+        "Ivy.008",
+        "Ivy.009",
+        "Ivy.010",
+        "Ivy.011",
+        "Ivy.012",
+        "Ivy.013",
+        "Ivy.014",
+        "Ivy.015",
+        "Ivy.016",
+        "Ivy.017",
+        "Ivy.018",
+        "Ivy.019",
+        "Ivy.020",
+        "Ivy.021",
+        "Ivy.022",
+        "Ivy.023",
+        "Ivy.024",
+        "Ivy.025",
+        "Ivy.026",
+        "Ivy.027",
+        "Ivy.028",
+        "Ivy.029",
+        "Ivy.030",
+        "Ivy.031",
+        "Ivy.032",
+        "Ivy.033",
+        "Ivy.034",
+        "Ivy.035",
+        "Ivy.036",
+        "Ivy.037",
+        "Ivy.038",
+        "Ivy.039",
+        "Ivy.040",
+        "Ivy.041",
+        "Ivy.042",
+        "Ivy.043",
+        "Ivy.044",
+        "Ivy.045",
+        "Ivy.046",
+        "Ivy.047",
+        "Ivy.048",
+        "Ivy.049",
+        "Ivy.050",
+        "Ivy.051",
+        "Ivy.052",
+        "Ivy.053",
+        "Ivy.054",
+        "Ivy.055",
+        "Ivy.056",
+        "Ivy.057",
+        "Ivy.058",
+        "Ivy.059",
+        "Ivy.060",
+        "Ivy.061",
+        "Ivy.062",
+        "Ivy.063",
+        "Ivy.064",
+        "Ivy.065",
+        "Ivy.066",
+        "Ivy.067",
+        "Ivy.068",
+        "Ivy.069",
+        "Ivy.070",
+        "Ivy.071",
+        "Ivy.072",
+        "Ivy.073",
+        "Ivy.074",
+        "Ivy.075",
+        "Ivy.076",
+        "Ivy.077",
+        "Ivy.078",
+        "Ivy.079",
+        "Ivy.080",
+        "Ivy.081",
+        "Ivy.082",
+        "Ivy.083",
+        "Ivy.084",
+        "Ivy.085",
+        "Ivy.086",
+        "Ivy.087",
+        "Ivy.088",
+        "Ivy.089",
+        "Ivy.090",
+        "Ivy.091",
+        "Ivy.092",
+        "Ivy.093",
+        "Ivy.094",
+        "Ivy.095",
+        "Ivy.096",
+        "Ivy.097",
+        "Ivy.098",
+        "Ivy.099",
+        "Ivy.100",
+        "Ivy.101",
+        "Ivy.102",
+        "Ivy.103",
+        "Ivy.104",
+        "Ivy.105",
+        "Ivy.106",
+        "Ivy.107",
+        "Ivy.108",
+        "Ivy.109",
+        "Ivy.110",
+        "Ivy.111",
+        "Ivy.112",
+        "Ivy.113",
+        "Ivy.114",
+        "Ivy.115",
+        "Ivy.116",
+        "Ivy.117",
+        "Ivy.118",
+        "Ivy.119",
+        "Ivy.120",
+        "Ivy.121",
+        "Ivy.122",
+        "Ivy.123",
+        "Ivy.124",
+        "Ivy.125",
+        "Ivy.126",
+        "Ivy.127",
+        "Ivy.128",
+        "Ivy.129",
+        "Ivy.130",
+        "Ivy.131",
+        "Ivy.132",
+        "Ivy.133",
+        "Ivy.134",
+        "Ivy.135",
+        "Ivy.136",
+        "Ivy.137",
+        "Ivy.138",
+        "Ivy.139",
+        "Ivy.140",
+        "Ivy.141",
+        "Ivy.142",
+        "Ivy.143",
+        "Ivy.144",
+        "Ivy.145",
+        "Ivy.146",
+        "Ivy.147",
+        "Ivy.148",
+        "Ivy.149",
+        "Ivy.150",
+        "Ivy.151",
+        "Ivy.152",
+        "Ivy.153",
+        "Ivy.154",
+        "Ivy.155",
+        "Ivy.156",
+        "Ivy.157",
+        "Ivy.158",
+        "Ivy.159",
+        "Ivy.160",
+        "Ivy.161",
+        "Ivy.162",
+        "Ivy.163",
+        "Ivy.164",
+        "Ivy.165",
+        "Ivy.166",
+        "Ivy.167",
+        "Ivy.168",
+        "Ivy.169",
+        "Ivy.170",
+        "Ivy.171",
+        "Ivy.172",
+        "Ivy.173",
+        "Ivy.174",
+        "Ivy.175",
+        "Ivy.176",
+        "Ivy.177",
+        "Ivy.178",
+        "Ivy.179",
+        "Ivy.180",
+        "Ivy.181",
+        "Ivy.182",
+        "Ivy.183",
+        "Ivy.184",
+        "Ivy.185",
+        "Ivy.186",
+        "Ivy.187",
+        "Ivy.188",
+        "Ivy.189",
+        "Ivy.190",
+        "Ivy.191",
+        "Ivy.192",
+        "Ivy.193",
+        "Ivy.194",
+        "Ivy.195",
+        "Ivy.196",
+        "Ivy.197",
+        "Ivy.198",
+        "Ivy.199",
+        "Ivy.200",
+        "Ivy.201",
+        "Ivy.202",
+        "Ivy.203",
+        "Ivy.204",
+        "Ivy.205",
+        "Ivy.206",
+        "Ivy.207",
+        "Ivy.208",
+        "Ivy.209",
+        "Ivy.210",
+        "Ivy.211",
+        "Ivy.212",
+        "Ivy.213",
+        "Ivy.214",
+        "Ivy.215",
+        "Ivy.216",
+        "Ivy.217",
+        "Ivy.218",
+        "Ivy.219",
+        "Ivy.220",
+        "Ivy.221",
+        "Ivy.222",
+        "Ivy.223",
+        "Ivy.224",
+        "Ivy.225",
+        "Ivy.226",
+        "Ivy.227",
+        "Ivy.228",
+        "Ivy.229",
+        "Ivy.230",
+        "Ivy.231",
+        "Ivy.232",
+        "Ivy.233",
+        "Ivy.234",
+        "Ivy.235",
+        "Ivy.236",
+        "Ivy.237",
+        "Ivy.238",
+        "Ivy.239",
+        "Ivy.240",
+        "Ivy.241",
+        "Ivy.242",
+        "Ivy.243",
+        "Ivy.244",
+        "Ivy.245",
+        "Ivy.246",
+        "Leaf midribs"
+      ],
+      "ivy-vines": [
+        "Tendril",
+        "Tendril.001",
+        "Tendril.002",
+        "Tendril.003",
+        "Tendril.004",
+        "Tendril.005",
+        "Tendril.006",
+        "Tendril.007",
+        "Tendril.008",
+        "Tendril.009",
+        "Tendril.010",
+        "Tendril.011",
+        "Tendril.012",
+        "Tendril.013",
+        "Tendril.014",
+        "Tendril.015",
+        "Tendril.016",
+        "Tendril.017",
+        "Tendril.018"
+      ],
+      "lower-cabinet": [
+        "Cabinet plinth"
+      ],
+      "lower-sashes": [
+        "Sash socket",
+        "Sash socket.001",
+        "Sash socket.002",
+        "Sash socket.003",
+        "Sash socket.004",
+        "Sash socket.005"
+      ],
+      "magnifier": [
+        "Magnifying glass"
+      ],
+      "magnifier-handle": [
+        "Collar",
+        "Collar.001",
+        "Collar.002",
+        "Collar.003",
+        "Collar.004",
+        "Loupe handle"
+      ],
+      "magnifier-lens": [
+        "Biconvex"
+      ],
+      "magnifier-retainer": [
+        "Retainer"
+      ],
+      "niche-shelf": [
+        "Shelf stay",
+        "Shelf stay.001"
+      ],
+      "pillow": [
+        "Linen seam.001",
+        "Pillow"
+      ],
+      "planet": [
+        "Outer sky"
+      ],
+      "planet-belts": [
+        "Outer sky"
+      ],
+      "planet-rings": [
+        "Outer sky"
+      ],
+      "planter": [
+        "Planter foot ring"
+      ],
+      "port-corner": [
+        "Port corner"
+      ],
+      "port-wall": [
+        "Port wall"
+      ],
+      "press-collector": [
+        "Collector"
+      ],
+      "press-drive": [
+        "Escapement housing"
+      ],
+      "press-foot": [
+        "Spun foot"
+      ],
+      "press-foot-pins": [
+        "Foot pin",
+        "Foot pin.001",
+        "Foot pin.002",
+        "Foot pin.003",
+        "Foot pin.004",
+        "Foot pin.005",
+        "Foot pin.006",
+        "Foot pin.007",
+        "Foot pin.008",
+        "Foot pin.009",
+        "Foot pin.010",
+        "Foot pin.011",
+        "Foot pin.012",
+        "Foot pin.013",
+        "Foot pin.014",
+        "Foot pin.015",
+        "Foot pin.016",
+        "Foot pin.017",
+        "Foot pin.018",
+        "Foot pin.019",
+        "Foot pin.020",
+        "Foot pin.021",
+        "Foot pin.022",
+        "Foot pin.023",
+        "Foot pin.024",
+        "Foot pin.025",
+        "Foot pin.026",
+        "Foot pin.027",
+        "Foot pin.028",
+        "Foot pin.029",
+        "Foot pin.030",
+        "Foot pin.031",
+        "Foot pin.032",
+        "Foot pin.033",
+        "Foot pin.034",
+        "Foot pin.035",
+        "Foot pin.036",
+        "Foot pin.037",
+        "Foot pin.038",
+        "Foot pin.039",
+        "Foot pin.040",
+        "Foot pin.041",
+        "Foot pin.042",
+        "Foot pin.043",
+        "Foot pin.044",
+        "Foot pin.045",
+        "Foot pin.046",
+        "Foot pin.047"
+      ],
+      "press-glaze": [
+        "Flakes in the glaze"
+      ],
+      "press-seals": [
+        "Seal",
+        "Seal.001",
+        "Seal.002",
+        "Seal.003",
+        "Seal.004",
+        "Seal.005",
+        "Seal.006"
+      ],
+      "press-seat-pegs": [
+        "Seat peg",
+        "Seat peg.001",
+        "Seat peg.002",
+        "Seat peg.003",
+        "Seat peg.004",
+        "Seat peg.005",
+        "Seat peg.006",
+        "Seat peg.007",
+        "Seat peg.008",
+        "Seat peg.009",
+        "Seat peg.010",
+        "Seat peg.011",
+        "Seat peg.012",
+        "Seat peg.013",
+        "Seat peg.014",
+        "Seat peg.015",
+        "Seat peg.016",
+        "Seat peg.017",
+        "Seat peg.018",
+        "Seat peg.019",
+        "Seat peg.020",
+        "Seat peg.021",
+        "Seat peg.022",
+        "Seat peg.023"
+      ],
+      "press-spindle": [
+        "Spindle"
+      ],
+      "press-stars": [
+        "Stars in gold leaf"
+      ],
+      "press-throat": [
+        "Throat"
+      ],
+      "press-trim": [
+        "Trim",
+        "Trim.001",
+        "Trim.002",
+        "Trim.003",
+        "Trim.004",
+        "Trim.005"
+      ],
+      "print-bezel": [
+        "Bezel"
+      ],
+      "print-die": [
+        "Die",
+        "Ink"
+      ],
+      "print-fasteners": [
+        "Clamp",
+        "Clamp.001",
+        "Clamp.002",
+        "Screw",
+        "Screw.001",
+        "Screw.002",
+        "Screw.003"
+      ],
+      "print-slot": [
+        "Throat.001"
+      ],
+      "printing-head": [
+        "Printing head"
+      ],
+      "reading-pile": [
+        "Reading binding",
+        "Reading binding.001",
+        "Reading binding.002",
+        "Reading binding.003",
+        "Reading binding.004",
+        "Reading binding.005",
+        "Reading binding.006",
+        "Reading binding.007",
+        "Reading binding.008",
+        "Reading pile",
+        "Reading pile.001",
+        "Reading pile.002"
+      ],
+      "rib-beads": [
+        "Astragal",
+        "Astragal.001",
+        "Astragal.002",
+        "Astragal.003",
+        "Astragal.004",
+        "Astragal.005",
+        "Astragal.006",
+        "Astragal.007",
+        "Astragal.008",
+        "Astragal.009",
+        "Astragal.010",
+        "Astragal.011",
+        "Astragal.012",
+        "Astragal.013",
+        "Astragal.014",
+        "Astragal.015",
+        "Inner bead",
+        "Inner bead.001"
+      ],
+      "ridge": [
+        "Outer sky"
+      ],
+      "roof-arches": [
+        "Rafter",
+        "Rafter bead",
+        "Rafter bead.001",
+        "Rafter bead.002",
+        "Rafter bead.003",
+        "Rafter.001",
+        "Rafter.002",
+        "Rafter.003"
+      ],
+      "saucer": [
+        "Coaster",
+        "Gilded saucer"
+      ],
+      "saucer-stand": [
+        "Saucer foot"
+      ],
+      "seat-cushion": [
+        "Seat",
+        "Seat welt.001"
+      ],
+      "seat-rail": [
+        "Seat rail",
+        "Seat welt"
+      ],
+      "setting-needle": [
+        "Needle",
+        "Setting pin"
+      ],
+      "shelf-flutes": [
+        "Capital",
+        "Capital.001",
+        "Capital.002",
+        "Capital.003",
+        "Capital.004",
+        "Capital.005",
+        "Capital.006",
+        "Capital.007",
+        "Capital.008"
+      ],
+      "shelf-lantern": [
+        "Burner collar.001",
+        "Lamp cap seat.001",
+        "Lamp plinth neck.001"
+      ],
+      "shelf-stiles": [
+        "Stile",
+        "Stile.001",
+        "Stile.002"
+      ],
+      "shelves": [
+        "Gold line",
+        "Gold line.001",
+        "Gold line.002",
+        "Gold line.003",
+        "Gold line.004",
+        "Gold line.005",
+        "Gold line.006",
+        "Gold line.007"
+      ],
+      "side-table": [
+        "Pedestal collar",
+        "Pedestal collar.001"
+      ],
+      "side-tray": [
+        "Tray underbead"
+      ],
+      "sill-catcher": [
+        "Light catcher"
+      ],
+      "skirting": [
+        "Skirting panel",
+        "Skirting panel.001",
+        "Skirting panel.002",
+        "Skirting panel.003",
+        "Skirting panel.004",
+        "Skirting panel.005",
+        "Skirting panel.006",
+        "Skirting panel.007"
+      ],
+      "sky-gradient": [
+        "Outer sky"
+      ],
+      "sky-plane": [
+        "Outer sky"
+      ],
+      "spine-bands": [
+        "Gold band",
+        "Gold band.001",
+        "Gold band.002",
+        "Gold band.003",
+        "Gold band.004",
+        "Gold band.005",
+        "Gold band.006",
+        "Gold band.007",
+        "Gold band.008",
+        "Gold band.009",
+        "Gold band.010",
+        "Gold band.011",
+        "Gold band.012",
+        "Gold band.013",
+        "Gold band.014",
+        "Gold band.015",
+        "Gold band.016",
+        "Gold band.017",
+        "Gold band.018",
+        "Gold band.019",
+        "Gold band.020",
+        "Gold band.021",
+        "Gold band.022",
+        "Gold band.023",
+        "Gold band.024",
+        "Gold band.025",
+        "Gold band.026",
+        "Gold band.027",
+        "Gold band.028",
+        "Gold band.029",
+        "Gold band.030",
+        "Gold band.031",
+        "Gold band.032",
+        "Gold band.033",
+        "Gold band.034",
+        "Gold band.035",
+        "Gold band.036",
+        "Gold band.037",
+        "Gold band.038",
+        "Gold band.039",
+        "Gold band.040",
+        "Gold band.041",
+        "Gold band.042",
+        "Gold band.043",
+        "Gold band.044",
+        "Gold band.045",
+        "Gold band.046",
+        "Gold band.047",
+        "Gold band.048",
+        "Gold band.049",
+        "Gold band.050",
+        "Gold band.051",
+        "Gold band.052",
+        "Gold band.053",
+        "Gold band.054",
+        "Gold band.055",
+        "Gold band.056",
+        "Gold band.057",
+        "Gold band.058",
+        "Gold band.059",
+        "Gold band.060",
+        "Gold band.061",
+        "Gold band.062",
+        "Gold band.063",
+        "Gold band.064",
+        "Gold band.065",
+        "Gold band.066",
+        "Gold band.067",
+        "Gold band.068",
+        "Gold band.069",
+        "Gold band.070",
+        "Gold band.071",
+        "Gold band.072",
+        "Gold band.073",
+        "Gold band.074",
+        "Gold band.075",
+        "Gold band.076",
+        "Gold band.077",
+        "Gold band.078",
+        "Gold band.079",
+        "Gold band.080",
+        "Gold band.081",
+        "Gold band.082",
+        "Gold band.083",
+        "Gold band.084",
+        "Gold band.085",
+        "Gold band.086",
+        "Gold band.087",
+        "Gold band.088",
+        "Gold band.089",
+        "Gold band.090",
+        "Gold band.091",
+        "Gold band.092",
+        "Gold band.093",
+        "Gold band.094",
+        "Gold band.095",
+        "Gold band.096",
+        "Gold band.097",
+        "Gold band.098",
+        "Gold band.099",
+        "Gold band.100",
+        "Gold band.101",
+        "Gold band.102",
+        "Gold band.103",
+        "Gold band.104",
+        "Gold band.105",
+        "Gold band.106",
+        "Gold band.107",
+        "Gold band.108",
+        "Gold band.109",
+        "Gold band.110",
+        "Gold band.111",
+        "Gold band.112",
+        "Gold band.113",
+        "Gold band.114",
+        "Gold band.115",
+        "Gold band.116",
+        "Gold band.117",
+        "Gold band.118",
+        "Gold band.119",
+        "Gold band.120",
+        "Gold band.121",
+        "Gold band.122",
+        "Gold band.123",
+        "Gold band.124",
+        "Gold band.125",
+        "Gold band.126",
+        "Gold band.127",
+        "Gold band.128",
+        "Gold band.129",
+        "Gold band.130",
+        "Gold band.131",
+        "Gold band.132",
+        "Gold band.133",
+        "Gold band.134",
+        "Gold band.135",
+        "Gold band.136",
+        "Gold band.137",
+        "Gold band.138",
+        "Gold band.139",
+        "Gold band.140",
+        "Gold band.141",
+        "Gold band.142",
+        "Gold band.143",
+        "Gold band.144",
+        "Gold band.145",
+        "Gold band.146",
+        "Gold band.147",
+        "Gold band.148",
+        "Gold band.149",
+        "Gold band.150",
+        "Gold band.151",
+        "Gold band.152",
+        "Gold band.153",
+        "Gold band.154",
+        "Gold band.155",
+        "Gold band.156",
+        "Gold band.157",
+        "Gold band.158",
+        "Gold band.159",
+        "Gold band.160",
+        "Gold band.161",
+        "Gold band.162",
+        "Gold band.163",
+        "Gold band.164",
+        "Gold band.165",
+        "Gold band.166",
+        "Gold band.167",
+        "Gold band.168",
+        "Gold band.169",
+        "Gold band.170",
+        "Gold band.171",
+        "Gold band.172",
+        "Gold band.173",
+        "Gold band.174",
+        "Gold band.175",
+        "Gold band.176",
+        "Gold band.177",
+        "Gold band.178",
+        "Gold band.179",
+        "Gold band.180",
+        "Gold band.181",
+        "Gold band.182",
+        "Gold band.183",
+        "Gold band.184",
+        "Gold band.185",
+        "Gold band.186",
+        "Gold band.187",
+        "Gold band.188",
+        "Gold band.189",
+        "Gold band.190",
+        "Gold band.191",
+        "Gold band.192",
+        "Gold band.193",
+        "Gold band.194",
+        "Gold band.195",
+        "Gold band.196",
+        "Gold band.197",
+        "Gold band.198",
+        "Gold band.199",
+        "Gold band.200",
+        "Gold band.201",
+        "Gold band.202",
+        "Gold band.203"
+      ],
+      "spine-labels": [
+        "Stamped line",
+        "Stamped line.001",
+        "Stamped line.002",
+        "Stamped line.003",
+        "Stamped line.004",
+        "Stamped line.005",
+        "Stamped line.006",
+        "Stamped line.007",
+        "Stamped line.008",
+        "Stamped line.009",
+        "Stamped line.010",
+        "Stamped line.011",
+        "Stamped line.012",
+        "Stamped line.013",
+        "Stamped line.014",
+        "Stamped line.015",
+        "Stamped line.016",
+        "Stamped line.017",
+        "Stamped line.018",
+        "Stamped line.019",
+        "Stamped line.020",
+        "Stamped line.021",
+        "Stamped line.022",
+        "Stamped line.023",
+        "Stamped line.024",
+        "Stamped line.025",
+        "Stamped line.026",
+        "Stamped line.027",
+        "Stamped line.028",
+        "Stamped line.029",
+        "Stamped line.030",
+        "Stamped line.031",
+        "Stamped line.032",
+        "Stamped line.033",
+        "Stamped line.034",
+        "Stamped line.035",
+        "Stamped line.036",
+        "Stamped line.037",
+        "Stamped line.038",
+        "Stamped line.039",
+        "Stamped line.040",
+        "Stamped line.041",
+        "Stamped line.042",
+        "Stamped line.043",
+        "Stamped line.044",
+        "Stamped line.045",
+        "Stamped line.046",
+        "Stamped line.047",
+        "Stamped line.048",
+        "Stamped line.049",
+        "Stamped line.050",
+        "Stamped line.051",
+        "Stamped line.052",
+        "Stamped line.053",
+        "Stamped line.054",
+        "Stamped line.055",
+        "Stamped line.056",
+        "Stamped line.057",
+        "Stamped line.058",
+        "Stamped line.059",
+        "Stamped line.060",
+        "Stamped line.061",
+        "Stamped line.062",
+        "Stamped line.063",
+        "Stamped line.064",
+        "Stamped line.065",
+        "Stamped line.066",
+        "Stamped line.067",
+        "Stamped line.068",
+        "Stamped line.069",
+        "Stamped line.070",
+        "Stamped line.071",
+        "Stamped line.072",
+        "Stamped line.073",
+        "Stamped line.074",
+        "Stamped line.075",
+        "Stamped line.076",
+        "Stamped line.077",
+        "Stamped line.078",
+        "Stamped line.079",
+        "Stamped line.080",
+        "Stamped line.081",
+        "Stamped line.082",
+        "Stamped line.083",
+        "Stamped line.084",
+        "Stamped line.085",
+        "Stamped line.086",
+        "Stamped line.087",
+        "Stamped line.088",
+        "Stamped line.089",
+        "Stamped line.090",
+        "Stamped line.091",
+        "Stamped line.092",
+        "Stamped line.093",
+        "Stamped line.094",
+        "Stamped line.095",
+        "Stamped line.096",
+        "Stamped line.097",
+        "Stamped line.098",
+        "Stamped line.099",
+        "Stamped line.100",
+        "Stamped line.101",
+        "Stamped line.102",
+        "Stamped line.103",
+        "Stamped line.104",
+        "Stamped line.105",
+        "Stamped line.106",
+        "Stamped line.107",
+        "Stamped line.108",
+        "Stamped line.109",
+        "Stamped line.110",
+        "Stamped line.111",
+        "Stamped line.112",
+        "Stamped line.113"
+      ],
+      "stacked-folios": [
+        "Folio joint",
+        "Folio joint.001",
+        "Folio joint.002",
+        "Folio joint.003",
+        "Folio joint.004",
+        "Folio joint.005",
+        "Folio joint.006",
+        "Folio joint.007",
+        "Folio joint.008",
+        "Folio joint.009",
+        "Page block",
+        "Page block.001",
+        "Page block.002",
+        "Page block.003",
+        "Page block.004",
+        "Page block.005",
+        "Page block.006",
+        "Page block.007",
+        "Page block.008",
+        "Page block.009"
+      ],
+      "star-field": [
+        "Outer sky"
+      ],
+      "steam-lines": [
+        "Steam line",
+        "Steam line.001"
+      ],
+      "steam-sleeves": [
+        "Sleeve",
+        "Sleeve.001",
+        "Sleeve.002",
+        "Sleeve.003",
+        "Sleeve.004",
+        "Sleeve.005",
+        "Sleeve.006",
+        "Sleeve.007",
+        "Sleeve.008",
+        "Sleeve.009"
+      ],
+      "stellar-dust": [
+        "Outer sky"
+      ],
+      "strip-borders": [
+        "Tape edge"
+      ],
+      "strip-charts": [
+        "Star chart",
+        "Star chart.001",
+        "Star chart.002",
+        "Star chart.003",
+        "Star chart.004"
+      ],
+      "strip-glyphs": [
+        "Glyph",
+        "Glyph.001",
+        "Glyph.002",
+        "Glyph.003",
+        "Glyph.004",
+        "Glyph.005",
+        "Glyph.006",
+        "Glyph.007",
+        "Glyph.008",
+        "Glyph.009",
+        "Glyph.010",
+        "Glyph.011",
+        "Glyph.012",
+        "Glyph.013",
+        "Glyph.014",
+        "Glyph.015",
+        "Glyph.016",
+        "Glyph.017",
+        "Glyph.018",
+        "Glyph.019",
+        "Glyph.020",
+        "Glyph.021",
+        "Glyph.022",
+        "Glyph.023",
+        "Glyph.024",
+        "Glyph.025",
+        "Glyph.026",
+        "Glyph.027",
+        "Glyph.028",
+        "Glyph.029",
+        "Glyph.030",
+        "Glyph.031",
+        "Glyph.032",
+        "Glyph.033",
+        "Glyph.034"
+      ],
+      "strip-speckles": [
+        "Star print",
+        "Star print.001",
+        "Star print.002",
+        "Star print.003",
+        "Star print.004",
+        "Star print.005",
+        "Star print.006",
+        "Star print.007",
+        "Star print.008",
+        "Star print.009",
+        "Star print.010",
+        "Star print.011",
+        "Star print.012",
+        "Star print.013",
+        "Star print.014",
+        "Star print.015",
+        "Star print.016",
+        "Star print.017",
+        "Star print.018",
+        "Star print.019",
+        "Star print.020",
+        "Star print.021",
+        "Star print.022",
+        "Star print.023",
+        "Star print.024",
+        "Star print.025",
+        "Star print.026",
+        "Star print.027",
+        "Star print.028",
+        "Star print.029",
+        "Star print.030",
+        "Star print.031",
+        "Star print.032",
+        "Star print.033",
+        "Star print.034",
+        "Star print.035",
+        "Star print.036",
+        "Star print.037",
+        "Star print.038",
+        "Star print.039",
+        "Star print.040",
+        "Star print.041",
+        "Star print.042",
+        "Star print.043",
+        "Star print.044",
+        "Star print.045",
+        "Star print.046",
+        "Star print.047",
+        "Star print.048",
+        "Star print.049",
+        "Star print.050",
+        "Star print.051",
+        "Star print.052",
+        "Star print.053",
+        "Star print.054",
+        "Star print.055",
+        "Star print.056",
+        "Star print.057",
+        "Star print.058",
+        "Star print.059",
+        "Star print.060",
+        "Star print.061",
+        "Star print.062",
+        "Star print.063",
+        "Star print.064",
+        "Star print.065",
+        "Star print.066",
+        "Star print.067",
+        "Star print.068",
+        "Star print.069",
+        "Star print.070",
+        "Star print.071",
+        "Star print.072",
+        "Star print.073",
+        "Star print.074",
+        "Star print.075",
+        "Star print.076",
+        "Star print.077",
+        "Star print.078",
+        "Star print.079",
+        "Star print.080",
+        "Star print.081",
+        "Star print.082",
+        "Star print.083",
+        "Star print.084",
+        "Star print.085",
+        "Star print.086",
+        "Star print.087",
+        "Star print.088",
+        "Star print.089",
+        "Star print.090",
+        "Star print.091",
+        "Star print.092",
+        "Star print.093",
+        "Star print.094",
+        "Star print.095",
+        "Star print.096",
+        "Star print.097",
+        "Star print.098",
+        "Star print.099",
+        "Star print.100",
+        "Star print.101",
+        "Star print.102",
+        "Star print.103",
+        "Star print.104",
+        "Star print.105",
+        "Star print.106",
+        "Star print.107",
+        "Star print.108",
+        "Star print.109",
+        "Star print.110",
+        "Star print.111",
+        "Star print.112",
+        "Star print.113",
+        "Star print.114",
+        "Star print.115",
+        "Star print.116",
+        "Star print.117",
+        "Star print.118",
+        "Star print.119"
+      ],
+      "strip-ticks": [
+        "Typeset"
+      ],
+      "sun-disc": [
+        "Outer sky"
+      ],
+      "tea": [
+        "Tea"
+      ],
+      "tea-steam": [
+        "Steam"
+      ],
+      "teacup": [
+        "Porcelain"
+      ],
+      "tellurium": [
+        "Coordinate inlay"
+      ],
+      "throw-embroidery": [
+        "Embroidery",
+        "Embroidery.001",
+        "Embroidery.002"
+      ],
+      "throw-trim": [
+        "Fringe"
+      ],
+      "transoms": [
+        "Transom",
+        "Transom.001"
+      ],
+      "upright-books": [
+        "Volume",
+        "Volume.001",
+        "Volume.002",
+        "Volume.003",
+        "Volume.004",
+        "Volume.005",
+        "Volume.006",
+        "Volume.007",
+        "Volume.008",
+        "Volume.009",
+        "Volume.010",
+        "Volume.011",
+        "Volume.012",
+        "Volume.013",
+        "Volume.014",
+        "Volume.015",
+        "Volume.016",
+        "Volume.017",
+        "Volume.018",
+        "Volume.019",
+        "Volume.020",
+        "Volume.021",
+        "Volume.022",
+        "Volume.023",
+        "Volume.024",
+        "Volume.025",
+        "Volume.026",
+        "Volume.027",
+        "Volume.028",
+        "Volume.029",
+        "Volume.030",
+        "Volume.031",
+        "Volume.032",
+        "Volume.033",
+        "Volume.034",
+        "Volume.035",
+        "Volume.036",
+        "Volume.037",
+        "Volume.038",
+        "Volume.039",
+        "Volume.040",
+        "Volume.041",
+        "Volume.042",
+        "Volume.043",
+        "Volume.044",
+        "Volume.045",
+        "Volume.046",
+        "Volume.047",
+        "Volume.048",
+        "Volume.049",
+        "Volume.050"
+      ],
+      "valve-bridge": [
+        "Cap nut",
+        "Cap nut.001",
+        "Valve bridge"
+      ],
+      "valve-feed": [
+        "Feed"
+      ],
+      "vault-ribs": [
+        "Vault rib",
+        "Vault rib.001",
+        "Vault rib.002",
+        "Vault rib.003",
+        "Vault rib.004",
+        "Vault rib.005",
+        "Vault rib.006",
+        "Vault rib.007"
+      ],
+      "vault-spandrel": [
+        "Metal lining"
+      ],
+      "wall-pilasters": [
+        "Inlay bed",
+        "Inlay bed.001",
+        "Inlay bed.002",
+        "Inlay bed.003",
+        "Inlay bed.004",
+        "Inlay bed.005",
+        "Inlay bed.006",
+        "Pilaster",
+        "Pilaster.001",
+        "Pilaster.002",
+        "Pilaster.003",
+        "Pilaster.004",
+        "Pilaster.005",
+        "Pilaster.006"
+      ],
+      "wall-rails": [
+        "Rail bed",
+        "Rail bed.001",
+        "Rail bed.002",
+        "Rail bed.003"
+      ],
+      "west-arch": [
+        "West arch",
+        "West arch.001",
+        "West arch.002"
+      ],
+      "window-rivets": [
+        "Rivet",
+        "Rivet.001",
+        "Rivet.002",
+        "Rivet.003",
+        "Rivet.004",
+        "Rivet.005",
+        "Rivet.006",
+        "Rivet.007",
+        "Rivet.008",
+        "Rivet.009",
+        "Rivet.010",
+        "Rivet.011",
+        "Rivet.012",
+        "Rivet.013",
+        "Rivet.014",
+        "Rivet.015",
+        "Rivet.016",
+        "Rivet.017",
+        "Rivet.018",
+        "Rivet.019",
+        "Rivet.020",
+        "Rivet.021",
+        "Rivet.022",
+        "Rivet.023",
+        "Rivet.024",
+        "Rivet.025",
+        "Rivet.026",
+        "Rivet.027",
+        "Rivet.028",
+        "Rivet.029",
+        "Rivet.030",
+        "Rivet.031",
+        "Rivet.032",
+        "Rivet.033",
+        "Rivet.034",
+        "Rivet.035",
+        "Rivet.036",
+        "Rivet.037",
+        "Rivet.038",
+        "Rivet.039",
+        "Rivet.040",
+        "Rivet.041",
+        "Rivet.042",
+        "Rivet.043",
+        "Rivet.044",
+        "Rivet.045",
+        "Rivet.046",
+        "Rivet.047",
+        "Rivet.048",
+        "Rivet.049",
+        "Rivet.050",
+        "Rivet.051",
+        "Rivet.052",
+        "Rivet.053",
+        "Rivet.054",
+        "Rivet.055",
+        "Rivet.056",
+        "Rivet.057",
+        "Rivet.058",
+        "Rivet.059",
+        "Rivet.060",
+        "Rivet.061",
+        "Rivet.062",
+        "Rivet.063",
+        "Rivet.064",
+        "Rivet.065",
+        "Rivet.066",
+        "Rivet.067",
+        "Rivet.068",
+        "Rivet.069",
+        "Rivet.070",
+        "Rivet.071",
+        "Rivet.072",
+        "Rivet.073",
+        "Rivet.074",
+        "Rivet.075",
+        "Rivet.076",
+        "Rivet.077",
+        "Rivet.078",
+        "Rivet.079",
+        "Rivet.080",
+        "Rivet.081",
+        "Rivet.082"
+      ],
+      "window-sill": [
+        "Sill"
+      ],
+      "window-wall": [
+        "Half wall"
+      ],
+      "writing-table": [
+        "Walnut writing surface"
+      ]
+    },
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "document": {
+      "locks": [],
+      "model": "nocturne.room@1",
+      "mood": {
+        "lamp": "auto",
+        "time": "06:15"
+      },
+      "scene": "nocturne.star-glass@1"
+    },
+    "factor": 2,
+    "fixed": {
+      "contacts": {
+        "Lamp foot": {
+          "maxAbsGapMm": 0.0000019,
+          "points": 384
+        },
+        "Left board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Magnifying glass": {
+          "maxAbsGapMm": 2e-7,
+          "points": 288
+        },
+        "Right board": {
+          "maxAbsGapMm": 2e-7,
+          "points": 52
+        },
+        "Saucer foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 84
+        },
+        "Spun foot": {
+          "maxAbsGapMm": 2e-7,
+          "points": 160
+        }
+      },
+      "exposureEV": 1,
+      "eyeMm": [
+        0,
+        310,
+        1200
+      ],
+      "framing": {
+        "atlas": [
+          0.711801,
+          0.805337
+        ],
+        "bulb": [
+          0.859347,
+          0.432061
+        ],
+        "cup": [
+          0.863887,
+          0.739403
+        ],
+        "glass": [
+          0.241792,
+          0.274457
+        ]
+      },
+      "geometrySHA256": "0a73f56f83a73233f677a032b9c7984b6232abc5745ec85dc9f6aa7c02851be9",
+      "lampSaucerClearanceMm": 22.8057,
+      "lensMm": 37.679424,
+      "look": "AgX - Medium High Contrast",
+      "pieces": 2285,
+      "seed": 23,
+      "shiftY": -0.1018242,
+      "transform": "AgX",
+      "vertices": 5447299
+    },
+    "height": 976,
+    "pngSHA256": "c46b7ff4848c8db33a208c229e6836fb3486a5034b9534cf3bc984e612d454b7",
+    "rect": [
+      48,
+      398,
+      648,
+      488
+    ],
+    "registration": {
+      "cropCamera": {
+        "resolution": [
+          1360,
+          1040
+        ],
+        "sensorWidthMm": 14.711538314819336,
+        "shiftX": -0.6764705777168274,
+        "shiftY": -0.5050520896911621
+      },
+      "fullCamera": {
+        "resolution": [
+          1664,
+          936
+        ],
+        "sensorWidthMm": 36,
+        "shiftX": 0,
+        "shiftY": -0.10182416439056396
+      },
+      "maxErrorPx": 0.0003807492747445683,
+      "paddingLTRB": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "probes": [
+        {
+          "cropPx": [
+            -0.000288158655166626,
+            -0.0000019073486328125
+          ],
+          "errorPx": 0.00028816496755547084,
+          "mappedFullPx": [
+            -0.00021648406982421875,
+            0.0000362396240234375
+          ],
+          "targetPx": [
+            0,
+            0
+          ]
+        },
+        {
+          "cropPx": [
+            -0.0003692209720611572,
+            488.00009298324585
+          ],
+          "errorPx": 0.0003807492747445683,
+          "mappedFullPx": [
+            -0.00006151199340820312,
+            488.0000071525574
+          ],
+          "targetPx": [
+            0,
+            488
+          ]
+        },
+        {
+          "cropPx": [
+            -0.00025016069412231445,
+            976.000156879425
+          ],
+          "errorPx": 0.000295282114066208,
+          "mappedFullPx": [
+            -0.0000057220458984375,
+            976.0000826716423
+          ],
+          "targetPx": [
+            0,
+            976
+          ]
+        },
+        {
+          "cropPx": [
+            647.9998378753662,
+            -0.0000019073486328125
+          ],
+          "errorPx": 0.0001621358530987046,
+          "mappedFullPx": [
+            647.9999122619629,
+            0.0000362396240234375
+          ],
+          "targetPx": [
+            648,
+            0
+          ]
+        },
+        {
+          "cropPx": [
+            647.9997973442078,
+            488.00009298324585
+          ],
+          "errorPx": 0.00022296917754627586,
+          "mappedFullPx": [
+            647.9999618530273,
+            488.0000071525574
+          ],
+          "targetPx": [
+            648,
+            488
+          ]
+        },
+        {
+          "cropPx": [
+            647.9997973442078,
+            976.000156879425
+          ],
+          "errorPx": 0.0002562821182419575,
+          "mappedFullPx": [
+            647.9999618530273,
+            976.0000826716423
+          ],
+          "targetPx": [
+            648,
+            976
+          ]
+        },
+        {
+          "cropPx": [
+            1295.9999208450317,
+            -0.0000019073486328125
+          ],
+          "errorPx": 0.00007917794503092887,
+          "mappedFullPx": [
+            1295.9999542236328,
+            0.0000362396240234375
+          ],
+          "targetPx": [
+            1296,
+            0
+          ]
+        },
+        {
+          "cropPx": [
+            1295.9999208450317,
+            488.00009298324585
+          ],
+          "errorPx": 0.0001221122148240814,
+          "mappedFullPx": [
+            1295.9999542236328,
+            488.0000071525574
+          ],
+          "targetPx": [
+            1296,
+            488
+          ]
+        },
+        {
+          "cropPx": [
+            1296.0000019073486,
+            976.000156879425
+          ],
+          "errorPx": 0.00015689101944489357,
+          "mappedFullPx": [
+            1296.0000534057617,
+            976.0000826716423
+          ],
+          "targetPx": [
+            1296,
+            976
+          ]
+        },
+        {
+          "cropPx": [
+            0.4998156726360321,
+            0.4999380111694336
+          ],
+          "errorPx": 0.00019447157175881427,
+          "mappedFullPx": [
+            0.4998908042907715,
+            0.49991416931152344
+          ],
+          "targetPx": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "cropPx": [
+            1295.4999284744263,
+            975.5001375377178
+          ],
+          "errorPx": 0.00015502429332330602,
+          "mappedFullPx": [
+            1295.4999771118164,
+            975.5000094771385
+          ],
+          "targetPx": [
+            1295.5,
+            975.5
+          ]
+        }
+      ]
+    },
+    "rgbSHA256": "ab151f607bba0f3794338d1953fd335e162fda9cc9ecacac2b8c52fd2edb8c7f",
+    "rigSHA256": "19d2b80ca9325bd0a344ecf8ceabb129412eb88e6341cb08191f4fac90cb34e5",
+    "samples": 28,
+    "seed": 23,
+    "settings": {
+      "atlas": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "reading-lamp": {
+        "angleDeg": 0,
+        "finish": "brass",
+        "reachMm": 76,
+        "shade": "bell"
+      },
+      "star-glass": {
+        "cut": "table",
+        "interior": "almanac",
+        "readingDeg": 34.6,
+        "scale": "ink",
+        "terminalDeg": -15
+      }
+    },
+    "sources": {
+      "desk.py": "ee7c070bf01837caaa529aab362341bc9a7071c1de87715a4e1c0f56d1b25230",
+      "interior.py": "4843c3fc733f6bb8ac90e316ff8bf8a8113806ea5111b6dbfa6556a8547d8868",
+      "render.py": "02a101fae59ed7c35075770e6c37716e1dafe2af490cb63e1f247de10adde69e",
+      "sky.py": "91a04c966a44b058c61c46b0416c324fc36a2469fdf5c0e2d877b74bfe05c270"
+    },
+    "stage": "pass",
+    "version": "5.2.6 LTS",
+    "view": "press",
+    "width": 1296,
+    "webpSHA256": "6e20c758543cb04cba35558218443302cd44f2eaae1eca7a1a7df848ae93397a"
+  }
+}

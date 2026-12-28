@@ -8,22 +8,35 @@ The first revisions solved several fit problems and still looked artificial. Kee
 
 The [geometry census](qa/geometry.py) counts evaluated triangles including curve meshes and bevels. The camera rays count visible pixel centres at 1,664 × 936. A ray stops at the first surface, even on glass. The totals cover just the three replacement assemblies. The recording press beneath the globe is unchanged.
 
-| Study | Original triangles | Checkpoint triangles | Revised triangles | Original pixels | Checkpoint pixels | Revised pixels |
+| Study | Original triangles | Checkpoint triangles | Atlas R room triangles | Original pixels | Checkpoint pixels | Atlas R room pixels |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Globe and mount | 58,680 | 567,524 | 1,819,324 | 140,493 | 135,556 | 135,658 |
 | Reading lamp | 18,908 | 185,752 | 1,084,116 | 28,060 | 31,539 | 31,619 |
 | Atlas | 80,010 | 780,800 | 3,078,120 | 91,570 | 91,939 | 91,867 |
 | **Combined** | **157,598** | **1,534,076** | **5,981,560** | **260,123** | **259,034** | **259,144** |
 
-The three geometry digests begin with `b93df1f1992d`, `f211ec583256` and `3fdaac149a69` respectively. The checkpoint uses builder digest `80ac8b796261`. The revised design uses `f6f0c36b37a8`. Its three objects together occupy 979 fewer pixel centres than the originals. The closer views show what the extra geometry contributes within those silhouettes.
+The first three geometry digests begin with `b93df1f1992d`, `f211ec583256` and `3fdaac149a69` respectively. The checkpoint uses builder digest `80ac8b796261`. The room with atlas R uses `f6f0c36b37a8`. Its three objects together occupy 979 fewer pixel centres than the originals.
 
 The two edge blocks in the checkpoint book alone used 492,964 triangles, about 63% of the atlas total. The thin visible corner had begun to separate, but the surfaces beneath still behaved as a continuous mass. The lamp had 24,192 triangles in its shade while the bent arm was still eight-sided. The globe shell had gone from 288 to 10,428 triangles while most of the front surface still passed rays directly through.
 
-The revised atlas allocates 1,030,176 triangles to the loose leaves alone. These two meshes cover 4,900 first-surface pixels across both sides of the spread. Compare the [unprinted lifted corner](../inventory/index.html#item=atlas&method=mesh) before choosing a denser grid. Page separation and the shape of the shadow matter more at room size than the last small change to a corner.
+Atlas R allocates 1,030,176 triangles to the loose leaves alone. These two meshes cover 4,900 first-surface pixels across both sides of the spread. Compare the [unprinted lifted corner](../inventory/index.html#item=atlas&method=mesh) before choosing a denser grid. Page separation and the shape of the shadow matter more at room size than the last small change to a corner.
 
 The [paper investigation](../studies/atlas/INVESTIGATION.md) separates two decisions. From P to R the right gathering gained 171,456 triangles along the cut. The loose leaves kept the same triangle count. Lowering most of their tips reduced the exposed area of that group from 2,286 to 1,707 camera samples. More of the printed sheet became visible, and the corner uncovered four pixels of the lamp. Count the parts and check their shapes at each distance. A change in the number of visible pixels can come from the neighbouring object.
 
 On the [lamp](../inventory/index.html#item=reading-lamp&method=profile), a 0.255 mm crown alters a reflection across a much wider area than the change to the outline. On the [globe](../inventory/index.html#item=star-glass&method=glaze), the rolled dial catches the room across a tinted coat. The [surface experiment](qa/SAMPLING.md) separates the effect of tracing more rays, roughening the finish and changing the section of a part.
+
+### Glass, second lamp fitting and atlas U
+
+The selected assembly uses source `dceb9dad5c03` and geometry `295cc7510064`. The [census](qa/MEASUREMENTS.md) counts every part once, including hidden ones. A part can fill a reflection, cast a shadow or show through glass without being the first thing a camera ray hits.
+
+| Study | Triangles | Parts | Parts hit first | Pixels hit first |
+| --- | ---: | ---: | ---: | ---: |
+| [Globe and mount](../inventory/index.html#item=star-glass&method=silver) | 3,257,620 | 574 | 309 | 135,658 |
+| [Reading lamp](../inventory/index.html#item=reading-lamp&method=pivot) | 2,202,044 | 72 | 66 | 31,557 |
+| [Atlas U](../inventory/index.html#item=atlas&method=edges) | 3,078,120 | 34 | 28 | 91,860 |
+| **Combined** | **8,537,784** | **680** | **403** | **259,075** |
+
+The globe covers exactly as many pixel centres as before. Its equatorial band alone uses 2,000,006 triangles for the glass, the metal underneath and the graduation marks. On the lamp, a reverse view exposed the socket piercing the flat back by 0.8 mm. The turned cover encloses it with over 0.4 mm to spare. The atlas kept its triangle count. Lowering the paper steps and refining the cut changed the [shadows under the fibres](../inventory/index.html#item=atlas&method=fibres).
 
 ## What survives a larger render?
 
@@ -69,9 +82,31 @@ The [six diagnostic files](../inventory/proofs/early.json) preserve the earlier 
 
 These are checkpoints for diagnosis. Later renders use 28 samples and include changes to both geometry and finish. Use the pairs in **Design methods** to separate the effects of shape and material. Use the old and new 18× views to decide whether the original defect is still visible.
 
-### Why do the blue dial and lamp band still look flat?
+### What gave the dial and lamp band depth?
 
 The [18× sampling experiment](qa/SAMPLING.md) separates the number of rays from the finish. Raising the sample count from 12 to 112 revealed finer turning on the lamp, while the dark dial beside the number 40 changed by only 0.18 levels in an average RGB channel. Check what the surface faces, the profile of the glaze and the spread of reflected light before choosing the next intervention.
+
+For the [numbered scale](../inventory/index.html#item=star-glass&method=silver), look at the silver through the zero. A rolled highlight on top of the glass moves independently of the engraved pattern below. For the [star band](../inventory/index.html#item=reading-lamp&method=tint), compare a blue tint on the surface with a clear face over an absorbing layer. The clear face keeps the reflected window pale. The star folds stand 0.310 mm above it. At phone size the edge catches light before the fine turning underneath becomes legible.
+
+### Why did the dome look stretched?
+
+Follow one window across the brass above the blue band. The first three tests explain the repeated stripes. The fourth checks the bend that remains on the right.
+
+1. [Raise the path limit from 6 to 16](../inventory/index.html#item=reading-lamp&method=rays). The inside of the lamp brightens at midnight. The repeated streaks outside stay in place.
+2. [Sample the shape more densely](../studies/reading_lamp/examples/reflector/index.html#test=mesh&time=dawn&view=part&cut=50). The shade grows from 405,504 to 771,840 triangles. The same two dark bars remain.
+3. [Keep those triangles and the finish, then smooth the shallow ribs](../inventory/index.html#item=reading-lamp&method=dome). A section across the front of the metal now reflects the window in one continuous sweep. The [reflection traces and image readings](qa/MEASUREMENTS.md#what-changes-with-more-triangles) explain how the original shallow corrugations bent the same light back into view.
+4. [Change the curve above the blue band](../inventory/index.html#item=reading-lamp&method=curve). In the earlier version the light turns sharply, making a hook on the right. The fuller shoulder gives one broad highlight. Both retain the warm alloy and the fine turning marks. Use the [light path](../studies/reading_lamp/examples/reflector/index.html#test=curve&time=dawn&view=part&cut=50) to connect the visible bend with the shape of the metal.
+5. [Look closely at the finish](../inventory/index.html#item=reading-lamp&method=brass). The short marks turn with the metal down the far right. In [both lights](qa/MEASUREMENTS.md#does-the-repeated-highlight-survive-before-denoising) the original three bars are visible even before denoising. The new shape gives one broad reflection.
+
+On the next object, check the outline and the path of a reflected edge separately. Then inspect how the grain breaks up that edge. Turning up the roughness can hide a kink along with the tool marks you wanted to keep.
+
+### Does the glass have visible depth?
+
+Look at the [two versions of the star pair](../inventory/index.html#item=star-glass&method=spokes) from the desk. A physically separated pair can still look like badges on a string. Find a small point that disappears behind the path in one view. Change the viewing angle to check whether it clears the path. Then return to the desk and see if the overlap still helps you read the distance at rest.
+
+The [short pointers](../studies/star_glass/examples/orrery/index.html#model=chart&light=0615-off&view=desk&compare=1&base=eclipse) illustrate a second problem. At 2× a small light gains short arms pointing towards its neighbours. Reduce the image to 390 pixels across. Can you still trace the upper and lower figures? A visible detail on one star can fail to connect the whole pattern.
+
+Try the [linked figures](../inventory/index.html#item=star-glass&method=figures) at the same width, then move [from left to right](../inventory/index.html#item=star-glass&method=depth). A small amber point moves from above the arc to below it. The numbered scale hides four lights in the lower figure. These overlaps work because the parts stand at different depths. The [measured shift through the glass](../studies/star_glass/examples/orrery/REVIEW.md) recovers about 76 mm of air in front of the blue star and 45 mm in front of the warm one.
 
 ### When does a mark become visible?
 
@@ -86,6 +121,7 @@ An isolated fibre this small may never be individually legible across the room. 
 | Curve segments, bevels and actual thin surfaces | Finish, camera, sample count, light and exposure | Look for a faceted bend, an edge that vanishes or several sheets moving as one. Follow the shadow cast by each lifted edge. |
 | Material model | Evaluated geometry, camera, illumination and sample count | Check whether reflections curve with the object, paper transmits light near a lifted margin, and the same metals remain distinct under a second light. |
 | Path samples | Mesh, shaders, film size and light | Inspect noise, denoiser smoothing and thin highlights at 1:1. Record lost marks and recovered detail. |
+| Path length | Source power, geometry, material, camera, sample count and exposure | Compare an indirect reflection inside the lamp and a direct window highlight outside. Record the total and per-ray bounce limits. |
 | Film resolution | Geometry, optics, camera framing, sky texture and illumination | Compare the downscaled result with the high-sample frame. Check the larger image at 1:1 separately. |
 
 Every room test keeps a fixed 36 mm camera gate, seed 23, AgX Medium High Contrast and +1 EV exposure. The first-light test uses 06:15 with the lamp off. Midnight provides the same hour with and without the lamp. The lower-resolution draft also changes the sky texture. Use equal production settings to attribute a difference to a design.

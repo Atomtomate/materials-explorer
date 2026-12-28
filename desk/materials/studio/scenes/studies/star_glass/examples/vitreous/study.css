@@ -100,7 +100,7 @@ footer{padding:16px 0 30px;flex-wrap:wrap;color:var(--gold);font-size:15px}
 .clear,.hairline,.wipe input{position:absolute;inset:0}
 .clear{clip-path:inset(0 calc(100% - var(--edge)) 0 0)}
 .hairline{left:var(--edge);width:2px;background:var(--cream);box-shadow:0 0 0 1px #0c111b36}
-.hairline span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:100%;
+.hairline span{position:absolute;top:12%;left:50%;transform:translate(-50%,-50%);border-radius:100%;
   width:40px;height:40px;line-height:36px;font-size:23px;text-align:center;color:#fff4df;
   border:1px solid var(--cream);background:#101a28f0;box-shadow:0 1px 5px #0005}
 .wipe input{opacity:0;width:calc(100% + 16px);height:100%;margin:0 -8px;cursor:ew-resize}

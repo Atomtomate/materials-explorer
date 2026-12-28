@@ -1,0 +1,5859 @@
+{
+  "host": "hatch-3/code",
+  "hostSources": {
+    "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+    "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+    "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+    "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+    "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137"
+  },
+  "source": {
+    "host.py": "526177f6babcaf7ced370311901edbdbb2067a04a5693cc7a7767757d9c5bf62",
+    "candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0"
+  },
+  "seed": 1827,
+  "samples": 24,
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "version": "5.2.6 LTS",
+  "omitted": [
+    "air",
+    "sky",
+    "water",
+    "city",
+    "ferry",
+    "cascade",
+    "port",
+    "gardens"
+  ],
+  "size": [
+    480,
+    608
+  ],
+  "frames": {
+    "dawn-front-stock": {
+      "tag": "dawn-front-stock",
+      "workLamp": true,
+      "model": {
+        "name": "Stock",
+        "active": true,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "scale": 0,
+        "emitters": [
+          "Fluids · Oil pilot strip",
+          "Fluids · Aqua pilot strip",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing"
+        ]
+      },
+      "sky": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877098,
+          0.91443402,
+          0.14262894
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "dawn",
+      "view": "front",
+      "roi": {
+        "7": [
+          [
+            280.8196,
+            368.9424
+          ],
+          [
+            280.8375,
+            362.7142
+          ],
+          [
+            280.8553,
+            356.4864
+          ]
+        ],
+        "9": [
+          [
+            280.9089,
+            337.804
+          ],
+          [
+            280.9267,
+            331.5767
+          ],
+          [
+            280.9444,
+            325.35
+          ]
+        ],
+        "10": [
+          [
+            280.9534,
+            322.2366
+          ],
+          [
+            280.9713,
+            316.0099
+          ],
+          [
+            280.9891,
+            309.7837
+          ]
+        ],
+        "13": [
+          [
+            281.0872,
+            275.5421
+          ],
+          [
+            281.1051,
+            269.3172
+          ],
+          [
+            281.123,
+            263.0925
+          ]
+        ],
+        "15": [
+          [
+            281.1765,
+            244.4191
+          ],
+          [
+            281.1942,
+            238.1952
+          ],
+          [
+            281.2121,
+            231.9712
+          ]
+        ],
+        "16": [
+          [
+            281.2211,
+            228.8594
+          ],
+          [
+            281.2389,
+            222.636
+          ],
+          [
+            281.2566,
+            216.4126
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            351.6714,
+            247.2318
+          ],
+          "near": [
+            351.6616,
+            250.8626
+          ],
+          "axis": [
+            351.7129,
+            231.7566
+          ],
+          "halfWidth": 48.112528
+        },
+        "Aqua": {
+          "centre": [
+            214.137,
+            348.1419
+          ],
+          "near": [
+            214.1276,
+            351.2271
+          ],
+          "axis": [
+            214.1846,
+            332.5384
+          ],
+          "halfWidth": 31.548827
+        },
+        "exterior": [
+          100.424,
+          217.052
+        ]
+      },
+      "origin": [
+        1191,
+        686
+      ],
+      "eye": [
+        0,
+        -3.4000001,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.5827959,
+        0,
+        0
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 502.952,
+      "raw": "8f61807e48868671b4d97dfb69719f1067bc5d50a19b6d8f765088ed238195dc",
+      "png": "71cb2135cdf8526f75a79845fd69357190aaadd4cd123a49c3aa7a9a1c72f19f",
+      "plate": "2c6d5de55c4cce6adaa621d8fe019070b2b484af5f773f65d2c5bd1a254cd7d4",
+      "meter": {
+        "Oil": {
+          "dryY": 1.0086061,
+          "wetY": 0.3290012,
+          "rawContrast": 0.50807506,
+          "dE": 63.056056,
+          "dL": 21.829684,
+          "chromaPlane": 59.156834,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 61.971088,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 1.0836994,
+          "wetY": 0.37269209,
+          "rawContrast": 0.48819794,
+          "dE": 36.800218,
+          "dL": 16.412416,
+          "chromaPlane": 32.937647,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 38.724977,
+          "distinct": true
+        },
+        "exteriorY": 0.024963705,
+        "detail": {
+          "passed": 6,
+          "C": 0.71996422,
+          "dL": 37.591616,
+          "ticks": {
+            "7": {
+              "C": 0.60096527,
+              "dL": 29.577591,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.71408623,
+              "dL": 36.62114,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.88055996,
+              "dL": 49.064961,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.61239496,
+              "dL": 30.724298,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.86152432,
+              "dL": 46.733907,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.65025458,
+              "dL": 32.827798,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 1,
+          "C": 0.26897363,
+          "dL": 13.588947,
+          "ticks": {
+            "7": {
+              "C": 0.12554837,
+              "dL": 6.5094677,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.23380436,
+              "dL": 11.964929,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.55490063,
+              "dL": 27.787158,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.23120304,
+              "dL": 11.820055,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.24063528,
+              "dL": 11.810205,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.22775007,
+              "dL": 11.641867,
+              "distinct": false
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 1,
+          "C": 0.17096075,
+          "dL": 8.7047365,
+          "ticks": {
+            "7": {
+              "C": 0.13261246,
+              "dL": 6.7517252,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.15517664,
+              "dL": 8.0739061,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.33163127,
+              "dL": 16.750949,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.11454795,
+              "dL": 5.9979796,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.14754966,
+              "dL": 7.1538941,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.14424654,
+              "dL": 7.4999648,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "dawn-front-arc": {
+      "tag": "dawn-front-arc",
+      "workLamp": true,
+      "model": {
+        "name": "Arc cartridge",
+        "active": true,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0.022025223,
+            "new": 0.02085489,
+            "gain": 1.1709977
+          },
+          "Aqua": {
+            "old": 0.011525724,
+            "new": 0.010913293,
+            "gain": 1.0302045
+          }
+        },
+        "scale": 0.001782764,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "readback": 0.033550946,
+        "emitters": [
+          "Fluids · Rule",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing",
+          "Fluids · Oil arc",
+          "Fluids · Aqua arc"
+        ]
+      },
+      "sky": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877098,
+          0.91443402,
+          0.14262894
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "dawn",
+      "view": "front",
+      "roi": {
+        "7": [
+          [
+            280.8196,
+            368.9424
+          ],
+          [
+            280.8375,
+            362.7142
+          ],
+          [
+            280.8553,
+            356.4864
+          ]
+        ],
+        "9": [
+          [
+            280.9089,
+            337.804
+          ],
+          [
+            280.9267,
+            331.5767
+          ],
+          [
+            280.9444,
+            325.35
+          ]
+        ],
+        "10": [
+          [
+            280.9534,
+            322.2366
+          ],
+          [
+            280.9713,
+            316.0099
+          ],
+          [
+            280.9891,
+            309.7837
+          ]
+        ],
+        "13": [
+          [
+            281.0872,
+            275.5421
+          ],
+          [
+            281.1051,
+            269.3172
+          ],
+          [
+            281.123,
+            263.0925
+          ]
+        ],
+        "15": [
+          [
+            281.1765,
+            244.4191
+          ],
+          [
+            281.1942,
+            238.1952
+          ],
+          [
+            281.2121,
+            231.9712
+          ]
+        ],
+        "16": [
+          [
+            281.2211,
+            228.8594
+          ],
+          [
+            281.2389,
+            222.636
+          ],
+          [
+            281.2566,
+            216.4126
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            351.6714,
+            247.2318
+          ],
+          "near": [
+            351.6616,
+            250.8626
+          ],
+          "axis": [
+            351.7129,
+            231.7566
+          ],
+          "halfWidth": 48.112528
+        },
+        "Aqua": {
+          "centre": [
+            214.137,
+            348.1419
+          ],
+          "near": [
+            214.1276,
+            351.2271
+          ],
+          "axis": [
+            214.1846,
+            332.5384
+          ],
+          "halfWidth": 31.548827
+        },
+        "exterior": [
+          100.424,
+          217.052
+        ]
+      },
+      "origin": [
+        1191,
+        686
+      ],
+      "eye": [
+        0,
+        -3.4000001,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.5827959,
+        0,
+        0
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 763.024,
+      "raw": "cd0325775edb134d27a98d926450bf43c4ed10e51f2108d9896a9341f7728d4b",
+      "png": "ea256eb8c5e79d80027b3229d9b86ee8661a5d659aee7bc3aebe74dca0d78626",
+      "plate": "bf554e1065dd1d8e3b92262645d8465a6a563dd5e99b05d98384c47183dc1981",
+      "meter": {
+        "Oil": {
+          "dryY": 0.68869407,
+          "wetY": 0.40651691,
+          "rawContrast": 0.25764639,
+          "dE": 52.946592,
+          "dL": 13.014565,
+          "chromaPlane": 51.322146,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 54.190165,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.85852139,
+          "wetY": 0.43097297,
+          "rawContrast": 0.33156285,
+          "dE": 33.595032,
+          "dL": 11.265144,
+          "chromaPlane": 31.650004,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 35.885418,
+          "distinct": true
+        },
+        "exteriorY": 0.025321571,
+        "detail": {
+          "passed": 6,
+          "C": 0.99408917,
+          "dL": 71.290202,
+          "ticks": {
+            "7": {
+              "C": 0.99338772,
+              "dL": 70.350864,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.99566705,
+              "dL": 72.007366,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.99460229,
+              "dL": 71.597028,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.99512839,
+              "dL": 71.51365,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.99428808,
+              "dL": 71.265761,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.9914615,
+              "dL": 71.006543,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.60344853,
+          "dL": 34.906227,
+          "ticks": {
+            "7": {
+              "C": 0.38244353,
+              "dL": 20.745518,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.64603366,
+              "dL": 35.632929,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.96421445,
+              "dL": 65.345038,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.5660519,
+              "dL": 30.821917,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.51470812,
+              "dL": 27.044819,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.54723954,
+              "dL": 29.847142,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 6,
+          "C": 0.43610229,
+          "dL": 23.573277,
+          "ticks": {
+            "7": {
+              "C": 0.39189344,
+              "dL": 20.73239,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.51352186,
+              "dL": 27.990556,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.69537502,
+              "dL": 38.495907,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.2661387,
+              "dL": 14.721043,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.32640566,
+              "dL": 16.704983,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.42327908,
+              "dL": 22.794783,
+              "distinct": true
+            }
+          }
+        }
+      }
+    },
+    "dawn-left-stock": {
+      "tag": "dawn-left-stock",
+      "workLamp": true,
+      "model": {
+        "name": "Stock",
+        "active": true,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "scale": 0,
+        "emitters": [
+          "Fluids · Oil pilot strip",
+          "Fluids · Aqua pilot strip",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing"
+        ]
+      },
+      "sky": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877098,
+          0.91443402,
+          0.14262894
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "dawn",
+      "view": "left",
+      "roi": {
+        "7": [
+          [
+            285.1117,
+            365.7681
+          ],
+          [
+            285.1169,
+            359.7891
+          ],
+          [
+            285.1218,
+            353.809
+          ]
+        ],
+        "9": [
+          [
+            285.1367,
+            335.8606
+          ],
+          [
+            285.1419,
+            329.875
+          ],
+          [
+            285.1468,
+            323.8883
+          ]
+        ],
+        "10": [
+          [
+            285.1492,
+            320.8943
+          ],
+          [
+            285.1544,
+            314.9054
+          ],
+          [
+            285.1593,
+            308.9154
+          ]
+        ],
+        "13": [
+          [
+            285.1871,
+            275.9456
+          ],
+          [
+            285.192,
+            269.9468
+          ],
+          [
+            285.1971,
+            263.9468
+          ]
+        ],
+        "15": [
+          [
+            285.2121,
+            245.9381
+          ],
+          [
+            285.2173,
+            239.9327
+          ],
+          [
+            285.2222,
+            233.9258
+          ]
+        ],
+        "16": [
+          [
+            285.2246,
+            230.922
+          ],
+          [
+            285.2298,
+            224.9132
+          ],
+          [
+            285.2347,
+            218.903
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            340.3848,
+            247.7562
+          ],
+          "near": [
+            340.3784,
+            251.222
+          ],
+          "axis": [
+            340.4126,
+            232.8639
+          ],
+          "halfWidth": 47.7474
+        },
+        "Aqua": {
+          "centre": [
+            226.8301,
+            347.0225
+          ],
+          "near": [
+            226.8309,
+            350.0097
+          ],
+          "axis": [
+            226.8265,
+            331.985
+          ],
+          "halfWidth": 31.706218
+        },
+        "exterior": [
+          96.805,
+          222.3228
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        -1.393229,
+        -3.4056075,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -8.643771e-9,
+        -0.22197971
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 763.635,
+      "raw": "f557345a0386bd8e9cf3a96697fc7fece5d933c0c337af5d9ab60cd83460d462",
+      "png": "578987ed95874e4325a43edfcd7d711fa3621ad9dd9fed4e7f6208176a35ee35",
+      "plate": "28aac9f795f2a563a69ac28ee2e5c4649ee2e2919db7cf9ec3814300417e7927",
+      "meter": {
+        "Oil": {
+          "dryY": 0.58050195,
+          "wetY": 0.088027333,
+          "rawContrast": 0.73665377,
+          "dE": 48.899735,
+          "dL": 34.014719,
+          "chromaPlane": 35.130941,
+          "colourFraction": 0.84722222,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 46.89115,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.24182956,
+          "wetY": 0.037423222,
+          "rawContrast": 0.73197602,
+          "dE": 41.035002,
+          "dL": 35.035921,
+          "chromaPlane": 21.362483,
+          "colourFraction": 0.021276596,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 37.677594,
+          "distinct": true
+        },
+        "exteriorY": 0.023914356,
+        "detail": {
+          "passed": 6,
+          "C": 0.61837545,
+          "dL": 32.617627,
+          "ticks": {
+            "7": {
+              "C": 0.50539295,
+              "dL": 24.742088,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.49208935,
+              "dL": 24.58349,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.88523956,
+              "dL": 49.337887,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.42722021,
+              "dL": 21.29067,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.89895075,
+              "dL": 50.75145,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.50135987,
+              "dL": 25.000178,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 2,
+          "C": 0.25659437,
+          "dL": 12.967177,
+          "ticks": {
+            "7": {
+              "C": 0.20132124,
+              "dL": 10.117354,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.14589425,
+              "dL": 7.5819683,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.48269918,
+              "dL": 23.999777,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.21319043,
+              "dL": 10.887283,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.23868096,
+              "dL": 12.130915,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.25778018,
+              "dL": 13.085762,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 0,
+          "C": 0.080679659,
+          "dL": 4.2428902,
+          "ticks": {
+            "7": {
+              "C": -0.00035491547,
+              "dL": -0.018275709,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.080382515,
+              "dL": 4.2768979,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.13876464,
+              "dL": 7.2444452,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.070230975,
+              "dL": 3.7185973,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.10503241,
+              "dL": 5.4428488,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.090022334,
+              "dL": 4.7928274,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "dawn-left-arc": {
+      "tag": "dawn-left-arc",
+      "workLamp": true,
+      "model": {
+        "name": "Arc cartridge",
+        "active": true,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0.022025223,
+            "new": 0.02085489,
+            "gain": 1.1709977
+          },
+          "Aqua": {
+            "old": 0.011525724,
+            "new": 0.010913293,
+            "gain": 1.0302045
+          }
+        },
+        "scale": 0.001782764,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "readback": 0.033550946,
+        "emitters": [
+          "Fluids · Rule",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing",
+          "Fluids · Oil arc",
+          "Fluids · Aqua arc"
+        ]
+      },
+      "sky": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877098,
+          0.91443402,
+          0.14262894
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "dawn",
+      "view": "left",
+      "roi": {
+        "7": [
+          [
+            285.1117,
+            365.7681
+          ],
+          [
+            285.1169,
+            359.7891
+          ],
+          [
+            285.1218,
+            353.809
+          ]
+        ],
+        "9": [
+          [
+            285.1367,
+            335.8606
+          ],
+          [
+            285.1419,
+            329.875
+          ],
+          [
+            285.1468,
+            323.8883
+          ]
+        ],
+        "10": [
+          [
+            285.1492,
+            320.8943
+          ],
+          [
+            285.1544,
+            314.9054
+          ],
+          [
+            285.1593,
+            308.9154
+          ]
+        ],
+        "13": [
+          [
+            285.1871,
+            275.9456
+          ],
+          [
+            285.192,
+            269.9468
+          ],
+          [
+            285.1971,
+            263.9468
+          ]
+        ],
+        "15": [
+          [
+            285.2121,
+            245.9381
+          ],
+          [
+            285.2173,
+            239.9327
+          ],
+          [
+            285.2222,
+            233.9258
+          ]
+        ],
+        "16": [
+          [
+            285.2246,
+            230.922
+          ],
+          [
+            285.2298,
+            224.9132
+          ],
+          [
+            285.2347,
+            218.903
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            340.3848,
+            247.7562
+          ],
+          "near": [
+            340.3784,
+            251.222
+          ],
+          "axis": [
+            340.4126,
+            232.8639
+          ],
+          "halfWidth": 47.7474
+        },
+        "Aqua": {
+          "centre": [
+            226.8301,
+            347.0225
+          ],
+          "near": [
+            226.8309,
+            350.0097
+          ],
+          "axis": [
+            226.8265,
+            331.985
+          ],
+          "halfWidth": 31.706218
+        },
+        "exterior": [
+          96.805,
+          222.3228
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        -1.393229,
+        -3.4056075,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -8.643771e-9,
+        -0.22197971
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 766.998,
+      "raw": "81627dff6c07c776381353e6712749208a40470ae64b2c2e51c9fc3a500c98df",
+      "png": "118a53eb91d896eeb4ed9e9ae542d1189c904a1e6e28ab2388ea87bd8ca453ea",
+      "plate": "e570a9d4050c2c50b7d0ecc0f6144dd5e6030f78afdb6618361eafafe410dfeb",
+      "meter": {
+        "Oil": {
+          "dryY": 0.57536869,
+          "wetY": 0.27276941,
+          "rawContrast": 0.35678067,
+          "dE": 58.956047,
+          "dL": 16.418992,
+          "chromaPlane": 56.623601,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 55.31521,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.71281327,
+          "wetY": 0.32377522,
+          "rawContrast": 0.37530617,
+          "dE": 38.263098,
+          "dL": 13.440604,
+          "chromaPlane": 35.824779,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 37.989363,
+          "distinct": true
+        },
+        "exteriorY": 0.024074709,
+        "detail": {
+          "passed": 6,
+          "C": 0.99288675,
+          "dL": 71.135646,
+          "ticks": {
+            "7": {
+              "C": 0.98639686,
+              "dL": 69.247232,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.99523026,
+              "dL": 71.781747,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.99442208,
+              "dL": 71.545756,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.99441926,
+              "dL": 71.521093,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.99583509,
+              "dL": 71.928938,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.99101695,
+              "dL": 70.78911,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.611355,
+          "dL": 33.978752,
+          "ticks": {
+            "7": {
+              "C": 0.6830169,
+              "dL": 37.46466,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.38519641,
+              "dL": 20.946202,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.83099301,
+              "dL": 48.499344,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.67841981,
+              "dL": 37.506485,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.48767132,
+              "dL": 26.510517,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.60283253,
+              "dL": 32.945306,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 0,
+          "C": 0.1760218,
+          "dL": 9.772764,
+          "ticks": {
+            "7": {
+              "C": 0.10355183,
+              "dL": 5.7689125,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.16921651,
+              "dL": 9.5768033,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.20925363,
+              "dL": 11.706925,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.18345581,
+              "dL": 10.191398,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.20245937,
+              "dL": 10.950489,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.18819365,
+              "dL": 10.442056,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "dawn-right-stock": {
+      "tag": "dawn-right-stock",
+      "workLamp": true,
+      "model": {
+        "name": "Stock",
+        "active": true,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "scale": 0,
+        "emitters": [
+          "Fluids · Oil pilot strip",
+          "Fluids · Aqua pilot strip",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing"
+        ]
+      },
+      "sky": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877098,
+          0.91443402,
+          0.14262894
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "dawn",
+      "view": "right",
+      "roi": {
+        "7": [
+          [
+            258.3643,
+            369.3679
+          ],
+          [
+            258.3664,
+            363.3411
+          ],
+          [
+            258.3682,
+            357.3131
+          ]
+        ],
+        "9": [
+          [
+            258.3746,
+            339.221
+          ],
+          [
+            258.3765,
+            333.1874
+          ],
+          [
+            258.3786,
+            327.1527
+          ]
+        ],
+        "10": [
+          [
+            258.3798,
+            324.1348
+          ],
+          [
+            258.3817,
+            318.0978
+          ],
+          [
+            258.3838,
+            312.0597
+          ]
+        ],
+        "13": [
+          [
+            258.3951,
+            278.8253
+          ],
+          [
+            258.3972,
+            272.7784
+          ],
+          [
+            258.3994,
+            266.7301
+          ]
+        ],
+        "15": [
+          [
+            258.4055,
+            248.5769
+          ],
+          [
+            258.4076,
+            242.5231
+          ],
+          [
+            258.4097,
+            236.4679
+          ]
+        ],
+        "16": [
+          [
+            258.4106,
+            233.44
+          ],
+          [
+            258.4128,
+            227.3829
+          ],
+          [
+            258.4149,
+            221.3243
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            319.7943,
+            255.3239
+          ],
+          "near": [
+            319.7888,
+            258.9528
+          ],
+          "axis": [
+            319.8169,
+            240.09
+          ],
+          "halfWidth": 48.854202
+        },
+        "Aqua": {
+          "centre": [
+            208.8852,
+            344.6346
+          ],
+          "near": [
+            208.8869,
+            347.5883
+          ],
+          "axis": [
+            208.8765,
+            329.6805
+          ],
+          "halfWidth": 31.528573
+        },
+        "exterior": [
+          160.8646,
+          213.9696
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        1.4904385,
+        -2.5084665,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -1.0343327e-7,
+        0.82521766
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 467.225,
+      "raw": "5a5b3ecbf9f0d7f16df2d1f0a2d562527c690b0b4423b6f1971a4378ca00a77f",
+      "png": "8adcb6fe6dbf39731c59a8df8803a5544186dbe90c3585e4cb5bcaa79e4d32a6",
+      "plate": "dfd9d172228daad51747c4bbdc260b346f9180d0c638fec05fd0444e13ac3dfd",
+      "meter": {
+        "Oil": {
+          "dryY": 0.17940678,
+          "wetY": 0.11513817,
+          "rawContrast": 0.21819626,
+          "dE": 50.162245,
+          "dL": 9.4415744,
+          "chromaPlane": 49.265683,
+          "colourFraction": 0.69863014,
+          "strongestEdge_mm": -2.5,
+          "edgeDelta": 50.334454,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.12590803,
+          "wetY": 0.0093365063,
+          "rawContrast": 0.86193149,
+          "dE": 38.683226,
+          "dL": 35.365826,
+          "chromaPlane": 15.673237,
+          "colourFraction": 0,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 35.397377,
+          "distinct": true
+        },
+        "exteriorY": 0.05908921,
+        "detail": {
+          "passed": 6,
+          "C": 0.60950317,
+          "dL": 31.876599,
+          "ticks": {
+            "7": {
+              "C": 0.54518291,
+              "dL": 27.155959,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.40581468,
+              "dL": 20.603255,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.80359045,
+              "dL": 43.293564,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.50107176,
+              "dL": 25.481154,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.84248372,
+              "dL": 46.306424,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.55887549,
+              "dL": 28.419234,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 2,
+          "C": 0.25259078,
+          "dL": 13.01176,
+          "ticks": {
+            "7": {
+              "C": 0.20356889,
+              "dL": 10.414292,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.15204019,
+              "dL": 8.0218275,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.50656001,
+              "dL": 25.753999,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.20258477,
+              "dL": 10.614441,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.34223865,
+              "dL": 17.470131,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.10855218,
+              "dL": 5.7958695,
+              "distinct": false
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 1,
+          "C": 0.14837491,
+          "dL": 7.7656608,
+          "ticks": {
+            "7": {
+              "C": 0.088257564,
+              "dL": 4.6051434,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.098984655,
+              "dL": 5.2398678,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.23370918,
+              "dL": 12.163448,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.10845002,
+              "dL": 5.8000381,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.26614738,
+              "dL": 13.71105,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.094700644,
+              "dL": 5.0744178,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "dawn-right-arc": {
+      "tag": "dawn-right-arc",
+      "workLamp": true,
+      "model": {
+        "name": "Arc cartridge",
+        "active": true,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0.022025223,
+            "new": 0.02085489,
+            "gain": 1.1709977
+          },
+          "Aqua": {
+            "old": 0.011525724,
+            "new": 0.010913293,
+            "gain": 1.0302045
+          }
+        },
+        "scale": 0.001782764,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "readback": 0.033550946,
+        "emitters": [
+          "Fluids · Rule",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing",
+          "Fluids · Oil arc",
+          "Fluids · Aqua arc"
+        ]
+      },
+      "sky": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877098,
+          0.91443402,
+          0.14262894
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "dawn",
+      "view": "right",
+      "roi": {
+        "7": [
+          [
+            258.3643,
+            369.3679
+          ],
+          [
+            258.3664,
+            363.3411
+          ],
+          [
+            258.3682,
+            357.3131
+          ]
+        ],
+        "9": [
+          [
+            258.3746,
+            339.221
+          ],
+          [
+            258.3765,
+            333.1874
+          ],
+          [
+            258.3786,
+            327.1527
+          ]
+        ],
+        "10": [
+          [
+            258.3798,
+            324.1348
+          ],
+          [
+            258.3817,
+            318.0978
+          ],
+          [
+            258.3838,
+            312.0597
+          ]
+        ],
+        "13": [
+          [
+            258.3951,
+            278.8253
+          ],
+          [
+            258.3972,
+            272.7784
+          ],
+          [
+            258.3994,
+            266.7301
+          ]
+        ],
+        "15": [
+          [
+            258.4055,
+            248.5769
+          ],
+          [
+            258.4076,
+            242.5231
+          ],
+          [
+            258.4097,
+            236.4679
+          ]
+        ],
+        "16": [
+          [
+            258.4106,
+            233.44
+          ],
+          [
+            258.4128,
+            227.3829
+          ],
+          [
+            258.4149,
+            221.3243
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            319.7943,
+            255.3239
+          ],
+          "near": [
+            319.7888,
+            258.9528
+          ],
+          "axis": [
+            319.8169,
+            240.09
+          ],
+          "halfWidth": 48.854202
+        },
+        "Aqua": {
+          "centre": [
+            208.8852,
+            344.6346
+          ],
+          "near": [
+            208.8869,
+            347.5883
+          ],
+          "axis": [
+            208.8765,
+            329.6805
+          ],
+          "halfWidth": 31.528573
+        },
+        "exterior": [
+          160.8646,
+          213.9696
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        1.4904385,
+        -2.5084665,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -1.0343327e-7,
+        0.82521766
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 643.867,
+      "raw": "71dec55a704bef5f4a6f96fff9e6d394c481dc688f36ebde46991a042e30c201",
+      "png": "a8d5c161a1451832309e3fcc846947e448ab7166cb3a2a85f59d77436d935477",
+      "plate": "49bd67b41d5118b61b789e0b8bef8e1a9020dcf9801777deeb040c481b5473e4",
+      "meter": {
+        "Oil": {
+          "dryY": 0.43193069,
+          "wetY": 0.20645269,
+          "rawContrast": 0.35320154,
+          "dE": 61.031189,
+          "dL": 17.689316,
+          "chromaPlane": 58.411421,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 57.791523,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.55533996,
+          "wetY": 0.25261864,
+          "rawContrast": 0.37467429,
+          "dE": 43.566544,
+          "dL": 15.112708,
+          "chromaPlane": 40.861349,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 43.034937,
+          "distinct": true
+        },
+        "exteriorY": 0.059654998,
+        "detail": {
+          "passed": 6,
+          "C": 0.99147031,
+          "dL": 71.467666,
+          "ticks": {
+            "7": {
+              "C": 0.99019227,
+              "dL": 70.425212,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.98919165,
+              "dL": 71.063188,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.99430629,
+              "dL": 72.152864,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.99148246,
+              "dL": 71.681602,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.99285323,
+              "dL": 72.113242,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.99079593,
+              "dL": 71.369886,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.64758926,
+          "dL": 37.879792,
+          "ticks": {
+            "7": {
+              "C": 0.79039648,
+              "dL": 45.203724,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.44672381,
+              "dL": 24.497853,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.95161464,
+              "dL": 63.38186,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.57554161,
+              "dL": 31.700287,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.71057917,
+              "dL": 39.976705,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.41067985,
+              "dL": 22.518326,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 6,
+          "C": 0.39502604,
+          "dL": 21.527848,
+          "ticks": {
+            "7": {
+              "C": 0.28470437,
+              "dL": 15.61885,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.30993255,
+              "dL": 16.969954,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.42736177,
+              "dL": 23.465028,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.39007803,
+              "dL": 21.189543,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.50335426,
+              "dL": 27.130544,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.45472523,
+              "dL": 24.793168,
+              "distinct": true
+            }
+          }
+        }
+      }
+    },
+    "day-front-stock": {
+      "tag": "day-front-stock",
+      "workLamp": false,
+      "model": {
+        "name": "Stock",
+        "active": false,
+        "oldTotal": 0,
+        "newTotal": 0,
+        "scale": 0,
+        "emitters": []
+      },
+      "sky": {
+        "azimuth": 38,
+        "elevation": 37,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.49168912,
+          0.62933338,
+          0.60181504
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "day",
+      "view": "front",
+      "roi": {
+        "7": [
+          [
+            280.8196,
+            368.9424
+          ],
+          [
+            280.8375,
+            362.7142
+          ],
+          [
+            280.8553,
+            356.4864
+          ]
+        ],
+        "9": [
+          [
+            280.9089,
+            337.804
+          ],
+          [
+            280.9267,
+            331.5767
+          ],
+          [
+            280.9444,
+            325.35
+          ]
+        ],
+        "10": [
+          [
+            280.9534,
+            322.2366
+          ],
+          [
+            280.9713,
+            316.0099
+          ],
+          [
+            280.9891,
+            309.7837
+          ]
+        ],
+        "13": [
+          [
+            281.0872,
+            275.5421
+          ],
+          [
+            281.1051,
+            269.3172
+          ],
+          [
+            281.123,
+            263.0925
+          ]
+        ],
+        "15": [
+          [
+            281.1765,
+            244.4191
+          ],
+          [
+            281.1942,
+            238.1952
+          ],
+          [
+            281.2121,
+            231.9712
+          ]
+        ],
+        "16": [
+          [
+            281.2211,
+            228.8594
+          ],
+          [
+            281.2389,
+            222.636
+          ],
+          [
+            281.2566,
+            216.4126
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            351.6714,
+            247.2318
+          ],
+          "near": [
+            351.6616,
+            250.8626
+          ],
+          "axis": [
+            351.7129,
+            231.7566
+          ],
+          "halfWidth": 48.112528
+        },
+        "Aqua": {
+          "centre": [
+            214.137,
+            348.1419
+          ],
+          "near": [
+            214.1276,
+            351.2271
+          ],
+          "axis": [
+            214.1846,
+            332.5384
+          ],
+          "halfWidth": 31.548827
+        },
+        "exterior": [
+          100.424,
+          217.052
+        ]
+      },
+      "origin": [
+        1191,
+        686
+      ],
+      "eye": [
+        0,
+        -3.4000001,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.5827959,
+        0,
+        0
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 612.079,
+      "raw": "bc1e2d63fa88e07b1d0272437880983fc6766edb6f19f461cdf0a5e5d5e0767e",
+      "png": "57e857dee6fd83affb52288af0e5299804ca7865b3b8e05fd0a21a1774092d15",
+      "plate": "7aa4427bc7d9daf1d1b66c0a4830a5990ebcce3ef1bfe3d5e21a98dd4a84d847",
+      "meter": {
+        "Oil": {
+          "dryY": 0.30937639,
+          "wetY": 0.10195648,
+          "rawContrast": 0.50426292,
+          "dE": 55.051924,
+          "dL": 26.968482,
+          "chromaPlane": 47.993909,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 50.163567,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.3819917,
+          "wetY": 0.19087898,
+          "rawContrast": 0.33360534,
+          "dE": 32.254152,
+          "dL": 16.099066,
+          "chromaPlane": 27.949067,
+          "colourFraction": 1,
+          "strongestEdge_mm": 2,
+          "edgeDelta": 33.461185,
+          "distinct": true
+        },
+        "exteriorY": 0.048560279,
+        "detail": {
+          "passed": 6,
+          "C": 0.61731184,
+          "dL": 35.044066,
+          "ticks": {
+            "7": {
+              "C": 0.51017638,
+              "dL": 28.104949,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.59310282,
+              "dL": 33.194549,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.77796638,
+              "dL": 45.523042,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.51055368,
+              "dL": 28.46174,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.77390488,
+              "dL": 44.886395,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.53816692,
+              "dL": 30.09372,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 1,
+          "C": 0.22007997,
+          "dL": 12.493191,
+          "ticks": {
+            "7": {
+              "C": 0.11280277,
+              "dL": 6.5765071,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.18569444,
+              "dL": 10.691204,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.47225626,
+              "dL": 26.338426,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.18562511,
+              "dL": 10.701088,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.18269592,
+              "dL": 10.171897,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.18140531,
+              "dL": 10.480022,
+              "distinct": false
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 1,
+          "C": 0.14511944,
+          "dL": 8.3137536,
+          "ticks": {
+            "7": {
+              "C": 0.11160037,
+              "dL": 6.4317675,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.12907084,
+              "dL": 7.5230886,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.28057425,
+              "dL": 15.906131,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.10293105,
+              "dL": 6.042111,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.12606049,
+              "dL": 6.9214302,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.12047966,
+              "dL": 7.0579937,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "day-front-arc": {
+      "tag": "day-front-arc",
+      "workLamp": false,
+      "model": {
+        "name": "Arc cartridge",
+        "active": false,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0,
+            "new": 0,
+            "gain": 0
+          },
+          "Aqua": {
+            "old": 0,
+            "new": 0,
+            "gain": 0
+          }
+        },
+        "scale": 0,
+        "oldTotal": 0,
+        "newTotal": 0,
+        "readback": 0,
+        "emitters": []
+      },
+      "sky": {
+        "azimuth": 38,
+        "elevation": 37,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.49168912,
+          0.62933338,
+          0.60181504
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "day",
+      "view": "front",
+      "roi": {
+        "7": [
+          [
+            280.8196,
+            368.9424
+          ],
+          [
+            280.8375,
+            362.7142
+          ],
+          [
+            280.8553,
+            356.4864
+          ]
+        ],
+        "9": [
+          [
+            280.9089,
+            337.804
+          ],
+          [
+            280.9267,
+            331.5767
+          ],
+          [
+            280.9444,
+            325.35
+          ]
+        ],
+        "10": [
+          [
+            280.9534,
+            322.2366
+          ],
+          [
+            280.9713,
+            316.0099
+          ],
+          [
+            280.9891,
+            309.7837
+          ]
+        ],
+        "13": [
+          [
+            281.0872,
+            275.5421
+          ],
+          [
+            281.1051,
+            269.3172
+          ],
+          [
+            281.123,
+            263.0925
+          ]
+        ],
+        "15": [
+          [
+            281.1765,
+            244.4191
+          ],
+          [
+            281.1942,
+            238.1952
+          ],
+          [
+            281.2121,
+            231.9712
+          ]
+        ],
+        "16": [
+          [
+            281.2211,
+            228.8594
+          ],
+          [
+            281.2389,
+            222.636
+          ],
+          [
+            281.2566,
+            216.4126
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            351.6714,
+            247.2318
+          ],
+          "near": [
+            351.6616,
+            250.8626
+          ],
+          "axis": [
+            351.7129,
+            231.7566
+          ],
+          "halfWidth": 48.112528
+        },
+        "Aqua": {
+          "centre": [
+            214.137,
+            348.1419
+          ],
+          "near": [
+            214.1276,
+            351.2271
+          ],
+          "axis": [
+            214.1846,
+            332.5384
+          ],
+          "halfWidth": 31.548827
+        },
+        "exterior": [
+          100.424,
+          217.052
+        ]
+      },
+      "origin": [
+        1191,
+        686
+      ],
+      "eye": [
+        0,
+        -3.4000001,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.5827959,
+        0,
+        0
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 552.494,
+      "raw": "a500bef3dd5c613f2e2280a267a85e29a2ed24071e56d224acfbc54e3bfbd192",
+      "png": "81e59ce1d309a9724172a845ba75b08e9d16f00ec54ebe45f137c52189e1bb5a",
+      "plate": "3fe3946093fe9656df19f96d4055cdd8ec07ed42359162d6dc723d22585248a3",
+      "meter": {
+        "Oil": {
+          "dryY": 0.24346617,
+          "wetY": 0.080812443,
+          "rawContrast": 0.50158636,
+          "dE": 53.837092,
+          "dL": 27.012623,
+          "chromaPlane": 46.569847,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 42.458074,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.28808533,
+          "wetY": 0.12215155,
+          "rawContrast": 0.40448285,
+          "dE": 34.651682,
+          "dL": 19.232762,
+          "chromaPlane": 28.824294,
+          "colourFraction": 1,
+          "strongestEdge_mm": 2,
+          "edgeDelta": 31.735931,
+          "distinct": true
+        },
+        "exteriorY": 0.048691858,
+        "detail": {
+          "passed": 6,
+          "C": 0.98669761,
+          "dL": 71.531881,
+          "ticks": {
+            "7": {
+              "C": 0.98480067,
+              "dL": 70.415304,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.9898793,
+              "dL": 72.591231,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.98684207,
+              "dL": 71.951168,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.98765987,
+              "dL": 71.892123,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.98693061,
+              "dL": 71.103023,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.98407315,
+              "dL": 71.238435,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.5990312,
+          "dL": 35.230816,
+          "ticks": {
+            "7": {
+              "C": 0.38447248,
+              "dL": 21.314978,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.65166497,
+              "dL": 36.765034,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.95616981,
+              "dL": 65.179572,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.55794671,
+              "dL": 31.085302,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.51126153,
+              "dL": 27.384921,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.53267167,
+              "dL": 29.655091,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 6,
+          "C": 0.4341197,
+          "dL": 23.986394,
+          "ticks": {
+            "7": {
+              "C": 0.38938853,
+              "dL": 21.011151,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.51695853,
+              "dL": 28.763135,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.68886371,
+              "dL": 38.919211,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.26017228,
+              "dL": 14.737834,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.32805439,
+              "dL": 17.258932,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.42128076,
+              "dL": 23.2281,
+              "distinct": true
+            }
+          }
+        }
+      }
+    },
+    "day-left-stock": {
+      "tag": "day-left-stock",
+      "workLamp": false,
+      "model": {
+        "name": "Stock",
+        "active": false,
+        "oldTotal": 0,
+        "newTotal": 0,
+        "scale": 0,
+        "emitters": []
+      },
+      "sky": {
+        "azimuth": 38,
+        "elevation": 37,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.49168912,
+          0.62933338,
+          0.60181504
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "day",
+      "view": "left",
+      "roi": {
+        "7": [
+          [
+            285.1117,
+            365.7681
+          ],
+          [
+            285.1169,
+            359.7891
+          ],
+          [
+            285.1218,
+            353.809
+          ]
+        ],
+        "9": [
+          [
+            285.1367,
+            335.8606
+          ],
+          [
+            285.1419,
+            329.875
+          ],
+          [
+            285.1468,
+            323.8883
+          ]
+        ],
+        "10": [
+          [
+            285.1492,
+            320.8943
+          ],
+          [
+            285.1544,
+            314.9054
+          ],
+          [
+            285.1593,
+            308.9154
+          ]
+        ],
+        "13": [
+          [
+            285.1871,
+            275.9456
+          ],
+          [
+            285.192,
+            269.9468
+          ],
+          [
+            285.1971,
+            263.9468
+          ]
+        ],
+        "15": [
+          [
+            285.2121,
+            245.9381
+          ],
+          [
+            285.2173,
+            239.9327
+          ],
+          [
+            285.2222,
+            233.9258
+          ]
+        ],
+        "16": [
+          [
+            285.2246,
+            230.922
+          ],
+          [
+            285.2298,
+            224.9132
+          ],
+          [
+            285.2347,
+            218.903
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            340.3848,
+            247.7562
+          ],
+          "near": [
+            340.3784,
+            251.222
+          ],
+          "axis": [
+            340.4126,
+            232.8639
+          ],
+          "halfWidth": 47.7474
+        },
+        "Aqua": {
+          "centre": [
+            226.8301,
+            347.0225
+          ],
+          "near": [
+            226.8309,
+            350.0097
+          ],
+          "axis": [
+            226.8265,
+            331.985
+          ],
+          "halfWidth": 31.706218
+        },
+        "exterior": [
+          96.805,
+          222.3228
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        -1.393229,
+        -3.4056075,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -8.643771e-9,
+        -0.22197971
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 597.8,
+      "raw": "d53c0ec1987e70765ad2a205904a0ef0ef66521345457d98e2f4992af76ac60b",
+      "png": "4a70b25c47cc6c16950bcd1d11c3b0a3aafe3ffd1e6fc38d14f1cb94d21d7baf",
+      "plate": "52c910e1a43e05219f90cb613c2c3996ce92472de058fc12c73d5990ea3cc65c",
+      "meter": {
+        "Oil": {
+          "dryY": 0.26510265,
+          "wetY": 0.085153512,
+          "rawContrast": 0.51376437,
+          "dE": 38.946791,
+          "dL": 26.753481,
+          "chromaPlane": 28.303777,
+          "colourFraction": 0.48611111,
+          "strongestEdge_mm": -1.5,
+          "edgeDelta": 35.914908,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.18308572,
+          "wetY": 0.054882287,
+          "rawContrast": 0.5387423,
+          "dE": 29.353898,
+          "dL": 26.198976,
+          "chromaPlane": 13.23877,
+          "colourFraction": 0.27659574,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 25.669051,
+          "distinct": true
+        },
+        "exteriorY": 0.048260002,
+        "detail": {
+          "passed": 6,
+          "C": 0.50520636,
+          "dL": 29.039378,
+          "ticks": {
+            "7": {
+              "C": 0.40264514,
+              "dL": 22.206511,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.35705965,
+              "dL": 20.042889,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.78637292,
+              "dL": 46.092416,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.33295862,
+              "dL": 18.676729,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.80804179,
+              "dL": 47.814422,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.34416004,
+              "dL": 19.4033,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 1,
+          "C": 0.20018289,
+          "dL": 11.420499,
+          "ticks": {
+            "7": {
+              "C": 0.1692492,
+              "dL": 9.6312093,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.099743738,
+              "dL": 5.851249,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.38401121,
+              "dL": 21.432267,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.16490422,
+              "dL": 9.4969244,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.19956648,
+              "dL": 11.472802,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.18362248,
+              "dL": 10.638544,
+              "distinct": false
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 0,
+          "C": 0.083525782,
+          "dL": 4.5457138,
+          "ticks": {
+            "7": {
+              "C": 0.012386691,
+              "dL": 0.65012216,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.079072835,
+              "dL": 4.3034699,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.14738377,
+              "dL": 7.8734772,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.070772018,
+              "dL": 3.8820494,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.10814166,
+              "dL": 5.8664091,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.083397716,
+              "dL": 4.6987549,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "day-left-arc": {
+      "tag": "day-left-arc",
+      "workLamp": false,
+      "model": {
+        "name": "Arc cartridge",
+        "active": false,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0,
+            "new": 0,
+            "gain": 0
+          },
+          "Aqua": {
+            "old": 0,
+            "new": 0,
+            "gain": 0
+          }
+        },
+        "scale": 0,
+        "oldTotal": 0,
+        "newTotal": 0,
+        "readback": 0,
+        "emitters": []
+      },
+      "sky": {
+        "azimuth": 38,
+        "elevation": 37,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.49168912,
+          0.62933338,
+          0.60181504
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "day",
+      "view": "left",
+      "roi": {
+        "7": [
+          [
+            285.1117,
+            365.7681
+          ],
+          [
+            285.1169,
+            359.7891
+          ],
+          [
+            285.1218,
+            353.809
+          ]
+        ],
+        "9": [
+          [
+            285.1367,
+            335.8606
+          ],
+          [
+            285.1419,
+            329.875
+          ],
+          [
+            285.1468,
+            323.8883
+          ]
+        ],
+        "10": [
+          [
+            285.1492,
+            320.8943
+          ],
+          [
+            285.1544,
+            314.9054
+          ],
+          [
+            285.1593,
+            308.9154
+          ]
+        ],
+        "13": [
+          [
+            285.1871,
+            275.9456
+          ],
+          [
+            285.192,
+            269.9468
+          ],
+          [
+            285.1971,
+            263.9468
+          ]
+        ],
+        "15": [
+          [
+            285.2121,
+            245.9381
+          ],
+          [
+            285.2173,
+            239.9327
+          ],
+          [
+            285.2222,
+            233.9258
+          ]
+        ],
+        "16": [
+          [
+            285.2246,
+            230.922
+          ],
+          [
+            285.2298,
+            224.9132
+          ],
+          [
+            285.2347,
+            218.903
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            340.3848,
+            247.7562
+          ],
+          "near": [
+            340.3784,
+            251.222
+          ],
+          "axis": [
+            340.4126,
+            232.8639
+          ],
+          "halfWidth": 47.7474
+        },
+        "Aqua": {
+          "centre": [
+            226.8301,
+            347.0225
+          ],
+          "near": [
+            226.8309,
+            350.0097
+          ],
+          "axis": [
+            226.8265,
+            331.985
+          ],
+          "halfWidth": 31.706218
+        },
+        "exterior": [
+          96.805,
+          222.3228
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        -1.393229,
+        -3.4056075,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -8.643771e-9,
+        -0.22197971
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 489.426,
+      "raw": "5f73aa0cc06e0754acb5d426c076b7c10ec08a5d53a77516467cfd277e0fac37",
+      "png": "c56a8f6e4b96a0bc2250f7508a33ed8fc2955d7433ccc53be4078d043642c3be",
+      "plate": "c4fe47411ec78769a8dec1a99f9bec91c0a1d48369e6e578deb1ee4beebfa6e0",
+      "meter": {
+        "Oil": {
+          "dryY": 0.31084462,
+          "wetY": 0.12713697,
+          "rawContrast": 0.4194415,
+          "dE": 52.877183,
+          "dL": 22.300418,
+          "chromaPlane": 47.944633,
+          "colourFraction": 1,
+          "strongestEdge_mm": -2.5,
+          "edgeDelta": 44.124826,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.33117302,
+          "wetY": 0.16408663,
+          "rawContrast": 0.33737129,
+          "dE": 36.129186,
+          "dL": 15.940781,
+          "chromaPlane": 32.422362,
+          "colourFraction": 1,
+          "strongestEdge_mm": 2,
+          "edgeDelta": 29.633694,
+          "distinct": true
+        },
+        "exteriorY": 0.048415818,
+        "detail": {
+          "passed": 6,
+          "C": 0.98356062,
+          "dL": 70.903791,
+          "ticks": {
+            "7": {
+              "C": 0.97638491,
+              "dL": 68.78588,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.98413426,
+              "dL": 71.085782,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.9857494,
+              "dL": 71.411251,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.98521208,
+              "dL": 71.378538,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.98805217,
+              "dL": 71.933039,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.98183089,
+              "dL": 70.828254,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.60529299,
+          "dL": 34.335141,
+          "ticks": {
+            "7": {
+              "C": 0.70091531,
+              "dL": 39.265061,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.3717381,
+              "dL": 20.659309,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.82777541,
+              "dL": 49.07109,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.6657963,
+              "dL": 37.466967,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.47174187,
+              "dL": 26.214534,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.59379093,
+              "dL": 33.333886,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 2,
+          "C": 0.2488987,
+          "dL": 12.801672,
+          "ticks": {
+            "7": {
+              "C": 0.17819505,
+              "dL": 8.7842925,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.24494695,
+              "dL": 12.608006,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.29973248,
+              "dL": 15.290933,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.24304445,
+              "dL": 12.636655,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.28963183,
+              "dL": 14.792067,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.23784141,
+              "dL": 12.698077,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "day-right-stock": {
+      "tag": "day-right-stock",
+      "workLamp": false,
+      "model": {
+        "name": "Stock",
+        "active": false,
+        "oldTotal": 0,
+        "newTotal": 0,
+        "scale": 0,
+        "emitters": []
+      },
+      "sky": {
+        "azimuth": 38,
+        "elevation": 37,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.49168912,
+          0.62933338,
+          0.60181504
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "day",
+      "view": "right",
+      "roi": {
+        "7": [
+          [
+            258.3643,
+            369.3679
+          ],
+          [
+            258.3664,
+            363.3411
+          ],
+          [
+            258.3682,
+            357.3131
+          ]
+        ],
+        "9": [
+          [
+            258.3746,
+            339.221
+          ],
+          [
+            258.3765,
+            333.1874
+          ],
+          [
+            258.3786,
+            327.1527
+          ]
+        ],
+        "10": [
+          [
+            258.3798,
+            324.1348
+          ],
+          [
+            258.3817,
+            318.0978
+          ],
+          [
+            258.3838,
+            312.0597
+          ]
+        ],
+        "13": [
+          [
+            258.3951,
+            278.8253
+          ],
+          [
+            258.3972,
+            272.7784
+          ],
+          [
+            258.3994,
+            266.7301
+          ]
+        ],
+        "15": [
+          [
+            258.4055,
+            248.5769
+          ],
+          [
+            258.4076,
+            242.5231
+          ],
+          [
+            258.4097,
+            236.4679
+          ]
+        ],
+        "16": [
+          [
+            258.4106,
+            233.44
+          ],
+          [
+            258.4128,
+            227.3829
+          ],
+          [
+            258.4149,
+            221.3243
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            319.7943,
+            255.3239
+          ],
+          "near": [
+            319.7888,
+            258.9528
+          ],
+          "axis": [
+            319.8169,
+            240.09
+          ],
+          "halfWidth": 48.854202
+        },
+        "Aqua": {
+          "centre": [
+            208.8852,
+            344.6346
+          ],
+          "near": [
+            208.8869,
+            347.5883
+          ],
+          "axis": [
+            208.8765,
+            329.6805
+          ],
+          "halfWidth": 31.528573
+        },
+        "exterior": [
+          160.8646,
+          213.9696
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        1.4904385,
+        -2.5084665,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -1.0343327e-7,
+        0.82521766
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 538.789,
+      "raw": "a241f41a47f431dd34487f8d5917d15ce01d14fa9621505525d78f562c5b27aa",
+      "png": "43a2e43220c3f6827f39eae43961b69cac1e664e77cc28a23a6b5d15e9386777",
+      "plate": "30ca1af78a1d19ceae5e5f3061609e120e79fba310b178d94f57952230b35353",
+      "meter": {
+        "Oil": {
+          "dryY": 0.12169506,
+          "wetY": 0.062676673,
+          "rawContrast": 0.32010538,
+          "dE": 48.883921,
+          "dL": 13.110656,
+          "chromaPlane": 47.092977,
+          "colourFraction": 0.69863014,
+          "strongestEdge_mm": -2,
+          "edgeDelta": 46.033694,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.1480533,
+          "wetY": 0.018290812,
+          "rawContrast": 0.78008465,
+          "dE": 34.519004,
+          "dL": 34.243233,
+          "chromaPlane": 4.3546063,
+          "colourFraction": 0.042553191,
+          "strongestEdge_mm": 2,
+          "edgeDelta": 27.276928,
+          "distinct": true
+        },
+        "exteriorY": 0.092691281,
+        "detail": {
+          "passed": 6,
+          "C": 0.50175114,
+          "dL": 28.705661,
+          "ticks": {
+            "7": {
+              "C": 0.45388259,
+              "dL": 25.334399,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.3429554,
+              "dL": 19.454019,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.71245059,
+              "dL": 41.191132,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.34285175,
+              "dL": 19.440279,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.74330778,
+              "dL": 43.327767,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.41505874,
+              "dL": 23.48637,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 2,
+          "C": 0.2039819,
+          "dL": 11.735089,
+          "ticks": {
+            "7": {
+              "C": 0.16449385,
+              "dL": 9.5159559,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.1173807,
+              "dL": 6.9268913,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.4218767,
+              "dL": 23.818581,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.14284206,
+              "dL": 8.3894914,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.29055356,
+              "dL": 16.575328,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.086744534,
+              "dL": 5.1842848,
+              "distinct": false
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 0,
+          "C": 0.12332959,
+          "dL": 7.2066796,
+          "ticks": {
+            "7": {
+              "C": 0.07746648,
+              "dL": 4.5491535,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.079145391,
+              "dL": 4.6637596,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.21474062,
+              "dL": 12.428522,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.075080631,
+              "dL": 4.4880008,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.22012341,
+              "dL": 12.70783,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.07342098,
+              "dL": 4.4028119,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "day-right-arc": {
+      "tag": "day-right-arc",
+      "workLamp": false,
+      "model": {
+        "name": "Arc cartridge",
+        "active": false,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0,
+            "new": 0,
+            "gain": 0
+          },
+          "Aqua": {
+            "old": 0,
+            "new": 0,
+            "gain": 0
+          }
+        },
+        "scale": 0,
+        "oldTotal": 0,
+        "newTotal": 0,
+        "readback": 0,
+        "emitters": []
+      },
+      "sky": {
+        "azimuth": 38,
+        "elevation": 37,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.49168912,
+          0.62933338,
+          0.60181504
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "day",
+      "view": "right",
+      "roi": {
+        "7": [
+          [
+            258.3643,
+            369.3679
+          ],
+          [
+            258.3664,
+            363.3411
+          ],
+          [
+            258.3682,
+            357.3131
+          ]
+        ],
+        "9": [
+          [
+            258.3746,
+            339.221
+          ],
+          [
+            258.3765,
+            333.1874
+          ],
+          [
+            258.3786,
+            327.1527
+          ]
+        ],
+        "10": [
+          [
+            258.3798,
+            324.1348
+          ],
+          [
+            258.3817,
+            318.0978
+          ],
+          [
+            258.3838,
+            312.0597
+          ]
+        ],
+        "13": [
+          [
+            258.3951,
+            278.8253
+          ],
+          [
+            258.3972,
+            272.7784
+          ],
+          [
+            258.3994,
+            266.7301
+          ]
+        ],
+        "15": [
+          [
+            258.4055,
+            248.5769
+          ],
+          [
+            258.4076,
+            242.5231
+          ],
+          [
+            258.4097,
+            236.4679
+          ]
+        ],
+        "16": [
+          [
+            258.4106,
+            233.44
+          ],
+          [
+            258.4128,
+            227.3829
+          ],
+          [
+            258.4149,
+            221.3243
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            319.7943,
+            255.3239
+          ],
+          "near": [
+            319.7888,
+            258.9528
+          ],
+          "axis": [
+            319.8169,
+            240.09
+          ],
+          "halfWidth": 48.854202
+        },
+        "Aqua": {
+          "centre": [
+            208.8852,
+            344.6346
+          ],
+          "near": [
+            208.8869,
+            347.5883
+          ],
+          "axis": [
+            208.8765,
+            329.6805
+          ],
+          "halfWidth": 31.528573
+        },
+        "exterior": [
+          160.8646,
+          213.9696
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        1.4904385,
+        -2.5084665,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -1.0343327e-7,
+        0.82521766
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 631.084,
+      "raw": "3109fab162ee230a4d71044f360fb5fcb8c4201642781c5463b3e3f907d8640d",
+      "png": "7f27b4a4e3c63a4b12c076254908a8595422f04091f03c4285d337360eb5dac3",
+      "plate": "d14cc99f32ae11626dff7f723aeed52b54949c8973d5fb5e28d6aa3241f7b8e2",
+      "meter": {
+        "Oil": {
+          "dryY": 0.16075346,
+          "wetY": 0.054354466,
+          "rawContrast": 0.49463073,
+          "dE": 55.405484,
+          "dL": 23.140404,
+          "chromaPlane": 50.341726,
+          "colourFraction": 1,
+          "strongestEdge_mm": -2.5,
+          "edgeDelta": 45.915401,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.23192078,
+          "wetY": 0.10479606,
+          "rawContrast": 0.37754192,
+          "dE": 33.008826,
+          "dL": 16.198037,
+          "chromaPlane": 28.761193,
+          "colourFraction": 1,
+          "strongestEdge_mm": 2,
+          "edgeDelta": 28.524341,
+          "distinct": true
+        },
+        "exteriorY": 0.093000771,
+        "detail": {
+          "passed": 6,
+          "C": 0.98159217,
+          "dL": 71.482241,
+          "ticks": {
+            "7": {
+              "C": 0.9802432,
+              "dL": 70.410399,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.9811985,
+              "dL": 71.367281,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.98524059,
+              "dL": 72.371894,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.97842363,
+              "dL": 70.810648,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.98427927,
+              "dL": 72.451904,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.98016785,
+              "dL": 71.481321,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.6358519,
+          "dL": 37.795146,
+          "ticks": {
+            "7": {
+              "C": 0.76977819,
+              "dL": 44.782642,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.44196966,
+              "dL": 24.806385,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.93630648,
+              "dL": 62.38297,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.55107871,
+              "dL": 31.042367,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.69830032,
+              "dL": 40.177966,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.41767803,
+              "dL": 23.578545,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 6,
+          "C": 0.38769277,
+          "dL": 21.695933,
+          "ticks": {
+            "7": {
+              "C": 0.26961728,
+              "dL": 15.168118,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.30447313,
+              "dL": 17.098579,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.43280682,
+              "dL": 24.372147,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.37837417,
+              "dL": 21.12992,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.49759525,
+              "dL": 27.544332,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.44328997,
+              "dL": 24.862502,
+              "distinct": true
+            }
+          }
+        }
+      }
+    },
+    "night-front-stock": {
+      "tag": "night-front-stock",
+      "workLamp": true,
+      "model": {
+        "name": "Stock",
+        "active": true,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "scale": 0,
+        "emitters": [
+          "Fluids · Oil pilot strip",
+          "Fluids · Aqua pilot strip",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing"
+        ]
+      },
+      "sky": {
+        "azimuth": 119,
+        "elevation": 29,
+        "energy": 1.75,
+        "angle": 1.56,
+        "colour": [
+          0.217,
+          0.376,
+          1
+        ],
+        "source": "T0 · Moon",
+        "direction": [
+          0.76495963,
+          -0.42402405,
+          0.48480961
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "night",
+      "view": "front",
+      "roi": {
+        "7": [
+          [
+            280.8196,
+            368.9424
+          ],
+          [
+            280.8375,
+            362.7142
+          ],
+          [
+            280.8553,
+            356.4864
+          ]
+        ],
+        "9": [
+          [
+            280.9089,
+            337.804
+          ],
+          [
+            280.9267,
+            331.5767
+          ],
+          [
+            280.9444,
+            325.35
+          ]
+        ],
+        "10": [
+          [
+            280.9534,
+            322.2366
+          ],
+          [
+            280.9713,
+            316.0099
+          ],
+          [
+            280.9891,
+            309.7837
+          ]
+        ],
+        "13": [
+          [
+            281.0872,
+            275.5421
+          ],
+          [
+            281.1051,
+            269.3172
+          ],
+          [
+            281.123,
+            263.0925
+          ]
+        ],
+        "15": [
+          [
+            281.1765,
+            244.4191
+          ],
+          [
+            281.1942,
+            238.1952
+          ],
+          [
+            281.2121,
+            231.9712
+          ]
+        ],
+        "16": [
+          [
+            281.2211,
+            228.8594
+          ],
+          [
+            281.2389,
+            222.636
+          ],
+          [
+            281.2566,
+            216.4126
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            351.6714,
+            247.2318
+          ],
+          "near": [
+            351.6616,
+            250.8626
+          ],
+          "axis": [
+            351.7129,
+            231.7566
+          ],
+          "halfWidth": 48.112528
+        },
+        "Aqua": {
+          "centre": [
+            214.137,
+            348.1419
+          ],
+          "near": [
+            214.1276,
+            351.2271
+          ],
+          "axis": [
+            214.1846,
+            332.5384
+          ],
+          "halfWidth": 31.548827
+        },
+        "exterior": [
+          100.424,
+          217.052
+        ]
+      },
+      "origin": [
+        1191,
+        686
+      ],
+      "eye": [
+        0,
+        -3.4000001,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.5827959,
+        0,
+        0
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 510.791,
+      "raw": "54627d47e1cfc5c7504440f3ebcf34fa725dbd905e71b9acfa510caad9d9ab05",
+      "png": "ee9a580b817eaee368963464dcde1631754daba9d281890610cc6434a484ed30",
+      "plate": "25a827672e1830024ef49bef2bdbe6a9490f1c7f5077d3e81f0873a9c037cb3d",
+      "meter": {
+        "Oil": {
+          "dryY": 0.98359559,
+          "wetY": 0.31854189,
+          "rawContrast": 0.51074001,
+          "dE": 68.008131,
+          "dL": 21.984546,
+          "chromaPlane": 64.356706,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 66.450751,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.87583303,
+          "wetY": 0.28688618,
+          "rawContrast": 0.50652543,
+          "dE": 41.975336,
+          "dL": 19.207532,
+          "chromaPlane": 37.32291,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 42.961961,
+          "distinct": true
+        },
+        "exteriorY": 0.0053355051,
+        "detail": {
+          "passed": 6,
+          "C": 0.75905149,
+          "dL": 30.342904,
+          "ticks": {
+            "7": {
+              "C": 0.65228662,
+              "dL": 24.799106,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.72707943,
+              "dL": 28.096166,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.88660444,
+              "dL": 37.560611,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.67308499,
+              "dL": 25.821193,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.87341051,
+              "dL": 36.759232,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.74184294,
+              "dL": 29.021116,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 5,
+          "C": 0.32573172,
+          "dL": 12.434076,
+          "ticks": {
+            "7": {
+              "C": 0.12652551,
+              "dL": 4.9880893,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.2818108,
+              "dL": 10.789503,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.656004,
+              "dL": 25.177999,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.28601977,
+              "dL": 10.962277,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.30960211,
+              "dL": 11.450007,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.29442811,
+              "dL": 11.236579,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 1,
+          "C": 0.19150191,
+          "dL": 7.3459402,
+          "ticks": {
+            "7": {
+              "C": 0.13159724,
+              "dL": 5.0556719,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.18314839,
+              "dL": 7.103246,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.37523634,
+              "dL": 14.270539,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.13772447,
+              "dL": 5.4297328,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.12811418,
+              "dL": 4.6974931,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.19319084,
+              "dL": 7.5189589,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "night-front-arc": {
+      "tag": "night-front-arc",
+      "workLamp": true,
+      "model": {
+        "name": "Arc cartridge",
+        "active": true,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0.022025223,
+            "new": 0.02085489,
+            "gain": 1.1709977
+          },
+          "Aqua": {
+            "old": 0.011525724,
+            "new": 0.010913293,
+            "gain": 1.0302045
+          }
+        },
+        "scale": 0.001782764,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "readback": 0.033550946,
+        "emitters": [
+          "Fluids · Rule",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing",
+          "Fluids · Oil arc",
+          "Fluids · Aqua arc"
+        ]
+      },
+      "sky": {
+        "azimuth": 119,
+        "elevation": 29,
+        "energy": 1.75,
+        "angle": 1.56,
+        "colour": [
+          0.217,
+          0.376,
+          1
+        ],
+        "source": "T0 · Moon",
+        "direction": [
+          0.76495963,
+          -0.42402405,
+          0.48480961
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "night",
+      "view": "front",
+      "roi": {
+        "7": [
+          [
+            280.8196,
+            368.9424
+          ],
+          [
+            280.8375,
+            362.7142
+          ],
+          [
+            280.8553,
+            356.4864
+          ]
+        ],
+        "9": [
+          [
+            280.9089,
+            337.804
+          ],
+          [
+            280.9267,
+            331.5767
+          ],
+          [
+            280.9444,
+            325.35
+          ]
+        ],
+        "10": [
+          [
+            280.9534,
+            322.2366
+          ],
+          [
+            280.9713,
+            316.0099
+          ],
+          [
+            280.9891,
+            309.7837
+          ]
+        ],
+        "13": [
+          [
+            281.0872,
+            275.5421
+          ],
+          [
+            281.1051,
+            269.3172
+          ],
+          [
+            281.123,
+            263.0925
+          ]
+        ],
+        "15": [
+          [
+            281.1765,
+            244.4191
+          ],
+          [
+            281.1942,
+            238.1952
+          ],
+          [
+            281.2121,
+            231.9712
+          ]
+        ],
+        "16": [
+          [
+            281.2211,
+            228.8594
+          ],
+          [
+            281.2389,
+            222.636
+          ],
+          [
+            281.2566,
+            216.4126
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            351.6714,
+            247.2318
+          ],
+          "near": [
+            351.6616,
+            250.8626
+          ],
+          "axis": [
+            351.7129,
+            231.7566
+          ],
+          "halfWidth": 48.112528
+        },
+        "Aqua": {
+          "centre": [
+            214.137,
+            348.1419
+          ],
+          "near": [
+            214.1276,
+            351.2271
+          ],
+          "axis": [
+            214.1846,
+            332.5384
+          ],
+          "halfWidth": 31.548827
+        },
+        "exterior": [
+          100.424,
+          217.052
+        ]
+      },
+      "origin": [
+        1191,
+        686
+      ],
+      "eye": [
+        0,
+        -3.4000001,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.5827959,
+        0,
+        0
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 488.684,
+      "raw": "6e301196b165a2e4ab60774551391a10bdfb92607ca11079805cc5dceffd9091",
+      "png": "7bfc724c0b03045f93c880d18f41981310d8ce8de98d1b0104b94d8ecf0be9c8",
+      "plate": "6001edf0d7ef7119a4dd5730bf625a9aee61649333f8b102c109fd233b6c8cc8",
+      "meter": {
+        "Oil": {
+          "dryY": 0.59527802,
+          "wetY": 0.35758687,
+          "rawContrast": 0.24944896,
+          "dE": 61.078348,
+          "dL": 13.184672,
+          "chromaPlane": 59.638319,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 60.161723,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.72598817,
+          "wetY": 0.38571829,
+          "rawContrast": 0.30607889,
+          "dE": 34.944088,
+          "dL": 11.293836,
+          "chromaPlane": 33.068695,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 37.159909,
+          "distinct": true
+        },
+        "exteriorY": 0.005628226,
+        "detail": {
+          "passed": 6,
+          "C": 0.99608646,
+          "dL": 62.775189,
+          "ticks": {
+            "7": {
+              "C": 0.99606648,
+              "dL": 62.6015,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.99612368,
+              "dL": 62.52318,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.99621098,
+              "dL": 62.814418,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.99651543,
+              "dL": 62.795945,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.99706201,
+              "dL": 63.344606,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.99454018,
+              "dL": 62.571482,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.63471263,
+          "dL": 32.969231,
+          "ticks": {
+            "7": {
+              "C": 0.40069814,
+              "dL": 19.54403,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.68137803,
+              "dL": 33.762582,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.97487274,
+              "dL": 59.726346,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.61401534,
+              "dL": 30.098929,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.54641795,
+              "dL": 25.788097,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.59089362,
+              "dL": 28.895404,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 6,
+          "C": 0.44577629,
+          "dL": 21.548245,
+          "ticks": {
+            "7": {
+              "C": 0.40039616,
+              "dL": 18.999991,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.53637786,
+              "dL": 26.091122,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.71223547,
+              "dL": 35.399994,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.27760222,
+              "dL": 13.749433,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.31971458,
+              "dL": 14.518803,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.42833147,
+              "dL": 20.530129,
+              "distinct": true
+            }
+          }
+        }
+      }
+    },
+    "night-left-stock": {
+      "tag": "night-left-stock",
+      "workLamp": true,
+      "model": {
+        "name": "Stock",
+        "active": true,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "scale": 0,
+        "emitters": [
+          "Fluids · Oil pilot strip",
+          "Fluids · Aqua pilot strip",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing"
+        ]
+      },
+      "sky": {
+        "azimuth": 119,
+        "elevation": 29,
+        "energy": 1.75,
+        "angle": 1.56,
+        "colour": [
+          0.217,
+          0.376,
+          1
+        ],
+        "source": "T0 · Moon",
+        "direction": [
+          0.76495963,
+          -0.42402405,
+          0.48480961
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "night",
+      "view": "left",
+      "roi": {
+        "7": [
+          [
+            285.1117,
+            365.7681
+          ],
+          [
+            285.1169,
+            359.7891
+          ],
+          [
+            285.1218,
+            353.809
+          ]
+        ],
+        "9": [
+          [
+            285.1367,
+            335.8606
+          ],
+          [
+            285.1419,
+            329.875
+          ],
+          [
+            285.1468,
+            323.8883
+          ]
+        ],
+        "10": [
+          [
+            285.1492,
+            320.8943
+          ],
+          [
+            285.1544,
+            314.9054
+          ],
+          [
+            285.1593,
+            308.9154
+          ]
+        ],
+        "13": [
+          [
+            285.1871,
+            275.9456
+          ],
+          [
+            285.192,
+            269.9468
+          ],
+          [
+            285.1971,
+            263.9468
+          ]
+        ],
+        "15": [
+          [
+            285.2121,
+            245.9381
+          ],
+          [
+            285.2173,
+            239.9327
+          ],
+          [
+            285.2222,
+            233.9258
+          ]
+        ],
+        "16": [
+          [
+            285.2246,
+            230.922
+          ],
+          [
+            285.2298,
+            224.9132
+          ],
+          [
+            285.2347,
+            218.903
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            340.3848,
+            247.7562
+          ],
+          "near": [
+            340.3784,
+            251.222
+          ],
+          "axis": [
+            340.4126,
+            232.8639
+          ],
+          "halfWidth": 47.7474
+        },
+        "Aqua": {
+          "centre": [
+            226.8301,
+            347.0225
+          ],
+          "near": [
+            226.8309,
+            350.0097
+          ],
+          "axis": [
+            226.8265,
+            331.985
+          ],
+          "halfWidth": 31.706218
+        },
+        "exterior": [
+          96.805,
+          222.3228
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        -1.393229,
+        -3.4056075,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -8.643771e-9,
+        -0.22197971
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 469.002,
+      "raw": "1e016cec4e75dcc9720cc59d191d886d6903cc5da13cef20ee36707e663a60d9",
+      "png": "394e2f5d5e790ca153f451d8267d5f53b8f147d14441e8ecac1dbd913572bfe6",
+      "plate": "a6a698ae2ff41351d78115dcb6582f85762810b0d28b130f8b7fa8e7759a043e",
+      "meter": {
+        "Oil": {
+          "dryY": 0.49623668,
+          "wetY": 0.047611029,
+          "rawContrast": 0.82491044,
+          "dE": 52.024692,
+          "dL": 37.555056,
+          "chromaPlane": 36.002588,
+          "colourFraction": 0.47222222,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 50.133157,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.12399653,
+          "wetY": 0.0047393747,
+          "rawContrast": 0.92637059,
+          "dE": 41.858108,
+          "dL": 37.497412,
+          "chromaPlane": 18.602292,
+          "colourFraction": 0,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 41.268136,
+          "distinct": true
+        },
+        "exteriorY": 0.0063595759,
+        "detail": {
+          "passed": 6,
+          "C": 0.68744764,
+          "dL": 27.677591,
+          "ticks": {
+            "7": {
+              "C": 0.58663153,
+              "dL": 21.942644,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.60101745,
+              "dL": 22.98911,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.87971564,
+              "dL": 37.187326,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.63285401,
+              "dL": 24.28882,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.88738748,
+              "dL": 39.041424,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.53707976,
+              "dL": 20.616224,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 4,
+          "C": 0.30831292,
+          "dL": 11.829257,
+          "ticks": {
+            "7": {
+              "C": 0.24737157,
+              "dL": 9.4463079,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.19117056,
+              "dL": 7.4463965,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.51376114,
+              "dL": 19.472089,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.33052979,
+              "dL": 12.557073,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.28576044,
+              "dL": 11.177763,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.281284,
+              "dL": 10.875914,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 0,
+          "C": 0.073056612,
+          "dL": 3.2721744,
+          "ticks": {
+            "7": {
+              "C": -0.007048651,
+              "dL": -0.3117663,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.080079536,
+              "dL": 3.5964109,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.10378655,
+              "dL": 4.6232077,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.076866916,
+              "dL": 3.4068807,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.10563138,
+              "dL": 4.7703167,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.07902394,
+              "dL": 3.5479967,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "night-left-arc": {
+      "tag": "night-left-arc",
+      "workLamp": true,
+      "model": {
+        "name": "Arc cartridge",
+        "active": true,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0.022025223,
+            "new": 0.02085489,
+            "gain": 1.1709977
+          },
+          "Aqua": {
+            "old": 0.011525724,
+            "new": 0.010913293,
+            "gain": 1.0302045
+          }
+        },
+        "scale": 0.001782764,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "readback": 0.033550946,
+        "emitters": [
+          "Fluids · Rule",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing",
+          "Fluids · Oil arc",
+          "Fluids · Aqua arc"
+        ]
+      },
+      "sky": {
+        "azimuth": 119,
+        "elevation": 29,
+        "energy": 1.75,
+        "angle": 1.56,
+        "colour": [
+          0.217,
+          0.376,
+          1
+        ],
+        "source": "T0 · Moon",
+        "direction": [
+          0.76495963,
+          -0.42402405,
+          0.48480961
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "night",
+      "view": "left",
+      "roi": {
+        "7": [
+          [
+            285.1117,
+            365.7681
+          ],
+          [
+            285.1169,
+            359.7891
+          ],
+          [
+            285.1218,
+            353.809
+          ]
+        ],
+        "9": [
+          [
+            285.1367,
+            335.8606
+          ],
+          [
+            285.1419,
+            329.875
+          ],
+          [
+            285.1468,
+            323.8883
+          ]
+        ],
+        "10": [
+          [
+            285.1492,
+            320.8943
+          ],
+          [
+            285.1544,
+            314.9054
+          ],
+          [
+            285.1593,
+            308.9154
+          ]
+        ],
+        "13": [
+          [
+            285.1871,
+            275.9456
+          ],
+          [
+            285.192,
+            269.9468
+          ],
+          [
+            285.1971,
+            263.9468
+          ]
+        ],
+        "15": [
+          [
+            285.2121,
+            245.9381
+          ],
+          [
+            285.2173,
+            239.9327
+          ],
+          [
+            285.2222,
+            233.9258
+          ]
+        ],
+        "16": [
+          [
+            285.2246,
+            230.922
+          ],
+          [
+            285.2298,
+            224.9132
+          ],
+          [
+            285.2347,
+            218.903
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            340.3848,
+            247.7562
+          ],
+          "near": [
+            340.3784,
+            251.222
+          ],
+          "axis": [
+            340.4126,
+            232.8639
+          ],
+          "halfWidth": 47.7474
+        },
+        "Aqua": {
+          "centre": [
+            226.8301,
+            347.0225
+          ],
+          "near": [
+            226.8309,
+            350.0097
+          ],
+          "axis": [
+            226.8265,
+            331.985
+          ],
+          "halfWidth": 31.706218
+        },
+        "exterior": [
+          96.805,
+          222.3228
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        -1.393229,
+        -3.4056075,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -8.643771e-9,
+        -0.22197971
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 390.772,
+      "raw": "3be74b6330dac684fd9ede0e71274f3d445ff23bab240219be4e75facfadce9f",
+      "png": "758313c2167dc6e048a1ecad275f993e6fa0a7e08fbfdefb89139afd05c62394",
+      "plate": "ed65ded64c95f1de4035bc8942929c5f95e2ca5f5037c826ddc63815d23f3ae3",
+      "meter": {
+        "Oil": {
+          "dryY": 0.41751751,
+          "wetY": 0.1909209,
+          "rawContrast": 0.37242326,
+          "dE": 61.602131,
+          "dL": 17.475305,
+          "chromaPlane": 59.071451,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0,
+          "edgeDelta": 57.666939,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.53120479,
+          "wetY": 0.24517759,
+          "rawContrast": 0.36841021,
+          "dE": 41.633896,
+          "dL": 14.58176,
+          "chromaPlane": 38.996841,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 41.968108,
+          "distinct": true
+        },
+        "exteriorY": 0.0064822762,
+        "detail": {
+          "passed": 6,
+          "C": 0.9941143,
+          "dL": 63.000929,
+          "ticks": {
+            "7": {
+              "C": 0.99227841,
+              "dL": 62.161902,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.9955148,
+              "dL": 63.128444,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.99578946,
+              "dL": 63.034698,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.99355289,
+              "dL": 62.844591,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.99568444,
+              "dL": 64.327941,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.99186579,
+              "dL": 62.508001,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.65221868,
+          "dL": 33.080399,
+          "ticks": {
+            "7": {
+              "C": 0.71998257,
+              "dL": 35.99083,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.43150528,
+              "dL": 21.076525,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.8752489,
+              "dL": 47.440689,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.73907052,
+              "dL": 37.355011,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.51385307,
+              "dL": 25.34645,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.63365174,
+              "dL": 31.272891,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 0,
+          "C": 0.16630037,
+          "dL": 8.6401508,
+          "ticks": {
+            "7": {
+              "C": 0.083052646,
+              "dL": 4.3723447,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.15692449,
+              "dL": 8.3515675,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.19020836,
+              "dL": 10.004775,
+              "distinct": false
+            },
+            "13": {
+              "C": 0.18067872,
+              "dL": 9.3080096,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.2093219,
+              "dL": 10.651768,
+              "distinct": false
+            },
+            "16": {
+              "C": 0.17761611,
+              "dL": 9.1524392,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "night-right-stock": {
+      "tag": "night-right-stock",
+      "workLamp": true,
+      "model": {
+        "name": "Stock",
+        "active": true,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "scale": 0,
+        "emitters": [
+          "Fluids · Oil pilot strip",
+          "Fluids · Aqua pilot strip",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing"
+        ]
+      },
+      "sky": {
+        "azimuth": 119,
+        "elevation": 29,
+        "energy": 1.75,
+        "angle": 1.56,
+        "colour": [
+          0.217,
+          0.376,
+          1
+        ],
+        "source": "T0 · Moon",
+        "direction": [
+          0.76495963,
+          -0.42402405,
+          0.48480961
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "night",
+      "view": "right",
+      "roi": {
+        "7": [
+          [
+            258.3643,
+            369.3679
+          ],
+          [
+            258.3664,
+            363.3411
+          ],
+          [
+            258.3682,
+            357.3131
+          ]
+        ],
+        "9": [
+          [
+            258.3746,
+            339.221
+          ],
+          [
+            258.3765,
+            333.1874
+          ],
+          [
+            258.3786,
+            327.1527
+          ]
+        ],
+        "10": [
+          [
+            258.3798,
+            324.1348
+          ],
+          [
+            258.3817,
+            318.0978
+          ],
+          [
+            258.3838,
+            312.0597
+          ]
+        ],
+        "13": [
+          [
+            258.3951,
+            278.8253
+          ],
+          [
+            258.3972,
+            272.7784
+          ],
+          [
+            258.3994,
+            266.7301
+          ]
+        ],
+        "15": [
+          [
+            258.4055,
+            248.5769
+          ],
+          [
+            258.4076,
+            242.5231
+          ],
+          [
+            258.4097,
+            236.4679
+          ]
+        ],
+        "16": [
+          [
+            258.4106,
+            233.44
+          ],
+          [
+            258.4128,
+            227.3829
+          ],
+          [
+            258.4149,
+            221.3243
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            319.7943,
+            255.3239
+          ],
+          "near": [
+            319.7888,
+            258.9528
+          ],
+          "axis": [
+            319.8169,
+            240.09
+          ],
+          "halfWidth": 48.854202
+        },
+        "Aqua": {
+          "centre": [
+            208.8852,
+            344.6346
+          ],
+          "near": [
+            208.8869,
+            347.5883
+          ],
+          "axis": [
+            208.8765,
+            329.6805
+          ],
+          "halfWidth": 31.528573
+        },
+        "exterior": [
+          160.8646,
+          213.9696
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        1.4904385,
+        -2.5084665,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -1.0343327e-7,
+        0.82521766
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 472.09,
+      "raw": "c57c86841bdd8e4e3a99bddd7988c9abd6142645e6c17d911047c7f812b702ce",
+      "png": "e44693173fe32058fff0acdc4ba18cdfb644ee27af7f2bb2fc37f88643704ed7",
+      "plate": "b067a8620721ffe9ec5ca7cf57743cfd4063926e736ac4734cd3488fc129d5aa",
+      "meter": {
+        "Oil": {
+          "dryY": 0.14806891,
+          "wetY": 0.08830477,
+          "rawContrast": 0.25283753,
+          "dE": 46.683725,
+          "dL": 11.753253,
+          "chromaPlane": 45.179987,
+          "colourFraction": 0.69863014,
+          "strongestEdge_mm": -3,
+          "edgeDelta": 46.351216,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.05603041,
+          "wetY": 0.0067773356,
+          "rawContrast": 0.7841879,
+          "dE": 24.769175,
+          "dL": 23.844833,
+          "chromaPlane": 6.7034305,
+          "colourFraction": 0,
+          "strongestEdge_mm": 1,
+          "edgeDelta": 25.539277,
+          "distinct": true
+        },
+        "exteriorY": 0.0064619486,
+        "detail": {
+          "passed": 6,
+          "C": 0.7444863,
+          "dL": 29.882056,
+          "ticks": {
+            "7": {
+              "C": 0.68358282,
+              "dL": 25.754573,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.66026791,
+              "dL": 25.178898,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.89555924,
+              "dL": 37.920233,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.61810183,
+              "dL": 23.375531,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.921133,
+              "dL": 40.53863,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.688273,
+              "dL": 26.524471,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 3,
+          "C": 0.32137322,
+          "dL": 12.221991,
+          "ticks": {
+            "7": {
+              "C": 0.23541089,
+              "dL": 8.5844563,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.22704546,
+              "dL": 8.7407904,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.62481998,
+              "dL": 23.713101,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.27794416,
+              "dL": 10.617714,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.40608337,
+              "dL": 15.509103,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.15693546,
+              "dL": 6.1667816,
+              "distinct": false
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 2,
+          "C": 0.17716847,
+          "dL": 6.8261427,
+          "ticks": {
+            "7": {
+              "C": 0.055427835,
+              "dL": 2.0832431,
+              "distinct": false
+            },
+            "9": {
+              "C": 0.13447469,
+              "dL": 5.131424,
+              "distinct": false
+            },
+            "10": {
+              "C": 0.26880468,
+              "dL": 10.291517,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.13460151,
+              "dL": 5.2936376,
+              "distinct": false
+            },
+            "15": {
+              "C": 0.33321802,
+              "dL": 12.76483,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.13648412,
+              "dL": 5.392204,
+              "distinct": false
+            }
+          }
+        }
+      }
+    },
+    "night-right-arc": {
+      "tag": "night-right-arc",
+      "workLamp": true,
+      "model": {
+        "name": "Arc cartridge",
+        "active": true,
+        "redAreaRadiance": {
+          "Oil": {
+            "old": 0.022025223,
+            "new": 0.02085489,
+            "gain": 1.1709977
+          },
+          "Aqua": {
+            "old": 0.011525724,
+            "new": 0.010913293,
+            "gain": 1.0302045
+          }
+        },
+        "scale": 0.001782764,
+        "oldTotal": 0.033550946,
+        "newTotal": 0.033550946,
+        "readback": 0.033550946,
+        "emitters": [
+          "Fluids · Rule",
+          "Fluids · Pilot button",
+          "Fluids · Warning backing",
+          "Fluids · Oil arc",
+          "Fluids · Aqua arc"
+        ]
+      },
+      "sky": {
+        "azimuth": 119,
+        "elevation": 29,
+        "energy": 1.75,
+        "angle": 1.56,
+        "colour": [
+          0.217,
+          0.376,
+          1
+        ],
+        "source": "T0 · Moon",
+        "direction": [
+          0.76495963,
+          -0.42402405,
+          0.48480961
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "mood": "night",
+      "view": "right",
+      "roi": {
+        "7": [
+          [
+            258.3643,
+            369.3679
+          ],
+          [
+            258.3664,
+            363.3411
+          ],
+          [
+            258.3682,
+            357.3131
+          ]
+        ],
+        "9": [
+          [
+            258.3746,
+            339.221
+          ],
+          [
+            258.3765,
+            333.1874
+          ],
+          [
+            258.3786,
+            327.1527
+          ]
+        ],
+        "10": [
+          [
+            258.3798,
+            324.1348
+          ],
+          [
+            258.3817,
+            318.0978
+          ],
+          [
+            258.3838,
+            312.0597
+          ]
+        ],
+        "13": [
+          [
+            258.3951,
+            278.8253
+          ],
+          [
+            258.3972,
+            272.7784
+          ],
+          [
+            258.3994,
+            266.7301
+          ]
+        ],
+        "15": [
+          [
+            258.4055,
+            248.5769
+          ],
+          [
+            258.4076,
+            242.5231
+          ],
+          [
+            258.4097,
+            236.4679
+          ]
+        ],
+        "16": [
+          [
+            258.4106,
+            233.44
+          ],
+          [
+            258.4128,
+            227.3829
+          ],
+          [
+            258.4149,
+            221.3243
+          ]
+        ],
+        "Oil": {
+          "centre": [
+            319.7943,
+            255.3239
+          ],
+          "near": [
+            319.7888,
+            258.9528
+          ],
+          "axis": [
+            319.8169,
+            240.09
+          ],
+          "halfWidth": 48.854202
+        },
+        "Aqua": {
+          "centre": [
+            208.8852,
+            344.6346
+          ],
+          "near": [
+            208.8869,
+            347.5883
+          ],
+          "axis": [
+            208.8765,
+            329.6805
+          ],
+          "halfWidth": 31.528573
+        },
+        "exterior": [
+          160.8646,
+          213.9696
+        ]
+      },
+      "origin": [
+        2320,
+        1136
+      ],
+      "eye": [
+        1.4904385,
+        -2.5084665,
+        1.64
+      ],
+      "lens": 32,
+      "rotation": [
+        1.486559,
+        -1.0343327e-7,
+        0.82521766
+      ],
+      "gate": [
+        5120,
+        2880
+      ],
+      "wallIncludingQueue": 659.134,
+      "raw": "980ef51afa613e417424fba3ab276b98addf673748b9caa6aa2bf9f173f7eff5",
+      "png": "268838f7e38aabdc81c6d8f7a86cbc4402b1f465fe1d372550512c7829c917d3",
+      "plate": "bc949b237210140567a637da346266bc930fe80cea45b28298d823089b48de3b",
+      "meter": {
+        "Oil": {
+          "dryY": 0.41026974,
+          "wetY": 0.18626115,
+          "rawContrast": 0.37551885,
+          "dE": 63.704642,
+          "dL": 18.668967,
+          "chromaPlane": 60.907726,
+          "colourFraction": 1,
+          "strongestEdge_mm": 0.5,
+          "edgeDelta": 59.420737,
+          "distinct": true
+        },
+        "Aqua": {
+          "dryY": 0.48333906,
+          "wetY": 0.24428112,
+          "rawContrast": 0.3285477,
+          "dE": 40.397705,
+          "dL": 13.827417,
+          "chromaPlane": 37.957569,
+          "colourFraction": 1,
+          "strongestEdge_mm": 1.5,
+          "edgeDelta": 40.605354,
+          "distinct": true
+        },
+        "exteriorY": 0.0072194222,
+        "detail": {
+          "passed": 6,
+          "C": 0.99507729,
+          "dL": 62.595805,
+          "ticks": {
+            "7": {
+              "C": 0.99468383,
+              "dL": 62.05138,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.99439462,
+              "dL": 62.658228,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.99701027,
+              "dL": 62.962508,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.99427214,
+              "dL": 62.362206,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.99614117,
+              "dL": 63.111279,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.99396172,
+              "dL": 62.42923,
+              "distinct": true
+            }
+          }
+        },
+        "gate1600": {
+          "passed": 6,
+          "C": 0.68282978,
+          "dL": 35.972308,
+          "ticks": {
+            "7": {
+              "C": 0.82439438,
+              "dL": 42.240247,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.48577196,
+              "dL": 23.662017,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.97196137,
+              "dL": 59.391429,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.63009348,
+              "dL": 30.940545,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.76992543,
+              "dL": 39.363764,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.41483207,
+              "dL": 20.235845,
+              "distinct": true
+            }
+          }
+        },
+        "gate1024": {
+          "passed": 6,
+          "C": 0.40729603,
+          "dL": 19.624078,
+          "ticks": {
+            "7": {
+              "C": 0.28340289,
+              "dL": 13.633218,
+              "distinct": true
+            },
+            "9": {
+              "C": 0.3106158,
+              "dL": 14.876393,
+              "distinct": true
+            },
+            "10": {
+              "C": 0.43799869,
+              "dL": 21.367486,
+              "distinct": true
+            },
+            "13": {
+              "C": 0.39541569,
+              "dL": 18.950653,
+              "distinct": true
+            },
+            "15": {
+              "C": 0.52849421,
+              "dL": 25.251852,
+              "distinct": true
+            },
+            "16": {
+              "C": 0.48784893,
+              "dL": 23.664865,
+              "distinct": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

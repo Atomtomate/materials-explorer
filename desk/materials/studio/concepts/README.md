@@ -1,6 +1,6 @@
 # Concepts library
 
-[Browse by need](index.html) · [Explorer studies](index.html#collection=studies) · [Worked examples](../../../../examples/constellate/index.html)
+[Browse by need](index.html) · [Light in matter](transport/index.html) · [Explorer studies](index.html#collection=studies) · [Worked examples](../../../../examples/constellate/index.html)
 
 Start with a change you can describe. If a handle looks like it is floating, search for [floating](index.html#q=floating), compare the hanging and lifted grip, then follow **Lift the drawer pull** to see how its shadow moves. If the problem is a bright streak, follow **Specular reflection** from the cabinet example. Both routes use the same records.
 
@@ -33,8 +33,23 @@ Start with [paper](index.html#q=paper), [leather](index.html#q=leather) or [atta
 | [Backlit paper](index.html#q=backlit+paper) or [torn paper fibres](index.html#q=torn+paper+fibres) | Test transmission at fixed geometry. Inspect the longest strands against the shadow below the cut. |
 | [Leather grain looks like scales](index.html#q=Leather+grain+looks+like+scales) | Separate pore detail from larger creases. Compare the same curved return with two finishes. |
 | [Leather attached to a panel](index.html#q=leather+attached+to+a+panel) | Follow the skin around the support and under the edge. A continuous highlight can hide a folded face. For rigid hardware compare the [drawer pull](index.html#q=The+handle+casts+no+shadow.). |
+| [Enamel over engraved silver](index.html#q=enamel+over+engraved+silver) or [cobalt glass over machined silver](index.html#q=cobalt+glass+over+machined+silver) | Compare a coating with separate enamel. Look for silver glints beneath the reflection below 40. The sliding rule also changes finish. |
+| [Tint on a glass surface](index.html#q=tint+on+a+glass+surface) or [blue glass on the star band](index.html#q=blue+glass+on+the+star+band) | Move the tint into the glass. Check that the reflected window stays pale as the edge turns navy. |
 
 An agent can send `{"concepts":{"task":"How do I attach leather to a panel?"}}` or `{"concepts":{"q":"paper"}}` to `catalog`. Read each returned `checks` entry for the direction, inspection and local comparison images. When it includes `evidence`, pass **that value** as the next `catalog` input. This retrieves just the relevant experiment, including rejected trials. The initial request needs no study name or ID. [Illustrated progress](../scenes/studies/atlas/progress.html) shows those decisions together.
+
+## Light in matter
+
+On an optical detail query, follow `research.field` to the principal application in the [Tide Gate](../scenes/tide_gate/index.html). The `research.fieldStudies` array lists each relevant case with its ID, link, short title and observation to check. A meniscus in a gauge may lead to refraction and bulk absorption. Both records also link to [the working fluids](../scenes/tide_gate/index.html#study=fluids). Compare a [sunlit shelf](../scenes/tide_gate/index.html#detail=shallows) before treating a bright ripple as a change in water colour. A copy without the field reader omits these optional links.
+
+[Fourteen optical studies](transport/index.html#view=table) have a controlled pair, a measurement, sources, limitations and a proposed experiment. Open a concept, drag the divider and follow its study link for the full images. The [bench notes](transport/README.md) give the sample counts, units and reproduction commands. [Open experiments](transport/index.html#view=next) separates untested ideas from observations. The [Tide Gate ledger](../scenes/tide_gate/LEDGER.md) tracks which questions have also been tried together in a harbour.
+
+| Visible problem | Separate these effects |
+| --- | --- |
+| [A gap closes between two distant markers](index.html#concept=airlight) | [Direct loss](transport/index.html#study=extinction), [light added along the path](transport/index.html#study=airlight) and [scattering direction](transport/index.html#study=phase) |
+| [Sparks in a shaft of daylight](index.html#concept=dust) | [Resolvable flecks](transport/index.html#study=dust), [condensed droplets](transport/index.html#study=condensation) and [cloud self-shadow](transport/index.html#study=clouds) |
+| [The edge of thick glass looks dark](index.html#concept=absorption) | [Bulk tint](transport/index.html#study=absorption), [angle and index](transport/index.html#study=transmission), [rough interfaces](transport/index.html#study=frost) and [a long water path](transport/index.html#study=water) |
+| [A glowing bead seems painted on](index.html#concept=emission) | [Received light](transport/index.html#study=emission), [bloom](transport/index.html#study=bloom), [prompt response](transport/index.html#study=fluorescence) and [persistence](transport/index.html#study=afterglow) |
 
 ## What the comparisons show
 
@@ -88,7 +103,9 @@ Use `concepts` alone at the top level of `catalog`. These requests also work wit
 
 | Inside `concepts` | What the model receives |
 | --- | --- |
-| `{}` | Index with six needs, collection names, concept IDs and resource URIs |
+| `{}` | Index with seven needs, collection names, concept IDs and resource URIs |
+| `{"collection":"transport"}` | All light-in-matter studies in bench order |
+| `{"id":"dust"}` | One comparison, the research brief, observations, limits, next test and references in `research` |
 | `{"group":"surface","collection":"rally"}` | Browse one need within a collection, in source order |
 | `{"q":"gauge.roughness"}` | The same search as the viewer, including suggestions for descriptions |
 | `{"task":"Show steam without losing a small reading"}` | Up to four relevant techniques, reasons, a combined direction and checks |
@@ -99,7 +116,7 @@ Pick one of `q`, `task`, `id` and `ids`. Apply `group`, `collection` or `limit` 
 
 The viewer and `q` try a word search first, except for explicit exclusions and material studies with more relevant evidence than incidental mentions in captions. If there are no word matches, the shared [matcher](matcher.js) ranks up to four suggestions. These results have `suggested: true` and each item lists its `matched` cues. Use `task` to go straight to ranking and get a combined plan. Either route can return `checks` with a study link, an observation to make and the IDs of the relevant returned methods. Each `href` starts from `desk/materials/studio`.
 
-For the two finish trials above, each matching check also includes a `comparison` object with `id`, `subject`, `labels` and `images`. The two image paths are relative to Studio and follow the label order. Name the lamp’s blue star band or the globe’s numbered scale to get the corresponding trial.
+For the finish and material trials above, each matching check also includes a `comparison` object with `id`, `subject`, `labels` and `images`. The two image paths are relative to Studio and follow the label order. Describe the lamp’s blue star band or the globe’s scale as flat for the roughness test. Specify the layers for the silver or glass tint comparisons.
 
 The matcher uses English cues and common exclusions. Check the shortlist against the brief and use exact IDs when needed. If the cues miss, browse by need. An unmatched task returns no plan.
 

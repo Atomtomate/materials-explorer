@@ -1,0 +1,482 @@
+{
+  "version": "5.2.6 LTS",
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "width": 576,
+  "samples": 48,
+  "source": {
+    "module": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "study": "5e73cbf9301f6e55949ccee3782333c479ae2513ba0cf905ae2ed2700d024918"
+  },
+  "sites": {
+    "near": {
+      "mm": [
+        -174,
+        121,
+        0
+      ],
+      "pixel": [
+        214.13615227,
+        293.42403603
+      ],
+      "radius": 8.64
+    },
+    "far": {
+      "mm": [
+        -224,
+        121,
+        0
+      ],
+      "pixel": [
+        176.93675423,
+        292.18151665
+      ],
+      "radius": 8.64
+    },
+    "sky": {
+      "mm": [
+        168,
+        0,
+        0
+      ],
+      "pixel": [
+        463.97083282,
+        292.25816345
+      ],
+      "radius": 8.64
+    },
+    "gap": {
+      "mm": [
+        90,
+        0,
+        43
+      ],
+      "pixel": [
+        407.45547867,
+        260.06592178
+      ],
+      "radius": 8.64
+    }
+  },
+  "dawn": {
+    "seed": 171,
+    "rows": {
+      "near": {
+        "pixels": 234,
+        "off": [
+          0.15422939,
+          0.22715553,
+          0.27000923
+        ],
+        "on": [
+          0.17291418,
+          0.38039601,
+          0.47787237
+        ],
+        "delta": [
+          0.0186848,
+          0.15324048,
+          0.20786313
+        ],
+        "deltaY": 0.12857769,
+        "bluePixelP10P50P90": [
+          0.17308739,
+          0.20674968,
+          0.24745542
+        ],
+        "bluePixelsIncreased": 234,
+        "centreF": 0.03870546,
+        "idealRear": [
+          0.01550154,
+          0.13744154,
+          0.18888264
+        ]
+      },
+      "far": {
+        "pixels": 235,
+        "off": [
+          0.15221021,
+          0.22455899,
+          0.27072982
+        ],
+        "on": [
+          0.16196975,
+          0.30063142,
+          0.3724915
+        ],
+        "delta": [
+          0.00975954,
+          0.07607243,
+          0.10176168
+        ],
+        "deltaY": 0.06382908,
+        "bluePixelP10P50P90": [
+          0.08511829,
+          0.10135913,
+          0.11700454
+        ],
+        "bluePixelsIncreased": 235,
+        "centreF": 0.01803625,
+        "idealRear": [
+          0.00722352,
+          0.06404602,
+          0.08801692
+        ]
+      },
+      "sky": {
+        "pixels": 235,
+        "off": [
+          0.17000005,
+          0.30000013,
+          0.55999994
+        ],
+        "on": [
+          0.17000005,
+          0.30000013,
+          0.55999994
+        ],
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "deltaY": 0
+      },
+      "gap": {
+        "pixels": 234,
+        "off": [
+          0.17000005,
+          0.30000013,
+          0.55999994
+        ],
+        "on": [
+          0.17000005,
+          0.30000013,
+          0.55999994
+        ],
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "deltaY": 0
+      }
+    },
+    "blueRatio": 2.04264652
+  },
+  "rearSweep": [
+    {
+      "gapMm": 25,
+      "near": {
+        "F": 0.0069269,
+        "integral": 0.00692534,
+        "idealBlue": 0.03380327
+      },
+      "far": {
+        "F": 0.0016324,
+        "integral": 0.0016323,
+        "idealBlue": 0.00796609
+      }
+    },
+    {
+      "gapMm": 58,
+      "near": {
+        "F": 0.0228548,
+        "integral": 0.02285329,
+        "idealBlue": 0.11153141
+      },
+      "far": {
+        "F": 0.00735138,
+        "integral": 0.00735111,
+        "idealBlue": 0.03587472
+      }
+    },
+    {
+      "gapMm": 116,
+      "near": {
+        "F": 0.03870546,
+        "integral": 0.038705,
+        "idealBlue": 0.18888264
+      },
+      "far": {
+        "F": 0.01803625,
+        "integral": 0.01803601,
+        "idealBlue": 0.08801692
+      }
+    },
+    {
+      "gapMm": 150,
+      "near": {
+        "F": 0.04053727,
+        "integral": 0.04053708,
+        "idealBlue": 0.1978219
+      },
+      "far": {
+        "F": 0.02174885,
+        "integral": 0.02174869,
+        "idealBlue": 0.10613439
+      }
+    },
+    {
+      "gapMm": 180,
+      "near": {
+        "F": 0.03948097,
+        "integral": 0.0394809,
+        "idealBlue": 0.19266716
+      },
+      "far": {
+        "F": 0.02333913,
+        "integral": 0.02333903,
+        "idealBlue": 0.11389497
+      }
+    }
+  ],
+  "bloom": {
+    "input": "dde17135d0d4d4a54b0a1e62803980835d32f01e7630b2555145f1745d158e61",
+    "threshold": 1.65,
+    "size": 0.56,
+    "skyPixels": 275318,
+    "results": [
+      {
+        "name": "field",
+        "gain": 0,
+        "skyPixelsAboveFiveCodes": 0,
+        "meanCodes": {
+          "near": 157.23643504,
+          "far": 144.5906834,
+          "gap": 149.0768
+        }
+      },
+      {
+        "name": "bloom-fine",
+        "gain": 0.19,
+        "skyPixelsAboveFiveCodes": 977,
+        "meanCodes": {
+          "near": 157.58942735,
+          "far": 144.77467915,
+          "gap": 150.74697009
+        }
+      },
+      {
+        "name": "bloom-wide",
+        "gain": 0.94,
+        "skyPixelsAboveFiveCodes": 14847,
+        "meanCodes": {
+          "near": 158.89793846,
+          "far": 145.58143489,
+          "gap": 156.13739744
+        }
+      }
+    ]
+  },
+  "frames": {
+    "control": {
+      "state": "control",
+      "mood": "dawn",
+      "active": false,
+      "rearStrength": 0,
+      "sky": [
+        0.17,
+        0.3,
+        0.56
+      ],
+      "key": [
+        25,
+        8.2,
+        4.8,
+        [
+          1,
+          0.68,
+          0.385
+        ]
+      ],
+      "lens": 140,
+      "shift": [
+        -1.30019164,
+        0.4280138
+      ],
+      "seed": 171,
+      "samples": 48,
+      "raw": "f3a910120174499f106660e6e972a98a70238789eddcad663f033329e004c007"
+    },
+    "field": {
+      "state": "field",
+      "mood": "dawn",
+      "active": true,
+      "rearStrength": 10,
+      "sky": [
+        0.17,
+        0.3,
+        0.56
+      ],
+      "key": [
+        25,
+        8.2,
+        4.8,
+        [
+          1,
+          0.68,
+          0.385
+        ]
+      ],
+      "lens": 140,
+      "shift": [
+        -1.30019164,
+        0.4280138
+      ],
+      "seed": 171,
+      "samples": 48,
+      "raw": "dde17135d0d4d4a54b0a1e62803980835d32f01e7630b2555145f1745d158e61"
+    },
+    "day": {
+      "state": "field",
+      "mood": "day",
+      "active": false,
+      "rearStrength": 0,
+      "sky": [
+        0.36,
+        0.51,
+        0.84
+      ],
+      "key": [
+        132,
+        52,
+        5.2,
+        [
+          1,
+          0.95,
+          0.855
+        ]
+      ],
+      "lens": 140,
+      "shift": [
+        -1.30019164,
+        0.4280138
+      ],
+      "seed": 171,
+      "samples": 48,
+      "raw": "00c5b9113bd3ce6cd0b75b562bc80669a69aadd62d02390c6d83c3ed23c36a10"
+    }
+  },
+  "prints": {
+    "plates/control.webp": "27515e51ef406dc4cf150497cad6a8087ad54a3848ce82ebbd55e7c93cb39208",
+    "plates/field.webp": "183cd8a80c702781be248d44b964391b1f9f4b902dadad2c53b39eb5596dadbf",
+    "plates/day.webp": "96253bee8d2b5718dd25c917641aae019fc4b280bd2c03179dbd98c8dd024ae8",
+    "plates/bloom-fine.webp": "1c02640053d725fefa3cdc2da8954021486c594e357d031ca705ca1c253039e1",
+    "plates/bloom-wide.webp": "b49014d82dcab592c19111004cdfb25878e50ab4848bda5b3f6a7c36eaa4b6c9",
+    "plates/pump.webp": "c851bc36344d850e5412b520acf2e1606a5f9b23a74774c7d11abd5397944726",
+    "plates/cut.webp": "6c8f0f22f10a76ef841d9f8db7a70c4d83cdefd854b5218ddabc076d85ed0d0c",
+    "plates/five.webp": "fa0e4190c5c70cafda86dca6d9e32f141a4dedb523fe1a0d266baf259eb6d5b1",
+    "plates/minute.webp": "48914e16033be1178838422eb0c9baa7decbcfa0b8dddfff9be995fedf98eb0c"
+  },
+  "array": {
+    "samples": 24,
+    "seed": 171,
+    "pitch": 0.78,
+    "offset": 0.04875,
+    "sky": [
+      0.026,
+      0.055,
+      0.12
+    ],
+    "source": {
+      "timing.py": "97b5952c65439e078704cbd625766f5e2f0ef4075a9e0a7cbeff84d92cc18022",
+      "module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "study.py": "5e73cbf9301f6e55949ccee3782333c479ae2513ba0cf905ae2ed2700d024918",
+      "clock.py": "6d6a61bf25ed5aca8e9c61a84c50c3dee0f29fec2ae03313ec81c81f30a3eb60"
+    },
+    "files": {
+      "array.png": "c01e7fc03955e96570837d2d9757add76ccf2300b485c6ba1f0766ce58a67c0f",
+      "array.exr": "4d9d278c1fd9f5b2ee2d3c912b16a3af9a03aef827defdac190d86f213dd71e4",
+      "emit.exr": "de690a60642386c89991ff589e496b18bdcef3ba3c6f326746caa65d6d80aed7"
+    },
+    "cells": {
+      "pump": {
+        "model": {
+          "pump": true,
+          "charged": true,
+          "seconds": null,
+          "prompt": 1,
+          "stored": 1,
+          "masked": 0,
+          "fastWeight": 0.8
+        },
+        "emitBlueSum": {
+          "prompt": 3774.24640876,
+          "stored": 3793.33223993,
+          "masked": 0
+        },
+        "nearBlue": 0.12099691,
+        "relativeToPump": {
+          "prompt": 1,
+          "stored": 1
+        }
+      },
+      "cut": {
+        "model": {
+          "pump": false,
+          "charged": true,
+          "seconds": 0.001,
+          "prompt": 0,
+          "stored": 0.99984797,
+          "masked": 0,
+          "fastWeight": 0.8
+        },
+        "emitBlueSum": {
+          "prompt": 0,
+          "stored": 3781.91227397,
+          "masked": 0
+        },
+        "nearBlue": 0.04128095,
+        "relativeToPump": {
+          "prompt": 0,
+          "stored": 0.99698946
+        }
+      },
+      "five": {
+        "model": {
+          "pump": false,
+          "charged": true,
+          "seconds": 5,
+          "prompt": 0,
+          "stored": 0.4983582,
+          "masked": 0,
+          "fastWeight": 0.8
+        },
+        "emitBlueSum": {
+          "prompt": 0,
+          "stored": 1885.73640154,
+          "masked": 0
+        },
+        "nearBlue": 0.02917158,
+        "relativeToPump": {
+          "prompt": 0,
+          "stored": 0.4971187
+        }
+      },
+      "minute": {
+        "model": {
+          "pump": false,
+          "charged": true,
+          "seconds": 60,
+          "prompt": 0,
+          "stored": 0.06211076,
+          "masked": 0,
+          "fastWeight": 0.8
+        },
+        "emitBlueSum": {
+          "prompt": 0,
+          "stored": 234.43484313,
+          "masked": 0
+        },
+        "nearBlue": 0.01846091,
+        "relativeToPump": {
+          "prompt": 0,
+          "stored": 0.06180182
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "bead": {
+    "held-0615-off-fan": {
+      "file": "star_glass/examples/orrery/plates/held-0615-off-fan.webp",
+      "hash": "8408964dceab5eb46a99f9fb5e14614165befd6563347d68372148155379ce3a",
+      "spots": {
+        "core": {
+          "x": 533,
+          "y": 387,
+          "recorded": 240.8,
+          "saved": 240.09
+        },
+        "panel": {
+          "x": 623,
+          "y": 524,
+          "recorded": 218.75,
+          "saved": 218.67
+        },
+        "both": {
+          "x": 486,
+          "y": 528,
+          "recorded": 240.01,
+          "saved": 240.66
+        },
+        "between": {
+          "x": 610,
+          "y": 398,
+          "recorded": 220.82,
+          "saved": 220.67
+        }
+      }
+    },
+    "almanac-0615-off-fan": {
+      "file": "star_glass/examples/orrery/plates/almanac-0615-off-fan.webp",
+      "hash": "8f9377ce47d1d0611b2cb369c146ce0bcbda07e02032470b22114d4c2fed6815",
+      "spots": {
+        "core": {
+          "x": 533,
+          "y": 387,
+          "recorded": 243.04,
+          "saved": 243.04
+        },
+        "panel": {
+          "x": 623,
+          "y": 524,
+          "recorded": 218.56,
+          "saved": 219.28
+        },
+        "both": {
+          "x": 486,
+          "y": 528,
+          "recorded": 249.45,
+          "saved": 250.38
+        },
+        "between": {
+          "x": 610,
+          "y": 398,
+          "recorded": 21.49,
+          "saved": 20.84
+        }
+      }
+    }
+  },
+  "cover": {
+    "broadgold": {
+      "file": "reading_lamp/examples/reflector/evidence/dawn-part-broadgold.webp",
+      "hash": "1fde91e28eaced8ac561c50b20bfbf2706a86fe88c25b5286894387813951d11",
+      "saved": {
+        "390": {
+          "signed": -3.297,
+          "separation": 3.439,
+          "span": 9.734
+        },
+        "894": {
+          "signed": -2.268,
+          "separation": 5.801,
+          "span": 13.741
+        },
+        "1608": {
+          "signed": -2.394,
+          "separation": 7.257,
+          "span": 17.987
+        }
+      },
+      "pngHash": "672cc25978d347cac3bd45b4b00f1413e5981ecb668de6e1ea78cc4d3dc758e6",
+      "png": {
+        "390": {
+          "signed": -4.905,
+          "separation": 5.622,
+          "span": 10.797
+        },
+        "894": {
+          "signed": -2.169,
+          "separation": 7.009,
+          "span": 15.144
+        },
+        "1608": {
+          "signed": -1.914,
+          "separation": 6.455,
+          "span": 18.566
+        }
+      }
+    },
+    "pearl": {
+      "file": "reading_lamp/examples/reflector/evidence/dawn-part-pearl.webp",
+      "hash": "4f4d9d57073e3ec297f083c73313820492dbf8be074a0ec84978bdc7dc0dbaf3",
+      "saved": {
+        "390": {
+          "signed": -18.853,
+          "separation": 18.853,
+          "span": 24.508
+        },
+        "894": {
+          "signed": -17.704,
+          "separation": 17.704,
+          "span": 27.112
+        },
+        "1608": {
+          "signed": -20.971,
+          "separation": 20.971,
+          "span": 30.938
+        }
+      },
+      "pngHash": "4e2d369e112706dc908af91ab4f72b1d40b15e3ad7a54bf72f310fb757f2534e",
+      "png": {
+        "390": {
+          "signed": -22.392,
+          "separation": 22.392,
+          "span": 25.421
+        },
+        "894": {
+          "signed": -19.554,
+          "separation": 19.554,
+          "span": 28.741
+        },
+        "1608": {
+          "signed": -20.6,
+          "separation": 20.6,
+          "span": 30.532
+        }
+      }
+    },
+    "pearlwipe": {
+      "file": "reading_lamp/examples/reflector/evidence/dawn-part-pearlwipe.webp",
+      "hash": "3ae81e49129aa86d926b5a91ce890c6cc2bd6d9bb6b7531f90ad8287e37b2ce8",
+      "saved": {
+        "390": {
+          "signed": -19.431,
+          "separation": 19.431,
+          "span": 24.529
+        },
+        "894": {
+          "signed": -19.326,
+          "separation": 19.326,
+          "span": 26.691
+        },
+        "1608": {
+          "signed": -20.971,
+          "separation": 20.971,
+          "span": 30.692
+        }
+      },
+      "pngHash": "e2a6b29a03ccc54e406ee7a9dd3d2fc61f1e29cf09dd4779d72ca8bf40414258",
+      "png": {
+        "390": {
+          "signed": -22.392,
+          "separation": 22.392,
+          "span": 25.421
+        },
+        "894": {
+          "signed": -19.554,
+          "separation": 19.554,
+          "span": 28.741
+        },
+        "1608": {
+          "signed": -20.6,
+          "separation": 20.6,
+          "span": 30.532
+        }
+      }
+    }
+  }
+}

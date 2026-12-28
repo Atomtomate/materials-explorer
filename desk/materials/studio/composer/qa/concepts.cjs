@@ -37,6 +37,17 @@ const home = file(path.resolve(__dirname, '../../../../../index.html'));
     await p.locator('#empty').waitFor();
     await p.click('#empty .reset');
     await current('roughness');
+    const {execute} = require('../operations.cjs');
+    const long = 'metal '.repeat(20)+'reflections on a polished brass gauge';
+    for (const q of ['The handle looks detached from the drawer','glare hides the reading','my brass looks fake',
+      'glare, plastic, floating pull, steam, storm clouds, rolling terrain',long,'metal '.repeat(39)+'glints']) {
+      await p.goto(base+'#'+new URLSearchParams({q}));
+      await p.waitForFunction(value=>document.querySelector('#query').value===value,q);
+      const shown = await p.locator('#results a').evaluateAll(as=>as.map(a=>new URLSearchParams(a.hash.slice(1)).get('concept')));
+      assert.deepEqual(shown,execute('catalog',{concepts:{q}}).items.map(c=>c.id),q);
+    }
+    await p.fill('#query',long);
+    assert.equal(await p.inputValue('#query'),long);
     const briefs = require('./discovery.json');
     const shortlists = await p.evaluate(tasks => tasks.map(q=>
       ConceptMatcher.search(q).rows.map(c=>c.id)), briefs.map(b=>b.task));
@@ -70,16 +81,17 @@ const home = file(path.resolve(__dirname, '../../../../../index.html'));
     }
     const finishes = require('./concepts-finishes.json');
     const {studies} = require('../../scenes/inventory/reviews.json');
-    for (const {task,subjects} of finishes) {
+    for (const {task,subjects,trial='roughness'} of finishes) {
       await p.fill('#query',task);
       await p.press('#query','Enter');
       const links = p.locator('#diagnosis a');
-      assert.deepEqual(await links.evaluateAll(as=>as.map(a=>a.hash)),subjects.map(id=>'#item='+id+'&method=roughness'));
+      assert.deepEqual(await links.evaluateAll(as=>as.map(a=>a.hash)),subjects.map(id=>'#item='+id+'&method='+trial));
       for (const [i,id] of subjects.entries()) {
         if (i) await p.click('#results a[href*="concept=roughness"]');
-        await p.locator('#viewer[data-demo="'+id+'-roughness"]').waitFor();
+        const viewer = p.locator('#viewer[data-demo="'+id+'-'+trial+'"]');
+        await viewer.waitFor();
         const study = studies.find(s=>s.id===id);
-        const {left,right} = study.comparisons.find(c=>c.id==='roughness');
+        const {left,right} = study.comparisons.find(c=>c.id===trial);
         const expected = [left,right].map(side=>new URL(side.src,new URL('../scenes/inventory/',base)).href);
         const urls = await p.locator('#images img').evaluateAll(async images=>{
           await Promise.all(images.map(img=>img.decode()));
@@ -93,10 +105,18 @@ const home = file(path.resolve(__dirname, '../../../../../index.html'));
         });
         if (subjects.length===1) {
           await links.first().click();
-          await p.locator('#method-proof[data-study="'+id+'"][data-comparison="roughness"]').waitFor();
+          await p.locator('#method-proof[data-study="'+id+'"][data-comparison="'+trial+'"]').waitFor();
           assert.deepEqual(await p.locator('#method-proof img').evaluateAll(images=>images.map(img=>img.src)),expected);
           await p.goBack();
-          await p.locator('#viewer[data-demo="'+id+'-roughness"]').waitFor();
+          await viewer.waitFor();
+          if (trial!=='roughness') {
+            const q = task.toLowerCase();
+            await p.goto('about:blank');
+            await p.goto(base+'#'+new URLSearchParams({q}));
+            await viewer.waitFor();
+            assert.equal(await p.inputValue('#query'),q);
+            assert.deepEqual(await p.locator('#images img').evaluateAll(imgs=>imgs.map(img=>img.src)),expected);
+          }
         }
       }
     }

@@ -1,0 +1,540 @@
+{
+  "model": "model-5",
+  "version": "5.2.6 LTS",
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "frozen": {
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+    "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+    "retainers.py": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+    "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+    "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a"
+  },
+  "cases": {
+    "original": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "ffbb3da468f1e9c925b984237aee69f97096c76ac782feca4369d34ddfbee220",
+      "finish": "34551b8ec9aa7cf24647f6045ada1c76c992c883141f91fd201ab7dfe33cb343",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "plus5": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "56b3b54f506d17d2afb349b1b08770b454857603b300a74effc9129afcebee63",
+      "finish": "34551b8ec9aa7cf24647f6045ada1c76c992c883141f91fd201ab7dfe33cb343",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "finish-ar": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "56b3b54f506d17d2afb349b1b08770b454857603b300a74effc9129afcebee63",
+      "finish": "51e17900ca14f1ad74afc2c4f45bba8ce68e1699fa8691d4fac92b65947855b3",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "pick-ar": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "56b3b54f506d17d2afb349b1b08770b454857603b300a74effc9129afcebee63",
+      "finish": "51e17900ca14f1ad74afc2c4f45bba8ce68e1699fa8691d4fac92b65947855b3",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "quiet-soft": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "56b3b54f506d17d2afb349b1b08770b454857603b300a74effc9129afcebee63",
+      "finish": "215bb475f7864ad43a2550f3f19372848b63752d2524f28776b72e6107280e49",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "quiet-blue": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "56b3b54f506d17d2afb349b1b08770b454857603b300a74effc9129afcebee63",
+      "finish": "7df7d1aa485276b1b828db49dcb96e336137f4b50a2a69f98ba4c1138e3184fe",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "quiet-fine": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "56b3b54f506d17d2afb349b1b08770b454857603b300a74effc9129afcebee63",
+      "finish": "8e418404fc9075afe83e8c2e916bb906fa0fd9adadb538e27b6a2658392bc669",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    },
+    "trim-clear": {
+      "patches": "f87559631bb9b6e0d0732bb24132ca43774c6ab521abb8342f105411a46a5552",
+      "geometry": "44066dc42d7cfc6b01f8456ceab1f996987d5f076929a7db1a7b69dc98d4909d",
+      "finish": "384a875fe81fd396c52c220cb95f49ebf4886079f1388fe3c6f25c0f416b68ce",
+      "assembly": {
+        "object": "T0 · Rose sockets",
+        "wireTipMM": 373.0,
+        "socketDepthMM": 7.05,
+        "faceThicknessMM": 16.0,
+        "openings": 0,
+        "seats": [
+          {
+            "pole": -1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": -1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "inside",
+            "bondMicrons": 40,
+            "seatMM": 379.5,
+            "triangles": 8
+          },
+          {
+            "pole": 1,
+            "wall": "outside",
+            "bondMicrons": 40,
+            "seatMM": 399.96,
+            "triangles": 8
+          }
+        ]
+      },
+      "checks": {
+        "intersections": {
+          "Glass · Hollow crown": 0,
+          "Signal · Polar wires": 0,
+          "T0 · Polar mounts": 0
+        },
+        "centralAxisMM": [
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ],
+          [
+            373.05,
+            382.0,
+            398.0,
+            399.96,
+            400.0
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -156,7 +156,9 @@
     return parse(raw);
   }
 
-  // The examples match the original study masters, including their locks.
+  // The Station example locks 22 design fields, including gauge.reading.
+  // Only the environment, light and medium controls remain editable there.
+  // The cuff locks just the shared alloy, leather and gauge alloy.
   const sceneLight = key=>key==='environment.id'||key.startsWith('light.')||key.startsWith('medium.');
   function example(host) {
     if (host==='station')
@@ -170,7 +172,8 @@
   }
   const presets=freeze(Object.fromEntries(['parlour','platform'].map(id=>
     [id,lighting(S.resolve(S.create({'environment.id':id})))])));
-  // The key stays fixed in the room as the cuff slides across the oak.
+  // Mirror trial/bench_light.py for the live view and report checks. Cycles
+  // builds the fixed key from that file using just the left/right selection.
   // Match Blender's single-precision energy for the calibrated right light.
   function cuffLight(id) {
     const nominalPowerW=138300, gain=id==='left'?1:.99874495;
@@ -185,8 +188,10 @@
     ruby:source(S.create({'gauge.reading':38,'materials.alloy':'copper','lamp.lens':'ruby','lamp.power':.35}))
   };
   const sourceCamera = ['scene.view','scene.yawDeg','scene.tiltDeg'];
-  // Only effective render inputs participate. The source camera and locks
-  // are retained, but do not change the separate perspective camera or lamp.
+  // Match the study's resolved values and seed. The placement owns its camera.
+  // Station lighting is checked separately in image(). The cuff always uses
+  // the bench rig, so its saved environment.id, light.* and medium.density
+  // survive edits without changing the placed image.
   function matches(assembly,master) {
     return assembly.seed===master.seed && Object.entries(assembly.values).every(([key,v])=>
       sceneLight(key) || sourceCamera.includes(key) || v===master.values[key]);

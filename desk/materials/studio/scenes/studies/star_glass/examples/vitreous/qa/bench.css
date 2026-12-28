@@ -1,0 +1,70 @@
+.page{max-width:1536px}
+.lead h1{font-size:clamp(35px,3.8vw,52px)}
+.stage{display:grid;grid-template-columns:minmax(0,2fr) minmax(350px,1fr);align-items:start;gap:4%}
+.stage figure{max-width:1188px;margin:0 auto;width:100%}
+.stage figcaption a{font-size:16px;font-weight:500;color:var(--cream)}
+#right-file{color:var(--gold)}
+.wipe{--edge:50%}
+.wipe .hairline[hidden]{display:none}
+.field{width:fit-content;margin:14px auto 0}
+.spec{margin:18px 0 0}
+.spec h2{font-size:clamp(32px,3.2vw,40px);margin-bottom:15px}
+.spec .modes{flex-wrap:wrap}
+#finding{margin:16px 0 0;color:var(--cream)}
+#options[hidden]{display:none}
+.spec dt{margin-top:19px}
+.spec dd{color:var(--muted)}
+.spec button{padding:4px 11px}
+@media(min-width:1900px){
+  .page{max-width:1760px}
+}
+@media(max-width:1040px){
+  .stage{grid-template-columns:minmax(0,1fr);gap:10px}
+  .spec{margin:22px auto 0;width:100%;max-width:68ch}
+}
+@media(max-width:700px){
+  .lead>p{font-size:15px}
+  .spec{margin-top:14px}
+  .stage figcaption{padding:0 10px}
+  .stage figcaption a{font-size:14px}
+  header .link{font-size:13px;border:0}
+  .controls .modes{width:100%;justify-content:flex-start;flex-wrap:wrap}
+  .controls .modes button{padding:4px 6px}
+}
+@media(max-width:456px){
+  .controls .modes button{padding:4px 3px;font-size:12px}
+  .spec button{padding:3px 8px}
+  .stage figcaption a{font-size:13px}
+}
+@media(max-width:412px){
+  .controls .modes{display:grid;grid-template-columns:repeat(6,1fr)}
+  .controls .modes button{font-size:13px;grid-column:span 2}
+  .controls .modes button:nth-last-child(-n+2){grid-column:span 3}
+}
+#together .controls .modes{flex-wrap:wrap}
+#comparison.single{display:block;max-width:var(--width);margin:auto}
+#comparison figcaption a{color:var(--muted);font-size:14px}
+#caption{max-width:84ch;line-height:1.55}
+@media(min-width:1041px){#together{scroll-margin:10px}}
+@media(max-width:700px){
+  #together figcaption{padding:1px 10px}
+  header nav{font-size:13px;gap:14px}
+}
+@media(max-width:520px){
+  #together .controls .modes{display:flex;flex-wrap:wrap}
+}
+@media(max-width:412px){
+  header nav{font-size:12px;gap:10px}
+  #together .controls .modes button{padding:2px 6px}
+}
+@media(max-width:345px){
+  header .brand{font-size:17px}
+  header nav{font-size:11px;gap:8px}
+  #together .controls .modes button{font-size:12px;padding:2px 5px}
+}
+@media(min-width:3300px){
+  .page{max-width:3180px}
+  .stage{max-width:1760px}
+  #comparison.single{max-width:var(--width)}
+  #comparison.phone{max-width:792px}
+}

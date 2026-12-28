@@ -20,6 +20,18 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def verify_imports(directory, revisions, modules):
+    """Reject missing and unused inputs before the census traces rays or replaces its report."""
+    for key, revision in revisions.items():
+        folder = directory / key.replace('-', '_')
+        actual = {file.relative_to(folder).as_posix() for file in modules
+                  if file.is_relative_to(folder) and file.suffix == '.py'}
+        expected = {p for p in revision['files'] if p.endswith('.py')}
+        if actual != expected:
+            raise RuntimeError(f'{key}: check runner.cjs dependencies. '
+                               f'Unlisted {sorted(actual - expected)}, unused {sorted(expected - actual)}')
+
+
 def current():
     # The same document and source fingerprint used by the edition worker.
     js = ("const M=require('./scenes/model.js');"
@@ -73,7 +85,7 @@ def run(args):
     out.mkdir(exist_ok=True,parents=True)
     file = out / (args.case+'.png')
     print('Preparing', args.case, plan['frame'], plan['sourceSHA256'], flush=True)
-    with replacements(plan['only'], build) as defaults:
+    with replacements(plan['only'], build, edition=not args.checkpoint) as defaults:
         scene, materials = build.prepare(plan)
     build.lighting.build(materials, plan)
     scene.render.threads = args.threads

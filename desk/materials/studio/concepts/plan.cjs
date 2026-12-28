@@ -5,6 +5,24 @@ const {suggest} = require('./matcher.js');
 // These are interactions between techniques, independent of any host or sample.
 // Keep alternatives explicit rather than recommending every effect in a stack.
 const interactions = [
+  ['extinction','airlight','Measure the direct beam first. A dark patch beside it shows how much light the medium sends towards the eye.'],
+  ['extinction','absorption','Count absorption only once in the extinction coefficient. Use a single distance unit across the sample.'],
+  ['airlight','phase','Hold density, camera and light fixed. Compare scattering directions before changing the depth of the haze.'],
+  ['volume','airlight','Compare the same lit markers in clear air and in mist. Do not combine a haze overlay with the same physical veil.'],
+  ['volume','condensation','Separate a small droplet plume from the room fog. Keep clear space above the rim before the first visible curl.'],
+  ['vapor','condensation','Design the droplet distribution first. A change to ray sampling should preserve the distribution.'],
+  ['clouds','phase','Hold the cloud field and bounce limit fixed when testing a different phase function.'],
+  ['dust','particles','Reserve explicit particles for visible specks. Reduce the unresolved load if these particles also account for the haze.'],
+  ['dust','airlight','Lock the fine haze. Add the larger flecks only once, then compare them with a different sampling seed.'],
+  ['absorption','transmission','Measure bulk tint with an index-matched boundary first. Restore both faces and check refracted path length.'],
+  ['frost','absorption','Compare against clear faces at the same absorption. A blurred edge alone cannot establish extra absorption.'],
+  ['frost','roughness','Hold the gap behind the pane fixed. Apply roughness to the transmitting boundary and check the smallest distinct lines.'],
+  ['water','absorption','Convert the measured absorption to the scene distance unit before judging a long water path.'],
+  ['ocean','water','Use a calm surface to establish the water path. Restore the moving waves before judging focused light.'],
+  ['emission','bloom','Meter the illuminated card before spreading bright pixels. Use the same exposure for both prints.'],
+  ['emission','lighting','Check the contribution of the emitting surface with the helper lights fixed. Avoid counting its light twice.'],
+  ['emission','fluorescence','Link the added response to the exciting light. Keep an ordinary reflection control in view.'],
+  ['fluorescence','afterglow','Hold the weak viewing light steady and remove the excitation. Compare the immediate change with the later fade.'],
   ['pbr','roughness','Check whether the surface is bare metal or coated before adjusting the spread of reflected light. Compare finishes under one fixed rig.'],
   ['roughness','specular','Move the brightest reflection off the focal detail first. Then tune its width with roughness.'],
   ['roughness','lighting','Compare finishes under the same light before moving the light to test the result.'],
@@ -45,7 +63,9 @@ const order = [
   'hierarchy','camera','shading','terrain','noise','city','foliage','ocean',
   'pbr','textures','height','normals','wear','hdri','lighting','contact',
   'shadows','occlusion','planar','ssr','specular','roughness','scattering',
-  'clouds','volume','vapor','rays','particles','blur','anamorphic','grade'
+  'absorption','transmission','frost','water','emission','fluorescence','afterglow',
+  'clouds','extinction','volume','airlight','phase','vapor','condensation','rays','dust',
+  'particles','blur','anamorphic','bloom','grade'
 ];
 
 function combine(items, excluded = new Set()) {

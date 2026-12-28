@@ -4,6 +4,14 @@ To edit a placement, start with [Station on the bench](../index.html?place=stati
 
 Compare [Station 3A on two supports](../../../../../output/nocturne/scene-trial/index.html) or the [wrist cuff on the same oak bench](../../../../../output/nocturne/bench-study/index.html) offline. Both use native geometry and lighting. The Station runner takes a versioned panel design and a named setting. The [cuff test](#cuff-on-oak) replays one fixed design under controlled conditions.
 
+The [bench materials](window.py) also serve the observatory. Its `scenes/trial/workshop.py` uses `oak`, `alloy` and `glazing`. Atelier and the object studies import `Finish`. The first model fingerprints the whole file, so an edit to `window.py` also prevents reuse of an existing Atelier stage. Keep the matching sources for replay.
+
+## Check the saved Station comparison
+
+From `desk/materials/studio`, run `node composer/qa/scene-review.cjs --check`. It reads the saved designs, images, measurements, fonts and renderer inputs, including the four prepared working maps. It checks packed scenes when present. It runs offline without Blender and writes nothing.
+
+The original CPU comparison belongs to revision `115b46b`. Its complete records must match that revision. The check recognizes the paired device-selection changes to the runner and render script and still checks the other sources. A newly published trial must match the installed sources and report a single concrete Cycles backend across all six frames.
+
 ## Try a design
 
 From `desk/materials/studio`, use the existing [renderer setup](../../composer/RENDERER.md#set-up-a-fresh-working-copy). A JSON file from the [Instrument editor](../index.html?host=station) must describe `nocturne.station@1` with the full view and zero yaw and tilt. The test refuses other framing. Pick the setting separately. The saved design supplies the light, air, camera, materials, mounted components and seed.
@@ -27,7 +35,7 @@ node composer/scene-trial.cjs --draft --blend
 
 The first command generates the original five-file handoff ZIP in `output/nocturne`. The last builds both editable scenes under `.work/scene-trial`. Use camera 02 for the setting. Camera 01 retains the original camera parameters. To test geometry without rendering, use `--check`. Add `--cross` to test both lighting presets in both settings.
 
-For a full archive, the following commands overwrite the generated comparison assets and package them with the saved designs, renders and editable scenes.
+For a full archive, the following commands overwrite the generated comparison assets and package them with the saved designs, renders and editable scenes. After a new publication, running `scene-review.cjs` without flags refreshes the comparison records and fonts. Adding `--pack` also writes the ZIP. Both writing modes refuse the original CPU records.
 
 ~~~powershell
 node composer/scene-trial.cjs --publish

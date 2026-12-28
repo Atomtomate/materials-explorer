@@ -47,6 +47,123 @@ function quiet(t){
   t.mock.method(console,'warn',()=>{});
 }
 
+// Use the real exclusive section under a fresh directory. The callback
+// replaces Blender, so neither the native renderer nor a device probe runs.
+function privateSerial(file,home){
+  const source=require('node:fs').readFileSync(file,'utf8')+'\nreturn serial;';
+  const load=require('node:module').createRequire(file);
+  return require('node:vm').compileFunction(source,['require','module','__dirname'])(load,{exports:{}},home);
+}
+function interruptedFixture(t){
+  quiet(t);
+  const root=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'edition-resume-'));
+  t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+  const home=path.join(root,'scenes','edition'),dir=path.join(root,'.work/star-edition');
+  fs.mkdirSync(dir,{recursive:true});
+  const worker=require.resolve('./runner.cjs'),serial=privateSerial(worker,home);
+  const engine={...stub,render:(doc,opts)=>serial(()=>result(doc,opts))};
+  const load=name=>name==='./runner.cjs'?engine:require(name);
+  load.resolve=require.resolve;
+  const mod={exports:{}};
+  vm.compileFunction(fs.readFileSync(require.resolve('./bake.cjs'),'utf8'),['require','module','__dirname'])(load,mod,home);
+  return {worker,home,serial,lock:path.join(dir,'render.lock'),run:()=>mod.exports.bake({limit:1})};
+}
+
+test('a forced exit inside the actual runner lock is recoverable on the next bake',async t=>{
+  const {worker,home,serial,lock,run}=interruptedFixture(t);
+  const code='('+privateSerial.toString()+')(...process.argv.slice(1))(()=>process.exit(73))';
+  const child=require('node:child_process').spawnSync(process.execPath,['-e',code,worker,home],
+    {encoding:'utf8',timeout:30000,windowsHide:true});
+  assert.equal(child.status,73,child.stderr);
+  assert.equal(fs.readFileSync(lock,'utf8'),String(child.pid));
+  await assert.rejects(serial(()=>{}),/An edition worker holds/);
+  await run();
+  assert(!fs.existsSync(lock));
+  await run();
+});
+
+test('restart leaves a live, malformed, linked or unprobeable owner in place',async t=>{
+  const {lock,run}=interruptedFixture(t);
+  for(const pid of [String(process.pid),'','0','-1','012','23\n','1e4','2147483648','unknown']){
+    fs.writeFileSync(lock,pid);
+    await assert.rejects(run(),/lock/);
+    assert.equal(fs.readFileSync(lock,'utf8'),pid);
+  }
+  fs.writeFileSync(lock,'1234');
+  // Sandboxes can deny link creation. Exercise the metadata returned for
+  // hard links, symbolic links and filesystems with no stable file ID.
+  const stat=fs.lstatSync;
+  for(const entry of [{nlink:2n},{isFile:()=>false},{ino:0n}]){
+    const probe=t.mock.method(fs,'lstatSync',(file,opts)=>{
+      const value=stat(file,opts);
+      return file===lock?Object.assign(value,entry):value;
+    });
+    await assert.rejects(run(),/Unverified/);
+    probe.mock.restore();
+  }
+  t.mock.method(process,'kill',()=>{throw Object.assign(Error(),{code:'EPERM'});});
+  await assert.rejects(run(),/may hold/);
+  assert.equal(fs.readFileSync(lock,'utf8'),'1234');
+});
+
+test('competing recovery, PID reuse and a replaced inode all stop the bake',async t=>{
+  const {lock,run}=interruptedFixture(t);
+  const claim=lock+'.recover-1234';
+  fs.writeFileSync(lock,'1234');
+  let probes=0,second;
+  t.mock.method(process,'kill',(pid,signal)=>{
+    assert.equal(pid,1234);
+    assert.equal(signal,0);
+    if(++probes===2&&second?.())return true;
+    throw Object.assign(Error(),{code:'ESRCH'});
+  });
+  fs.mkdirSync(claim);
+  await assert.rejects(run(),{code:'EEXIST'});
+  fs.rmdirSync(claim);
+  probes=0;
+  second=()=>true;
+  await assert.rejects(run(),/may hold/);
+  assert.equal(fs.readFileSync(lock,'utf8'),'1234');
+  probes=0;
+  second=()=>{
+    fs.renameSync(lock,lock+'.old');
+    fs.writeFileSync(lock,'1234',{flag:'wx'});
+  };
+  await assert.rejects(run(),/changed during recovery/);
+  assert.equal(fs.readFileSync(lock,'utf8'),'1234');
+  assert(!fs.existsSync(claim));
+});
+
+test('room checks compare the recorded builder files even without prepared textures',t=>{
+  const home=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'edition-inputs-'));
+  t.after(()=>fs.rmSync(home,{recursive:true,force:true}));
+  const index={sources:{revisions:{}}};
+  for(const id of ids){
+    const folder=path.join(home,id.replaceAll('-','_'));
+    fs.mkdirSync(folder);
+    fs.writeFileSync(path.join(folder,'study.py'),'# '+id+'\r\n');
+    index.sources.revisions[id]={files:{'study.py':digest('# '+id+'\n')}};
+  }
+  const lamp=path.join(home,'reading_lamp','examples','fitting');
+  fs.mkdirSync(lamp,{recursive:true});
+  const files=index.sources.revisions['reading-lamp'].files;
+  const source='examples/fitting/study.py';
+  files[source]=digest('fitted\n');
+  fs.writeFileSync(path.join(lamp,'study.py'),'fitted\n');
+  assert.doesNotThrow(()=>B.checkStudies(index,home));
+  fs.writeFileSync(path.join(lamp,'study.py'),'edited\n');
+  assert.throws(()=>B.checkStudies(index,home),/Changed study input reading-lamp\/examples\/fitting/);
+  fs.writeFileSync(path.join(lamp,'study.py'),'fitted\n');
+  files['missing.py']=digest('');
+  assert.throws(()=>B.checkStudies(index,home),/Missing study input/);
+  delete files['missing.py'];
+  files['../atlas/study.py']=index.sources.revisions.atlas.files['study.py'];
+  assert.throws(()=>B.checkStudies(index,home),/Invalid study input name/);
+  assert.deepEqual(B.parse(['check','--sources']),{command:'check',sources:true});
+  assert.throws(()=>B.parse(['check','--sources','--sources']));
+  assert.throws(()=>B.parse(['pack','--sources']));
+});
+
 test('the CLI bounds work and rejects duplicate or irrelevant controls',()=>{
   assert.deepEqual(B.parse(['bake','--threads','6','--limit','2']),{command:'bake',threads:6,limit:2,fresh:false});
   assert.equal(B.parse(['bake','--fresh']).fresh,true);

@@ -7,6 +7,7 @@
     reflection: 'Control reflections',
     world: 'Build a landscape',
     air: 'Show air and motion',
+    medium: 'Pass light through matter',
     camera: 'Direct the eye'
   };
 
@@ -131,7 +132,7 @@
       description: 'The angle, size and color of a light shape what stands out. Try another lighting rig before changing a finish that looks flat.',
       prompt: 'Show the same music cabinet in cool window light and warm lamplight. Lock the camera, glass and brass finish between views.',
       check: 'Follow the window across the dial glass and the shadows beneath the drawer pulls. The cabinet stays in place.',
-      related: ['shadows', 'hdri', 'specular', 'grade'],
+      related: ['shadows', 'hdri', 'specular', 'grade', 'emission'],
       study: ['Edit cabinet lighting', '../index.html?part=scene&field=scene.lighting']
     },
     {
@@ -191,7 +192,7 @@
       description: 'A bright strip on a curve is often an image of its surroundings. A light card adds a bright band and a dark flag cuts one out.',
       prompt: 'Shape the specular reflection on the pull with a tall light card and a dark flag. Preserve the alloy and keep the handle distinct from its backplate.',
       check: 'Trace the curved grip under the two lighting setups. A clean change from light to dark makes its round section easier to read.',
-      related: ['roughness', 'hdri', 'pbr', 'planar'],
+      related: ['roughness', 'hdri', 'pbr', 'planar', 'transmission'],
       study: ['Compare the lighting setups', '../reflections/index.html#cards/handle/control']
     },
     {
@@ -269,7 +270,7 @@
       description: 'A wave spectrum distributes energy across wavelengths and directions. Long swells move the silhouette while short ripples break the sun into glints.',
       prompt: 'Build a wind-driven ocean wave spectrum with long swells and smaller directional chop. Keep the distant horizon steady and break up the reflection in the foreground.',
       check: 'Look for several scales moving in a consistent wind direction. A single repeated sine wave reads as a pattern.',
-      related: ['planar', 'ssr', 'normals']
+      related: ['planar', 'ssr', 'normals', 'water']
     },
     {
       id: 'volume', title: 'Volumetric light', group: 'air', aliases: 'fog steam haze mist atmosphere scattering lighting',
@@ -280,7 +281,7 @@
       description: 'Light scattered by mist makes the space between objects visible. Backlight can separate a silhouette from the background even when its front stays dark.',
       prompt: 'Backlight a thin volume of steam behind the signal panel. Keep the air in front of the pointer clear and hold lens power and camera position fixed.',
       check: 'The station changes its whole environment, including light and air. To isolate steam, hold the light fixed and vary medium density.',
-      related: ['rays', 'vapor', 'clouds', 'lighting'],
+      related: ['rays', 'vapor', 'clouds', 'lighting', 'airlight', 'condensation'],
       study: ['Compare light and steam', '../library/index.html?study=station-light']
     },
     {
@@ -302,8 +303,8 @@
       verify: 'Do overlapping masses retain depth from another viewpoint?',
       description: 'A three-dimensional density field gives clouds depth. Sunlit edges, shaded interiors and gaps change as a camera flies alongside them.',
       prompt: 'Build a broken layer of volumetric clouds with broad shaded cores, soft sunlit edges and a clear corridor above the valley.',
-      check: 'Look for a few connected masses with open sky between them. Check for depth from a second viewpoint.',
-      related: ['noise', 'vapor', 'rays']
+      check: 'Look at the cloud’s shaded underside with one or several scattering events. Keep the shape and lights fixed, then check depth from a second viewpoint.',
+      related: ['noise', 'vapor', 'rays', 'phase', 'airlight']
     },
     {
       id: 'vapor', title: 'Ray-marched vapor', group: 'air', aliases: 'raymarching vapour fog mist wisps condensation',
@@ -314,7 +315,7 @@
       description: 'A ray marcher samples air at intervals along the view ray. Accumulated scattering and absorption give even a thin trail of vapor a sense of thickness.',
       prompt: 'Ray-march a low bank of vapor across the lake. Vary its density along the shore, stop at opaque surfaces and keep the foreground clear.',
       check: 'Thicker wisps should hide more of the far bank. Check for stripes where the sample steps are too large.',
-      related: ['volume', 'noise', 'clouds']
+      related: ['volume', 'noise', 'clouds', 'condensation']
     },
     {
       id: 'particles', title: 'Particle simulation', group: 'air', aliases: 'particles spray dust snow sparks emitter',
@@ -325,7 +326,7 @@
       description: 'Small points with position, velocity and lifetime can describe snow, dust or spray. Their paths show the direction and speed of the force that released them.',
       prompt: 'Emit a short burst of particles where the runner strikes the snow. Carry them downwind, let gravity bend their paths and fade them before they disappear.',
       check: 'The spray should start at a clear point of contact. Larger flecks settle while finer ones travel farther.',
-      related: ['blur', 'vapor', 'noise']
+      related: ['blur', 'vapor', 'noise', 'dust']
     },
     {
       id: 'blur', title: 'Motion blur', group: 'air', aliases: 'speed shutter streaks velocity panning',
@@ -394,17 +395,182 @@
       prompt: 'Frame a wide anamorphic shot. Keep the horizon level, let distant out-of-focus points form vertical ovals and limit the horizontal flare to the brightest light.',
       check: 'Compare the distant lights and the flare across the sun. The in-focus sun should remain round in the finished image.',
       related: ['camera', 'grade', 'blur']
+    },
+    {
+      id: 'extinction', title: 'Light extinction', group: 'air', aliases: 'attenuation optical depth Beer Lambert direct beam distance air loss',
+      need: 'Show how much of a beam survives',
+      cues: ['extinction', 'attenuation', 'optical depth', 'light loss', 'loss of light', 'beam transmission', 'direct beam', 'beer lambert', 'light fades with distance'],
+      apply: 'Place a bright and dark mark at known distances. Start in clear air. Compare the direct beam before adding light scattered in from the side.',
+      verify: 'Does the same optical depth give the same unscattered fraction, even when the dark marks look different?',
+      description: 'Absorption removes light from a ray. Scattering redirects it. Both reduce the original beam. Only part of what reaches a camera may have travelled straight through.',
+      prompt: 'Hold the chart, lamp and exposure fixed. Replace a uniform absorber with a scatterer of equal extinction and compare the dark surround.',
+      check: 'Read the middle and right targets against the left. The two samples agree on direct loss. Look for light returned to the line of sight.',
+      related: ['airlight', 'absorption', 'water', 'phase']
+    },
+    {
+      id: 'airlight', title: 'Light in mist', group: 'air', aliases: 'fog atmospheric perspective depth haze washed blacks airlight in scattering contrast',
+      need: 'Let distant dark shapes fade into haze',
+      cues: ['airlight', 'atmospheric perspective', 'aerial perspective', 'in scattering', 'misty distance', 'foggy distance', 'hazy distance', 'distant haze', 'fading into fog', 'air scattering', 'scattering in air', 'mist bank', 'fading contrast', 'washed out blacks'],
+      apply: 'Set a clear reference. Scatter light through the space between near and far markers and watch the dark gaps as closely as the bright ones.',
+      verify: 'Do distant dark marks lift while nearby detail remains readable at the same exposure?',
+      description: 'Light entering the line of sight can brighten shadows seen across a misty space. This can lower contrast even as light from the object itself weakens.',
+      prompt: 'Slightly veil the far beacon with window light in mist. Keep the nearest black ring easy to read.',
+      check: 'Compare the three black faces. Look for unequal changes with distance before adjusting the overall contrast.',
+      related: ['extinction', 'phase', 'volume', 'dust']
+    },
+    {
+      id: 'phase', title: 'Scattering direction', group: 'air', aliases: 'phase function Henyey Greenstein forward scatter backward anisotropic haze backlight',
+      need: 'Make haze respond to the light direction',
+      cues: ['phase function', 'phase angle', 'forward scattering', 'forward scatter', 'backscatter', 'back scattering', 'henyey greenstein', 'backlit haze', 'directional scattering', 'volume anisotropy', 'anisotropic scattering', 'backlit mist'],
+      apply: 'Set the medium and its extent first. Change how strongly scattering favours the incoming direction, keeping the light and camera in place.',
+      verify: 'Does the veil change most along paths near the light direction, with direct extinction held fixed?',
+      description: 'A phase function distributes scattered light across directions. Forward scattering favours paths continuing close to the incident beam. The source position matters.',
+      prompt: 'Compare even scattering with forward scattering in the same backlit mist. Leave the openings and all three markers in place.',
+      check: 'Compare a bright lane with its neighbouring gap. A change in the distribution of light need not mean that there is more mist.',
+      related: ['airlight', 'rays', 'clouds', 'extinction']
+    },
+    {
+      id: 'dust', title: 'Airborne dust', group: 'air', aliases: 'dust motes airborne flecks specks dust particles shafts aerosol haze',
+      need: 'Distinguish a dusty veil from individual motes',
+      cues: ['dust motes', 'motes', 'dust in the air', 'floating dust', 'sunlit dust', 'dusty air', 'dusty beam', 'dust in sunlight', 'suspended dust', 'dust in a sunbeam', 'dust particles', 'aerosol'],
+      apply: 'Set the fine haze first, then add a sparse set of larger flecks only where they catch the light.',
+      verify: 'Do isolated flecks keep their positions across sampling seeds while the underlying veil stays stable?',
+      description: 'A medium can represent particles too small to resolve. Larger flakes can be separate shapes that catch light. Giving both layers the full dust load exaggerates the effect.',
+      prompt: 'Show a few still motes in the window beam. Leave the fine background haze and the dark gaps between the shafts alone.',
+      check: 'Find the same speck twice with a different sampling seed. Check the neighbouring shadow before adding any more.',
+      related: ['particles', 'airlight', 'rays', 'phase']
+    },
+    {
+      id: 'condensation', title: 'Airborne condensation', group: 'air', aliases: 'steam tea kettle cup plume breath droplets condensed vapour vapor curl',
+      need: 'Make a wisp rise from a hot cup',
+      cues: ['steam plume', 'curl of steam', 'wisp of steam', 'steaming cup', 'steam rising', 'steam from', 'steam above', 'steam over', 'tea steam', 'steam escapes', 'condensing steam', 'condensed droplets', 'visible breath', 'water vapour', 'water vapor'],
+      apply: 'Begin a small droplet cloud just above the source. Let it thin out as it rises, and light it from behind or from one side.',
+      verify: 'Can you see through the plume, find the small gap above the liquid and follow the curl to a soft end?',
+      description: 'The white part of a steam plume consists of tiny suspended droplets. The water vapour itself is invisible in this view. Condensation on a cold pane is a surface problem.',
+      prompt: 'Raise one broken curl above a hot cup. Keep it off the rim and let it disappear before reaching the upper rail.',
+      check: 'Watch the dark strips behind the curl. A fixed prop and light should stay readable as the droplets enter the scene.',
+      related: ['vapor', 'airlight', 'clouds', 'water']
+    },
+    {
+      id: 'absorption', title: 'Bulk absorption', group: 'medium', aliases: 'light loss glass types clear tinted low iron soda lime thickness Beer Lambert transmission spectrum fluid absorption',
+      need: 'Deepen a tint as the optical path grows',
+      cues: ['absorption', 'absorbing glass', 'light through glass', 'tinted glass', 'thick glass', 'coloured glass', 'colored glass', 'low iron', 'soda lime', 'glass types', 'types of glass', 'internal transmittance', 'glass type', 'glass tint', 'tinted window', 'absorbing medium', 'beer lambert law', 'green glass edge', 'bulk tint'],
+      apply: 'Compare a short and long path through the same material. Use a neutral surface and state the length unit before fitting any absorption.',
+      verify: 'Does the colour change with distance through the material while the open reference stays neutral?',
+      description: 'Different wavelengths can be absorbed at different rates inside a medium. An edge viewed through a long piece of clear glass can look much greener than the face.',
+      prompt: 'Compare standard and low-iron window glass over 6 and 60 mm paths. Keep the targets identical and compare the white centres first.',
+      check: 'Look at the red square under the rightmost star. Then check whether the thin middle sample changes as much.',
+      related: ['transmission', 'frost', 'water', 'extinction']
+    },
+    {
+      id: 'transmission', title: 'Glass interfaces', group: 'medium', aliases: 'refraction transmission index fresnel crown dense flint glass reflection IOR optical glass types',
+      need: 'Bend the view through clear glass',
+      cues: ['refraction', 'refractive index', 'index of refraction', 'refract', 'refracting', 'fresnel', 'ior', 'crown glass', 'flint glass', 'n bk7', 'n sf11', 'glass transmission', 'glass plate', 'tilted glass', 'bent lines', 'glass types'],
+      apply: 'Keep bulk absorption off. Compare a clear plate face-on and tilted. Set its refractive index and check both the reflection and displacement.',
+      verify: 'Does the tilted plate move the lines while the straight view keeps them centred?',
+      description: 'A boundary can reflect light and bend the transmitted ray. A tilted parallel plate shifts the image sideways. Matching the index to the surroundings helps isolate bulk loss.',
+      prompt: 'Change only the refractive index between crown and dense flint values. Look through both a normal and inclined plate at the same ruled target.',
+      check: 'Compare the gap between the central disc and the fixed brass ring. Judge the shift separately from the dimming.',
+      related: ['absorption', 'specular', 'frost', 'pbr']
+    },
+    {
+      id: 'frost', title: 'Frosted glass', group: 'medium', aliases: 'ground glass surface diffusion frosting diffuse transmission etched frosted window rough translucent glass blur',
+      need: 'Blur detail behind a rough pane',
+      cues: ['frosting', 'frosted', 'ground glass', 'etched glass', 'frosted pane', 'rough glass', 'hazy glass', 'frosted window', 'diffuse transmission', 'glass diffuser', 'frost a window'],
+      apply: 'Set the pane and the gap to the target. Raise surface roughness with the absorption fixed and inspect a series of fine rules.',
+      verify: 'Do the closest lines merge before larger shapes disappear, without adding any bulk tint?',
+      description: 'A rough boundary spreads transmitted directions. Nearby and distant objects behind it can blur by different amounts. Light missing from a fine white line may reach a nearby dark one.',
+      prompt: 'Soften an engraved chart behind ground glass. Keep the outer ring sharp and the pane colourless.',
+      check: 'Compare the fine lines on either side of the centre with the large white disc. The brass surround remains uncovered.',
+      related: ['transmission', 'roughness', 'absorption', 'specular']
+    },
+    {
+      id: 'water', title: 'Light in water', group: 'medium', aliases: 'water absorption fluids liquids water column depth pure water sediment underwater turbidity caustics path length fluid loss',
+      need: 'Lose warm colours over a longer water path',
+      cues: ['underwater', 'deep water', 'pure water', 'water absorption', 'light through water', 'under water', 'light in water', 'water depth', 'water column', 'liquid absorption', 'fluid absorption', 'loss in fluid', 'loss in liquid', 'coloured liquid', 'turbidity', 'sediment', 'water tank', 'aquarium', 'water caustics', 'caustics in water'],
+      apply: 'Start with pure water at two known path lengths. Add suspended material in a separate trial before shaping the water surface.',
+      verify: 'Does a long water path suppress red more strongly than blue at the selected wavelengths?',
+      description: 'In pure water, different visible wavelengths survive different distances. Suspended particles, dissolved colour and focusing by a moving surface can change the appearance again.',
+      prompt: 'Pass the chart through 1 m and 10 m of pure water. Keep the interface out of this first test and watch the red patch.',
+      check: 'Compare the open and longest paths. Keep the water path length distinct from the physical depth below a surface.',
+      related: ['absorption', 'extinction', 'phase', 'ocean']
+    },
+    {
+      id: 'emission', title: 'Surface emission', group: 'light', aliases: 'self luminous light emitting materials mesh source stars in globe bead lamp glow lights paper',
+      need: 'Let a small bright object light its neighbours',
+      cues: ['emission', 'emissive', 'self luminous', 'self illumination', 'light emitting', 'mesh light', 'emitter material', 'radiant bead', 'glowing bead', 'glowing stars', 'stars glow', 'glowing paint', 'give off light', 'emit light', 'light from stars', 'stars in the globe', 'glowing objects'],
+      apply: 'Turn on a single emitting surface with the helper lights fixed. Check the nearest matte receiver before applying any lens effect.',
+      verify: 'Does the paper receive light, and does an opaque fin interrupt it in the right place?',
+      description: 'A surface can send light into the scene. The brightness of the source in a picture alone tells little about the light reaching other objects.',
+      prompt: 'Let one opal star illuminate the paper behind it. Use a small brass fin to interrupt its light. Keep the rest of the dial and camera unchanged.',
+      check: 'Look to the right of the bead for a cast shadow on paper. Compare the paper with the source off, then inspect the bead itself.',
+      related: ['bloom', 'fluorescence', 'afterglow', 'lighting']
+    },
+    {
+      id: 'bloom', title: 'Lens glow', group: 'camera', aliases: 'bloom glare halo optical spread compositing glow around a light star',
+      need: 'Soften a bright point in the final image',
+      cues: ['bloom', 'blooming', 'halo', 'glow around', 'glow effect', 'optical glow', 'glare node', 'camera glow', 'lens glow', 'post glow', 'halation'],
+      apply: 'Use the same rendered frame twice. Spread only the brightest highlights on one copy and inspect the nearest thin line.',
+      verify: 'Can you see a wider halo while the input light on the paper remains identical?',
+      description: 'A compositor can spread bright pixels over their neighbours. A visible halo can come from the image treatment even in empty air.',
+      prompt: 'Give the central star a small halo. Keep the rays of the compass and the thin shadow on the paper distinct.',
+      check: 'Wipe across the edges of the bead. Find a fine line that weakens in the glow, then check it again on the untreated frame.',
+      related: ['emission', 'anamorphic', 'airlight', 'specular']
+    },
+    {
+      id: 'fluorescence', title: 'Fluorescence', group: 'light', aliases: 'fluorescent UV light ultraviolet blacklight excitation fluorescence photoluminescence blue lamp dye ink pigment fluarecent fluorecent flourescent',
+      need: 'Make a marking respond to an exciting light',
+      cues: ['fluorescent', 'fluoresce', 'fluorescing', 'fluorecent', 'flourescent', 'fluarecent', 'fluorescence', 'photoluminescence', 'excitation', 'blacklight', 'black light', 'ultraviolet', 'uv light', 'uv lamp', 'reactive ink', 'uv reactive', 'glows under', 'glow under', 'excited dye'],
+      apply: 'Keep an ordinary sample beside the reactive one. Separate reflected blue from the added response, then remove the excitation and watch the marking.',
+      verify: 'Does the added prompt response follow the illuminated area and disappear when the source turns off?',
+      description: 'A fluorescent marking absorbs light and emits light, often at longer wavelengths. The study illustrates prompt response to blue light with a controlled RGB mask.',
+      prompt: 'Shine blue light on the upper halves of three enamel stars. Let the middle one respond immediately. Leave the first as an ordinary reflection control.',
+      check: 'Compare the top points of the left and middle stars under unchanged blue light. Open the switch-off view to check how long each response lasts.',
+      related: ['afterglow', 'emission', 'absorption', 'bloom']
+    },
+    {
+      id: 'afterglow', title: 'Persistent afterglow', group: 'light', aliases: 'phosphorescence phosphorescent glow in the dark stored charge delayed luminous paint persistent luminescence photoluminescence',
+      need: 'Keep a charged mark legible after dark',
+      cues: ['afterglow', 'phosphorescence', 'phosphorescent', 'glow in the dark', 'luminous paint', 'charge the paint', 'charged paint', 'stored light', 'stored energy', 'delayed emission', 'persistent luminescence', 'photoluminescence', 'still glows', 'stays lit', 'continues to glow', 'glow fades', 'lingering glow'],
+      apply: 'Mark the area exposed to the exciting light. Remove that light and compare the same mark immediately and later under a fixed weak viewing light.',
+      verify: 'Does the charged area fade while an ordinary mark and a prompt response stay at their baseline?',
+      description: 'A persistent mark gives off light after excitation ends. A timed fade can illustrate this behaviour. Persistence alone cannot identify the microscopic process behind it.',
+      prompt: 'After switching off the blue source, leave just the exposed half of the right-hand star glowing. Let its excess brightness fade with time.',
+      check: 'Compare the right and middle stars after switch-off. Check the lower points to distinguish direct emission from light reflected by nearby surfaces.',
+      related: ['fluorescence', 'emission', 'bloom']
     }
   ];
 
   const byId = new Map(concepts.map(c => [c.id, c]));
+  // Both the catalogue and the reader open the same two plates. Each field
+  // guide chapter may also have extra controls or time steps.
+  const bench = {
+    extinction: ['Direct loss', 'Matched extinction', 'Absorb', 'Scatter', 'sink', 'veil'],
+    airlight: ['Mist and distance', 'Three beacons', 'Clear air', 'Mist', 'dry', 'mist'],
+    phase: ['Scattering angle', 'Window slots', 'Even · g = 0', 'Forward · g = 0.66', 'mist', 'forward'],
+    dust: ['Haze and motes', 'Two scales of dust', 'Haze', 'Add motes', 'forward', 'motes'],
+    condensation: ['Steam above a cup', 'Condensation', 'Still air', 'Droplets', 'still', 'steam'],
+    clouds: ['Inside a cloud', 'Same cloud field', 'One scatter', 'Up to eight', 'single', 'bank'],
+    absorption: ['Two window glasses', 'Open · 6 mm · 60 mm', 'Standard', 'Low iron', 'window', 'lowiron'],
+    transmission: ['Glass at an angle', 'Open · 0° · 39°', 'Crown index', 'Flint index', 'crown', 'flint'],
+    frost: ['A rough boundary', 'Clear glass', 'Smooth', 'Frosted', 'crown', 'frost'],
+    water: ['Through pure water', 'Open · 1 m · 10 m', 'No absorption', 'Pure water', 'open', 'water'],
+    emission: ['A bead lights paper', 'One light source', 'Bead off', 'Bead on', 'unlit', 'beacon'],
+    bloom: ['A halo on the print', 'One exposure', 'Untreated', 'Bloom', 'beacon', 'beacon-halo'],
+    fluorescence: ['Under blue light', 'Response model', 'Reflection', 'Add response', 'blue', 'excited'],
+    afterglow: ['After switch-off', 'Response model', 'Just off', '12 s later', 'release', 'later']
+  };
+  for (const [id, [title]] of Object.entries(bench)) {
+    byId.get(id).study = [title + ' · Light in matter', 'transport/index.html#study=' + id];
+  }
   const examplesFor = id => Object.keys(examples).filter(key => examples[key].concepts.includes(id));
   const hasStudy = c => Boolean(c.study || examplesFor(c.id).length);
   const normalize = value => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
   function find(query = '', collection = 'all') {
     const source = Object.hasOwn(sources, collection) && sources[collection];
-    const pool = source ? Object.keys(source.terms).map(id => byId.get(id))
+    const pool = collection === 'transport' ? Object.keys(bench).map(id => byId.get(id))
+      : source ? Object.keys(source.terms).map(id => byId.get(id))
       : collection === 'studies' ? concepts.filter(hasStudy) : concepts;
     const search = normalize(query);
     if (!search && query.trim()) return [];
@@ -418,7 +584,7 @@
     });
   }
 
-  const library = { groups, concepts, byId, examples, examplesFor, sources, hasStudy, find };
+  const library = { groups, concepts, byId, bench, examples, examplesFor, sources, hasStudy, find };
   if (typeof module === 'object' && module.exports) module.exports = library;
   else globalThis.DesignConcepts = library;
 })();

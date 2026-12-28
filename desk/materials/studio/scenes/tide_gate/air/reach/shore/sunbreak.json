@@ -1,0 +1,1046 @@
+{
+  "inputs": {
+    "wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+    "drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+    "wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+    "pathcheck.py": "a4da232ddc721084c95448c91824957720078ea471573e1d37fd721a837f96b1",
+    "harbour.py": "a1033bd1c1b88b38a1a6816d1fb2f41c095dfb20e1952ec79b17272c27db7923",
+    "lock.json": "a964690f0192c4e5472f017a5e8f7ec5b183967034e42eaa1c617d0bd9705ffb",
+    "sunbreak.py": "d10b1a8d5560a1851e7ebd44fadaafd143e90ac409516ddd650523ee037d2954"
+  },
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "version": "5.2.6 LTS",
+  "camera": [
+    [
+      0,
+      -3.4,
+      1.64
+    ],
+    [
+      0,
+      15,
+      1.8608
+    ],
+    32.0
+  ],
+  "helpers": {
+    "cycles_device.py": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921",
+    "scenes/tide_gate/bench/paths.py": "30f880a27afc4834985c3c4d3f74ac19a4cac1ed4712f3df2145ed9fe24bcca8",
+    "scenes/tide_gate/bench/solar.py": "c036c6c200849aec917ab375466dd6e5bf31f17d431b36cfe4501c9691d85288"
+  },
+  "key": {
+    "azimuth": 22.5,
+    "elevation": 8.2,
+    "energy": 6.35,
+    "angle": 0.65,
+    "colour": [
+      1.0,
+      0.68,
+      0.385
+    ],
+    "source": "T0 \u00b7 Sun",
+    "direction": [
+      0.37877097725868225,
+      0.914434015750885,
+      0.14262893795967102
+    ],
+    "environment": "Analytic world, RGB"
+  },
+  "patches": {
+    "inner": [
+      1332,
+      416,
+      1368,
+      488
+    ],
+    "outer": [
+      1440,
+      416,
+      1504,
+      488
+    ]
+  },
+  "solarDiameter_deg": 0.65,
+  "probes": [
+    "eye",
+    "firstStrand",
+    "stripeInner",
+    "stripeOuter",
+    "rightCrest",
+    "windwardHook",
+    "lowHook",
+    "shaft",
+    "water",
+    "firstLampAir"
+  ],
+  "tests": [
+    {
+      "degrees": [
+        22.5,
+        8.2
+      ],
+      "chamber": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "open": 31,
+        "blockers": {
+          "clear": 31
+        }
+      },
+      "rays": 997,
+      "points": {
+        "eye": {
+          "T0 \u00b7 Celestial gate": 773,
+          "clear": 224
+        },
+        "firstStrand": {
+          "T0 \u00b7 Celestial gate": 985,
+          "clear": 12
+        },
+        "stripeInner": {
+          "T0 \u00b7 Celestial gate": 548,
+          "clear": 449
+        },
+        "stripeOuter": {
+          "clear": 997
+        },
+        "rightCrest": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "windwardHook": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "lowHook": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "shaft": {
+          "clear": 997
+        },
+        "water": {
+          "T0 \u00b7 Celestial gate": 997
+        },
+        "firstLampAir": {
+          "T0 \u00b7 Celestial gate": 996,
+          "T0 \u00b7 Water towers": 1
+        }
+      }
+    },
+    {
+      "degrees": [
+        21.0,
+        8.2
+      ],
+      "chamber": {
+        "azimuth": 21.0,
+        "elevation": 8.2,
+        "open": 24,
+        "blockers": {
+          "clear": 14,
+          "T0 \u00b7 Celestial gate": 10
+        }
+      },
+      "rays": 997,
+      "points": {
+        "eye": {
+          "T0 \u00b7 Celestial gate": 556,
+          "clear": 441
+        },
+        "firstStrand": {
+          "clear": 627,
+          "T0 \u00b7 Celestial gate": 370
+        },
+        "stripeInner": {
+          "clear": 997
+        },
+        "stripeOuter": {
+          "clear": 997
+        },
+        "rightCrest": {
+          "T0 \u00b7 Celestial gate": 997
+        },
+        "windwardHook": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "lowHook": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "shaft": {
+          "clear": 997
+        },
+        "water": {
+          "clear": 997
+        },
+        "firstLampAir": {
+          "T0 \u00b7 Celestial gate": 973,
+          "clear": 24
+        }
+      }
+    },
+    {
+      "degrees": [
+        21.0,
+        6.8
+      ],
+      "chamber": {
+        "azimuth": 21.0,
+        "elevation": 6.8,
+        "open": 36,
+        "blockers": {
+          "clear": 36
+        }
+      },
+      "rays": 997,
+      "points": {
+        "eye": {
+          "clear": 658,
+          "T0 \u00b7 Celestial gate": 339
+        },
+        "firstStrand": {
+          "clear": 890,
+          "T0 \u00b7 Celestial gate": 107
+        },
+        "stripeInner": {
+          "clear": 997
+        },
+        "stripeOuter": {
+          "clear": 997
+        },
+        "rightCrest": {
+          "T0 \u00b7 Celestial gate": 997
+        },
+        "windwardHook": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "lowHook": {
+          "T0 \u00b7 Water towers": 997
+        },
+        "shaft": {
+          "clear": 997
+        },
+        "water": {
+          "clear": 997
+        },
+        "firstLampAir": {
+          "clear": 811,
+          "T0 \u00b7 Celestial gate": 186
+        }
+      }
+    }
+  ],
+  "surveys": {
+    "coarse": {
+      "stride": 4,
+      "steps": 48,
+      "bodies": {
+        "T0 \u00b7 Celestial gate": 34,
+        "T0 \u00b7 Water towers": 107,
+        "City \u2022 Outer caldera": 9,
+        "Water \u00b7 Open tide": 34,
+        "City \u2022 Headlands": 264,
+        "T0 \u00b7 Terrace gardens": 2
+      },
+      "directions": 13,
+      "records": [
+        {
+          "degrees": [
+            22.5,
+            8.2
+          ],
+          "hits": {
+            "T0 \u00b7 Water towers": 29623,
+            "T0 \u00b7 Celestial gate": 18032,
+            "clear": 3811,
+            "City \u2022 Headlands": 32131,
+            "T0 \u00b7 Terrace gardens": 14,
+            "City \u2022 Outer caldera": 5907
+          },
+          "samples": 6886,
+          "directions": 13,
+          "unculledChecks": 391,
+          "candidateCount": 6.4390066802207375,
+          "fields": {
+            "D": {
+              "inner": {
+                "pixels": 162,
+                "meanTau": 0.2035759980321093,
+                "meanOpacity": 0.1656655258066567,
+                "clear": 0.05522675228373052,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3643781602252846,
+                  "T0 \u00b7 Celestial gate": 0.5803950874909845
+                }
+              },
+              "outer": {
+                "pixels": 288,
+                "meanTau": 0.05188409064755415,
+                "meanOpacity": 0.04613253206693139,
+                "clear": 0.03961946292548316,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.4457786204798576,
+                  "City \u2022 Headlands": 0.35783921521782625,
+                  "T0 \u00b7 Terrace gardens": 6.78856125865527e-06,
+                  "City \u2022 Outer caldera": 0.1567559128155742
+                }
+              },
+              "tail": {
+                "pixels": 180,
+                "meanTau": 0.03516921439791566,
+                "meanOpacity": 0.032371331559037854,
+                "clear": 0.040474601835712186,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.0026430526863266165,
+                  "City \u2022 Headlands": 0.8269170590549618,
+                  "T0 \u00b7 Terrace gardens": 1.6023938378625545e-05,
+                  "City \u2022 Outer caldera": 0.12994926248462066
+                }
+              },
+              "foot": {
+                "pixels": 40,
+                "meanTau": 0.008018047384179397,
+                "meanOpacity": 0.007620234771123033,
+                "clear": 0.09001426206594516,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.011639767898824748,
+                  "City \u2022 Headlands": 0.4867311788101583,
+                  "City \u2022 Outer caldera": 0.4116147912250717
+                }
+              },
+              "crest": {
+                "pixels": 90,
+                "meanTau": 0.010061778828460592,
+                "meanOpacity": 0.009758437481896849,
+                "clear": 0.00031115602436572465,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 1.1275615015136072e-05,
+                  "City \u2022 Headlands": 0.9993683389891187,
+                  "T0 \u00b7 Terrace gardens": 0.00011201783182568553,
+                  "City \u2022 Outer caldera": 0.00019721153967452692
+                }
+              }
+            },
+            "F": {
+              "inner": {
+                "pixels": 162,
+                "meanTau": 0.2035759980321093,
+                "meanOpacity": 0.1656655258066567,
+                "clear": 0.05522675228373052,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3643781602252846,
+                  "T0 \u00b7 Celestial gate": 0.5803950874909845
+                }
+              },
+              "outer": {
+                "pixels": 288,
+                "meanTau": 0.052059367773085355,
+                "meanOpacity": 0.04773473172234454,
+                "clear": 0.03623088551850303,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.45748206475037223,
+                  "City \u2022 Headlands": 0.3531943007650134,
+                  "City \u2022 Outer caldera": 0.15309274896611116
+                }
+              },
+              "tail": {
+                "pixels": 180,
+                "meanTau": 0.03487193472830687,
+                "meanOpacity": 0.033291131496057065,
+                "clear": 0.03740429014190946,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.0036629785013123782,
+                  "City \u2022 Headlands": 0.8270126932966291,
+                  "City \u2022 Outer caldera": 0.13192003806014907
+                }
+              },
+              "foot": {
+                "pixels": 40,
+                "meanTau": 0.04071134004230502,
+                "meanOpacity": 0.039172853557262174,
+                "clear": 0.045211324834420676,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.012735903595024307,
+                  "City \u2022 Headlands": 0.7261527544656702,
+                  "City \u2022 Outer caldera": 0.2159000171048848
+                }
+              },
+              "crest": {
+                "pixels": 90,
+                "meanTau": 0.009895499121730324,
+                "meanOpacity": 0.009668675306931242,
+                "clear": 0.04519849207412379,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.0003270478403123282,
+                  "City \u2022 Headlands": 0.8867835127388717,
+                  "City \u2022 Outer caldera": 0.06769094734669202
+                }
+              }
+            }
+          }
+        },
+        {
+          "degrees": [
+            21.0,
+            8.2
+          ],
+          "hits": {
+            "T0 \u00b7 Celestial gate": 16820,
+            "T0 \u00b7 Water towers": 31909,
+            "clear": 17466,
+            "City \u2022 Headlands": 23323
+          },
+          "samples": 6886,
+          "directions": 13,
+          "unculledChecks": 391,
+          "candidateCount": 6.5352889921580015,
+          "fields": {
+            "D": {
+              "inner": {
+                "pixels": 162,
+                "meanTau": 0.2035759980321093,
+                "meanOpacity": 0.1656655258066567,
+                "clear": 0.4146325304057225,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.5352231490021391,
+                  "T0 \u00b7 Water towers": 0.05014432059213808
+                }
+              },
+              "outer": {
+                "pixels": 288,
+                "meanTau": 0.05188409064755415,
+                "meanOpacity": 0.04613253206693139,
+                "clear": 0.09501056061267604,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.726456546743434,
+                  "City \u2022 Headlands": 0.17853289264388988
+                }
+              },
+              "tail": {
+                "pixels": 180,
+                "meanTau": 0.03516921439791566,
+                "meanOpacity": 0.032371331559037854,
+                "clear": 0.22017160470156552,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.35841361221225343,
+                  "City \u2022 Headlands": 0.42141478308618086
+                }
+              },
+              "foot": {
+                "pixels": 40,
+                "meanTau": 0.008018047384179397,
+                "meanOpacity": 0.007620234771123033,
+                "clear": 0.09964370669454665,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.888695823311724,
+                  "City \u2022 Headlands": 0.011660469993729387
+                }
+              },
+              "crest": {
+                "pixels": 90,
+                "meanTau": 0.010061778828460592,
+                "meanOpacity": 0.009758437481896849,
+                "clear": 0.01642911604892147,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.002355164487721666,
+                  "City \u2022 Headlands": 0.9812157194633565
+                }
+              }
+            },
+            "F": {
+              "inner": {
+                "pixels": 162,
+                "meanTau": 0.2035759980321093,
+                "meanOpacity": 0.1656655258066567,
+                "clear": 0.4146325304057225,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.5352231490021391,
+                  "T0 \u00b7 Water towers": 0.05014432059213808
+                }
+              },
+              "outer": {
+                "pixels": 288,
+                "meanTau": 0.052059367773085355,
+                "meanOpacity": 0.04773473172234454,
+                "clear": 0.08969702053143153,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7272810825418449,
+                  "City \u2022 Headlands": 0.18302189692672338
+                }
+              },
+              "tail": {
+                "pixels": 180,
+                "meanTau": 0.03487193472830687,
+                "meanOpacity": 0.033291131496057065,
+                "clear": 0.21028370109285457,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3525507987135806,
+                  "City \u2022 Headlands": 0.43716550019356487
+                }
+              },
+              "foot": {
+                "pixels": 40,
+                "meanTau": 0.04071134004230502,
+                "meanOpacity": 0.039172853557262174,
+                "clear": 0.16760098867804651,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.5256637002565364,
+                  "City \u2022 Headlands": 0.30673531106541696
+                }
+              },
+              "crest": {
+                "pixels": 90,
+                "meanTau": 0.009895499121730324,
+                "meanOpacity": 0.009668675306931242,
+                "clear": 0.1746737539438096,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.19122199476844032,
+                  "City \u2022 Headlands": 0.6341042512877499
+                }
+              }
+            }
+          }
+        },
+        {
+          "degrees": [
+            21.0,
+            6.8
+          ],
+          "hits": {
+            "T0 \u00b7 Celestial gate": 16940,
+            "T0 \u00b7 Water towers": 32152,
+            "clear": 15566,
+            "City \u2022 Headlands": 23799,
+            "City \u2022 Outer caldera": 1061
+          },
+          "samples": 6886,
+          "directions": 13,
+          "unculledChecks": 391,
+          "candidateCount": 6.526575660760964,
+          "fields": {
+            "D": {
+              "inner": {
+                "pixels": 162,
+                "meanTau": 0.2035759980321093,
+                "meanOpacity": 0.1656655258066567,
+                "clear": 0.40234906765030815,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.540250314365878,
+                  "T0 \u00b7 Water towers": 0.0574006179838134
+                }
+              },
+              "outer": {
+                "pixels": 288,
+                "meanTau": 0.05188409064755415,
+                "meanOpacity": 0.04613253206693139,
+                "clear": 0.05974886181934693,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7346379396896311,
+                  "City \u2022 Headlands": 0.1878876618793725,
+                  "City \u2022 Outer caldera": 0.017725536611649308
+                }
+              },
+              "tail": {
+                "pixels": 180,
+                "meanTau": 0.03516921439791566,
+                "meanOpacity": 0.032371331559037854,
+                "clear": 0.13924607614446505,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3767472842656184,
+                  "City \u2022 Headlands": 0.44349607631020843,
+                  "City \u2022 Outer caldera": 0.04051056327970804
+                }
+              },
+              "foot": {
+                "pixels": 40,
+                "meanTau": 0.008018047384179397,
+                "meanOpacity": 0.007620234771123033,
+                "clear": 0.03914926809688021,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.9075996500126806,
+                  "City \u2022 Headlands": 0.015279120257155424,
+                  "City \u2022 Outer caldera": 0.03797196163328377
+                }
+              },
+              "crest": {
+                "pixels": 90,
+                "meanTau": 0.010061778828460592,
+                "meanOpacity": 0.009758437481896849,
+                "clear": 0.012343023210633191,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.0017614021448994924,
+                  "City \u2022 Headlands": 0.9854132149693716,
+                  "City \u2022 Outer caldera": 0.0004823596750954768
+                }
+              }
+            },
+            "F": {
+              "inner": {
+                "pixels": 162,
+                "meanTau": 0.2035759980321093,
+                "meanOpacity": 0.1656655258066567,
+                "clear": 0.40234906765030815,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.540250314365878,
+                  "T0 \u00b7 Water towers": 0.0574006179838134
+                }
+              },
+              "outer": {
+                "pixels": 288,
+                "meanTau": 0.052059367773085355,
+                "meanOpacity": 0.04773473172234454,
+                "clear": 0.05239887463599557,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7354404814432632,
+                  "City \u2022 Headlands": 0.19082564497064683,
+                  "City \u2022 Outer caldera": 0.021334998950094174
+                }
+              },
+              "tail": {
+                "pixels": 180,
+                "meanTau": 0.03487193472830687,
+                "meanOpacity": 0.033291131496057065,
+                "clear": 0.12346245865824576,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3710507655069277,
+                  "City \u2022 Headlands": 0.455805501849591,
+                  "City \u2022 Outer caldera": 0.04968127398523546
+                }
+              },
+              "foot": {
+                "pixels": 40,
+                "meanTau": 0.04071134004230502,
+                "meanOpacity": 0.039172853557262174,
+                "clear": 0.06023501250916539,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.5449741065408469,
+                  "City \u2022 Headlands": 0.3211871063240395,
+                  "City \u2022 Outer caldera": 0.0736037746259483
+                }
+              },
+              "crest": {
+                "pixels": 90,
+                "meanTau": 0.009895499121730324,
+                "meanOpacity": 0.009668675306931242,
+                "clear": 0.14920119833564213,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.20006280536883056,
+                  "City \u2022 Headlands": 0.6454811142485962,
+                  "City \u2022 Outer caldera": 0.005254882046930905
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "fine": {
+      "stride": 2,
+      "steps": 96,
+      "bodies": {
+        "T0 \u00b7 Cauldron and distant shore": 3,
+        "T0 \u00b7 Celestial gate": 129,
+        "T0 \u00b7 Water towers": 443,
+        "City \u2022 Outer caldera": 35,
+        "Water \u00b7 Open tide": 112,
+        "T0 \u00b7 Mooring lights": 2,
+        "City \u2022 Headlands": 1064,
+        "T0 \u00b7 Terrace gardens": 12
+      },
+      "directions": 23,
+      "records": [
+        {
+          "degrees": [
+            22.5,
+            8.2
+          ],
+          "hits": {
+            "T0 \u00b7 Water towers": 414366,
+            "T0 \u00b7 Celestial gate": 252465,
+            "clear": 55029,
+            "City \u2022 Headlands": 457069,
+            "T0 \u00b7 Terrace gardens": 190,
+            "City \u2022 Outer caldera": 83673
+          },
+          "samples": 54904,
+          "directions": 23,
+          "unculledChecks": 5515,
+          "candidateCount": 6.44532274515518,
+          "fields": {
+            "D": {
+              "inner": {
+                "pixels": 648,
+                "meanTau": 0.2038030394367074,
+                "meanOpacity": 0.16594395900778416,
+                "clear": 0.05867788504307291,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.35951675535816985,
+                  "T0 \u00b7 Celestial gate": 0.5818053595987568
+                }
+              },
+              "outer": {
+                "pixels": 1152,
+                "meanTau": 0.05208801988157315,
+                "meanOpacity": 0.04623641565041066,
+                "clear": 0.03741075725226589,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.44604260803492074,
+                  "City \u2022 Headlands": 0.35775051704483646,
+                  "T0 \u00b7 Terrace gardens": 2.7565798022809012e-05,
+                  "City \u2022 Outer caldera": 0.15876855186995376
+                }
+              },
+              "tail": {
+                "pixels": 720,
+                "meanTau": 0.03520580042911254,
+                "meanOpacity": 0.03240312725323322,
+                "clear": 0.03650503314547624,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.0031790920734559433,
+                  "City \u2022 Headlands": 0.8259471645083366,
+                  "T0 \u00b7 Terrace gardens": 6.525505765356405e-05,
+                  "City \u2022 Outer caldera": 0.13430345521507733
+                }
+              },
+              "foot": {
+                "pixels": 160,
+                "meanTau": 0.008356880273633635,
+                "meanOpacity": 0.007915600823074692,
+                "clear": 0.08255140939964835,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.01590936376692801,
+                  "City \u2022 Headlands": 0.49822320818479415,
+                  "City \u2022 Outer caldera": 0.40331601864862926
+                }
+              },
+              "crest": {
+                "pixels": 360,
+                "meanTau": 0.010198246824434137,
+                "meanOpacity": 0.00988430424678502,
+                "clear": 0.00036690045193845907,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 2.796372043299683e-05,
+                  "City \u2022 Headlands": 0.9987171146496646,
+                  "T0 \u00b7 Terrace gardens": 0.0004505395047386649,
+                  "City \u2022 Outer caldera": 0.0004374816732247724
+                }
+              }
+            },
+            "F": {
+              "inner": {
+                "pixels": 648,
+                "meanTau": 0.2038030394367074,
+                "meanOpacity": 0.16594395900778416,
+                "clear": 0.05867788504307291,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.35951675535816985,
+                  "T0 \u00b7 Celestial gate": 0.5818053595987568
+                }
+              },
+              "outer": {
+                "pixels": 1152,
+                "meanTau": 0.05203243119097403,
+                "meanOpacity": 0.04774286269512905,
+                "clear": 0.03521898784746905,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.45226662593527567,
+                  "City \u2022 Headlands": 0.35524613236341107,
+                  "T0 \u00b7 Terrace gardens": 2.850980658491253e-06,
+                  "City \u2022 Outer caldera": 0.15726540287318538
+                }
+              },
+              "tail": {
+                "pixels": 720,
+                "meanTau": 0.03515275372430784,
+                "meanOpacity": 0.03355025788908269,
+                "clear": 0.034221508590860185,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.004530061919034061,
+                  "City \u2022 Headlands": 0.8224278278031664,
+                  "T0 \u00b7 Terrace gardens": 6.751946938924022e-06,
+                  "City \u2022 Outer caldera": 0.13881384973999983
+                }
+              },
+              "foot": {
+                "pixels": 160,
+                "meanTau": 0.04219383324048502,
+                "meanOpacity": 0.04052956225873668,
+                "clear": 0.04526630465539668,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.015350231888171577,
+                  "City \u2022 Headlands": 0.7134112432503548,
+                  "City \u2022 Outer caldera": 0.22597222020607655
+                }
+              },
+              "crest": {
+                "pixels": 360,
+                "meanTau": 0.00983392925468066,
+                "meanOpacity": 0.009609752591924299,
+                "clear": 0.04300432089487932,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.0003596722650691989,
+                  "City \u2022 Headlands": 0.8857455220285038,
+                  "T0 \u00b7 Terrace gardens": 4.82715548905579e-05,
+                  "City \u2022 Outer caldera": 0.07084221325665671
+                }
+              }
+            }
+          }
+        },
+        {
+          "degrees": [
+            21.0,
+            8.2
+          ],
+          "hits": {
+            "T0 \u00b7 Celestial gate": 236270,
+            "T0 \u00b7 Water towers": 447768,
+            "clear": 246934,
+            "City \u2022 Headlands": 331820
+          },
+          "samples": 54904,
+          "directions": 23,
+          "unculledChecks": 5515,
+          "candidateCount": 6.538521783476614,
+          "fields": {
+            "D": {
+              "inner": {
+                "pixels": 648,
+                "meanTau": 0.2038030394367074,
+                "meanOpacity": 0.16594395900778416,
+                "clear": 0.4140466052040132,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.5345250936473163,
+                  "T0 \u00b7 Water towers": 0.05142830114867015
+                }
+              },
+              "outer": {
+                "pixels": 1152,
+                "meanTau": 0.05208801988157315,
+                "meanOpacity": 0.04623641565041066,
+                "clear": 0.09528609027198535,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7258174975302044,
+                  "City \u2022 Headlands": 0.1788964121978098
+                }
+              },
+              "tail": {
+                "pixels": 720,
+                "meanTau": 0.03520580042911254,
+                "meanOpacity": 0.03240312725323322,
+                "clear": 0.2209923309585041,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.35553415764478036,
+                  "City \u2022 Headlands": 0.42347351139671535
+                }
+              },
+              "foot": {
+                "pixels": 160,
+                "meanTau": 0.008356880273633635,
+                "meanOpacity": 0.007915600823074692,
+                "clear": 0.10910204438465454,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.8722786236816238,
+                  "City \u2022 Headlands": 0.018619331933721242
+                }
+              },
+              "crest": {
+                "pixels": 360,
+                "meanTau": 0.010198246824434137,
+                "meanOpacity": 0.00988430424678502,
+                "clear": 0.023364924618133828,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.003040061888238594,
+                  "City \u2022 Headlands": 0.973595013493627
+                }
+              }
+            },
+            "F": {
+              "inner": {
+                "pixels": 648,
+                "meanTau": 0.2038030394367074,
+                "meanOpacity": 0.16594395900778416,
+                "clear": 0.4140466052040132,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.5345250936473163,
+                  "T0 \u00b7 Water towers": 0.05142830114867015
+                }
+              },
+              "outer": {
+                "pixels": 1152,
+                "meanTau": 0.05203243119097403,
+                "meanOpacity": 0.04774286269512905,
+                "clear": 0.09020538716050717,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7268972030847309,
+                  "City \u2022 Headlands": 0.1828974097547615
+                }
+              },
+              "tail": {
+                "pixels": 720,
+                "meanTau": 0.03515275372430784,
+                "meanOpacity": 0.03355025788908269,
+                "clear": 0.20913072545849737,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.35774085834266095,
+                  "City \u2022 Headlands": 0.4331284161988415
+                }
+              },
+              "foot": {
+                "pixels": 160,
+                "meanTau": 0.04219383324048502,
+                "meanOpacity": 0.04052956225873668,
+                "clear": 0.16303069687718122,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.5465451037414656,
+                  "City \u2022 Headlands": 0.2904241993813528
+                }
+              },
+              "crest": {
+                "pixels": 360,
+                "meanTau": 0.00983392925468066,
+                "meanOpacity": 0.009609752591924299,
+                "clear": 0.17717110348437923,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.1886744671179029,
+                  "City \u2022 Headlands": 0.6341544293977174
+                }
+              }
+            }
+          }
+        },
+        {
+          "degrees": [
+            21.0,
+            6.8
+          ],
+          "hits": {
+            "T0 \u00b7 Celestial gate": 237737,
+            "T0 \u00b7 Water towers": 451663,
+            "clear": 218596,
+            "City \u2022 Headlands": 338692,
+            "City \u2022 Outer caldera": 16104
+          },
+          "samples": 54904,
+          "directions": 23,
+          "unculledChecks": 5515,
+          "candidateCount": 6.529578901355093,
+          "fields": {
+            "D": {
+              "inner": {
+                "pixels": 648,
+                "meanTau": 0.2038030394367074,
+                "meanOpacity": 0.16594395900778416,
+                "clear": 0.4017041973916173,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.5392995993031169,
+                  "T0 \u00b7 Water towers": 0.05899620330526536
+                }
+              },
+              "outer": {
+                "pixels": 1152,
+                "meanTau": 0.05208801988157315,
+                "meanOpacity": 0.04623641565041066,
+                "clear": 0.058422950223840885,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7340517563315165,
+                  "City \u2022 Headlands": 0.18780761661588938,
+                  "City \u2022 Outer caldera": 0.019717676828753042
+                }
+              },
+              "tail": {
+                "pixels": 720,
+                "meanTau": 0.03520580042911254,
+                "meanOpacity": 0.03240312725323322,
+                "clear": 0.1359112017997087,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3741178490852668,
+                  "City \u2022 Headlands": 0.4445509418929053,
+                  "City \u2022 Outer caldera": 0.04542000722211892
+                }
+              },
+              "foot": {
+                "pixels": 160,
+                "meanTau": 0.008356880273633635,
+                "meanOpacity": 0.007915600823074692,
+                "clear": 0.049811509894583765,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.889422253911251,
+                  "City \u2022 Headlands": 0.022887001273720415,
+                  "City \u2022 Outer caldera": 0.03787923492044459
+                }
+              },
+              "crest": {
+                "pixels": 360,
+                "meanTau": 0.010198246824434137,
+                "meanOpacity": 0.00988430424678502,
+                "clear": 0.017021308589596985,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.002651004007615191,
+                  "City \u2022 Headlands": 0.9790152337479172,
+                  "City \u2022 Outer caldera": 0.0013124536548701053
+                }
+              }
+            },
+            "F": {
+              "inner": {
+                "pixels": 648,
+                "meanTau": 0.2038030394367074,
+                "meanOpacity": 0.16594395900778416,
+                "clear": 0.4017041973916173,
+                "blockers": {
+                  "T0 \u00b7 Celestial gate": 0.5392995993031169,
+                  "T0 \u00b7 Water towers": 0.05899620330526536
+                }
+              },
+              "outer": {
+                "pixels": 1152,
+                "meanTau": 0.05203243119097403,
+                "meanOpacity": 0.04774286269512905,
+                "clear": 0.05193443482404847,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.7350031595450244,
+                  "City \u2022 Headlands": 0.19045858527570106,
+                  "City \u2022 Outer caldera": 0.02260382035522574
+                }
+              },
+              "tail": {
+                "pixels": 720,
+                "meanTau": 0.03515275372430784,
+                "meanOpacity": 0.03355025788908269,
+                "clear": 0.12076047555996383,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.3759661428047947,
+                  "City \u2022 Headlands": 0.4510122891926265,
+                  "City \u2022 Outer caldera": 0.052261092442614815
+                }
+              },
+              "foot": {
+                "pixels": 160,
+                "meanTau": 0.04219383324048502,
+                "meanOpacity": 0.04052956225873668,
+                "clear": 0.06086724135541661,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.5653977789587559,
+                  "City \u2022 Headlands": 0.3045312460229488,
+                  "City \u2022 Outer caldera": 0.0692037336628782
+                }
+              },
+              "crest": {
+                "pixels": 360,
+                "meanTau": 0.00983392925468066,
+                "meanOpacity": 0.009609752591924299,
+                "clear": 0.14838614961516708,
+                "blockers": {
+                  "T0 \u00b7 Water towers": 0.19622264794703365,
+                  "City \u2022 Headlands": 0.6473958229232518,
+                  "City \u2022 Outer caldera": 0.00799537951454699
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

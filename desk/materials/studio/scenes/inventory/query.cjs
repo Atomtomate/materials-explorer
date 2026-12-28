@@ -1,21 +1,84 @@
 'use strict';
 // A register lookup never interprets a room object as a Mood or material edit.
 const {pathToFileURL}=require('node:url');
+const {createHash}=require('node:crypto');
 const fs=require('node:fs');
 const path=require('node:path');
-const R=require('./register.js');
-const {model,room}=require('../model.js');
+const M=require('../model.js');
+const {model,room}=M;
 const page=pathToFileURL(path.join(__dirname,'index.html')).href;
-// Portable copies can omit the staged picker. Only installed files are read.
-const staged=fs.existsSync(path.join(__dirname,'staged/room.js'))&&require('./staged/room.js');
-const installed=staged?require('./staged/query.cjs').create(staged,
-  fs.existsSync(path.join(__dirname,'../atelier/index.json'))?require('../atelier/index.json'):null):null;
-// Keep a reference-only room portable. Revised parts are available after the
-// independent review, matched frames and surface map have all been published.
-const edition=R.reviews.edition?require('./edition.cjs').create(R):null;
-const inspection=edition?require('../edition/inspection/schema.cjs'):null;
-const roomFrames=edition?require('../edition/frames/index.json'):null;
-const indexOfViews=inspection?.verify(require('../edition/inspection/frames/index.json'),roomFrames);
+// Prints and their optional table publish separately. Validate on discovery
+// or explicit use, never while starting unrelated commands.
+const folders=new Map([['atelier','staged'],['observatory','observatory']]);
+const installed=new Map();
+function installedTable(edition,fail){
+  if(!folders.has(edition))return null;
+  if(installed.has(edition))return installed.get(edition);
+  const dir=path.join(__dirname,folders.get(edition));
+  const file=path.join(dir,'room.js'),record=path.join(dir,'manifest.json');
+  if(!fs.existsSync(file)&&!fs.existsSync(record))return null;
+  try{
+    // Older portable Atelier copies may have only the generated room module.
+    const manifest=fs.existsSync(record)?require(record):null;
+    if(manifest){
+      const source=fs.readFileSync(file,'utf8').replace(/\r\n/g,'\n');
+      if(createHash('sha256').update(source).digest('hex')!==manifest.files['room.js'])
+        throw Error('Different published picker');
+    }
+    const data=require(file);
+    if(!manifest&&!data)return null;
+    if(!data||(!manifest&&edition==='observatory'))throw Error('Incomplete stage');
+    const prints=path.join(__dirname,'..',edition,'index.json');
+    const table=require('./staged/query.cjs').create(data,fs.existsSync(prints)?require(prints):null,edition,manifest);
+    installed.set(edition,table);
+    return table;
+  }catch{
+    const name=edition==='atelier'?'Atelier':'Observatory';
+    if(fail)fail(edition.toUpperCase()+'_UNAVAILABLE','/objects/edition',
+      'The '+name+' object table is invalid or does not match the installed prints. Republish the matching table.');
+    return null;
+  }
+}
+function tables(override){
+  if(override!==undefined)return override?[override]:[];
+  return [...folders.keys()].map(id=>installedTable(id)).filter(Boolean);
+}
+// A declared edition must agree with the picker, room and inspection indexes.
+// If publication is incomplete, start from original records so accepted scores,
+// names, assessments and comparison links cannot leak into the fallback.
+function originalOnly(register){
+  const rows=require('./objects.json').map(row=>({...row,verified:row.detail,status:'Original',
+    study:register?.get(row.id)?.study??null,reason:row.evidence}));
+  const byID=new Map(rows.map(row=>[row.id,row]));
+  const groups=Object.freeze([...new Set(rows.map(row=>row.group))]);
+  const count=Object.freeze({rows:rows.length,parts:rows.reduce((n,r)=>n+r.parts.length,0),
+    groups:groups.length,effects:rows.filter(r=>!r.parts.length).length,accepted:0});
+  return {rows,groups,count,get:id=>byID.get(id),study:()=>null,reviews:register?.reviews??{}};
+}
+function installedReview(){
+  let register;
+  try{
+    register=require('./register.js');
+    const review=register.reviews.edition;
+    // Standalone study reviews are independent of a published room.
+    if(review==null)return {R:register,edition:null};
+    const edition=require('./edition.cjs').create(register);
+    const inspection=require('../edition/inspection/schema.cjs');
+    const roomFrames=require('../edition/frames/index.json');
+    const indexOfViews=inspection.verify(require('../edition/inspection/frames/index.json'),roomFrames);
+    if(!edition||!indexOfViews||roomFrames.sourceSHA256!==review.sourceSHA256||
+       roomFrames.fixed.geometrySHA256!==review.geometrySHA256)throw Error('Mismatched room review');
+    // Sample values are checked by the reader on use. Check all clock states
+    // here so a missing entry cannot break a later original Mood resolution.
+    if(edition.resolve)for(const {time} of M.entries)for(const lamp of ['off','on'])
+      edition.resolve(M.resolve(M.create(time,lamp)));
+    return {R:register,edition,inspection,roomFrames,indexOfViews};
+  }catch{
+    return {R:originalOnly(register),edition:null,unavailable:true};
+  }
+}
+const {R,edition,inspection,roomFrames,indexOfViews,unavailable}=installedReview();
+const reviewError='The accepted room review is unavailable. Republish the matching review, picker and frames.';
 function zoom(id){
   const {targets:{width,height,views},lights,file,url}=inspection;
   const {point,label,surface,mmPerPixel}=indexOfViews.scale[id];
@@ -59,26 +122,41 @@ function summary(row,inspect=false){
   const {id,name,group,quantity,importance,detail,verified,target,status,study,studyPath,primary,userVisual,reviewVisual}=row;
   const subject=R.study(study);
   return {id,name,group,quantity,importance,detail,verified,target,status,study,...(studyPath?{studyPath}:{}),
+    ...(row.draftDetail===undefined?{}:{draftDetail:row.draftDetail}),
     ...(row.revisedIdentity?{revisedIdentity:{...row.revisedIdentity}}:{}),
     ...((primary||inspect)&&subject?.takeaway?{takeaway:subject.takeaway}:{}),
     ...(primary?{userVisual,reviewVisual,concepts:(subject.methods??[]).map(m=>m.id)}:{})};
 }
-function index(atelier=installed){
+function index(override){
+  const stages=tables(override);
   return {url:page,count:R.count,groups:R.groups,importance:R.reviews.importance,levels:R.reviews.levels,
-    fields:[...new Set([...fields,...(atelier?.fields??[])])],...limits,...(edition?{revised:edition.info}:{}),
-    ...(atelier?{atelier:{...atelier.index(),...limits}}:{}),
+    fields:[...new Set([...fields,...stages.flatMap(t=>t.fields)])],...limits,...(edition?{revised:edition.info}:{}),
+    ...Object.fromEntries(stages.map(t=>[t.base.edition,{...t.index(),...limits}])),
     use:'Pass objects:{id:"atlas"} for evidence and native names. Use objects:{} to browse. Set offset to nextOffset until null.',
     guides:'For a study or its components add guide:"recipe" for the build steps or guide:"index" for investigation topics. Use guide:"section" with section set to one returned topic ID.',
-    filters:'q searches ID, original and revised names and roles, and original parts. part matches one exact original name. '+
+    filters:unavailable?reviewError+' Only original objects and scores are shown.':
+      'q searches ID, original and revised names and roles, and original parts. part matches one exact original name. '+
       (edition?'revisedPart matches one exact revised name. ':'')+
       'reviewed:true selects accepted items. maxDetail and underTarget use verified detail.'};
 }
-function query(p,fail,atelier=installed){
+function query(p,fail,override){
   if(!p||typeof p!=='object'||![null,Object.prototype].includes(Object.getPrototypeOf(p)))
     fail('EXPECTED_OBJECT','/objects','Expected room object filters.');
   const invalid=(field,message,allowed)=>fail('INVALID_VALUE','/objects/'+field,message,allowed);
-  const stage=own(p,'edition')?atelier:null;
-  if(stage&&p.edition!=='atelier')invalid('edition','Choose the installed Atelier table.',['atelier']);
+  let stage;
+  if(own(p,'edition')){
+    stage=override===undefined?installedTable(p.edition,fail):override;
+    if(!stage||p.edition!==stage.base.edition){
+      const options=tables(override).map(t=>t.base.edition);
+      if(!options.length)fail('UNKNOWN_FIELD','/objects/edition','This copy has no staged object table.',[...fields]);
+      invalid('edition','Choose an installed object table.',options);
+    }
+  }
+  if(unavailable&&!stage){
+    const key=['revisedPart','reviewed','maxDetail','underTarget'].find(k=>own(p,k))||
+      (p.guide==='recipe'&&'guide');
+    if(key)fail('REVIEW_UNAVAILABLE','/objects/'+key,reviewError);
+  }
   const table=stage||R,allowed=stage?stage.fields:fields;
   const base={model,scene:room.id,...stage?.base};
   for(const key of Object.keys(p).sort()){
@@ -102,9 +180,12 @@ function query(p,fail,atelier=installed){
     if(Object.keys(p).length!==(stage?2:1))fail('ARGUMENTS','/objects/id','Use id alone. Use ids to filter a list.');
     const row=lookup(p.id,'id');
     if(stage)return {...base,...stage.summary(row,true)};
+    const study=row.primary&&R.study(row.id);
     return {...base,...summary(row,true),role:row.role,evidence:row.evidence,reason:row.reason,source:row.source,
-      ...(row.primary?{methods:(R.study(row.id).methods??[]).map(m=>({...m})),...(inspection?{zoom:zoom(row.id)}:{}),
-        comparisons:(R.study(row.id).comparisons??[]).filter(p=>p.id!=='macro'||inspection).map(p=>comparison(row.id,p))}:{}),
+      ...(study?{methods:(study.methods??[]).map(m=>({...m})),...(inspection?{zoom:zoom(row.id)}:{}),
+        comparisons:(study.comparisons??[]).filter(p=>p.id!=='macro'||inspection).map(p=>comparison(row.id,p))}:{}),
+      ...(study?.experiment?{experiment:{title:study.experiment.title,
+        url:new URL('../studies/'+study.path+'/'+study.experiment.path+'/index.html',page).href}}:{}),
       ...(edition?{revisedParts:[...edition.parts(row)],sharedSurface:edition.shared(row)}:{}),
       parts:[...row.parts],url:page+'#item='+encodeURIComponent(row.id)};
   }
@@ -118,7 +199,7 @@ function query(p,fail,atelier=installed){
       (typeof p[field]!=='string'||!p[field].trim()||p[field].length>limits.text))
     invalid(field,'Use 1 to '+limits.text+' characters.');
   if(own(p,'group')&&!table.groups.includes(p.group))invalid('group','Choose a room group.',[...table.groups]);
-  if(own(p,'status')&&!stage.statuses.includes(p.status))invalid('status','Choose an Atelier status.',[...stage.statuses]);
+  if(own(p,'status')&&!stage.statuses.includes(p.status))invalid('status','Choose a status from this table.',[...stage.statuses]);
   for(const [field,min,max] of [['minImportance',1,5],['maxDetail',1,5],
       ['offset',0,Number.MAX_SAFE_INTEGER],['limit',1,limits.limit]]){
     if(own(p,field)&&(!Number.isSafeInteger(p[field])||p[field]<min||p[field]>max))

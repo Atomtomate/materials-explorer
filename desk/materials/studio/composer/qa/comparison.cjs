@@ -3,7 +3,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const {launch, file, settle} = require('../../../../../tools/browser.cjs');
+const {launch, file, settle, navigationLink} = require('../../../../../tools/browser.cjs');
 const {engine:I} = require('../../library/editor.js');
 const url = file(path.resolve(__dirname, '../../library/comparison.html'));
 const directory = path.resolve(__dirname, '../.work/qa');
@@ -50,8 +50,8 @@ async function roundTrip(page, phone) {
   const open = selector => phone ? page.locator(selector).first().tap() : page.locator(selector).first().click();
   await page.goto(new URL(I.link(design), url).href);
   if (phone) {
-    await open('[data-shelf]');
-    await open('#comparison');
+    await (await navigationLink(page,'[data-shelf]')).tap();
+    await (await navigationLink(page,'#comparison')).tap();
   } else {
     await open('#tabs [data-tool=build]');
     assert.equal(await page.locator('#fields .callout').getAttribute('href'),
@@ -68,11 +68,14 @@ async function roundTrip(page, phone) {
   const params = new URLSearchParams(new URL(saved).hash.slice(1));
   assert.deepEqual(Object.fromEntries(params), {host:'cabinet',case:I.matrixId(study),size:'actual',returnSpec:JSON.stringify(design)});
   assert.equal(await page.locator('#return').textContent(), 'Return to design');
-  for (const selector of ['#home','#return']) assert.equal(await page.locator(selector).getAttribute('href'), I.link(design));
+  assert.equal(await page.locator('#return').getAttribute('href'), I.link(design));
+  assert.equal(await page.locator('#mx-choices [data-mx-to=instrument]').getAttribute('href'), I.link(design));
+  assert.equal(await page.getAttribute('#mx-header .brand','href'),'../../../../index.html');
   const actions = await page.locator('.editor').evaluateAll(nodes => nodes.map(n => n.getAttribute('href')));
   assert.deepEqual(actions, Array(3).fill(I.link(study)));
   if (phone) await screen(page, 320, 680, 'actual');
-  await open(phone ? '#home' : '#return');
+  await navigationLink(page,'#return');
+  await open('#return');
   await page.waitForURL(u => u.hash.startsWith('#spec='));
   assert.deepEqual(I.fromHash(new URL(page.url()).hash), design);
   await page.goto(saved);
@@ -92,7 +95,8 @@ async function invalidReturns(page) {
     await page.waitForFunction(() => !new URLSearchParams(location.hash.slice(1)).has('returnSpec'));
     assert.equal(await page.locator('#identifier').textContent(), '4-dense-print');
     assert.equal(await page.locator('#return').textContent(), 'Instrument editor');
-    for (const selector of ['#home','#return']) assert.equal(await page.locator(selector).getAttribute('href'), 'index.html');
+    assert.equal(await page.locator('#return').getAttribute('href'), 'index.html');
+    assert.equal(await page.getAttribute('#mx-header .brand','href'),'../../../../index.html');
   }
 }
 
@@ -112,8 +116,8 @@ async function main() {
       [4,4,4,4,4]);
     const current = () => page.locator('#identifier').textContent();
     assert.equal(await current(), '5-dense-physical');
-    assert.equal(await page.locator('nav a[href="../index.html"]').count(), 1);
-    assert.equal(await page.locator('nav a[href="index.html"]').count(), 1);
+    assert.equal(await page.locator('#mx-choices a[href="../index.html"]').count(), 1);
+    assert.equal(await page.locator('#mx-sections a[href="index.html"]').count(), 1);
     const sizes = [[1440,900],[1920,1080],[1366,768],[1200,820],[1024,768],[980,700],
       [979,720],[768,1024],[720,900],[719,870],[576,800],[575,840],
       [440,840],[436,820],[390,844],[360,780],[320,670],[844,390]];
@@ -180,7 +184,9 @@ async function main() {
     await phone.goto(url);
     await phone.locator('#jump').tap();
     await phone.locator('#quick').waitFor({state:'visible'});
-    assert((await phone.locator('.study').first().boundingBox()).y < 70);
+    const top=(await phone.locator('.study').first().boundingBox()).y;
+    const bar=await phone.locator('#mx-header').boundingBox();
+    assert(top>=bar.height&&top<bar.height+70,'Jump to comparisons clears the global bar');
     await phone.locator('[data-case="5-sparse-physical"]').tap();
     assert(await phone.locator('#quick').isVisible());
     await phone.locator('#inspect').tap();

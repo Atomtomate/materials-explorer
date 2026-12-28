@@ -30,7 +30,7 @@ h1:focus { outline: none }
 h1, h2, strong { font: 470 30px/1.07 var(--serif); color: var(--bright); letter-spacing: -.025em }
 h1 { font-size: clamp(37px, 3.2vw, 49px); letter-spacing: -.036em }
 .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: .13em; font: 500 11px/1.4 var(--mono) }
-.page { width: min(94%, 1460px, max(955px, calc(133svh - 270px + var(--rail)))); margin-inline: auto }
+.page { width: min(94%, 1460px, max(920px, calc(133svh - 270px - var(--mx-extra,0px) * 1.333 + var(--rail)))); margin-inline: auto }
 .row { display: flex; align-items: center; justify-content: space-between; gap: 12px }
 header { border-bottom: 1px solid var(--rule) }
 header .page { min-height: 62px }
@@ -225,17 +225,17 @@ textarea { resize: none; font: 13px/1.5 var(--mono); margin: 8px 0 15px; padding
 }
 @media (max-height: 810px) and (min-width: 941px) {
   header .page { min-height: 53px }
-  .titlebar { padding: 13px 0 }
-  aside { gap: 14px; padding: 18px 22px }
+  .titlebar { padding: 10px 0 }
+  aside { gap: 11px; padding: 14px 19px }
   #examples button { min-height: 33px }
   .caption, .actions { padding-top: 10px }
   #description, #note { margin-top: 5px }
 }
 @media (max-height: 740px) and (min-width: 941px) {
   header .page { min-height: 47px }
-  .titlebar { padding: 11px 0 }
+  .titlebar { padding: 9px 0 }
   h1 { font-size: 37px }
-  aside { gap: 12px; padding: 14px 18px; line-height: 1.38 }
+  aside { gap: 10px; padding: 12px 18px; line-height: 1.38 }
   #examples { gap: 5px }
   #examples button { min-height: 31px }
   #description { font-size: 14px }
@@ -243,6 +243,13 @@ textarea { resize: none; font: 13px/1.5 var(--mono); margin: 8px 0 15px; padding
   #editor { padding-top: 12px }
   .draft { margin-top: 8px; row-gap: 9px }
   #match { margin-top: 7px }
+}
+@media (max-height: 690px) and (min-width: 941px) {
+  .titlebar .eyebrow { display: none }
+  .titlebar h1 { font-size: 34px }
+  .tray { min-height: 44px; padding-block: 4px }
+  aside { gap: 8px; padding-block: 10px }
+  .caption, .actions { padding-top: 7px }
 }
 @media (max-width: 530px) {
   #views { display: grid; grid-template-columns: repeat(4, 1fr) }

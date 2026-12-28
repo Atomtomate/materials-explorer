@@ -3,7 +3,7 @@
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
-const {launch,file,settle}=require('../../../../../tools/browser.cjs');
+const {launch,file,settle,navigationLink}=require('../../../../../tools/browser.cjs');
 const {engine:I,studio:S}=require('../../library/editor.js');
 const P=require('../../library/station/engine.js');
 const {execute}=require('../operations.cjs');
@@ -59,7 +59,7 @@ async function navigate(p,spec){
   if(complete)assert.equal(await p.locator('.card img:not([hidden])').count(),20);
   await p.click('#return');
   await check(p,spec);
-  await p.locator('[data-shelf]').first().click();
+  await (await navigationLink(p,'[data-shelf]')).click();
   assert.match(await p.locator('#context').textContent(),/Signal panel/);
   await p.click('#return');
   await check(p,spec);
@@ -70,8 +70,8 @@ async function navigate(p,spec){
   await p.locator('a.back').first().click();
   await check(p,I.patch(spec,{'gauge.reading':37}));
   const carry=current(p);
-  await p.click('[data-editor=cabinet]');
-  await p.click('[data-editor=instrument]');
+  await (await navigationLink(p,'[data-editor=cabinet]')).click();
+  await (await navigationLink(p,'[data-editor=instrument]')).click();
   await check(p,carry);
 }
 async function offline(p){

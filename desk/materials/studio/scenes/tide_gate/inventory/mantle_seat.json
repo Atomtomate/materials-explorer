@@ -1,0 +1,182 @@
+{
+  "source": "1f21e00b567d490cd8ba58b9e5159550e7e5d7a65b086977006a5a0890201c0b",
+  "reader": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+  "device": "CPU",
+  "previousSource": "a034014b22a5e994b65959660940c972e049588ce47a5df589eb8fff9bc2baca",
+  "before": {
+    "mood": "dawn",
+    "pilot": true,
+    "lit": true,
+    "strength": 35.237,
+    "areaStrength": 0.5002263,
+    "opal": {
+      "faces": 1152,
+      "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+    },
+    "centreMm": [
+      -1132.2042,
+      -646.0958,
+      1383.0
+    ],
+    "mantleOriginMm": [
+      -263.0,
+      -333.0,
+      1383.0
+    ],
+    "offsetMm": 923.8749,
+    "vertices": 1348,
+    "outside": 1348,
+    "closestVertexMm": 837.1934,
+    "minRadialGapMm": -902.7952,
+    "opalCrossings": 0,
+    "guardCrossings": 0,
+    "fitted": true
+  },
+  "after": [
+    {
+      "mood": "dawn",
+      "pilot": true,
+      "lit": true,
+      "strength": 35.237,
+      "areaStrength": 0.5002263,
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "centreMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "mantleOriginMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "offsetMm": 0.0,
+      "vertices": 1348,
+      "outside": 0,
+      "closestVertexMm": 0.1898,
+      "minRadialGapMm": 0.1899,
+      "opalCrossings": 0,
+      "guardCrossings": 0,
+      "fitted": true
+    },
+    {
+      "mood": "night",
+      "pilot": true,
+      "lit": true,
+      "strength": 35.237,
+      "areaStrength": 0.5002263,
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "centreMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "mantleOriginMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "offsetMm": 0.0,
+      "vertices": 1348,
+      "outside": 0,
+      "closestVertexMm": 0.1898,
+      "minRadialGapMm": 0.1899,
+      "opalCrossings": 0,
+      "guardCrossings": 0,
+      "fitted": true
+    },
+    {
+      "mood": "night",
+      "pilot": false,
+      "lit": false,
+      "strength": 0.0,
+      "areaStrength": 0.0,
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "centreMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "mantleOriginMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "offsetMm": 0.0,
+      "vertices": 1348,
+      "outside": 0,
+      "closestVertexMm": 0.1898,
+      "minRadialGapMm": 0.1899,
+      "opalCrossings": 0,
+      "guardCrossings": 0,
+      "fitted": true
+    },
+    {
+      "mood": "day",
+      "pilot": true,
+      "lit": false,
+      "strength": 0.0,
+      "areaStrength": 0.0,
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "centreMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "mantleOriginMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "offsetMm": 0.0,
+      "vertices": 1348,
+      "outside": 0,
+      "closestVertexMm": 0.1898,
+      "minRadialGapMm": 0.1899,
+      "opalCrossings": 0,
+      "guardCrossings": 0,
+      "fitted": true
+    },
+    {
+      "mood": "dawn",
+      "pilot": true,
+      "lit": true,
+      "strength": 35.237,
+      "areaStrength": 0.5002263,
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "centreMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "mantleOriginMm": [
+        -1132.2042,
+        -646.0958,
+        1383.0
+      ],
+      "offsetMm": 0.0,
+      "vertices": 1348,
+      "outside": 0,
+      "closestVertexMm": 0.1898,
+      "minRadialGapMm": 0.1899,
+      "opalCrossings": 0,
+      "guardCrossings": 144,
+      "fitted": false
+    }
+  ]
+}

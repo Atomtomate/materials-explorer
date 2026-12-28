@@ -1,9 +1,18 @@
 """Run from Studio with python -B -m unittest scenes.edition.test_render."""
 from itertools import combinations
+import sys
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
-from .render import TARGETS, replacements
+from .render import TARGETS, replacements, run
+
+
+SELECTED = {
+    'star-glass': 'scenes.studies.star_glass.examples.vitreous.study',
+    'reading-lamp': 'scenes.studies.reading_lamp.examples.fitting.study',
+    'atlas': 'scenes.studies.atlas.study',
+}
 
 
 def baseline():
@@ -26,7 +35,7 @@ class ReplacementTest(unittest.TestCase):
                     room = baseline()
                     original = (room.instrument.mount, room.reading.lamp, room.reading.atlas)
                     built = []
-                    with replacements(list(subset), room, mock_module) as defaults:
+                    with replacements(list(subset), room, mock_module, edition=False) as defaults:
                         room.instrument.mount(built)
                         room.reading.lamp(built)
                         room.reading.atlas(built)
@@ -38,6 +47,43 @@ class ReplacementTest(unittest.TestCase):
                         else:
                             self.assertTrue(built[index].startswith("old "))
                     self.assertEqual((room.instrument.mount, room.reading.lamp, room.reading.atlas), original)
+
+    def test_edition_subsets_consistent_with_inspection_and_ordinary_atelier(self):
+        for size in range(4):
+            for subset in combinations(TARGETS, size):
+                with self.subTest(subset=subset):
+                    room, built = baseline(), []
+                    with replacements(list(subset), room, mock_module, edition=True):
+                        for k in subset:
+                            owner, field = TARGETS[k]
+                            getattr(getattr(room, owner), field)(built)
+                    self.assertEqual(built, [SELECTED[k] for k in subset])
+
+        for subset, expected in [(list(TARGETS), list(SELECTED.values())),
+                                 (['reading-lamp', 'atlas'], ['scenes.studies.reading_lamp.study',
+                                                             'scenes.studies.atlas.study'])]:
+            room, built = baseline(), []
+            with replacements(subset, room, mock_module):
+                for k in subset:
+                    owner, field = TARGETS[k]
+                    getattr(getattr(room, owner), field)(built)
+            self.assertEqual(built, expected)
+
+    def test_worker_requests_selected_revision_for_a_single_subject(self):
+        for key in ('star-glass', 'reading-lamp'):
+            room, built = baseline(), []
+            def prepare(job):
+                owner, field = TARGETS[key]
+                getattr(getattr(room, owner), field)(built)
+                raise StopIteration
+            room.prepare = prepare
+            modules = {'bpy': SimpleNamespace(app=SimpleNamespace(version=(5,2))),
+                       'numpy': SimpleNamespace(__version__='fixture'),
+                       'scenes.trial': SimpleNamespace(build=room),
+                       SELECTED[key]: mock_module(SELECTED[key])}
+            with self.subTest(key=key), patch.dict(sys.modules, modules), self.assertRaises(StopIteration):
+                run({'only':[key]})
+            self.assertEqual(built, [SELECTED[key]])
 
     def test_restores_even_when_a_later_import_or_builder_fails(self):
         room = baseline()

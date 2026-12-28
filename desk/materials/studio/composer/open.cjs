@@ -55,28 +55,42 @@ async function openStudio({port=47321,launch=true,editor='cabinet'}={}){
   }
   return {server,url};
 }
+function checkPreviews(){
+  const {sha,root}=require('./store.cjs');
+  const fs=require('node:fs');
+  function checkPlates(name,pack,base){
+    // The dial indexes plates by design ID. The other editors use arrays.
+    const plates=Object.values(pack.plates);
+    for(const entry of plates){
+      const file=path.join(root,base,entry.file);
+      if(sha(fs.readFileSync(file))!==entry.sha256)throw Error('Damaged preview '+entry.file);
+    }
+    console.log('Verified '+plates.length+' '+name+' previews.');
+  }
+  const cabinet=require('./previews.js'),studio=require('./runtime.js');
+  for(const entry of cabinet.plates){
+    if(studio.bundled(C.create(entry.changes))!==entry)
+      throw Error('Cabinet preview no longer matches its design. Check the batch defaults for '+entry.file);
+  }
+  checkPlates('cabinet',cabinet,'');
+  checkPlates('dial',require('../patterns/manifest.json'),'patterns');
+  if(editors.instrument){
+    checkPlates('instrument',require('../library/previews.js'),'library');
+    if(fs.existsSync(path.join(root,'library/station/previews.js')))
+      checkPlates('station',require('../library/station/previews.js'),'library');
+  }
+}
 async function checkStudio(){
   const {server,url}=await openStudio({port:0,launch:false});
   try{
     const response=await fetch(url,{signal:AbortSignal.timeout(5000)});
     if(!response.ok||!(await response.text()).includes('composer/app.js'))throw Error('Studio could not serve the cabinet page.');
-    const {sha,root}=require('./store.cjs');
-    function checkPlates(name,pack,base){
-      for(const entry of pack.plates){
-        const file=require('node:path').join(root,base,entry.file);
-        if(sha(require('node:fs').readFileSync(file))!==entry.sha256)throw Error('Damaged preview '+entry.file);
-      }
-      console.log('Verified '+pack.plates.length+' '+name+' previews.');
-    }
-    checkPlates('cabinet',require('./previews.js'),'');
     if(editors.instrument){
       const instrument=await openStudio({port:server.address().port,launch:false,editor:'instrument'});
       const page=await fetch(instrument.url,{signal:AbortSignal.timeout(5000)});
       if(!page.ok||!(await page.text()).includes('scenes/engine.js'))throw Error('Could not serve the instrument editor.');
-      checkPlates('instrument',require('../library/previews.js'),'library');
-      if(require('node:fs').existsSync(require('node:path').join(root,'library/station/previews.js')))
-        checkPlates('station',require('../library/station/previews.js'),'library');
     }
+    checkPreviews();
   }finally{server.close()}
 }
 if(require.main===module){
@@ -85,4 +99,4 @@ if(require.main===module){
     ()=>openStudio({editor:process.argv.includes('--instrument')?'instrument':process.argv.includes('--home')?'home':'cabinet'});
   run().catch(e=>{console.error(e.message);process.exitCode=1});
 }
-module.exports={openStudio};
+module.exports={openStudio,checkPreviews};

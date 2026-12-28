@@ -1,0 +1,168 @@
+{
+  "frame": [
+    1536,
+    864
+  ],
+  "units": "Pixels from the upper left of the complete inlet frame, right and bottom exclusive. Chosen from the common camera, lamp axes and the supplied model-3 preview before A/B crop inspection.",
+  "additions": "waterAxis and outerWater were added before the Beam switches. lowerHook is the next equal-height window below windward, chosen after the first wind proof and before viewing the lowered hook. quiet, wallLip and both wall profiles were set after Wind B's day crop and the separate model-5 preview, before rendering the wall treatment. warmThrow was placed on the visible orange throw after the Wind B night preview to identify the light circuit.",
+  "rockCheck": "nearRock and rockWater were paired immediately right of the depth staff using the open and original day prints after seeing B, before rendering any wall curls. Use their signed contrast as a local check on the dark opening at the lighthouse foot.",
+  "areas": {
+    "quiet": [954, 455, 978, 479],
+    "wallLip": [1023, 411, 1055, 435],
+    "waterAxis": [1336, 492, 1346, 495],
+    "outerWater": [1456, 492, 1475, 495],
+    "pierShadow": [1011, 361, 1023, 384],
+    "opening": [
+      1170,
+      422,
+      1216,
+      448
+    ],
+    "nearFoot": [
+      1135,
+      426,
+      1145,
+      439
+    ],
+    "nearRock": [1172, 462, 1188, 467],
+    "rockWater": [1172, 470, 1188, 475],
+    "nearBlue": [
+      1135,
+      408,
+      1145,
+      419
+    ],
+    "nearPupil": [
+      1138,
+      350,
+      1143,
+      355
+    ],
+    "warmThrow": [1175, 358, 1196, 363],
+    "farPupil": [
+      1239,
+      379,
+      1243,
+      385
+    ],
+    "spring": [
+      555,
+      463,
+      598,
+      488
+    ],
+    "windward": [
+      1347,
+      428,
+      1391,
+      458
+    ],
+    "lowerHook": [1347, 458, 1391, 488],
+    "lee": [
+      987,
+      451,
+      1031,
+      480
+    ],
+    "behind": [
+      863,
+      420,
+      924,
+      445
+    ],
+    "below": [
+      1064,
+      466,
+      1100,
+      487
+    ],
+    "port": [
+      726,
+      529,
+      752,
+      543
+    ],
+    "starboard": [
+      1044,
+      529,
+      1070,
+      543
+    ],
+    "beamPupil": [
+      1071,
+      318,
+      1079,
+      325
+    ],
+    "shaft": [
+      1175,
+      388,
+      1196,
+      397
+    ],
+    "darkAir": [
+      1175,
+      348,
+      1196,
+      357
+    ],
+    "waterHit": [
+      1346,
+      492,
+      1365,
+      495
+    ],
+    "darkWater": [
+      1225,
+      492,
+      1250,
+      495
+    ],
+    "throughGate": [
+      1185,
+      308,
+      1214,
+      320
+    ]
+  },
+  "wallProfiles": {
+    "left": [952, 405, 1080, 483],
+    "right": [1296, 412, 1504, 490]
+  },
+  "horizontalProfile": {
+    "xFirst": 960,
+    "xLast": 1320,
+    "dx": 15,
+    "yFirst": 417,
+    "yLast": 471,
+    "dy": 6,
+    "halfWidth": 6,
+    "halfHeight": 3
+  },
+  "buoys": [
+    [
+      7.4,
+      12.4
+    ],
+    [
+      14.5,
+      32.4
+    ],
+    [
+      22.3,
+      56.6
+    ]
+  ],
+  "stripes": {
+    "white": [
+      0.4255,
+      0.361
+    ],
+    "blue": [
+      0.5945,
+      0.288
+    ],
+    "halfWidth": 0.065,
+    "halfHeight": 0.026
+  }
+}

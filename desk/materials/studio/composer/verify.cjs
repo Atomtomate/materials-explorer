@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 'use strict';
-// Read only the small, uncompressed ZIP subset emitted by export.cjs. No entry
-// becomes a filesystem path and no archive data is decompressed on disk.
+// Read the stored ZIP entries emitted by export.cjs (cabinet) and
+// scene-export.cjs (instrument and Station). No entry becomes a filesystem
+// path and no archive data is decompressed on disk.
 const fs=require('node:fs');
 const {isDeepStrictEqual:same}=require('node:util');
 const {crc32}=require('node:zlib');
@@ -68,8 +69,19 @@ function records(data) {
   return files;
 }
 
-function json(data) {
-  return C.parse(new TextDecoder('utf-8',{fatal:true}).decode(data));
+function json(data,file) {
+  let text;
+  try {text=new TextDecoder('utf-8',{fatal:true}).decode(data);}
+  catch {fail('ENCODING','A package entry is not UTF-8 text.',file);}
+  return C.parse(text);
+}
+function checkReadme(files,settings,readme,local,exporter) {
+  // Older v1 writers used an inline JSON argument, sometimes without views.
+  // Accept that exact template only when the recorded writer differs.
+  const text=files.get('README.md');
+  const earlier=local.changed.includes(exporter)||local.missing.includes(exporter);
+  check((settings.views&&text.equals(Buffer.from(readme(settings))))||
+    (earlier&&text.equals(Buffer.from(readme(settings,true)))),'README.md');
 }
 function hash(value,path) {
   check(typeof value==='string'&&/^[0-9a-f]{64}$/.test(value),path,'DIGEST');
@@ -90,8 +102,8 @@ async function inspectImage(data,entry,settings) {
   }
 }
 
-// Local comparisons only use project-owned paths. A moved or updated studio can
-// still inspect the package, with drift and unavailable checks reported separately.
+// Cabinet provenance compares project-owned paths. Changed inputs can
+// disable the projection and key checks, which are listed in local.skipped.
 function provenance({provenance:p,renderer,values}) {
   const local={changed:[],missing:[],skipped:[]};
   function compare(file,expected) {
@@ -180,19 +192,23 @@ function cameraAndLabels(entry) {
 
 async function verify(file) {
   const data=read(file),files=records(data);
-  const design=json(files.get('design.json')),recipe=json(files.get('recipe.json'));
+  const design=json(files.get('design.json'),'design.json'),recipe=json(files.get('recipe.json'),'recipe.json');
+  const archive={data,files,design,parse:json,check,shape,inspectImage,checkReadme};
+  // Both scene verifiers report source drift in local, but still require
+  // current code to reproduce the design and recipe bytes, render keys and
+  // manifest. The README must match a supported template (see checkReadme).
   if(design?.model==='nocturne.station@1'){
-    return require('./station.cjs').E.verify({data,files,design,parse:json,check,shape,inspectImage});
+    return require('./station.cjs').E.verify(archive);
   }
   if(design?.model==='nocturne.scene@1'){
-    return require('./scene-export.cjs').verify({data,files,design,parse:json,check,shape,inspectImage});
+    return require('./scene-export.cjs').verify(archive);
   }
   const {spec,values,sources}=C.resolve(design);
   check(same(design,spec),'design.json');
   const changes=Object.fromEntries(C.keys.filter(k=>C.catalog.axes[k].group==='Surface')
     .map(k=>[k,spec.values[k]]));
   check(same(recipe,C.recipe('Cabinet materials',changes)),'recipe.json');
-  const m=json(files.get('manifest.json'));
+  const m=json(files.get('manifest.json'),'manifest.json');
   shape(m,['format','model','design','recipe','values','sources','settings','renderer','views','provenance'],'manifest');
   check(m.format==='nocturne.package@1'&&m.model===spec.model,'model');
   for(const name of ['design','recipe']) {
@@ -210,6 +226,7 @@ async function verify(file) {
     'manifest.json','README.md']),'entry order','ENTRY');
 
   const {local,projection,keys,signature}=provenance(m);
+  checkReadme(files,settings,require('./export.cjs').readme,local,'composer/export.cjs');
   const rawVerified=[];
   for(const [i,name] of names.entries()) {
     const entry=m.views[i],file='views/'+name+'.webp';

@@ -1,0 +1,766 @@
+{
+  "day-both": {
+    "before": {
+      "day-both.png": "113070a92256fddd2295459863b0722d7df0f087c49dbb7baaccc7148f2035ed",
+      "day-both.exr": "df77dbeb1aa22969f1d283233d7665bf2da72274c09b25112f83dea110b36cf5"
+    },
+    "after": {
+      "day-both.png": "2a52018850d1422fa7252fa114fbd20472ae69e70610a72499d54a46cd1adc06",
+      "day-both.exr": "621080da4d754d255dc56ebee4461eec2de6b1136d41d1ba8792c4af2c76a2eb"
+    },
+    "minimumGap_px": 83.57626,
+    "full": {
+      "n": 86400,
+      "meanAbsLinearY": 0.004984419,
+      "meanAbsDisplayY": 0.5885263,
+      "fractionOver4Codes": 0.02355324
+    },
+    "insideBoundingBoxes": {
+      "n": 3631,
+      "meanAbsLinearY": 0.1040915,
+      "meanAbsDisplayY": 10.78353,
+      "fractionOver4Codes": 0.4709446
+    },
+    "outsideBoundingBoxes": {
+      "n": 82769,
+      "meanAbsLinearY": 0.0006366833,
+      "meanAbsDisplayY": 0.141281,
+      "fractionOver4Codes": 0.003926591
+    },
+    "rows": [
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.00007867502,
+          "meanAbsDisplayY": 0.0002971193,
+          "fractionOver4Codes": 0,
+          "before": 210.8698,
+          "after": 210.8701,
+          "linearBefore": 1.123214,
+          "linearAfter": 1.123135
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.0001798279,
+          "meanAbsDisplayY": 0.01204856,
+          "fractionOver4Codes": 0,
+          "before": 181.7011,
+          "after": 181.6978,
+          "linearBefore": 0.5896881,
+          "linearAfter": 0.5896091
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 6.059622e-8,
+          "meanAbsDisplayY": 0.005584362,
+          "fractionOver4Codes": 0,
+          "before": 176.9643,
+          "after": 176.9687,
+          "linearBefore": 0.5389931,
+          "linearAfter": 0.5389931
+        },
+        "print": [
+          0.07430186,
+          0.07431139
+        ],
+        "raw": [
+          0.3114747,
+          0.3115036
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.001022477,
+          "meanAbsDisplayY": 0.03905103,
+          "fractionOver4Codes": 0,
+          "before": 193.5874,
+          "after": 193.5784,
+          "linearBefore": 0.7774524,
+          "linearAfter": 0.7767213
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.00006537423,
+          "meanAbsDisplayY": 0.00880823,
+          "fractionOver4Codes": 0,
+          "before": 161.3083,
+          "after": 161.3077,
+          "linearBefore": 0.385196,
+          "linearAfter": 0.3852468
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.0001748401,
+          "meanAbsDisplayY": 0.01000165,
+          "fractionOver4Codes": 0,
+          "before": 195.1567,
+          "after": 195.1467,
+          "linearBefore": 0.7765392,
+          "linearAfter": 0.7764226
+        },
+        "print": [
+          0.09095388,
+          0.09093243
+        ],
+        "raw": [
+          0.3373818,
+          0.3369063
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.0003542422,
+          "meanAbsDisplayY": 0.01347984,
+          "fractionOver4Codes": 0,
+          "before": 198.4512,
+          "after": 198.4454,
+          "linearBefore": 0.8159617,
+          "linearAfter": 0.8159249
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.000006965498,
+          "meanAbsDisplayY": 0.005865021,
+          "fractionOver4Codes": 0,
+          "before": 174.6816,
+          "after": 174.6857,
+          "linearBefore": 0.5359773,
+          "linearAfter": 0.5359704
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.00007752452,
+          "meanAbsDisplayY": 0.0246963,
+          "fractionOver4Codes": 0,
+          "before": 179.266,
+          "after": 179.2842,
+          "linearBefore": 0.5612377,
+          "linearAfter": 0.561278
+        },
+        "print": [
+          0.0637028,
+          0.0636764
+        ],
+        "raw": [
+          0.2070984,
+          0.207083
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 7.83399e-8,
+          "meanAbsDisplayY": 0.003240329,
+          "fractionOver4Codes": 0,
+          "before": 180.8786,
+          "after": 180.8812,
+          "linearBefore": 0.5865124,
+          "linearAfter": 0.5865123
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 8.61185e-9,
+          "meanAbsDisplayY": 0.001469136,
+          "fractionOver4Codes": 0,
+          "before": 177.1882,
+          "after": 177.1879,
+          "linearBefore": 0.5635416,
+          "linearAfter": 0.5635416
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 8.761558e-9,
+          "meanAbsDisplayY": 0.003537449,
+          "fractionOver4Codes": 0,
+          "before": 187.7745,
+          "after": 187.778,
+          "linearBefore": 0.686743,
+          "linearAfter": 0.686743
+        },
+        "print": [
+          0.01030644,
+          0.01031455
+        ],
+        "raw": [
+          0.01997366,
+          0.0199736
+        ]
+      }
+    ]
+  },
+  "shelf-both": {
+    "before": {
+      "shelf-both.png": "15390e0b805da705a48fc8d3fc51e96582990bf165ee5f9806ea2587b39d1afb",
+      "shelf-both.exr": "03877ebc5e06a5926fbd7dac4d62da3efd3324c4220aa3c1f6758b50a78c306e"
+    },
+    "after": {
+      "shelf-both.png": "514ef0a01a122136e269ca148bc5a3f532627ec7ff57990781f7def2afa6460d",
+      "shelf-both.exr": "eb0e0d20c8315e4b0eae9eea6ffe934a11eb6e3f891a1b514361149648e60290"
+    },
+    "minimumGap_px": 52.90719,
+    "full": {
+      "n": 186624,
+      "meanAbsLinearY": 0.01210937,
+      "meanAbsDisplayY": 1.120641,
+      "fractionOver4Codes": 0.03620649
+    },
+    "insideBoundingBoxes": {
+      "n": 23635,
+      "meanAbsLinearY": 0.09353143,
+      "meanAbsDisplayY": 8.26954,
+      "fractionOver4Codes": 0.2792892
+    },
+    "outsideBoundingBoxes": {
+      "n": 162989,
+      "meanAbsLinearY": 0.0003023744,
+      "meanAbsDisplayY": 0.08398051,
+      "fractionOver4Codes": 0.0009571198
+    },
+    "rows": [
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 2.653e-8,
+          "meanAbsDisplayY": 0,
+          "fractionOver4Codes": 0,
+          "before": 212.8041,
+          "after": 212.8041,
+          "linearBefore": 1.206174,
+          "linearAfter": 1.206174
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 6.265949e-9,
+          "meanAbsDisplayY": 0.02793663,
+          "fractionOver4Codes": 0,
+          "before": 154.1937,
+          "after": 154.2051,
+          "linearBefore": 0.3899327,
+          "linearAfter": 0.3899327
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 8.088568e-9,
+          "meanAbsDisplayY": 0.01119012,
+          "fractionOver4Codes": 0,
+          "before": 166.3102,
+          "after": 166.3155,
+          "linearBefore": 0.5107048,
+          "linearAfter": 0.5107048
+        },
+        "print": [
+          0.1597025,
+          0.1596662
+        ],
+        "raw": [
+          0.5113951,
+          0.5113951
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.000106404,
+          "meanAbsDisplayY": 0.002954733,
+          "fractionOver4Codes": 0,
+          "before": 200.5186,
+          "after": 200.521,
+          "linearBefore": 0.8687644,
+          "linearAfter": 0.8686661
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.001528851,
+          "meanAbsDisplayY": 0.06990453,
+          "fractionOver4Codes": 0,
+          "before": 157.5484,
+          "after": 157.5336,
+          "linearBefore": 0.3978927,
+          "linearAfter": 0.3979863
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.0003410511,
+          "meanAbsDisplayY": 0.01465185,
+          "fractionOver4Codes": 0,
+          "before": 190.5339,
+          "after": 190.5432,
+          "linearBefore": 0.7516142,
+          "linearAfter": 0.7516889
+        },
+        "print": [
+          0.1200061,
+          0.120058
+        ],
+        "raw": [
+          0.3717436,
+          0.3715935
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.001190209,
+          "meanAbsDisplayY": 0.05584691,
+          "fractionOver4Codes": 0,
+          "before": 183.6146,
+          "after": 183.62,
+          "linearBefore": 0.7524448,
+          "linearAfter": 0.7518297
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.00004757792,
+          "meanAbsDisplayY": 0.04167572,
+          "fractionOver4Codes": 0,
+          "before": 137.5139,
+          "after": 137.5162,
+          "linearBefore": 0.2650273,
+          "linearAfter": 0.2650382
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.0001979948,
+          "meanAbsDisplayY": 0.01998189,
+          "fractionOver4Codes": 0,
+          "before": 195.8008,
+          "after": 195.8061,
+          "linearBefore": 0.8588712,
+          "linearAfter": 0.8587782
+        },
+        "print": [
+          0.1435586,
+          0.1435644
+        ],
+        "raw": [
+          0.4790476,
+          0.4787166
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 1.431147e-8,
+          "meanAbsDisplayY": 0.03113909,
+          "fractionOver4Codes": 0,
+          "before": 168.3458,
+          "after": 168.3523,
+          "linearBefore": 0.4788355,
+          "linearAfter": 0.4788355
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.0000217988,
+          "meanAbsDisplayY": 0.05433992,
+          "fractionOver4Codes": 0,
+          "before": 125.7104,
+          "after": 125.6655,
+          "linearBefore": 0.2272516,
+          "linearAfter": 0.2272734
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.0003052999,
+          "meanAbsDisplayY": 0.02262305,
+          "fractionOver4Codes": 0,
+          "before": 190.6374,
+          "after": 190.6189,
+          "linearBefore": 0.8806075,
+          "linearAfter": 0.8803022
+        },
+        "print": [
+          0.1449907,
+          0.1451846
+        ],
+        "raw": [
+          0.3563071,
+          0.3562653
+        ]
+      }
+    ]
+  },
+  "dawn-both": {
+    "before": {
+      "dawn-both.png": "533ef365c0ede025a82fefe1ce1abda28cfb18148288cce9b7855a6eef39472c",
+      "dawn-both.exr": "b3f313f205f4be2e295d11a9a0699269dd01b690de453bd9d7ce45a7401e2154"
+    },
+    "after": {
+      "dawn-both.png": "3d9bc224e3eb0932816076f442f3e51b11c05fffd0264d0245d77f412aa6e0db",
+      "dawn-both.exr": "a89e74880ff8905d6531aed2db9ba410285ccb82080be03c81e1f4124f9b17d9"
+    },
+    "minimumGap_px": 83.57626,
+    "full": {
+      "n": 86400,
+      "meanAbsLinearY": 0.0007908876,
+      "meanAbsDisplayY": 0.3613662,
+      "fractionOver4Codes": 0.01706019
+    },
+    "insideBoundingBoxes": {
+      "n": 3631,
+      "meanAbsLinearY": 0.01612026,
+      "meanAbsDisplayY": 5.933719,
+      "fractionOver4Codes": 0.3588543
+    },
+    "outsideBoundingBoxes": {
+      "n": 82769,
+      "meanAbsLinearY": 0.0001184021,
+      "meanAbsDisplayY": 0.1169121,
+      "fractionOver4Codes": 0.002065991
+    },
+    "rows": [
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 2.05201e-8,
+          "meanAbsDisplayY": 0.01531029,
+          "fractionOver4Codes": 0,
+          "before": 180.0568,
+          "after": 180.0538,
+          "linearBefore": 0.5938806,
+          "linearAfter": 0.5938806
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 3.010954e-9,
+          "meanAbsDisplayY": 0.02174815,
+          "fractionOver4Codes": 0,
+          "before": 128.2944,
+          "after": 128.3015,
+          "linearBefore": 0.2147047,
+          "linearAfter": 0.2147047
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 2.10233e-9,
+          "meanAbsDisplayY": 0.001188477,
+          "fractionOver4Codes": 0,
+          "before": 140.1226,
+          "after": 140.1238,
+          "linearBefore": 0.3116139,
+          "linearAfter": 0.3116139
+        },
+        "print": [
+          0.1678682,
+          0.1678335
+        ],
+        "raw": [
+          0.4689375,
+          0.4689375
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.0002184814,
+          "meanAbsDisplayY": 0.07736214,
+          "fractionOver4Codes": 0,
+          "before": 114.8287,
+          "after": 114.7695,
+          "linearBefore": 0.1714478,
+          "linearAfter": 0.1712296
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.000008023594,
+          "meanAbsDisplayY": 0.01999342,
+          "fractionOver4Codes": 0,
+          "before": 127.388,
+          "after": 127.3922,
+          "linearBefore": 0.2097324,
+          "linearAfter": 0.2097404
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.00001554248,
+          "meanAbsDisplayY": 0.01996049,
+          "fractionOver4Codes": 0,
+          "before": 154.4117,
+          "after": 154.4205,
+          "linearBefore": 0.3511692,
+          "linearAfter": 0.351157
+        },
+        "print": [
+          -0.05185164,
+          -0.05212489
+        ],
+        "raw": [
+          -0.1004372,
+          -0.1010862
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.0001016564,
+          "meanAbsDisplayY": 0.03765761,
+          "fractionOver4Codes": 0,
+          "before": 145.5562,
+          "after": 145.5574,
+          "linearBefore": 0.309088,
+          "linearAfter": 0.3091244
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.000007735778,
+          "meanAbsDisplayY": 0.004115226,
+          "fractionOver4Codes": 0,
+          "before": 151.1071,
+          "after": 151.1035,
+          "linearBefore": 0.3948296,
+          "linearAfter": 0.3948219
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.000007753944,
+          "meanAbsDisplayY": 0.01117366,
+          "fractionOver4Codes": 0,
+          "before": 132.858,
+          "after": 132.8557,
+          "linearBefore": 0.2818372,
+          "linearAfter": 0.2818449
+        },
+        "print": [
+          -0.01871114,
+          -0.01869539
+        ],
+        "raw": [
+          -0.1218063,
+          -0.1217386
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 3.09892e-9,
+          "meanAbsDisplayY": 0.004709465,
+          "fractionOver4Codes": 0,
+          "before": 133.7875,
+          "after": 133.7887,
+          "linearBefore": 0.2542216,
+          "linearAfter": 0.2542216
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 3.698355e-9,
+          "meanAbsDisplayY": 0.007933333,
+          "fractionOver4Codes": 0,
+          "before": 165.6564,
+          "after": 165.649,
+          "linearBefore": 0.5967007,
+          "linearAfter": 0.5967007
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 4.04909e-9,
+          "meanAbsDisplayY": 0.01322058,
+          "fractionOver4Codes": 0,
+          "before": 169.4556,
+          "after": 169.443,
+          "linearBefore": 0.70662,
+          "linearAfter": 0.70662
+        },
+        "print": [
+          -0.1064268,
+          -0.1064006
+        ],
+        "raw": [
+          -0.4024798,
+          -0.4024798
+        ]
+      }
+    ]
+  },
+  "day-layout": {
+    "before": {
+      "day-layout.png": "9831a37db1f7a6a16fb135d7c1117cf773f4d1c7d48657d9e7051388105cd017",
+      "day-layout.exr": "3690951171e308b175ff4fedc352f44ef75626b3475b1bc4e8027b35c1d1abc7"
+    },
+    "after": {
+      "day-layout.png": "7d48bfbe06a95902de5f317eebbf4b6a2f0d3b32843994d0fd0c2168b8767ea7",
+      "day-layout.exr": "81d579c4067a78bde1d7f1aa3e08603fd6ad75dfea5bd6ebead3b9d067019b05"
+    },
+    "minimumGap_px": 83.57626,
+    "full": {
+      "n": 86400,
+      "meanAbsLinearY": 0.009265456,
+      "meanAbsDisplayY": 0.6761902,
+      "fractionOver4Codes": 0.03008102
+    },
+    "insideBoundingBoxes": {
+      "n": 3631,
+      "meanAbsLinearY": 0.1871958,
+      "meanAbsDisplayY": 12.2164,
+      "fractionOver4Codes": 0.5722941
+    },
+    "outsideBoundingBoxes": {
+      "n": 82769,
+      "meanAbsLinearY": 0.001459816,
+      "meanAbsDisplayY": 0.1699318,
+      "fractionOver4Codes": 0.006294627
+    },
+    "rows": [
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.00008505799,
+          "meanAbsDisplayY": 0.007652675,
+          "fractionOver4Codes": 0,
+          "before": 214.1177,
+          "after": 214.1241,
+          "linearBefore": 1.311809,
+          "linearAfter": 1.311894
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.0002727329,
+          "meanAbsDisplayY": 0.01175144,
+          "fractionOver4Codes": 0,
+          "before": 208.2168,
+          "after": 208.2085,
+          "linearBefore": 1.094541,
+          "linearAfter": 1.094271
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.00001353254,
+          "meanAbsDisplayY": 0.01117366,
+          "fractionOver4Codes": 0,
+          "before": 197.1978,
+          "after": 197.1884,
+          "linearBefore": 0.7996039,
+          "linearAfter": 0.7995904
+        },
+        "print": [
+          0.01397209,
+          0.01400699
+        ],
+        "raw": [
+          0.09028924,
+          0.09044358
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.001632497,
+          "meanAbsDisplayY": 0.03145267,
+          "fractionOver4Codes": 0,
+          "before": 210.0187,
+          "after": 210.0395,
+          "linearBefore": 1.233724,
+          "linearAfter": 1.233883
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.001234976,
+          "meanAbsDisplayY": 0.01882634,
+          "fractionOver4Codes": 0,
+          "before": 200.4278,
+          "after": 200.4331,
+          "linearBefore": 0.8867197,
+          "linearAfter": 0.8863835
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.0002124484,
+          "meanAbsDisplayY": 0.01292346,
+          "fractionOver4Codes": 0,
+          "before": 197.1694,
+          "after": 197.17,
+          "linearBefore": 0.7745815,
+          "linearAfter": 0.7746209
+        },
+        "print": [
+          0.0233668,
+          0.02340323
+        ],
+        "raw": [
+          0.1636472,
+          0.1638944
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.001609052,
+          "meanAbsDisplayY": 0.02819588,
+          "fractionOver4Codes": 0,
+          "before": 212.4298,
+          "after": 212.4486,
+          "linearBefore": 1.20095,
+          "linearAfter": 1.202253
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 0.00002051518,
+          "meanAbsDisplayY": 0.01026091,
+          "fractionOver4Codes": 0,
+          "before": 199.5855,
+          "after": 199.5881,
+          "linearBefore": 0.8699901,
+          "linearAfter": 0.8699854
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 0.00007386283,
+          "meanAbsDisplayY": 0.001172016,
+          "fractionOver4Codes": 0,
+          "before": 191.4878,
+          "after": 191.4872,
+          "linearBefore": 0.6626758,
+          "linearAfter": 0.6626846
+        },
+        "print": [
+          0.03117436,
+          0.03121202
+        ],
+        "raw": [
+          0.1598114,
+          0.1603422
+        ]
+      },
+      {
+        "stone": {
+          "n": 243,
+          "meanAbsLinearY": 0.0001266019,
+          "meanAbsDisplayY": 0.007058436,
+          "fractionOver4Codes": 0,
+          "before": 198.0465,
+          "after": 198.0412,
+          "linearBefore": 0.8081465,
+          "linearAfter": 0.8081886
+        },
+        "tile": {
+          "n": 243,
+          "meanAbsLinearY": 9.707886e-9,
+          "meanAbsDisplayY": 0.002046914,
+          "fractionOver4Codes": 0,
+          "before": 191.4961,
+          "after": 191.4958,
+          "linearBefore": 0.6888469,
+          "linearAfter": 0.6888469
+        },
+        "label": {
+          "n": 243,
+          "meanAbsLinearY": 1.30841e-7,
+          "meanAbsDisplayY": 0.006183539,
+          "fractionOver4Codes": 0,
+          "before": 196.7778,
+          "after": 196.7775,
+          "linearBefore": 0.7676405,
+          "linearAfter": 0.7676403
+        },
+        "print": [
+          0.01681569,
+          0.01680307
+        ],
+        "raw": [
+          0.07969282,
+          0.07971871
+        ]
+      }
+    ]
+  }
+}

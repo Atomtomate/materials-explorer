@@ -2,7 +2,7 @@
 
 [Scene contract](scenes/CONTRACT.md) · [Editable fields](dimensions/catalog.json) · [Complete schema](scenes/schema.json) · [Cabinet commands](../composer/AGENT-API.md)
 
-Use `nocturne.scene@1` for the shared instrument. The Studio CLI, local HTTP endpoint and MCP server expose the same 17 commands. Search the Design library across models or pass a model to work within one catalog. Commands on a saved document read its model. Ordinary `new`, `describe` and `catalog` calls default to the original `nocturne.cabinet@1`. The [earlier volume dial](../patterns/README.md) retains its own CLI.
+Use `nocturne.scene@1` for the shared instrument. The Studio CLI, local HTTP endpoint and MCP server expose the same [commands](#command-reference). Search the Design library across models or pass a model to work within one catalog. Commands on a saved document read its model. Ordinary `new`, `describe`, `catalog`, `schema`, `references` and recipe lookups default to the original `nocturne.cabinet@1`. The [earlier volume dial](../patterns/README.md) retains its own CLI.
 
 For a gauge and signal lamp together, choose `nocturne.station@1`. The [station commands](station/AGENTS-API.md) show how to change both metal housings, protect the lens, override one finish and export four views.
 
@@ -47,7 +47,7 @@ console.log(result.changes, result.diff.effective, execute('link', {spec}).url)
 
 Use the same parameters for the MCP `catalog` tool or send `{"method":"catalog","params":{"library":{"q":"lamp"}}}` to `POST /api/studio`. On portable copies, look for the `library` key under `methods.catalog.params` in CLI help. A value of `false` means the parameter is optional. Copies without the library omit the key and their CLI returns `UNKNOWN_FIELD` at `/library` if asked for it.
 
-Inspection works for fixed items. Requesting a design from one returns `NOT_EDITABLE`. An unknown ID returns `UNKNOWN_ID` and an incompatible preset returns `INCOMPATIBLE_PRESET`. A failed edit returns no partial design. Continue on an existing document with `patch` to respect its locks.
+An item with no selectable host, such as `material.face`, returns `NOT_EDITABLE` at `/library/id` on a design request. Choosing an unavailable host for an otherwise selectable item, such as `material.wood` on `station`, returns `INVALID_VALUE` at `/library/design/host` with the allowed hosts. An unknown ID returns `UNKNOWN_ID` and an incompatible preset returns `INCOMPATIBLE_PRESET`. A failed edit returns no partial design. Continue on an existing document with `patch` to respect its locks.
 
 ## Inspect the observatory
 
@@ -66,9 +66,10 @@ Use `nocturne.placement@1` to fit a complete instrument to one support. The save
 | Station 3A | [`bench`](index.html?place=station&support=bench) or [`rail`](index.html?place=station&support=rail&light=platform) | `front`, `raised` | `design`, `parlour`, `platform` |
 | Wrist cuff | [`bench`](index.html?place=cuff&support=bench) | `high`, `low` | `left`, `right` |
 
-Run this example in PowerShell from `desk/materials/studio`. Replace the first file with a saved instrument to discover its choices. Use new output filenames each time.
+Run this example in PowerShell from `desk/materials/studio`. Replace the first file with a saved instrument to discover its choices. Use new output filenames each time. In Windows PowerShell 5.1, set both pipeline encodings to UTF-8 before passing non-ASCII labels to or from Node.
 
 ~~~powershell
+$OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
 node composer/cli.cjs catalog --design library/scenes/examples/cuff.json
 node composer/cli.cjs new --design library/scenes/examples/cuff.json --out cuff-oak.json
 '{"camera":"low","light":"right"}' | node composer/cli.cjs patch cuff-oak.json - --out cuff-low.json
@@ -88,9 +89,13 @@ const frame = execute('resolve', {spec:rail})
 const comparison = execute('diff', {a:oak, b:rail})
 ~~~
 
-Pass `{model, design}` to `catalog` to filter by the saved design. In `new`, supply either `design` or `example`. Patch `lateralMm` in 1 mm steps from −8 to +8 on the bench. Set it to zero when moving a shifted panel to the fixed brackets. Patching the camera alone preserves the support and lighting. Original fields such as `gauge.reading` can be edited in the same request. A locked field rejects the whole edit.
+Pass `{model, design}` to `catalog` to filter by the saved design. In `new`, supply either `design` or `example`. Patch `lateralMm` in 1 mm steps from −8 to +8 on the bench. Set it to zero when moving a shifted panel to the fixed brackets. Patching the camera alone preserves the support and lighting.
 
-`resolve` returns the fitted transform, camera and lighting plans, original assembly and matching preview path, if any. `diff` separates placement and design changes. Save the JSON and render a separate 3∶2 WebP. Choose `width` of 720, 900, 1200 or 1536 pixels in the render options. A matching `preview` can use a bundled frame. New settings and `final` quality require the [local renderer](../composer/RENDERER.md). For an instrument recipe, sweep or ZIP export, use the embedded `design`. See the [JavaScript contract](placement/README.md) for validation, defaults and links.
+Check `oak.design.locks` before combining placement and instrument edits. The Station example locks all 22 design fields outside `environment.id`, `light.*` and `medium.*`. Writing `gauge.reading` rejects the whole patch with `LOCKED` at `/design/values/gauge.reading`. For an editable reading, supply your own unlocked panel or use `example:'cuff'`. The cuff example locks `materials.alloy`, `materials.leather` and `gauge.alloy`.
+
+`resolve` returns the fitted transform, camera and lighting plans, original assembly and matching preview path, if any. Only Station with `light:'design'` uses the embedded lighting. Named Station presets and both cuff lights supply their own settings. `diff` separates placement and design changes.
+
+Save the JSON and render a separate 3∶2 WebP. Choose `width` of 720, 900, 1200 or 1536 pixels in the render options. A matching `preview` can use a bundled frame. New settings and `final` quality require the [local renderer](../composer/RENDERER.md). For an instrument recipe, sweep or ZIP export, use the embedded `design`. See the [JavaScript contract](placement/README.md) for validation, defaults and links.
 
 ## First replay
 
@@ -103,6 +108,7 @@ node composer/cli.cjs link library/scenes/examples/control.json
 The [cuff](scenes/examples/cuff.json), [control](scenes/examples/control.json) and [cabinet](scenes/examples/cabinet.json) examples carry the same 65% reading and locked brass and leather. Use a single patch to move the instrument from the cuff to a cabinet and face the camera forward.
 
 ```powershell
+$OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
 '{"scene.host":"cabinet","scene.yawDeg":0,"scene.tiltDeg":0}' |
   node composer/cli.cjs patch library/scenes/examples/cuff.json - |
   Set-Content -Encoding utf8 mounted.json
@@ -110,7 +116,7 @@ node composer/cli.cjs diff library/scenes/examples/cuff.json mounted.json
 node composer/cli.cjs link mounted.json
 ```
 
-Changing only `scene.host` preserves the old view and angles. New cuff scenes start at 10° yaw and −18° tilt. The other hosts start front-on. The `small-control`, `layered-cuff` and `cabinet-dial` recipes also set construction and engraving explicitly. The corresponding `control`, `cuff` and `cabinet` recipes only move the instrument.
+Changing only `scene.host` preserves the view and angles. The `control`, `cuff` and `cabinet` recipes do just that. The `small-control`, `layered-cuff` and `cabinet-dial` recipes also set construction and engraving, reset `scene.view` to `full` and write the host’s default yaw and tilt. These are 10° and −18° on the cuff and 0° and 0° on the other hosts.
 
 ## Compare two settings in Node
 
@@ -132,7 +138,7 @@ Both scenes keep the supplied host, camera, lettering, wear and reading. The env
 
 ## Find and try the seven reference recipes
 
-`references` lists the seven [recipe comparisons](references.html). Each `file` names a bundled WebP relative to the Studio directory. It shows the recipe on a default cuff for `nocturne.scene@1` or a default signal panel for `nocturne.station@1`. To see what would change on your design, apply the recipe to a copy and compare the results.
+Use `references` with `model` set to `nocturne.scene@1` or `nocturne.station@1` for the seven [recipe comparisons](references.html) and their recipe IDs. Each `file` names a bundled cuff or signal panel WebP relative to Studio. Omitting `model` selects the cabinet and returns the cuff images without recipe IDs. The next two examples reuse `execute` and `model` from the preceding example.
 
 ```js
 const startPoint = execute('new', {model})
@@ -153,7 +159,7 @@ for (const ref of execute('references', {model})) {
 | `platform` | Warm backlight through steam | Switch to platform and keep manual overrides |
 | `parlour` | Broad cool window light | Switch to parlour and keep manual overrides |
 | `canal` | Numbered scale, dense engraving, no caption and physical shading | Bench with a low right key, 3,100 K and 0.08 density |
-| `watches` | Angled view, exposed movement, sparse engraving, nickel case, brass fittings and worn oxblood leather | Restore bench defaults |
+| `watches` | Remount the instrument on the cuff (Station keeps its panel), set the full view at −15° yaw and 18° tilt, expose the movement and use sparse engraving, a nickel case, brass fittings and worn oxblood leather | Restore bench defaults |
 
 The five bench studies write all seven lighting and medium fields. `skybridges` and `canal` set numbers. The other three restore inheritance with nulls. The two dedicated rig switches write only `environment.id`. Every recipe leaves the reading alone. A direct write to any locked field blocks the whole patch, including an explicit reset to a default that is already in place.
 
@@ -180,10 +186,10 @@ A question mark marks an optional parameter. `spec`, `a` and `b` are complete sa
 | Command | Parameters | Result |
 | --- | --- | --- |
 | `describe` | `model?` and at most one of `path`, `component`, `asset` | Model and command index, field samples, component definition or material record. |
-| `catalog` | `model?`, `library` or `concepts` | Model catalog, cross-model designs or techniques and combinations by need. |
+| `catalog` | `model?`, `library?`, `concepts?`, `design?`, `objects?` | Model catalog. Pass `library` or `concepts` alone for a cross-model search. Use `design` with the placement model and `objects` with the room model. |
 | `schema` | `model?` | JSON Schema for complete specifications. |
-| `references` | `model?` | Seven rendered examples with Studio-relative WebP paths and recipe IDs. |
-| `new` | `model?`, `values?`, `locks?` | New document using explicit inputs and defaults. |
+| `references` | `model?` | Seven Studio-relative WebP paths. Instrument and Station include recipe IDs. The cabinet default returns cuff images without recipe IDs. |
+| `new` | `model?`, `values?`, `locks?`, `design?`, `example?` | New document using explicit inputs and defaults. Placements require exactly one of `design` or `example` and take locks from the design. |
 | `validate` | `spec` | Validated document in canonical order, including checks across the graph and settings. |
 | `resolve` | `spec` | Authored specification, effective values, sources, instances, materials, environment, mechanism, camera, output and seed. |
 | `patch` | Either `spec` or `model`, plus `changes` | Atomic change to a saved document or to the selected model’s defaults. |
@@ -216,13 +222,23 @@ CLI jobs wait for completion. Use `--job-id` for an initial ID on standard error
 
 **HTTP** uses the loopback service started with `node composer/cli.cjs serve --port 0`. Use the printed origin to POST JSON to `/api/studio` with `Content-Type: application/json`. For example, send `{"method":"new","params":{"model":"nocturne.scene@1","values":{"scene.host":"control"}}}`. The response wraps the output in `result` or the issue in `error`.
 
-**MCP** uses the stdio command `node` with the absolute path printed by `node -p "require.resolve('./composer/mcp.mjs')"`. Pass the same parameter objects as tool arguments. The server returns JSON text and structured content. Array results use `specs` for sweeps and `references` for recipe previews. The SDK checks tool argument types before the shared engine checks the selected model.
+**MCP** uses the stdio command `node` with the absolute path printed by `node -p "require.resolve('./composer/mcp.mjs')"`. Pass the same parameter objects as tool arguments. The server returns JSON text and structured content. Array results use `specs` for sweeps and `references` for recipe previews. Tool failures, including rejected argument objects, set `isError` and return `structuredContent.error` with `code`, `path`, `message` and optional `allowed` values. The JSON text carries the same error. Handle protocol errors such as an unknown tool separately.
+
+Send a single argument object with distinct property names. The MCP SDK parses the message before the tool can inspect it. Use the CLI or HTTP endpoint to validate the original JSON bytes, including duplicate names.
 
 The Node dispatcher, HTTP and MCP return job IDs immediately. Poll `status` with the ID until `complete`, `failed` or `canceled`. Keep the initiating process open until the job finishes. The receipt includes byte count and SHA-256. A cached receipt can be checked against the exact image bytes. Rendering again on another device or software build can change pixels.
 
 ## Verify the handoff
 
-The ZIP begins with `design.json` and `recipe.json`. It includes a WebP for each requested view, a manifest and replay instructions. Import the ZIP in the editor to recover the complete scene. Apply the separate finish recipe to an unlocked target to transfer just its materials and condition.
+The ZIP begins with `design.json` and `recipe.json`. It includes a WebP for each requested view, a manifest and replay instructions. Import the ZIP in the editor to recover the complete scene. To transfer finishes, extract `recipe.json` into the Studio directory and run this Node example. The file’s `id` identifies the saved recipe. Omit it when applying `name` and `changes` to a target of the same model. A locked write rejects the whole recipe.
+
+```js
+const {execute} = require('./composer/operations.cjs')
+const {model, name, changes} = require('./recipe.json')
+const spec = execute('new', {model, values:{'gauge.reading':40}})
+const finished = execute('recipe', {spec, model, name, changes})
+console.log(finished.values)
+```
 
 ```powershell
 node composer/verify.cjs cuff.zip

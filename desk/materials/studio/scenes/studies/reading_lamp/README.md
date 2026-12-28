@@ -2,7 +2,9 @@
 
 **The lamp keeps its beam on the atlas and its counterweight in frame.** Switch it off to inspect the glass and lining. When a broad window flattens the blue enamel, curve the band and facet the stars. Extra roughness alone blurred the reflection.
 
-**Room handoff** — The Python sources are frozen for the shared bake. `study.build(m)` includes the crowned blue band, struck gilt and worked brass. The default has 72 physical parts and 1,084,116 evaluated triangles. The camera, emission data and area light belong to the room. [Inspect the 18× finish](finish.html) or open the [ceramic control](evidence/finish/dawn-current.webp), [roughness-only plate](evidence/finish/dawn-rough.webp) and [production plate](evidence/finish/dawn-coined.webp) directly.
+**Second fitting** — [Compare the two finished lamps](fitting.html) or open the [integration note](examples/fitting/REVIEW.md). The [separate builder](examples/fitting/study.py) keeps the original settings and beam. It adds a clear window over engraved silver, burnished brass, a brushed offset, a rounded bearing back and a fluted weight. Use the [new checks](#fresh-second-fitting-measurements) for that version.
+
+**First fitting F** — Its Python sources remain frozen. `study.build(m)` includes the crowned blue band, struck gilt and worked brass. The default has 72 physical parts and 1,084,116 evaluated triangles. The camera, emission data and area light belong to the room. [Inspect the 18× finish](finish.html) or open the [ceramic control](evidence/finish/dawn-current.webp), [roughness-only plate](evidence/finish/dawn-rough.webp) and [production plate](evidence/finish/dawn-coined.webp) directly.
 
 [Agent guide](AGENT-GUIDE.md) · [Investigation by question](INVESTIGATION.md)
 
@@ -20,7 +22,7 @@ Open `index.html` directly. **Compare** puts two matched native plates on a drag
 
 ### Integration
 
-The host needs [study.py](study.py), [machining.py](machining.py), [spindle.py](spindle.py), [forming.py](forming.py), [surfaces.py](surfaces.py) and [glaze.py](glaze.py) together. The inspection runner, proof cameras and offline pages stay separate.
+The following instructions describe F. For the new builder use [Second fitting](#second-fitting). The host needs [study.py](study.py), [machining.py](machining.py), [spindle.py](spindle.py), [forming.py](forming.py), [surfaces.py](surfaces.py) and [glaze.py](glaze.py) together. The inspection runner, proof cameras and offline pages stay separate.
 
 Use the function in the host’s existing writing-table section, with the original stock dictionary after the host has added `m['bulb']`. In an isolated process substitute this one call for `reading.lamp(m)`. Leave the host’s table, cup, optics, atlas and lighting construction in place.
 
@@ -187,9 +189,101 @@ Start at the [478 mm assembly](evidence/profile-atlas.webp), move to the [241 mm
 
 The separate bolt detail and the two enamel pairs use 804 × 536 and 16 samples. The two optical pairs use 1,056 × 704 and 16 samples. Their 198 px region is centred at (1441, 399) on the original gate. Within a pair only the local surface treatment changes.
 
+## Second fitting
+
+[Compare the second fitting](fitting.html) or open the [integration note](examples/fitting/REVIEW.md). This is a separate lamp module. The first fitting F, its original settings controls and the earlier fixed lamp comparison remain available through [the first viewer](index.html). In the second viewer **First** means F and **Revised** means the second fitting. Choose the builder explicitly. The same saved JSON describes the angle, finish, shade and reach on either one.
+
+From Studio use a clean Python process with Blender 5.2, NumPy and this Studio on the import path. Put the following in the lamp’s place in `03 · Writing table`, before the existing room lighting call.
+
+```python
+from scenes.studies.reading_lamp.examples.fitting import study as fitting
+root = fitting.build(m)
+```
+
+The variant has 72 parts, 1,101,674 evaluated vertices and 2,202,044 triangles. It reads the original `m["bulb"]` and `m["lining"]` data. It allocates its own local surfaces, including two new scattering layers which follow the original dimmer. Its default needs no light adjustment. At nonzero angles use `fitting.aim_light(root, bpy.context.scene.objects["Reading lamp"])` once after lighting. There is no patch to the trial, inventory, edition or lighting code in this study.
+
+### Read the evidence
+
+- **Scale.** [2×](fitting.html#whole/dawn) → [6×](fitting.html#head/dawn) → [18×](fitting.html#band/dawn). The same magnifications work at midnight. The room eye stays fixed, and each gate is rendered independently. The 18× dawn pair uses 112 samples for inspection. Use the [28-sample pair](INVESTIGATION.md#what-changes-between-28-and-112-samples) for a direct match to the other room views. Hover over the next magnification to see its area. The square expansion button opens the original pixels. Drag to pan, or drag the divider to compare. Try 894 and 390 for the close plate and 560, 360 and 240 for the silhouette.
+- **Construction.** Inspect the [complete assembly](fitting.html#whole/bench), [underside with the bell removed](fitting.html#glass/bench), [seated screw](fitting.html#pivot/bolt), [sleeve](fitting.html#socket/bench) and [reeded grip](fitting.html#foot/grip). The [measured cut](fitting.html#section) follows 321 intersections at 0.02 mm intervals.
+- **Reflection.** In [Star](fitting.html#band/rose/0), move one 9 × 58 mm strip through five angles. Switch it off for the unaltered optical bench. Use the same divider to compare F at each step. [Turn the joint over](fitting.html#pivot/rear) to check where the stem socket enters the housing.
+- **Movement.** [Set the weight](fitting.html#weight/travel) or [move the beam between its limits](fitting.html#motion/atlas). Switch off without changing the sky. Each exposure uses the matching lamp pose. The switch is a room setting, outside the four-field component record. The study treats it as a momentary button in its resting position.
+- **Choices.** [Open the trial pairs](fitting.html#trails). The [agent guide](AGENT-GUIDE.md) gives working ranges and the [investigation](INVESTIGATION.md#what-is-the-control-for-the-second-fitting) separates observations, measurements and inferences. A [plate manifest](evidence/fitting/measurements.json) records the treatment, sample count, backend, registration error, hashes, reach and any motion angle. All paired finals use a brass bell. Some early pilot log files predate the camera and light signature. Their entries have `fixture: null`. All primary comparison pairs include matching signatures.
+
+### Fresh second fitting measurements
+
+Run the [environment setup](#prepare-the-local-environment) in Studio first. Use the same shell for the subsequent groups. The following modules rebuild the lamp in fresh Blender processes. The contract test runs the first study’s isolated fixture against the new entry point. The matrix test crosses three shade profiles with three finishes and varies both continuous controls. Replay compares material graphs, drivers, vertex positions, UVs and each part’s pose after earlier trials with a clean build. The last command writes `.work/study-reading_lamp/spring/section.json`. These checks do not render or update the offline evidence.
+
+```powershell
+$study = "scenes.studies.reading_lamp.examples.fitting"
+& $python -B -u -m "$study.check"
+& $python -B -u -m "$study.check" --contract
+& $python -B -u -m "$study.check" --matrix
+& $python -B -u -m "$study.check" --die
+& $python -B -u -m "$study.check" --middle
+& $python -B -u -m "$study.check" --proud
+& $python -B -u -m "$study.fit"
+& $python -B -u -m "$study.bearings"
+& $python -B -u -m "$study.balance"
+& $python -B -u -m "$study.replay"
+& $python -B -u -m "$study.section"
+```
+
+### Check the saved second fitting
+
+These are offline reads of the local sources, WebPs, measured section and [source manifest](evidence/fitting/sources.json). `--sources` prints current digests. The plain plate check compares them with the saved manifest, verifies the image data and checks agreement within pairs. Its source manifest covers the private module, the QA scripts and the six original lamp source files they depend on. It does not cover the surrounding Studio or the hardware. `--sizes` and `--screenshots` also write inspection images to scratch. `--samples` compares stored 28 and 112 sample renders. `--night` checks metal and glass in two room states. Use `--only-aim` to isolate the reading lamp under the same midnight sky. A successful check alone cannot show whether a changed room still renders the same reflections.
+
+```powershell
+node "$folder/fitting-plates.cjs" --sources
+node "$folder/fitting-plates.cjs"
+node "$folder/fitting-meter.cjs" --sizes
+node "$folder/fitting-meter.cjs" --samples
+node "$folder/fitting-meter.cjs" --strip
+node "$folder/fitting-meter.cjs" --night
+node "$folder/fitting-meter.cjs" --only-aim
+node "$folder/check-fitting.cjs" --screenshots
+```
+
+### Fresh second fitting renders
+
+Use one `cycles_device` process at a time. This schedules access to a GPU where available. Confirm the selected backend in the `CYCLES_DEVICE` line. Keep it fixed throughout a matched series. The second fitting plates use CUDA. Use `--check` on a render command to stop after building the fixture.
+
+```powershell
+& $python -B -u -m cycles_device -m "$study.render" --samples 28 --tag inspect dawn:macro:release dawn:macro:revised
+& $python -B -u -m cycles_device -m "$study.render" --width 1440 --samples 32 --tag inspect bench:brake:revised bench:rose:revised
+& $python -B -u -m cycles_device -m "$study.render" --width 1440 --samples 32 --tag inspect motion:atlas:revised motion:atlasoff:revised
+node "$folder/fitting-plates.cjs" --plan
+```
+
+Inspect the new `inspect-*.png` and `inspect-*.json` in `.work/study-reading_lamp/spring/plates/` directly. A reused tag can replace previous scratch images. To render a saved override, pass `--settings <file.json> --tag inspect bench:profile:revised` after the render module name. The three dedicated bar gates set reach themselves and the motion gates select their own angle. Use the profile or a room gate for arbitrary settings.
+
+The last command only lists batches. Run that list in order in a fresh scratch area for the complete reproduction, including discarded trials. With all matching PNGs present, `node scenes/studies/reading_lamp/fitting-meter.cjs --png --sizes` measures the standard scratch set and writes size tests. It does not select custom or `inspect-` files. `--codec` compares the standard scratch PNGs with the delivered WebPs using the same resampling filter. Treat those differences as encoding effects only if the underlying frames match.
+
+### Package a second fitting
+
+**Both options write to the published study.** Use only when preparing a new archive in a separate working copy. `--draft` adds any missing WebPs for which the source PNG and log are present. `--publish` packages the complete set and replaces `measurements.json`, `sources.json` and `section.js` under `evidence/fitting/`. It needs the complete logged series and the fresh `section.json`. Both options refuse to overwrite a WebP with different bytes, including differences from another GPU or codec. Use a distinct archive for another result. Neither belongs in a verification pass.
+
+```powershell
+node "$folder/fitting-plates.cjs" --draft
+node "$folder/fitting-plates.cjs" --publish
+```
+
+### Decision sequence · 27–28 December 2026
+
+1. Rebuilt F under one CUDA backend to make the earlier fitting a fair control. In the first proposal the window appeared on the opal glass, the lining reached the roll, and the lacquer kept a warm area around the cool reflection.
+2. Tested the metal and the inlays separately. Bare brass picked up too much of the blue sky. A warmer film helped. Large diamond repeats on the band competed with the stars. A smaller wave survived under the pale window.
+3. Recut the stars and punched the centres of the studs. A tinted surface over a physical silver carrier made the window itself too blue. A clear surface over an absorbing body kept that return pale. The 0.310 mm peak let the two central stars reflect warmer surroundings.
+4. Measured the tube through its collar, then the back of the same joint. A longer S bend fixed the first breakout. Its brushed waist narrows to Ø12.52 before returning to Ø13.8 at the seats. A rounded bearing back fixed the second. The upper tube now turns at a 19.84 mm minimum fitted radius.
+5. Compared turned, brushed and lacquered parts under the same bench lights. Kept the fine radial strokes on the dial, the straight grip on the socket, crossed teeth on the clamps, a fluted weight and two low rolls on the foot. The graduated weight bar moves through seven settings.
+6. Rechecked the parts under the window, under one moving strip and at two lamp states under a fixed midnight sky. [The detailed record](INVESTIGATION.md#what-is-the-control-for-the-second-fitting) includes the unsuccessful alternatives.
+
+The [practical guide](AGENT-GUIDE.md) separates geometry checks from measurements of saved photos. The [experiment record](INVESTIGATION.md#what-is-the-control-for-the-second-fitting) keeps the early failures, comparison conditions and limits.
+
 ## Reproduction
 
 Run from `desk/materials/studio` in the standalone checkout. Use the existing Studio maps in `.work`, the installed Node dependencies of `composer` and a Python environment that can import Blender 5.2 as `bpy`. Keep the existing `PYTHONPATH` if Blender is installed separately. No runtime files, textures or saved scenes need copying into the component.
+
+### Prepare the local environment
 
 ```powershell
 $python = if ($env:NOCTURNE_PYTHON) { $env:NOCTURNE_PYTHON } else { (Get-Command python).Source }
@@ -198,42 +292,66 @@ $env:PYTHONUTF8 = '1'
 $env:BLENDER_USER_RESOURCES = Join-Path (Get-Location) '.work/study-reading_lamp/user'
 $env:OMP_NUM_THREADS = '2'
 $env:OPENBLAS_NUM_THREADS = '1'
+$folder = "scenes/studies/reading_lamp"
+```
+
+### Measure fresh geometry
+
+These commands rebuild the earlier lamp in memory. They check the current builder, optical anchors, settings, evaluated parts, stops, ray paths and surface seating. They do not measure photographs.
+
+```powershell
 & $python -B -m scenes.studies.reading_lamp.check
 & $python -B -m scenes.studies.reading_lamp.density --parts
 & $python -B -m scenes.studies.reading_lamp.check_detail
-node scenes/studies/reading_lamp/meter.cjs
-node scenes/studies/reading_lamp/check-page.cjs --screenshots
-node scenes/studies/reading_lamp/check-form.cjs --screenshots
-node scenes/studies/reading_lamp/check-finish.cjs --screenshots
-node scenes/studies/reading_lamp/meter-finish.cjs
 ```
 
-The geometry test uses fresh in-memory scenes. The two meters decode the WebPs. The three browser scripts check the actual local pages in offline Chromium, including saved values, both comparison guides, keyboard movement, replay, invalid files, JSON downloads and responsive layout. Their optional screenshots include the three CSS width proofs under `.work/study-reading_lamp/page/`.
+### Inspect the earlier saved evidence
+
+These commands read existing WebPs and open the local pages offline in Chromium. They cover the controls, guides, keyboard movement, replay, invalid files, JSON downloads and responsive layout. Optional screenshots and reduced previews go to scratch. `meter-finish.cjs` uses saved WebPs for the named evidence plates. It can also compare a matching PNG in scratch if present. A stale PNG may be from a different run. None of these commands starts Cycles or replaces a published image.
 
 ```powershell
-# Quick trials, no changes to the archived plates
-& $python -B -m scenes.studies.reading_lamp.render profile-atlas pivot-raised beam-lowered --width 576 --samples 4
-# A settings record saved from the browser, with a matching angled panel
-& $python -B -m scenes.studies.reading_lamp.render profile-atlas beam-atlas --settings ./reading-lamp-custom.json
-# Regenerate all local evidence WebPs in sequence
-& $python -B -m scenes.studies.reading_lamp.render all --plates
-& $python -B -m scenes.studies.reading_lamp.proof head pivot desk hem-c clutch-c seat-c --plates
-& $python -B -m scenes.studies.reading_lamp.finish dawn-current dawn-rough dawn-formed dawn-pooled dawn-coined rake-current rake-formed rake-pooled rake-coined --plates
-& $python -B -m scenes.studies.reading_lamp.finish --view whole dawn-production --plates
-& $python -B -m scenes.studies.reading_lamp.finish --view part dawn-production --plates
-& $python -B -m scenes.studies.reading_lamp.proof hem-final --review
-# Optional raw denoising diagnostic, kept in scratch
-& $python -B -m scenes.studies.reading_lamp.finish dawn-current --noisy --prefix raw-
-node scenes/studies/reading_lamp/meter-finish.cjs dawn-current raw-dawn-current
-# Optional paired crops from the full-size PNGs
-node scenes/studies/reading_lamp/meter-finish.cjs --crops
-& $python -B -m scenes.studies.reading_lamp.proof hem-smooth hem-fired seat-smooth seat-fired bolt-c --review
-& $python -B -m scenes.studies.reading_lamp.proof unlit-amber unlit-cream lit-amber lit-cream --review
-# Revisit the sparse-pivot checkpoint on the bench without changing a published plate
-& $python -B -m scenes.studies.reading_lamp.render profile-atlas pivot-atlas shade-atlas --checkpoint
+node "$folder/meter.cjs"
+node "$folder/meter-finish.cjs"
+node "$folder/check-page.cjs" --screenshots
+node "$folder/check-form.cjs" --screenshots
+node "$folder/check-finish.cjs" --screenshots
 ```
 
-Without `--plates` or `--review` the runners write to `.work/study-reading_lamp/`. Supply a path to your actual JSON in place of `./reading-lamp-custom.json`. The `--plates` commands replace 34 WebPs in `evidence/`, 12 in `evidence/form/` and 11 in `evidence/finish/`. Request a single plate by stem, for example `shade-ink --plates` or `hem-c --plates`. The `--review` commands refresh named comparisons in `review/`. Earlier decision records stay there too. No command enters the shared room queue. The renderer defaults to two CPU threads. It uses Cycles with denoising, seed 23, AgX Medium High Contrast at +1 EV and WebP quality 93 for the main viewer or 96 for the matched trials and macros. Reproducibility means equivalent geometry and settings. Different Blender, denoiser and codec builds may give different pixels.
+### Fresh earlier renders in scratch
+
+The following commands write new images under `.work/study-reading_lamp/`. Existing scratch files with the same names can be replaced. Use the shared `cycles_device` launcher and inspect its `CYCLES_DEVICE` line. It selects a GPU when available. Keep the same backend throughout a matched series. For comparison with the original CPU-only series, set `NOCTURNE_DEVICE=CPU` in that process. The earlier runners use two CPU threads by default. Supply an actual settings record for the optional custom example.
+
+```powershell
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.render profile-atlas pivot-raised beam-lowered --width 576 --samples 4
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.render profile-atlas beam-atlas --settings ./reading-lamp-custom.json
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.render profile-atlas pivot-atlas shade-atlas --checkpoint
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.finish dawn-current --prefix filtered-
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.finish dawn-current --noisy --prefix raw-
+node "$folder/meter-finish.cjs" filtered-dawn-current raw-dawn-current
+```
+
+The last command reads the two tagged scratch WebPs when neither stem is in the published archive. Compare these with the saved `dawn-current` separately.
+
+### Replace earlier plates
+
+**These commands overwrite published files.** Use only when intentionally replacing an archive in a separate working copy. They are unnecessary for verification. `--plates` writes 34 main images, 12 form trials and 11 finish trials under `evidence/`. `--review` writes the named comparisons under `review/`. `meter-finish.cjs --crops` overwrites `review/raw-crop.webp` and `review/filtered-crop.webp` using the scratch `raw-dawn-current.png` and `dawn-current.png`. Generate both from the same run settings before replacing those crops. The third command supplies the unprefixed denoised PNG.
+
+```powershell
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.render all --plates
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.proof head pivot desk hem-c clutch-c seat-c --plates
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.finish dawn-current dawn-rough dawn-formed dawn-pooled dawn-coined rake-current rake-formed rake-pooled rake-coined --plates
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.finish --view whole dawn-production --plates
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.finish --view part dawn-production --plates
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.proof hem-final --review
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.proof hem-smooth hem-fired seat-smooth seat-fired bolt-c --review
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.proof unlit-amber unlit-cream lit-amber lit-cream --review
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.finish dawn-current --noisy --prefix raw-
+node "$folder/meter-finish.cjs" --crops
+```
+
+### Earlier render settings
+
+The renderer uses Cycles with denoising, seed 23, AgX Medium High Contrast at +1 EV and WebP quality 93 for the main viewer or 96 for the matched trials and macros. Reproducibility means equivalent geometry and settings. Different Blender, denoiser and codec builds may give different pixels.
 
 | Group | Dimensions | Samples | Setup |
 | --- | ---: | ---: | --- |
@@ -273,11 +391,17 @@ Studio’s [Concepts library](../../../concepts/README.md) recommended hierarchy
 
 ### Three controlled tests from Concepts
 
-The initial task search returned a shortlist. I checked the [simple and open gauge](../../../concepts/previews/hierarchy.webp), [clean and worn cuff](../../../concepts/previews/wear.webp) and [reflection cards on a pull](../../../concepts/previews/specular.webp), then tested those methods in the same order on the lamp. Reopen the local records and reproduce the controls from Studio.
+The initial task search returned a shortlist. I checked the [simple and open gauge](../../../concepts/previews/hierarchy.webp), [clean and worn cuff](../../../concepts/previews/wear.webp) and [reflection cards on a pull](../../../concepts/previews/specular.webp), then tested those methods in the same order on the lamp. Reopen the local records and measure the saved controls from Studio.
 
 ```powershell
 '{"concepts":{"ids":["hierarchy","wear","specular"]}}' | node composer/cli.cjs catalog -
-& $python -B -m scenes.studies.reading_lamp.render shade-unbanded shade-atlas pivot-clean pivot-nostrip pivot-atlas --plates
+node scenes/studies/reading_lamp/meter.cjs --methods
+```
+
+For a fresh comparison use the [local environment](#prepare-the-local-environment) and this optional scratch run. Inspect the new PNGs in `.work/study-reading_lamp/` directly. The preceding meter always reads the saved WebPs.
+
+```powershell
+& $python -B -u -m cycles_device -m scenes.studies.reading_lamp.render shade-unbanded shade-atlas pivot-clean pivot-nostrip pivot-atlas
 ```
 
 In these pairs the lamp is at 0°, reach 76 mm. Camera, seed, geometry and exposure are fixed within each pair. The left plate is a bench intervention. The right uses Atlas. They share the original stock except for the named intervention. The controls have no component JSON and never run in the room.
@@ -288,7 +412,7 @@ In these pairs the lamp is at 0°, reach 76 mm. Camera, seed, geometry and expos
 | [Wear masks](index.html#view=pivot&ref=clean&frame=atlas) | Zero the oxide mask in local copies of the pivot’s bright brass and steel. Leave tooling and the slot floor intact. | Compare the chamfers and curved cheeks. This is a material test, with no simulation of use over time. |
 | [Specular reflection](index.html#view=pivot&ref=nostrip&frame=atlas) | Set only the bench’s 244 × 510 mm nut strip to zero. | Read the screw recess and moving tongue with the same metal and angle. |
 
-These are paired display measurements on the 1152 × 768 WebPs. `node scenes/studies/reading_lamp/meter.cjs --methods` averages Rec. 709 luma coefficients on the encoded 8-bit RGB values after AgX, denoising and compression. The differences describe contrast on the plate, not physical reflectance.
+These are paired display measurements on the 1152 × 768 WebPs. `node scenes/studies/reading_lamp/meter.cjs --methods` averages Rec. 709 luma coefficients on the encoded 8-bit RGB values after AgX, denoising and compression. These differences describe contrast on the plate.
 
 - **Hierarchy.** With both bands in brass, the star line runs into the bright patch on the skirt. The difference between nearby body and waist samples was 16.10 codes. With blue enamel it was 78.26. The blue bands help the edge of the opening and the centre of the weight survive reduction together.
 - **Wear.** Restoring the oxide barely moves the mean screw cheek-to-slot difference, from 115.55 to 115.50. The deposits are concentrated in the seats. Nineteen fixed probes on the lower arc beneath each stop bolt fall from 180.72 to 149.15 on the left and 155.17 to 120.10 on the right. The dark edge separates steel from brass. These are display samples near the seam and may include neighbouring surfaces.

@@ -20,10 +20,15 @@ function main(args){
     else invalid();
   }
   if(!output||path.extname(output).toLowerCase()!=='.glb')invalid();
-  if(fs.existsSync(output))
+  let parent;
+  try {parent=fs.statSync(path.dirname(output),{throwIfNoEntry:false});}
+  catch(error) {if(error.code!=='ENOTDIR')throw error;}
+  if(!parent?.isDirectory())throw new I.InputError('OUTPUT_PATH','/out','Choose an existing output folder.');
+  const target=fs.lstatSync(output,{throwIfNoEntry:false});
+  if(target?.isDirectory())throw new I.InputError('OUTPUT_PATH','/out','Choose a file instead of a directory.');
+  if(target)
     throw new I.InputError('EEXIST','/out','Output already exists. Choose a new .glb filename.');
-  const raw=fs.readFileSync(!input||input==='-'?0:input,'utf8');
-  const design=I.parse(raw);
+  const design=I.parse(fs.readFileSync(!input||input==='-'?0:input));
   // The GLB is always a single gauge, even from a locked station assembly.
   const spec=design?.model==='nocturne.station@1'
     ?require('../station/engine.js').projectGauge(design):I.canonical(design);

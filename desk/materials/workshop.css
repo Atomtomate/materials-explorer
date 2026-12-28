@@ -35,6 +35,10 @@ figure{margin:0;display:grid;grid-template-rows:auto auto 1fr}
 figcaption{display:flex;align-items:center;gap:11px;padding:1px 0 10px}
 figcaption label{border:1px solid #b4955a;display:grid;place-items:center;width:25px;height:25px;font:500 15px/1 var(--mono);color:var(--warm);border-radius:50%}
 figcaption small{margin-left:auto;font-size:11px;letter-spacing:.09em;color:var(--fade)}
+figcaption .open-plate{display:grid;place-items:center;flex:none;width:36px;height:36px;color:var(--warm);border:1px solid #81684688;border-radius:4px}
+figcaption .open-plate:hover{background:#ffffff0b}
+figcaption .open-plate svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1090px){figure figcaption .open-plate{margin-left:auto}figure figcaption small{display:none}}
 .method{position:relative}
 .method:after{content:'';position:absolute;top:40%;right:5px;width:7px;height:7px;transform:rotate(45deg);border-bottom:2px solid var(--warm);border-right:2px solid var(--warm);pointer-events:none}
 select{appearance:none;display:block;padding:4px 26px 4px 0;font:500 clamp(23px,2.2vw,34px)/1.07 var(--serif);letter-spacing:-.02em;background:transparent;border:0;width:100%}

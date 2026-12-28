@@ -9,9 +9,15 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../../fonts.css">
   <link rel="stylesheet" href="scenes.css">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
   <script defer src="model.js"></script>
   <script defer src="frames/samples.js"></script>
   <script defer src="atelier/samples.js"></script>
+  <script defer src="no-occlusion/samples.js"></script>
+  <script defer src="unpainted/samples.js"></script>
+  <script defer src="observatory/samples.js"></script>
   <script defer src="viewer.js"></script>
 </head>
 <body>
@@ -40,19 +46,12 @@
   <symbol id="i-go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
   <symbol id="i-code" viewBox="0 0 24 24"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 4l-4 16"/></symbol>
 </defs></svg>
-<header class="mast">
-  <div class="page row">
-    <div class="row brand">
-      <a href="../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
-      <span class="slash">/</span><span class="location">Scenes</span>
-    </div>
-    <div class="actions row">
-      <a class="objects-link" data-register href="inventory/index.html" title="Inspect the first model and object studies at this hour">Objects</a>
-      <a class="explore" href="../concepts/index.html">Concepts</a>
-      <button id="open" class="plain" aria-label="Open design" title="Open a saved room design"><svg aria-hidden="true"><use href="#i-open"/></svg><span>Open</span></button>
-      <input id="upload" type="file" accept=".json,application/json" hidden>
-      <button id="save" class="framed" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-download"/></svg>Save</button>
-    </div>
+<header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="objects-link" data-register href="inventory/index.html" title="Inspect the room at this hour">Scene objects</a>
+  <div class="mx-tools actions row">
+    <button id="open" class="plain" aria-label="Open design" title="Open a saved room design"><svg aria-hidden="true"><use href="#i-open"/></svg><span>Open</span></button>
+    <input id="upload" type="file" accept=".json,application/json" hidden>
+    <button id="save" class="framed" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-download"/></svg>Save</button>
   </div>
 </header>
 <main class="page">
@@ -64,9 +63,12 @@
         <div class="focus-set row" aria-label="Inspect a detail" role="group">
           <button data-view="room" aria-pressed="true">Room</button>
           <button data-view="glass" aria-pressed="false">Glass</button>
+          <button data-view="press" aria-pressed="false">Press</button>
+          <button data-view="library" aria-pressed="false">Library</button>
           <button data-view="window" aria-pressed="false">Window</button>
           <button data-view="atlas" aria-pressed="false">Atlas</button>
         </div>
+        <select id="detail" aria-label="Inspect a detail"></select>
         <button id="art" class="framed" title="Compare with a painting in similar light" aria-pressed="false" aria-label="Compare with a painting in similar light"><svg aria-hidden="true"><use href="#i-art"/></svg><span>Painting</span></button>
         <button id="compare" class="framed" aria-pressed="false"><svg aria-hidden="true"><use href="#i-compare"/></svg>Compare</button>
         <button id="wide" class="square" title="Expand the study" aria-label="Expand the study" aria-pressed="false"><svg aria-hidden="true"><use href="#i-wide"/></svg></button>
@@ -77,7 +79,7 @@
         <div id="mount" class="mount">
           <div class="image-box" id="stage">
             <div class="scene-image" id="current">
-              <img src="atelier/0615-off.webp" width="1664" height="936" alt="The observatory in morning light. A brass instrument holds a faceted globe opposite an open atlas and a window over the clouds." draggable="false">
+              <img src="observatory/0615-off.webp" width="2304" height="1296" alt="The observatory in morning light. A brass instrument holds a faceted globe opposite an open atlas and a window over the clouds." draggable="false">
             </div>
             <div class="scene-image" id="reference" hidden></div>
             <div id="wipe" hidden>
@@ -88,7 +90,7 @@
           </div>
           <div id="comparebar" class="row" hidden>
             <label class="pinned"><span class="ref-key">A</span><span id="ref-time"></span><svg aria-hidden="true"><use href="#i-down"/></svg>
-              <select id="ref-choose" aria-label="Reference time and reading lamp"></select>
+              <select id="ref-choose" aria-label="Choose a reference hour, painting, room or shading pass"></select>
             </label>
             <button type="button" class="square" id="swap" title="Swap the two views" aria-label="Swap the two views"><svg aria-hidden="true"><use href="#i-swap"/></svg></button>
             <span class="actual"><span class="ref-key">B</span><span id="live-time"></span></span>
@@ -146,34 +148,65 @@
     </div>
     <div id="status" role="status" aria-live="polite"></div>
   </section>
-  <section class="plates" aria-labelledby="plates-title">
-    <div class="row notes-head">
-      <h2 id="plates-title">From the paintings</h2>
-      <span>Compare a painting or the first model with the room</span>
+  <div class="plates">
+    <section aria-labelledby="plates-title">
+      <div class="row notes-head">
+        <h2 id="plates-title">From the paintings</h2>
+      </div>
+      <div class="plate-list">
+        <button data-plate="06:15" aria-pressed="false">
+          <img src="paintings/0615-off.webp" width="1671" height="941" loading="lazy" alt="">
+          <span><strong>First light</strong><small>06:15</small></span>
+        </button>
+        <button data-plate="19:45" aria-pressed="false">
+          <img src="paintings/1945-on.webp" width="1671" height="941" loading="lazy" alt="">
+          <span><strong>Afterglow</strong><small>19:45</small></span>
+        </button>
+        <button data-plate="00:00" aria-pressed="false">
+          <img src="paintings/0000-on.webp" width="1672" height="941" loading="lazy" alt="">
+          <span><strong>Midnight</strong><small>00:00</small></span>
+        </button>
+      </div>
+    </section>
+    <section aria-labelledby="models-title">
+      <div class="row notes-head">
+        <h2 id="models-title">Room studies</h2>
+        <span id="model-hour">06:15 · off</span>
+      </div>
+      <div class="plate-list models">
+        <button id="first-model" data-match="frames" aria-pressed="false">
+          <img src="frames/0615-off.webp" width="1664" height="936" alt="" loading="lazy">
+          <span><strong>First model</strong></span>
+        </button>
+        <button id="previous" data-match="atelier" aria-pressed="false">
+          <img src="atelier/0615-off.webp" width="1664" height="936" alt="" loading="lazy">
+          <span><strong>Previous room</strong></span>
+        </button>
+        <button id="native" data-match="unpainted" aria-pressed="false" title="Compare the Blender render with the painted finish">
+          <img src="unpainted/0615-off.webp" width="2304" height="1296" alt="" loading="lazy">
+          <span><strong>Blender render</strong></span>
+        </button>
+      </div>
+    </section>
+  </div>
+  <section class="shade" aria-labelledby="ambient-title">
+    <button data-match="shelter" id="mask" aria-label="Compare the occlusion map with the room" aria-pressed="false">
+      <img src="no-occlusion/shelter.webp" width="2304" height="1296" loading="lazy" alt="">
+      <span>Occlusion map<svg aria-hidden="true"><use href="#i-go"/></svg></span>
+    </button>
+    <div>
+      <h2 id="ambient-title">Ambient occlusion</h2>
+      <p>Look under the atlas and between the books. Darker marks on the map show where nearby surfaces block light. Compare the same exposure with and without that shading.</p>
     </div>
-    <div class="plate-list">
-      <button data-plate="06:15" aria-pressed="false">
-        <img src="paintings/0615-off.webp" width="1671" height="941" loading="lazy" alt="">
-        <span><strong>First light</strong><small>06:15</small></span>
-      </button>
-      <button data-plate="19:45" aria-pressed="false">
-        <img src="paintings/1945-on.webp" width="1671" height="941" loading="lazy" alt="">
-        <span><strong>Afterglow</strong><small>19:45</small></span>
-      </button>
-      <button data-plate="00:00" aria-pressed="false">
-        <img src="paintings/0000-on.webp" width="1672" height="941" loading="lazy" alt="">
-        <span><strong>Midnight</strong><small>00:00</small></span>
-      </button>
-      <button id="first-model" hidden aria-pressed="false">
-        <img src="frames/0615-off.webp" width="1664" height="936" alt="" loading="lazy">
-        <span><strong>First model</strong><small>Same hour</small></span>
-      </button>
-    </div>
+    <button id="without" class="framed" data-match="no-occlusion" aria-pressed="false"><svg aria-hidden="true"><use href="#i-compare"/></svg><span>Compare shading</span></button>
   </section>
   <section class="lessons" aria-labelledby="compare-title">
     <div class="notes-head row">
       <h2 id="compare-title">Light studies</h2>
-      <button id="method" aria-haspopup="dialog">About the scene<svg aria-hidden="true"><use href="#i-go"/></svg></button>
+      <div class="read-more row">
+        <a data-notebook href="lighting/index.html">Lighting notebook<svg aria-hidden="true"><use href="#i-go"/></svg></a>
+        <button id="method" aria-haspopup="dialog">About the scene<svg aria-hidden="true"><use href="#i-go"/></svg></button>
+      </div>
     </div>
     <div class="lesson-list">
       <button data-study="lamp"><span class="eyebrow">01 · Atlas</span><strong>Isolate the lamp</strong><span>Keep midnight fixed and trace the warm pool of light across the paper.</span></button>
@@ -204,7 +237,7 @@
   <form method="dialog"><h2 id="save-title">Save the study</h2><button class="square" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button></form>
   <p id="save-caption"></p>
   <button class="choice" id="json"><svg aria-hidden="true"><use href="#i-download"/></svg><span>Save design<small>Time, reading lamp and locks · JSON</small></span></button>
-  <a class="choice" id="still" download><svg aria-hidden="true"><use href="#i-art"/></svg><span><span id="still-title">Save full image</span><small id="still-note">Current room · 1664 × 936 WebP</small></span></a>
+  <a class="choice" id="still" download><svg aria-hidden="true"><use href="#i-art"/></svg><span><span id="still-title">Save full image</span><small id="still-note">Current room · 2304 × 1296 WebP</small></span></a>
   <button class="choice" id="copy"><svg aria-hidden="true"><use href="#i-link"/></svg><span>Copy study view<small>Includes the comparison and crop at this local address</small></span></button>
   <button class="choice" id="agent"><svg aria-hidden="true"><use href="#i-code"/></svg><span>Copy agent request<small id="agent-label">Inspect this room in Materials Explorer</small></span></button>
   <input id="manual-link" aria-label="Select and copy this text" readonly hidden>
@@ -216,13 +249,15 @@
   <h3>Time and light</h3>
   <p>The clock steps through 18 handpicked times, closer together at dawn and dusk. The hour sets the sun’s direction and colour, the sky, the light reflected into the room and the small lights on the shelves. In Auto the reading lamp switches off at 06:15 and on at 19:15.</p>
   <h3>Comparing frames</h3>
-  <p>Compare keeps A on the left while you adjust B. Drag the divider or use its arrow keys. Choose a different reference from the A menu. Inspect light compares five samples from the rendered images. When a painting is pinned, it compares the current room with its lamp on and off. A lock protects both the setting and its effect.</p>
-  <h3>Paintings and the first model</h3>
-  <p>Painting pins an illustration in similar light on the left. It stays there as you change the hour. Drag the divider all the way right to study it. The lower gallery sets the matching hour and lamp where your locks allow. The rendered room is a separate 3D interpretation, so silhouettes can differ. First model follows your clock and lamp, so you can compare the two interpretations at the same hour.</p>
+  <p>Compare keeps A on the left while you adjust B. Drag the divider or use its arrow keys. Choose a different reference from the A menu. Inspect light compares five samples from the rendered images. When a painting or the map is pinned, it compares the current room with its lamp on and off. A lock protects both the setting and its effect.</p>
+  <h3>Paintings and earlier rooms</h3>
+  <p>Painting pins an illustration in similar light on the left. It stays there as you change the hour. Drag the divider all the way right to study it. The lower gallery sets the matching hour and lamp where your locks allow. The rendered room is a separate 3D interpretation, so silhouettes can differ. The earlier rooms and Blender render follow the current clock and lamp.</p>
+  <h3>Ambient occlusion</h3>
+  <p>The map is fixed to the geometry. The short rays travel 19 mm to find seams. Longer rays travel 264 mm to reach across a shelf or under a chair. The room keeps the first reflection and light from the lamps. Compare shading puts the same exposure without this extra shading on the left. Both views keep their cast shadows.</p>
   <h3>From glass to paper</h3>
-  <p>Blender traces the light through the room. A second pass uses the distance and angle of each surface to place the brushstrokes. Look for broad strokes in the vault, fine marks in the paper and the sun catching a chip in the enamel.</p>
+  <p>Select Blender render to see the light traced through the room before the painted finish. A second pass uses the distance and angle of each surface to place the brushstrokes. Look for broad strokes in the vault, fine marks in the paper and the sun catching a chip in the enamel.</p>
   <h3>What stays fixed</h3>
-  <p>Each version has 36 views from a single 3D room. The camera, geometry and exposure stay fixed through the day. Glass, Window and Atlas crop the same frame.</p>
+  <p>Each version has 36 views from a single 3D room. The camera, geometry and exposure stay fixed through the day. The detail views crop the same frame. Select Press to study wear in the blue glaze, or Library to see how the turned wood and old leather catch the light.</p>
 </dialog>
 </body>
 </html>

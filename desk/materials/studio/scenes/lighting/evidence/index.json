@@ -1,0 +1,1350 @@
+{
+  "type": "Star Glass lighting experiments",
+  "trials": {
+    "sky": {
+      "hours": "1945-on",
+      "colours": {
+        "frame": "1945-on",
+        "x": [
+          0.765,
+          0.785
+        ],
+        "y": [
+          [
+            0.3,
+            0.33
+          ],
+          [
+            0.39,
+            0.42
+          ],
+          [
+            0.45,
+            0.48
+          ]
+        ],
+        "space": "sRGB, 0 to 255",
+        "results": {
+          "painting": [
+            {
+              "mean": [
+                130,
+                130,
+                202
+              ],
+              "redBlue": -72
+            },
+            {
+              "mean": [
+                233,
+                161,
+                149
+              ],
+              "redBlue": 84
+            },
+            {
+              "mean": [
+                94,
+                98,
+                170
+              ],
+              "redBlue": -75
+            }
+          ],
+          "blender": [
+            {
+              "mean": [
+                140,
+                85,
+                106
+              ],
+              "redBlue": 34
+            },
+            {
+              "mean": [
+                135,
+                84,
+                115
+              ],
+              "redBlue": 21
+            },
+            {
+              "mean": [
+                147,
+                119,
+                145
+              ],
+              "redBlue": 2
+            }
+          ],
+          "paint": [
+            {
+              "mean": [
+                142,
+                85,
+                105
+              ],
+              "redBlue": 37
+            },
+            {
+              "mean": [
+                135,
+                84,
+                115
+              ],
+              "redBlue": 20
+            },
+            {
+              "mean": [
+                149,
+                119,
+                146
+              ],
+              "redBlue": 3
+            }
+          ],
+          "afterglow-control": [
+            {
+              "mean": [
+                140,
+                84,
+                106
+              ],
+              "redBlue": 34
+            },
+            {
+              "mean": [
+                134,
+                83,
+                114
+              ],
+              "redBlue": 20
+            },
+            {
+              "mean": [
+                148,
+                119,
+                145
+              ],
+              "redBlue": 3
+            }
+          ],
+          "afterglow-half": [
+            {
+              "mean": [
+                140,
+                84,
+                106
+              ],
+              "redBlue": 34
+            },
+            {
+              "mean": [
+                134,
+                83,
+                114
+              ],
+              "redBlue": 20
+            },
+            {
+              "mean": [
+                136,
+                113,
+                143
+              ],
+              "redBlue": -8
+            }
+          ],
+          "afterglow-thin": [
+            {
+              "mean": [
+                108,
+                70,
+                101
+              ],
+              "redBlue": 7
+            },
+            {
+              "mean": [
+                114,
+                74,
+                111
+              ],
+              "redBlue": 3
+            },
+            {
+              "mean": [
+                146,
+                118,
+                145
+              ],
+              "redBlue": 1
+            }
+          ],
+          "afterglow-blue": [
+            {
+              "mean": [
+                55,
+                101,
+                185
+              ],
+              "redBlue": -130
+            },
+            {
+              "mean": [
+                215,
+                168,
+                177
+              ],
+              "redBlue": 38
+            },
+            {
+              "mean": [
+                99,
+                111,
+                168
+              ],
+              "redBlue": -68
+            }
+          ],
+          "twilight-gold": [
+            {
+              "mean": [
+                91,
+                88,
+                154
+              ],
+              "redBlue": -63
+            },
+            {
+              "mean": [
+                128,
+                104,
+                141
+              ],
+              "redBlue": -12
+            },
+            {
+              "mean": [
+                72,
+                102,
+                177
+              ],
+              "redBlue": -106
+            }
+          ],
+          "twilight-saffron": [
+            {
+              "mean": [
+                84,
+                88,
+                157
+              ],
+              "redBlue": -73
+            },
+            {
+              "mean": [
+                121,
+                98,
+                139
+              ],
+              "redBlue": -17
+            },
+            {
+              "mean": [
+                82,
+                104,
+                176
+              ],
+              "redBlue": -94
+            }
+          ]
+        }
+      },
+      "settings": {
+        "sky-control": {},
+        "sky-half": {
+          "warmth": 0.5
+        },
+        "sky-thin": {
+          "band": 34
+        },
+        "sky-blue": {
+          "last": 1,
+          "band": 27,
+          "centre": 358,
+          "warmth": 0.38
+        },
+        "sky-gold": {
+          "upper": 0.79,
+          "bright": 1,
+          "width": 16.2,
+          "shade": 0.956
+        },
+        "sky-saffron": {
+          "upper": 0.866,
+          "bright": 0.81,
+          "width": 10.1,
+          "shade": 0.881,
+          "ridge": 0.824
+        }
+      }
+    },
+    "fill": {
+      "chair": {
+        "gain": {
+          "unity": 1,
+          "half-stop": 0.7071067811865475,
+          "one-stop": 0.5,
+          "predicted": 0
+        },
+        "power": 2493680,
+        "result": {
+          "frame": "0615-off",
+          "panel": "Sky across the seat",
+          "crop": [
+            0.455,
+            0.308,
+            0.846,
+            0.752
+          ],
+          "size": [
+            650,
+            415
+          ],
+          "regions": {
+            "chair": [
+              0.642,
+              0.481,
+              0.711,
+              0.551
+            ],
+            "shawl": [
+              0.606,
+              0.603,
+              0.664,
+              0.675
+            ],
+            "arm": [
+              0.698,
+              0.587,
+              0.737,
+              0.638
+            ],
+            "books": [
+              0.485,
+              0.334,
+              0.523,
+              0.415
+            ]
+          },
+          "units": "Means in linearised display sRGB on 0 to 100. Differences in 8-bit display codes.",
+          "results": {
+            "source": {
+              "chair": 9.34595,
+              "shawl": 26.13115,
+              "arm": 9.34189,
+              "books": 19.49022
+            },
+            "light-unity": {
+              "chair": 9.34595,
+              "shawl": 26.13115,
+              "arm": 9.34189,
+              "books": 19.49022
+            },
+            "light-group": {
+              "chair": 0.15827,
+              "shawl": 1.2981,
+              "arm": 0.11063,
+              "books": 0.19125
+            },
+            "light-half-stop": {
+              "chair": 9.21394,
+              "shawl": 25.79857,
+              "arm": 9.24501,
+              "books": 19.37998
+            },
+            "light-one-stop": {
+              "chair": 9.11961,
+              "shawl": 25.56552,
+              "arm": 9.17864,
+              "books": 19.30117
+            },
+            "light-predicted": {
+              "chair": 8.89039,
+              "shawl": 24.99573,
+              "arm": 9.0124,
+              "books": 19.11436
+            },
+            "actual": {
+              "chair": 8.89975,
+              "shawl": 24.99396,
+              "arm": 8.97559,
+              "books": 19.12629
+            }
+          },
+          "tests": {
+            "unity": {
+              "meanAbsolute": 0,
+              "rms": 0,
+              "p95": 0,
+              "peak": 0
+            },
+            "change": {
+              "meanAbsolute": 1.59181,
+              "rms": 2.99164,
+              "p95": 6,
+              "peak": 75
+            },
+            "error": {
+              "meanAbsolute": 0.88829,
+              "rms": 1.76243,
+              "p95": 3,
+              "peak": 75
+            }
+          }
+        }
+      },
+      "arch": {
+        "gain": {
+          "unity": 1,
+          "half-stop": 0.7071067811865475,
+          "one-stop": 0.5,
+          "predicted": 0
+        },
+        "power": 971460,
+        "result": {
+          "frame": "0000-on",
+          "panel": "Spill from the west arch",
+          "crop": [
+            0,
+            0.159,
+            0.268,
+            0.71
+          ],
+          "size": [
+            445,
+            516
+          ],
+          "regions": {
+            "pillow": [
+              0.04,
+              0.519,
+              0.063,
+              0.533
+            ],
+            "blanket": [
+              0.04,
+              0.552,
+              0.069,
+              0.617
+            ],
+            "curtain": [
+              0.053,
+              0.348,
+              0.078,
+              0.387
+            ],
+            "brass": [
+              0.129,
+              0.262,
+              0.19,
+              0.33
+            ]
+          },
+          "units": "Means in linearised display sRGB on 0 to 100. Differences in 8-bit display codes.",
+          "results": {
+            "source": {
+              "pillow": 4.88944,
+              "blanket": 2.51766,
+              "curtain": 0.6668,
+              "brass": 5.85933
+            },
+            "light-unity": {
+              "pillow": 4.88944,
+              "blanket": 2.51766,
+              "curtain": 0.6668,
+              "brass": 5.85933
+            },
+            "light-group": {
+              "pillow": 0.03304,
+              "blanket": 0.04737,
+              "curtain": 0.02376,
+              "brass": 0.00668
+            },
+            "light-half-stop": {
+              "pillow": 4.84176,
+              "blanket": 2.46931,
+              "curtain": 0.63656,
+              "brass": 5.85311
+            },
+            "light-one-stop": {
+              "pillow": 4.80582,
+              "blanket": 2.43561,
+              "curtain": 0.61581,
+              "brass": 5.84958
+            },
+            "light-predicted": {
+              "pillow": 4.72187,
+              "blanket": 2.35481,
+              "curtain": 0.56568,
+              "brass": 5.84037
+            },
+            "actual": {
+              "pillow": 4.62269,
+              "blanket": 2.36122,
+              "curtain": 0.57242,
+              "brass": 5.88987
+            }
+          },
+          "tests": {
+            "unity": {
+              "meanAbsolute": 0,
+              "rms": 0,
+              "p95": 0,
+              "peak": 0
+            },
+            "change": {
+              "meanAbsolute": 1.72171,
+              "rms": 3.20841,
+              "p95": 8,
+              "peak": 59
+            },
+            "error": {
+              "meanAbsolute": 0.79682,
+              "rms": 1.76214,
+              "p95": 3,
+              "peak": 59
+            }
+          }
+        }
+      }
+    }
+  },
+  "wicks": {
+    "geometry": "0f7fdf1320a0dc53690460c56a6e428da6952eaacb9e8660b0e1547c6418f69a",
+    "seed": 23,
+    "frame": "9ef751859da9ea745f74f200913301db256b30249aaf7ffbadfa291cc8fc8bbb",
+    "backend": "CUDA",
+    "variants": [
+      {
+        "id": "wick-0",
+        "settings": {
+          "peak": 26,
+          "returning": 26,
+          "taper": false
+        }
+      },
+      {
+        "id": "wick-3",
+        "settings": {
+          "peak": 3.25,
+          "returning": 26,
+          "taper": false
+        }
+      },
+      {
+        "id": "wick-5",
+        "settings": {
+          "peak": 0.8125,
+          "returning": 26,
+          "taper": false
+        }
+      },
+      {
+        "id": "reflect-all",
+        "settings": {
+          "peak": 3.25,
+          "returning": 3.25,
+          "taper": false
+        }
+      },
+      {
+        "id": "reflect-low",
+        "settings": {
+          "peak": 3.25,
+          "returning": 0.244,
+          "taper": false
+        }
+      },
+      {
+        "id": "reflect-core",
+        "settings": {
+          "peak": 3.25,
+          "returning": 0.244,
+          "taper": true
+        }
+      },
+      {
+        "id": "reflect-emit",
+        "settings": {
+          "peak": 3.25,
+          "returning": 0.244,
+          "taper": true,
+          "emissionOnly": true,
+          "bunkLamp": 272440
+        }
+      },
+      {
+        "id": "reflect-without",
+        "settings": {
+          "peak": 3.25,
+          "returning": 0.244,
+          "taper": true,
+          "emissionOnly": true,
+          "bunkLamp": 0
+        }
+      },
+      {
+        "id": "reflect-shield",
+        "settings": {
+          "peak": 3.25,
+          "returning": 0.244,
+          "taper": true,
+          "emissionOnly": true,
+          "bunkLamp": 272440,
+          "bunkGlossy": false
+        }
+      }
+    ]
+  },
+  "pictures": {
+    "desk-all": {
+      "source": "shadows3/all.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "ef583ad1c72b57235a235f1733fecb21b4615ba55de8bbf983b0b4841e08cf80",
+      "webpSHA256": "25d5d33989f262ca0753d9e7f3e72aaf8349d09bbf550b12b4c48ead0dcd357c"
+    },
+    "desk-fan": {
+      "source": "shadows3/light-fan.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "48a795ee3c1e3f6916df09d50c9109f0630a40864ef69f55a92f115a8e2dec54",
+      "webpSHA256": "ba88ee7282210a69f5f917dc3ce27fccebe1cd71741ae3c6683076f3d84b1cf2"
+    },
+    "desk-slats": {
+      "source": "shadows3/light-slats.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "61123b2845b9c803f57e1aa016061249b7e4b4f149ab9b33196a971071d79c3e",
+      "webpSHA256": "ad25d52db5b03c02eedc2d0cecabcb6a910d8acbb6c89ad21d850c52cbf85133"
+    },
+    "desk-high": {
+      "source": "shadows3/light-high.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "983b9251aa9795d1651ed68c4bad665a36e319612ccd4c48e538946ef86a3f5a",
+      "webpSHA256": "d57f2d7e06e2b8229f62ef1619434120e7319e5ae20eae6527b37245ca40ac42"
+    },
+    "desk-mid": {
+      "source": "shadows3/light-mid.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "e03756353df4d950f1c5814f3ac5dafd24c432647cdf587c6ef564e7c294d29e",
+      "webpSHA256": "5050ac0db8b0b383c8103013eaf928f404fcedb55a6c1f909de9855c48dc12d1"
+    },
+    "desk-right": {
+      "source": "shadows3/light-right.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "a001c264c8fb07a87ec26a302acbf7baee09a801fe873eae9730958026d034c5",
+      "webpSHA256": "f2b32181c2daa812953afcf56e65f7d7e69e5e12ec1589c59f3c2d361bb12c7d"
+    },
+    "desk-fill": {
+      "source": "shadows3/light-fill.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 13,
+      "lossless": true,
+      "width": 960,
+      "height": 192,
+      "sourceSHA256": "1d813204609fe69251969b161c57a8126a43de177ae83fef7b063bd367b21f71",
+      "webpSHA256": "1808c2abb9706c050f0d33e325771cdd3618224a005a98560938d1842f3624c7"
+    },
+    "shelves-all": {
+      "source": "shadows4/all.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "434c26e59ad81a721a1b10e7442df952d4249bcb78349574edb0d06f18c14b75",
+      "webpSHA256": "4252e40975b802d1e69f0fb3241d007bf4ff789348265e0875ddfb04925c1748"
+    },
+    "shelves-fan": {
+      "source": "shadows4/light-fan.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "77fbe0844278bebb35e354c4ebb246666b2a3c284ae659f724fd2276ebffeea2",
+      "webpSHA256": "7ec3831253eeea9c626870d4c1074f269da136d949dbdd9a17b16431152b8ec5"
+    },
+    "shelves-slats": {
+      "source": "shadows4/light-slats.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "eccf5e6d63220cf431c14508a09f42ee6d94bbd7e3dd481e544d748703a22ba0",
+      "webpSHA256": "d77384c120e26c3c3c76d21cf3fbcebf370e07da10ed9349e6b7b7b14cfc66ee"
+    },
+    "shelves-high": {
+      "source": "shadows4/light-high.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "278f5ab48d3dd4a0bda6f4fad885dc524e7031eff71a96a879227a49cb69513d",
+      "webpSHA256": "6c0d166259e59088ac9276c818929577fa03386835f0f39117f83678ad2db68b"
+    },
+    "shelves-mid": {
+      "source": "shadows4/light-mid.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "39b489ea55fa2cf687d1dcffcbd281ec8c5fa8600aa2f27d9bd8c97954c60957",
+      "webpSHA256": "8a01229417e21585cc6d8bc8404d00a350d2a13eb8da47b492b74e2b29d04e5c"
+    },
+    "shelves-right": {
+      "source": "shadows4/light-right.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "092995d06ff0a408cb18a2215726deef07b719353d0eab8931dcca8824a03b6e",
+      "webpSHA256": "0909e29083cb06a83ce8331d20b58af732e8038008b845557d1e29953e5b63b8"
+    },
+    "shelves-fill": {
+      "source": "shadows4/light-fill.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0615-off",
+      "samples": 10,
+      "lossless": true,
+      "width": 367,
+      "height": 289,
+      "sourceSHA256": "e867f8e0f48992439373858521ffae722bf4485eecb05e573394baa2e2b28baa",
+      "webpSHA256": "20a5c58ed3dc7d96b4159a02cec894a684233b6e71c35c136abf912da2cd510f"
+    },
+    "atlas-all": {
+      "source": "shadows5/all.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "e541bfe7164e2db5a15996f5a660b507d1aaed38d9b71b99d723fc75a1eddcd3",
+      "webpSHA256": "0214dca76af89e793eecb29993ec61e3f40af21b98d5b4db1e6dfa3cc4794caf"
+    },
+    "atlas-front": {
+      "source": "shadows5/light-front.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "e8d0ebe4bd5925e1dec42bf8c1d4e2bfd1328a1922e4de93657465a19545201d",
+      "webpSHA256": "5434d18b180fb9f814e8bb8478712d8933ca425129c52081a3486d1f549486db"
+    },
+    "atlas-rear": {
+      "source": "shadows5/light-rear.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "e7c45250a982990ba1c9c500ff8ccccdd7577f17c579ba33b2ba713b2e19d60a",
+      "webpSHA256": "156c2dab98b3916e05a214c851ffe2479b0a4c98e610ca4c2ae16cf919a1cdb7"
+    },
+    "atlas-pool": {
+      "source": "shadows5/light-pool.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "2890fe6608d0b0f2ab370c88bf1c6517b3fc70069ba4737fbc41e4cfa3641404",
+      "webpSHA256": "3aac608aeb7958b2378590782f9e01964e6b684d4a027eab6e5215e24cb2de20"
+    },
+    "atlas-fall": {
+      "source": "shadows5/light-fall.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "ee368be09a8b5c54687159272bbf01e28e9d6f83f4d6e0c52edbf47528be192d",
+      "webpSHA256": "21513b9e9b0cd1590ead13b25bd3aafc152a92748b0d519b94216a0146565a4c"
+    },
+    "atlas-sheet": {
+      "source": "shadows5/light-sheet.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "f4e965dc9fed47a5d5527a332bf1c71df5a9c1e1384ad346d2f748f8c05da1d2",
+      "webpSHA256": "ec04d7e3a423de570e3737447beda5ede9ad7db1aa16820849d6a2050990711c"
+    },
+    "atlas-spot": {
+      "source": "shadows5/light-spot.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "d526d9a5a3cfc8cb42939b24a0afefac20898486c4c2421266158371137acad9",
+      "webpSHA256": "9a0f2cf3983153388ed8150857d6e8cb4cb74efdeebb40f560e3fcdd5ff576b8"
+    },
+    "atlas-main": {
+      "source": "shadows5/light-main.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "13dac1fd465a9b9c0f06295db054edd259dd2e8ee8899e83db080e7e9bdda93f",
+      "webpSHA256": "c87d93d164ac1fa9159daf2dd45af9a957bf06a7d273f4253412e2d027d9829e"
+    },
+    "atlas-bounced": {
+      "source": "shadows5/light-bounced.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "60107eed5b546382be62c499af873b4ad4aafa782c2dce767506558905d095e4",
+      "webpSHA256": "29467a8d77b6ee65508f40cb945f0dcefa05f5ac488f9e2ab450fe36941fcdf7"
+    },
+    "atlas-fill": {
+      "source": "shadows5/light-fill.png",
+      "type": "light group",
+      "study": "ch09",
+      "frame": "0000-on",
+      "samples": 16,
+      "lossless": true,
+      "width": 537,
+      "height": 182,
+      "sourceSHA256": "f80cb9147275cc8c5cb12b69d920681f9690ba0d8ef4c249bab7a3a4b3070bc2",
+      "webpSHA256": "e38374edc5e30334c1d8ba75f8153d8fc15c14116b7d207729fd477b25fe5cbd"
+    },
+    "mist": {
+      "source": "prints/ch08b/0615-off.png",
+      "study": "ch08b",
+      "type": "design iteration",
+      "frame": "0615-off",
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "3aa5df788fd062d52aa0f65ef1b3936c23fbad2c0b43624a716bf3e01390c3de",
+      "webpSHA256": "63914128039f63e4ff5b1bf1f13a2804f6fc2b6f6877f2f03503cca18d3ff588"
+    },
+    "crystal": {
+      "source": "prints/ch09a/0615-off.png",
+      "study": "ch09a",
+      "type": "design iteration",
+      "frame": "0615-off",
+      "lossless": false,
+      "width": 1440,
+      "height": 810,
+      "sourceSHA256": "1a36f6e2f7af67f9cc075c87b58f501b1423b19808fb1ee7da7a12b08705ab89",
+      "webpSHA256": "55a29d0ee9772ef647b02bef65302c2a84406d171a4ec8f3c74fd87a397ecbe5"
+    },
+    "flint": {
+      "source": "prints/ch09b/0615-off.png",
+      "study": "ch09b",
+      "type": "design iteration",
+      "frame": "0615-off",
+      "lossless": false,
+      "width": 1664,
+      "height": 936,
+      "sourceSHA256": "035cdf9b17e7e31680f9949712c477de40913e88e644784597c59db7bc3fc79c",
+      "webpSHA256": "41da99ce553b356820143124bf6dcd8b22af40d9642841b096281bbd0888ae3a"
+    },
+    "reflection": {
+      "source": "prints/ch09e/1915-off.png",
+      "study": "ch09e",
+      "type": "design iteration",
+      "frame": "1915-off",
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "29fc9fae6ed08048f207817da4084174a1c990eb7c8086abd2cca3d62b4c9a59",
+      "webpSHA256": "5866d504eb1bb4463cf763e703d85624c492db496ff16f46725fd5878bd48608"
+    },
+    "wick-0": {
+      "source": "prints/ch10/research/wicks/stops-0.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": 0,
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "b19655b1c225eb1f3c0a90c8adc88420cecd291d05ba711fdf3d45bb75622eb1",
+      "webpSHA256": "f4e94a808c638cef60492a2936f2b391a6773592730a8c1e42c003505b353abc"
+    },
+    "wick-3": {
+      "source": "prints/ch10/research/wicks/stops-3.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": 3,
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "8ad9f1a3665f4bc17073af1baa0feb8908807847d0587287484772119ad94ecb",
+      "webpSHA256": "4fb54366b2da3911de5acdba61bf3014c7be7094010ceb703595fd95df644017"
+    },
+    "wick-5": {
+      "source": "prints/ch10/research/wicks/stops-5.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": 5,
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "45e567d959c4598b153e6cdb510bd494e3be1d2d2b6b7652a0046657e7bd4614",
+      "webpSHA256": "1e0b84093532fa0cfe2126c62b9fadbf22a764cac6b2c1fc6b3650daa7401300"
+    },
+    "reflect-all": {
+      "source": "prints/ch10/research/reflector/all.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": "all",
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "fd0df2ff4986481b8f972fad087d2afe4425c095b8969bd04045cf9daf9eac12",
+      "webpSHA256": "752e3372733a9c8f1ac3e83b161295bc01c3226b205099cc13a25f0b8d9f22bf"
+    },
+    "reflect-low": {
+      "source": "prints/ch10/research/reflector/low.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": "low",
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "759aa8b24de6cb82b28d9cde6e2a95461f4e581b1b5c0a89941cf74b01306092",
+      "webpSHA256": "c20c2f9a1cd6f7070f510f9611e40003750dead2503e63d6f4c8b65a48559f7d"
+    },
+    "reflect-core": {
+      "source": "prints/ch10/research/reflector/core.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": "core",
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "706ccb1a3df0a81fb6c085fb65106c62dd05579a47684fd60cad77c0c28f2b4a",
+      "webpSHA256": "a7bd637ef1e6c62001f9a347bbc26e4d434aa03fc939fef11b2f18bcb4693cf7"
+    },
+    "reflect-emit": {
+      "source": "prints/ch10/research/flame/emit.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": "emit",
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "dba10fa4380d5b399460c35141d38313125ab3027031b0641a3f19113332e03e",
+      "webpSHA256": "35efb5486984246ca6504e365fb57f2e174653634e165cb3672d30704a322473"
+    },
+    "reflect-without": {
+      "source": "prints/ch10/research/flame/without.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": "without",
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "15de97f7bb30fee77a65257ad6adf5784951fa279577c106dd043012de7ff8ad",
+      "webpSHA256": "6f21e260e20836c719dce0b914e521c4889ac0c770b732675c483d661ceb60f5"
+    },
+    "reflect-shield": {
+      "source": "prints/ch10/research/diffuse/shield.png",
+      "type": "wick test",
+      "study": "ch10",
+      "stops": "shield",
+      "frame": "0000-on",
+      "samples": 20,
+      "lossless": false,
+      "width": 1344,
+      "height": 756,
+      "sourceSHA256": "a885759898ffd79e96c674911b09bca9219da09ec095196e919e951405ee93ad",
+      "webpSHA256": "87394c67bc5ba7ca1c9e84766e737f6e62ee3d0124376540538484d881acafdd"
+    },
+    "dawn": {
+      "source": "prints/ch10/final/0615-off-paint.png",
+      "type": "first light",
+      "study": "ch10",
+      "frame": "0615-off",
+      "samples": 48,
+      "lossless": false,
+      "width": 2304,
+      "height": 1296,
+      "sourceSHA256": "23c10782ee4a5927e52ec0b757cbb6769bfc0440cb9688f0e358e82abc290518",
+      "webpSHA256": "ddbaecf2d227beed1e82c8f8003cf00e4453ccb6adaf47161c2fe26f329f3328"
+    },
+    "direct": {
+      "source": "prints/ch10/final/0615-off.png",
+      "type": "first light",
+      "study": "ch10",
+      "frame": "0615-off",
+      "samples": 48,
+      "lossless": false,
+      "width": 2304,
+      "height": 1296,
+      "sourceSHA256": "c194ddd87c8503f8d0594ca4d244460169258f93ffb8fd27e82e7a89f5eb6f34",
+      "webpSHA256": "3fd4d35570b085c5fd1823fee1f28e78eef85d10486d3de06058512de4ef07bd"
+    },
+    "bypass": {
+      "source": "prints/ch10/final/0615-off-unshaded-paint.png",
+      "type": "first light",
+      "study": "ch10",
+      "frame": "0615-off",
+      "samples": 48,
+      "lossless": false,
+      "width": 2304,
+      "height": 1296,
+      "sourceSHA256": "25540af2f26c1046875ebcda453c4bcae8c5bae31c9cdb3bd05b8150f498c7db",
+      "webpSHA256": "190d78695542b4f6fd2863e1dd59ebcda9d0931f83895e7e50a0826169645d0f"
+    },
+    "field": {
+      "source": "prints/ch10/final/0615-off-shelter.png",
+      "type": "first light",
+      "study": "ch10",
+      "frame": "0615-off",
+      "samples": 48,
+      "lossless": false,
+      "width": 2304,
+      "height": 1296,
+      "sourceSHA256": "044674908a3ba02450d7abd7786a9289a75699750096154c6aa8bf5fe2613a19",
+      "webpSHA256": "033717f0d67e9fda085ab5e7ee3e16a9c950ea0f4d15d937d699dec1a28fac10"
+    },
+    "sky-control": {
+      "source": "prints/ch10/research/afterglow/1945-on/control.png",
+      "study": "ch10",
+      "type": "horizon",
+      "frame": "1945-on",
+      "samples": 20,
+      "lossless": true,
+      "width": 567,
+      "height": 504,
+      "sourceSHA256": "2831a15b1fd91de61d0f8917cc911d9d1e3dc8afb79c02263a7b31940ce045a0",
+      "webpSHA256": "ac69c49752fba720739c7b90fb3e03ce58916a8ea5e690d890ab36d03ff2861b"
+    },
+    "sky-half": {
+      "source": "prints/ch10/research/afterglow/1945-on/half.png",
+      "study": "ch10",
+      "type": "horizon",
+      "frame": "1945-on",
+      "samples": 20,
+      "lossless": true,
+      "width": 567,
+      "height": 504,
+      "sourceSHA256": "bdf9bee04ffdacb571a1945bee18dd0de032c7cebe49e09becd6eafbbb727e95",
+      "webpSHA256": "2bff7a3196ced56f6615bb1d5c3fdc39aefd323eac17dbc72b072baa0e33bdbb"
+    },
+    "sky-thin": {
+      "source": "prints/ch10/research/afterglow/1945-on/thin.png",
+      "study": "ch10",
+      "type": "horizon",
+      "frame": "1945-on",
+      "samples": 20,
+      "lossless": true,
+      "width": 567,
+      "height": 504,
+      "sourceSHA256": "f0fa6f01ffa2833c7626c53b398c849dd1c3b047792bb86595c6d2b46e684913",
+      "webpSHA256": "21a6448ef9055ac492a3fc612b2d4c8014e7b102ee68f15a12fe1d39f97d4fdb"
+    },
+    "sky-blue": {
+      "source": "prints/ch10/research/afterglow/1945-on/blue.png",
+      "study": "ch10",
+      "type": "horizon",
+      "frame": "1945-on",
+      "samples": 20,
+      "lossless": true,
+      "width": 567,
+      "height": 504,
+      "sourceSHA256": "cffee45525a16c1f9075dcbb5eb9dcfb884545168b176a87f41b53edbec61d2c",
+      "webpSHA256": "df2808f391b0467ee01207921f683e734eac52c329249c7afe17012b70428f50"
+    },
+    "sky-gold": {
+      "source": "prints/ch10/research/twilight/1945-on/gold.png",
+      "study": "ch10",
+      "type": "horizon",
+      "frame": "1945-on",
+      "samples": 20,
+      "lossless": true,
+      "width": 567,
+      "height": 504,
+      "sourceSHA256": "8370a0b4b0406f492a0f988682198b2d4a54662742fc2d00d15d5b264c3b779f",
+      "webpSHA256": "f708f2ce3c50dc2e999aaef67943fc9daaaf31e267b87dc99358659a0aa32d64"
+    },
+    "sky-saffron": {
+      "source": "prints/ch10/research/twilight/1945-on/saffron.png",
+      "study": "ch10",
+      "type": "horizon",
+      "frame": "1945-on",
+      "samples": 20,
+      "lossless": true,
+      "width": 567,
+      "height": 504,
+      "sourceSHA256": "80d8ff3f49bef96934e2e26a5c3987cbc6b92729b535863580cc3503032b37be",
+      "webpSHA256": "d50035c9992eec82991d6b1c840e35b6e9e5fb710efe326ed9896181f937c8db"
+    },
+    "chair-source": {
+      "source": "prints/ch10/research/fill/chair/source.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "c863342c64091bc060bd2002b22a737aaaede0cb39665cfc40335c6930e52aa4",
+      "webpSHA256": "412a902dd78dd0a860d70bff8035c83f45aff083333a55bfcbef75e240c27f27"
+    },
+    "chair-light-unity": {
+      "source": "prints/ch10/research/fill/chair/light-unity.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "65f166ae2f3982dd984bb130533e3795e78d94fbb2584b631585713ae4888d47",
+      "webpSHA256": "412a902dd78dd0a860d70bff8035c83f45aff083333a55bfcbef75e240c27f27"
+    },
+    "chair-light-group": {
+      "source": "prints/ch10/research/fill/chair/light-group.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "1099ccf42989311c686d8827b7f2e7bcd4a4c076b7b8eb349e2b7e970e5326ce",
+      "webpSHA256": "396146f69bc0f0f7afc01751087e871f83a084c8ab09e551aca6e24358218504"
+    },
+    "chair-light-half-stop": {
+      "source": "prints/ch10/research/fill/chair/light-half-stop.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "dd663f7f9c3a1c4d1f1fae2a7a1e75fad0135319498744b37bec7ee6c5e79a43",
+      "webpSHA256": "dfa225bba953ba619773e34f36e0f37198c3973904443eea44aba9f01734717d"
+    },
+    "chair-light-one-stop": {
+      "source": "prints/ch10/research/fill/chair/light-one-stop.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "84925d965ab68cf49dfda15d039a5f57393ab77d56de7b247887484a75d4a7e2",
+      "webpSHA256": "c5f02da956cccba96e5278831e4673bffcfd96287feb277a878eb987b53a53c0"
+    },
+    "chair-light-predicted": {
+      "source": "prints/ch10/research/fill/chair/light-predicted.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "00bfa84ff5a2473f9f9e264f6c72fbd8c694a0bc8ec58f1057c92fc906722e1d",
+      "webpSHA256": "d4f039212d6233cc37d9efcb41408840276f55f16b451b0372eb0226a3638ddf"
+    },
+    "chair-actual": {
+      "source": "prints/ch10/research/fill/chair/actual.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0615-off",
+      "samples": 32,
+      "lossless": true,
+      "width": 650,
+      "height": 415,
+      "sourceSHA256": "c9cee68dcfcc7f06de0c1e79465832a6269ae5e198b4de736fc830e91fea9fce",
+      "webpSHA256": "d97f58b87710b8350066e40372d03fc74edd89caa3a0c51c7322c97e3968a96e"
+    },
+    "arch-source": {
+      "source": "prints/ch10/research/fill/arch/source.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "4e9ecf62cc9451e1ad8616ba55139894a37df596a292934059521690c392564c",
+      "webpSHA256": "ea3c2510372aefdb30388870352552f4244886a27f40b0715d2ef47060ab4af1"
+    },
+    "arch-light-unity": {
+      "source": "prints/ch10/research/fill/arch/light-unity.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "29efb215abca65c026951dbf6e7c049c99189ebe2baf57ab2b7dceb321286064",
+      "webpSHA256": "ea3c2510372aefdb30388870352552f4244886a27f40b0715d2ef47060ab4af1"
+    },
+    "arch-light-group": {
+      "source": "prints/ch10/research/fill/arch/light-group.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "4bec8228cb2a6d954830030db60bd95d3429c1dc9149d5bbbc26c84ca6e873d7",
+      "webpSHA256": "2d42ce746545aa84dda00598f9f4f9e5a2af2424f8b3e7d6031ddc03d3bc0ee5"
+    },
+    "arch-light-half-stop": {
+      "source": "prints/ch10/research/fill/arch/light-half-stop.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "dd396479f7d31e4685bc0a72487003d33588557e23bc1871b3154a981bc9329d",
+      "webpSHA256": "e8b676da242bc5bdfd6d08f390f01e1366bfb363950984201bd877350f4e0b9b"
+    },
+    "arch-light-one-stop": {
+      "source": "prints/ch10/research/fill/arch/light-one-stop.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "488f225aef5133ccd534a0323132cbbc3987fbd690691168e1250a8e7bc5b32c",
+      "webpSHA256": "d5b5736cca3608cb82dd0eaf5a52b472fca92c343a80552977331404e7d72027"
+    },
+    "arch-light-predicted": {
+      "source": "prints/ch10/research/fill/arch/light-predicted.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "46c44daa0b1f5878d1d744ed875c04805b44115dc9be410b7f65e76478e46334",
+      "webpSHA256": "3b766addfa7e210de7dcf4c46758df92e8d5de87aa94aa530f16831838ad2ce3"
+    },
+    "arch-actual": {
+      "source": "prints/ch10/research/fill/arch/actual.png",
+      "study": "ch10",
+      "type": "fill",
+      "frame": "0000-on",
+      "samples": 32,
+      "lossless": true,
+      "width": 445,
+      "height": 516,
+      "sourceSHA256": "ec85c999e9df0e4e845482e5ea6b5512f5810efba87e19b5d919b96cff3b28d0",
+      "webpSHA256": "2cae9db0c3ea3e1c2baf761b0fbe200f3b05e07abbb5b1e4c36d69201da011a0"
+    }
+  }
+}

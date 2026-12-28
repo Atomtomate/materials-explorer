@@ -17,8 +17,9 @@ const hash=data=>createHash('sha256').update(data).digest('hex');
 const rgb=f=>sharp(f).removeAlpha().raw().toBuffer();
 const draft=process.argv.includes('--draft'), playback=process.argv.includes('--render');
 
-const pos=process.argv.indexOf('--atelier');
-const study=pos<0?null:require('../trial/stage.cjs').get(process.argv[pos+1]);
+const chamber=process.argv.includes('--chamber');
+const pos=process.argv.indexOf(chamber?'--chamber':'--atelier');
+const study=pos<0?null:require(chamber?'../chamber/stage.cjs':'../trial/stage.cjs').get(process.argv[pos+1]);
 assert(!(draft&&study),'Only the full-sized studio frames have packed masters.');
 const base=study?study.dir:local;
 async function verify(id){
@@ -26,7 +27,7 @@ async function verify(id){
   const input=prefix+'.blend', rawReport=JSON.parse(read(prefix+'.json'));
   const report=study?{...rawReport.plan,...rawReport.pass,blendSHA256:rawReport.blendSHA256}:rawReport;
   if(study){
-    assert.equal(report.version,'nocturne.room-print@1');
+    assert.equal(report.version,chamber?'nocturne.observatory@1':'nocturne.room-print@1');
     assert.equal(report.stageSHA256,study.record.stageSHA256);
     assert.deepEqual(report.fixed,study.record.fixed);
     assert.equal(report.sourceSHA256,study.record.inputs);
@@ -56,6 +57,7 @@ async function verify(id){
   assert.equal(r.status,0,r.error?.message||r.stdout.slice(-600)+r.stderr.slice(-800));
   assert(r.stdout.includes('PACKED '+id));
   const result={frame:id,renderer:report.renderer,packed:report.packed,
+    backend:report.backend||'CPU',device:report.device||report.adapter||'CPU',
     blendSHA256:report.blendSHA256,geometrySHA256:report.fixed.geometrySHA256,sourceSHA256:report.sourceSHA256};
   if(output){
     const original=await rgb(prefix+'.png'),after=await rgb(output);

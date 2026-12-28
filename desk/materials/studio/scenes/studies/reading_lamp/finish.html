@@ -11,8 +11,12 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="form.css">
   <link rel="stylesheet" href="finish.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
   <script defer src="finish-data.js"></script>
   <script defer src="finish.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="reading-lamp"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" focusable="false"><defs>
@@ -23,14 +27,8 @@
   <symbol id="swap-icon" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></symbol>
   <symbol id="drag-icon" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4m8-8 4 4-4 4"/></symbol>
 </defs></svg>
-<header>
-  <div class="page row">
-    <div class="brand row">
-      <a href="../../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
-      <a class="room" href="../../index.html">The Star Glass</a>
-    </div>
-    <a class="return" href="index.html"><svg aria-hidden="true"><use href="#back"/></svg>Reading lamp</a>
-  </div>
+<header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="inventory" href="../../inventory/index.html">Room objects</a>
 </header>
 <main class="page">
   <noscript>Enable JavaScript to compare the saved images.</noscript>

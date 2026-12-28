@@ -1,0 +1,84 @@
+[
+  {
+    "dir": "shift",
+    "cases": [
+      "angle.plus5",
+      "angle.plus10",
+      "angle.smooth",
+      "day.original",
+      "day.plus5",
+      "day.plus10"
+    ]
+  },
+  {
+    "dir": "light",
+    "cases": [
+      "day.finish-both",
+      "day.finish-ar",
+      "day.finish-satin",
+      "day.finish-cut",
+      "day.ribbon-satin",
+      "dawn.original",
+      "dawn.finish-cut",
+      "day.open-air"
+    ]
+  },
+  {
+    "dir": "bench",
+    "cases": [
+      "dawn.pick-ar",
+      "dawn.trim-clear",
+      "angle.original",
+      "angle.pick-ar",
+      "angle.trim-clear",
+      "angle.finish-cut"
+    ]
+  },
+  {
+    "dir": "gentle",
+    "cases": [
+      "day.quiet-soft",
+      "day.quiet-blue",
+      "day.quiet-fine"
+    ]
+  },
+  {
+    "dir": "grades",
+    "cases": [
+      "front.grades-b0",
+      "front.grades-b",
+      "front.grades-f0",
+      "front.grades-f",
+      "front.grades-l"
+    ],
+    "device": "CPU"
+  },
+  {
+    "dir": "meter4",
+    "cases": [
+      "front.grades-meterb",
+      "front.grades-meterf",
+      "front.grades-meterl",
+      "front.grades-splitf"
+    ],
+    "samples": 4,
+    "numbersOnly": [
+      "front.grades-meterb",
+      "front.grades-meterl"
+    ],
+    "device": "CPU"
+  },
+  {
+    "dir": "grades2",
+    "cases": [
+      "front.grades-b0",
+      "front.grades-b"
+    ],
+    "device": "CPU",
+    "seed": 317,
+    "numbersOnly": [
+      "front.grades-b0",
+      "front.grades-b"
+    ]
+  }
+]

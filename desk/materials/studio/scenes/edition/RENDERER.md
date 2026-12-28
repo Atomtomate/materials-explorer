@@ -4,9 +4,11 @@ The [room](../index.html) supplies the camera, physical dimensions, exposure, se
 
 | Study ID | Original function | Replacement |
 | --- | --- | --- |
-| `star-glass` | `instrument.mount` | [Armillary instrument](../studies/star_glass/study.py) |
-| `reading-lamp` | `reading.lamp` | [Reading lamp](../studies/reading_lamp/study.py) |
+| `star-glass` | `instrument.mount` | [Armillary instrument with glass over cut silver](../studies/star_glass/examples/vitreous/study.py) |
+| `reading-lamp` | `reading.lamp` | [Second lamp fitting](../studies/reading_lamp/examples/fitting/study.py) |
 | `atlas` | `reading.atlas` | [Open atlas](../studies/atlas/study.py) |
+
+The table names the exact defaults used together. The original [instrument](../studies/star_glass/study.py) and [lamp](../studies/reading_lamp/study.py) still supply shared parts. The separate comparison pages preserve their earlier designs. The runner admits only the study IDs in the table. A saved design cannot name an arbitrary Python file.
 
 ## Check and render
 
@@ -32,7 +34,7 @@ Omitting `--only` uses all three studies. Use `--only none` for the original roo
 
 A new Python process installs the selected builders only while the original room is being assembled. Each must run exactly once and declare its default settings. The original builders are restored before lighting. The unmodified room must reproduce geometry digest `b93df1f1992d716afe93c5d373b144f5a9873226e2f69676cc4bf851b4a4e934`. The six supports must touch the writing surface within 0.005 mm. The lamp and saucer feet must clear each other. These checks complement the individual studies’ articulation, fit, typography and visual tests.
 
-The room runner and geometry census use the same list of study inputs. The atlas [fit measurements](../studies/atlas/measurements.json) are a generated test report. Repeating that test can change the report while the room renders, so both source checks omit that exact output path. A change to a builder, its data or another input still invalidates the batch.
+The runner records 15 Python files for the instrument and 29 for the lamp, including the shared parts. The live geometry census checks which files Blender actually imported. The atlas inputs exclude the [saved fit measurements](../studies/atlas/measurements.json). Each run of [fit.py](../studies/atlas/fit.py) prints one JSON report. The saved file combines the results of the four commands listed in it. Repeating those measurements or adding a comparison image leaves the batch valid. Editing any selected input changes its digest. To inspect the exact list before rendering, use `E.planFor(doc).sources.revisions` in the [programmatic example](#programmatic-use).
 
 The [combined measurements](qa/MEASUREMENTS.md) record the actual surface pitches, contacts and beam targets. See the [reflection probe](qa/REFLECTIONS.md) for what the lamp and globe face, and the [matched sample tests](qa/SAMPLING.md) to judge the result at the surface.
 
@@ -92,6 +94,8 @@ A transient worker failure gets one retry after five seconds. A second failure, 
 **Pack.** The original [mood study](../README.md) must already have its complete frame set. Packing verifies every original and compares the revised frames with those exact times, lamp states, light rigs, camera, registration points, exposure and seed. All 36 reports must agree on geometry, component defaults, source files, render settings and tools. The room camera stays fixed while the studied meshes change. The packer writes a complete candidate in `.work/star-edition/`, checks it, then switches the local `scenes/edition/frames/` directory. A previous local edition stays in the logged scratch directory. The original `scenes/frames/` is read only.
 
 **Check.** Node and the locked Composer dependencies suffice to verify the two bundled sets in a source checkout. No Blender installation, prepared stock or working PNGs are necessary. The verifier checks the image bytes and reconstructs each report digest. It recomputes five brightness samples on the actual encoded frames using the original window, Star Glass, brass, walnut and atlas patches. These are display-referred values on a 0–100 scale. The generated `frames/samples.js` exposes `window.StarGlassStudySamples` in the viewer or `module.exports` in Node. The original measurements remain separate.
+
+The check also compares every recorded study input with its current file, including the selected lamp fitting and vitreous dial. To compare the complete input set, run `node scenes/edition/bake.cjs check --sources` after preparing the local texture maps. It recalculates the room, renderer and study identities without starting Blender. This also catches new atlas inputs added since the last bake. Keep the saved edition with its matching source snapshot when the studies advance.
 
 The portable `frames/index.json` retains the room frame format and marks `edition` as `studies`. It includes the original frame-index digest, shared registration digest, all three source revisions and settings, fixed measurements, and per-frame document, light, image and report digests. Check the original and revised images together before accepting the instrument, lamp or atlas.
 

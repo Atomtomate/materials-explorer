@@ -1,0 +1,168 @@
+{
+  "name": "model-7c",
+  "windows": {
+    "model7c": {
+      "filmIndex": 1.23,
+      "filmNm": 111.78861788617887,
+      "faces": 2,
+      "reflected": 0.023372518128746776,
+      "forward": 0.9360050439983009,
+      "conditional": [
+        0.9326084367717574,
+        0.9393947320977201
+      ]
+    },
+    "model4": {
+      "filmIndex": 1.38,
+      "filmNm": 99.6376811594203,
+      "faces": 1,
+      "reflected": 0.028719457424311336,
+      "forward": 0.9105453221060036,
+      "conditional": [
+        0.9072411039920185,
+        0.9138428092959661
+      ]
+    }
+  },
+  "frames": {
+    "dawn": {
+      "receipt": "9adb04ab47674830aafc0c372cf1f04e0d1c221eaba6fefc6f8740cd0584c79d",
+      "star": "d667fb6f157e857155ae1a516a73493e15cb0a2596ef8755f10f5988b923b628",
+      "preview": "b6ab56cc60aaf307df31e5a5c2833736b750c53062a9e46c91111a9000b0f4cd",
+      "fit": {
+        "air": "wall",
+        "sky": "ledge",
+        "water": "turned",
+        "glass": "clear",
+        "signal": "kite",
+        "fluids": "cartridge"
+      },
+      "blue": {
+        "near": 0.21186214056797326,
+        "far": 0.10306046814902832
+      },
+      "source": {
+        "retainers": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+        "option": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+        "kite": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+        "expose": "383fc8992692c1eed05e2ecd03040f8d46a9b06e39815489bbd6cff37cd6422d"
+      }
+    },
+    "day": {
+      "receipt": "f08055d786f471b70e77a5854a57c7c1a4a4b3d7be7aaa1113a12e240dab2015",
+      "star": "c14a45d5c2ac0255343fa949237d04e80297f7bf827c4ebfa830fd0a2d1e806a",
+      "preview": "d800768efa55de539f5fa1c72c48ed106cc6ae9b52f1b0406c6a0ae4e582cf6f",
+      "fit": {
+        "air": "wall",
+        "sky": "ledge",
+        "water": "turned",
+        "glass": "clear",
+        "signal": "kite",
+        "fluids": "cartridge"
+      },
+      "blue": {
+        "near": 0,
+        "far": 0
+      },
+      "source": {
+        "retainers": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+        "option": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+        "kite": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+        "expose": "383fc8992692c1eed05e2ecd03040f8d46a9b06e39815489bbd6cff37cd6422d"
+      }
+    },
+    "night": {
+      "receipt": "8994264603ad3d91d904db924d9d241762957bffa0c716f8ff3e5ef31e782362",
+      "star": "fb6a67e9d78b83b6d74ef7aa283e6b29a781c643670f2e7668bf34834bb2a5e2",
+      "preview": "a1a5102492a1902f664bdf5fed193bec60717cc3f096fd9e6906a48c32792673",
+      "fit": {
+        "air": "wall",
+        "sky": "ledge",
+        "water": "turned",
+        "glass": "clear",
+        "signal": "kite",
+        "fluids": "cartridge"
+      },
+      "blue": {
+        "near": 0.20247896807268262,
+        "far": 0.09990622554170459
+      },
+      "source": {
+        "retainers": "60dcfac02d2650a4e19de0f42862c392fbd16a764939388bdbaf26e1c51cf774",
+        "option": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+        "kite": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+        "expose": "383fc8992692c1eed05e2ecd03040f8d46a9b06e39815489bbd6cff37cd6422d"
+      }
+    }
+  },
+  "sockets": {
+    "object": "T0 · Rose sockets",
+    "wireTipMM": 373,
+    "socketDepthMM": 7.05,
+    "faceThicknessMM": 16,
+    "openings": 0,
+    "seats": [
+      {
+        "pole": -1,
+        "wall": "inside",
+        "bondMicrons": 40,
+        "seatMM": 379.5,
+        "triangles": 8
+      },
+      {
+        "pole": -1,
+        "wall": "outside",
+        "bondMicrons": 40,
+        "seatMM": 399.96,
+        "triangles": 8
+      },
+      {
+        "pole": 1,
+        "wall": "inside",
+        "bondMicrons": 40,
+        "seatMM": 379.5,
+        "triangles": 8
+      },
+      {
+        "pole": 1,
+        "wall": "outside",
+        "bondMicrons": 40,
+        "seatMM": 399.96,
+        "triangles": 8
+      }
+    ],
+    "checks": {
+      "intersections": {
+        "Glass · Hollow crown": 0,
+        "Signal · Polar wires": 0,
+        "T0 · Polar mounts": 0
+      },
+      "centralAxisMM": [
+        [
+          373.05,
+          382,
+          398,
+          399.96,
+          400
+        ],
+        [
+          373.05,
+          382,
+          398,
+          399.96,
+          400
+        ]
+      ]
+    }
+  },
+  "zero": {
+    "Star": "c14a45d5c2ac0255343fa949237d04e80297f7bf827c4ebfa830fd0a2d1e806a",
+    "Pilot": "1e93065c254e884e1cbd9342ae425f7e92be02b3a3950010e5c494fa341d4f87",
+    "Cabin": "c14a45d5c2ac0255343fa949237d04e80297f7bf827c4ebfa830fd0a2d1e806a",
+    "Buoys": "1e93065c254e884e1cbd9342ae425f7e92be02b3a3950010e5c494fa341d4f87",
+    "Beam": "1e93065c254e884e1cbd9342ae425f7e92be02b3a3950010e5c494fa341d4f87",
+    "Near": "1e93065c254e884e1cbd9342ae425f7e92be02b3a3950010e5c494fa341d4f87",
+    "Far": "1e93065c254e884e1cbd9342ae425f7e92be02b3a3950010e5c494fa341d4f87",
+    "Watch": "1e93065c254e884e1cbd9342ae425f7e92be02b3a3950010e5c494fa341d4f87"
+  }
+}

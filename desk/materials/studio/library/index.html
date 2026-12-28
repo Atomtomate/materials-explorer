@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="placement/editor.css">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
   <script defer src="scenes/data.js"></script>
   <script defer src="scenes/engine.js"></script>
   <script defer src="previews.js"></script>
@@ -25,7 +28,6 @@
   <script defer src="placement/preview.js"></script>
   <script defer src="placement/editor.js"></script>
   <script defer src="app.js"></script>
-  <script defer src="../workspace.js"></script>
   <link rel="stylesheet" href="../composer/rendering.css">
 </head>
 <body>
@@ -80,24 +82,12 @@
  <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
 </defs>
 </svg>
-<header>
-  <div class="shell mast">
-    <a class="brand" href="../../../../index.html" aria-label="Materials Explorer home"><svg aria-hidden="true"><use href="#mark"/></svg>Explorer</a>
-    <nav class="switch" aria-label="Editor">
-      <a href="browse.html" data-browse title="Find a design, inspect its controls and open a variant">Library</a>
-      <a href="../index.html" data-editor="cabinet">Cabinet</a>
-      <a href="index.html" aria-current="page">Instrument</a>
-    </nav>
-    <nav class="links" aria-label="Material studies">
-      <a href="references.html" data-shelf>Recipe shelf</a>
-      <a href="../../index.html#moving" target="_blank" rel="noopener" aria-label="Light workshop (opens in a new tab)" title="Move the lamp and compare wear in the workshop (new tab)">Light workshop<svg aria-hidden="true"><use href="#out"/></svg></a>
-      <a href="../studies.html#textures" target="_blank" rel="noopener" aria-label="Texture maps (opens in a new tab)" title="Compare colour, height and roughness maps (new tab)">Texture maps<svg aria-hidden="true"><use href="#out"/></svg></a>
-    </nav>
-    <div class="tools files">
-      <button data-action="open" title="Open JSON or ZIP" aria-label="Open design"><svg aria-hidden="true"><use href="#folder"/></svg><span>Open</span></button>
-      <button data-action="share" title="Copy a link or JSON" aria-label="Share design"><svg aria-hidden="true"><use href="#link"/></svg><span>Share</span></button>
-      <button class="primary" data-action="export" title="Save JSON or export ZIP" aria-label="Export design"><svg aria-hidden="true"><use href="#export"/></svg><span>Export</span></button>
-    </div>
+<header id="mx-context" role="group">
+  <a data-mx-link="recipes" href="references.html" data-shelf>Recipe shelf</a>
+  <div class="mx-tools tools files">
+    <button data-action="open" title="Open JSON or ZIP" aria-label="Open design"><svg aria-hidden="true"><use href="#folder"/></svg><span>Open</span></button>
+    <button data-action="share" title="Copy a link or JSON" aria-label="Share design"><svg aria-hidden="true"><use href="#link"/></svg><span>Share</span></button>
+    <button class="primary" data-action="export" title="Save JSON or export ZIP" aria-label="Export design"><svg aria-hidden="true"><use href="#export"/></svg><span>Export</span></button>
   </div>
 </header>
 <noscript>This editor needs JavaScript. <a href="../studies.html">Open the material studies</a>.</noscript>

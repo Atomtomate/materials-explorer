@@ -1,0 +1,151 @@
+{
+  "receipts": [
+    "9a0e88fae13cf2311834927af4d4d122dd1d7fc4d843b9118c25dadfaf4e3c75",
+    "2e07da401375ec20c212eb31772969413dfce367b474c06fc59c2d81ccb62b64"
+  ],
+  "model": "51ff052d2bfc4ad0a7910665ef6b744033ffec69a05eb35f07d503de36341ada",
+  "regions": {
+    "rim": {
+      "32": {
+        "before": {
+          "opacity": 0.766551,
+          "visibility": 0.6864816,
+          "withoutRearShadow": 0.6864816,
+          "gainPerSr": 0.1715598
+        },
+        "after": {
+          "opacity": 0.7705131,
+          "visibility": 0.6858359,
+          "withoutRearShadow": 0.6858359,
+          "gainPerSr": 0.1722793
+        }
+      },
+      "96": {
+        "before": {
+          "opacity": 0.7662788,
+          "visibility": 0.6855751,
+          "withoutRearShadow": 0.6855751,
+          "gainPerSr": 0.1712693
+        },
+        "after": {
+          "opacity": 0.7701962,
+          "visibility": 0.6849364,
+          "withoutRearShadow": 0.6849364,
+          "gainPerSr": 0.1719797
+        }
+      },
+      "box": [
+        895,
+        33,
+        915,
+        40
+      ],
+      "raw": {
+        "before": 2.817948,
+        "after": 2.750571,
+        "ratio": 0.9760898,
+        "bounds": [
+          0.9683544,
+          0.9982966
+        ],
+        "lower": 49
+      },
+      "print": {
+        "before": 237.0735,
+        "after": 236.7968,
+        "ratio": 0.9988328,
+        "bounds": [
+          0.9979613,
+          0.9989985
+        ],
+        "lower": 49
+      }
+    },
+    "underside": {
+      "32": {
+        "before": {
+          "opacity": 0.9434966,
+          "visibility": 0.3805018,
+          "withoutRearShadow": 0.3805519,
+          "gainPerSr": 0.09767512
+        },
+        "after": {
+          "opacity": 0.9434966,
+          "visibility": 0.1268537,
+          "withoutRearShadow": 0.3496082,
+          "gainPerSr": 0.03263937
+        },
+        "recovered": 0.8782028
+      },
+      "96": {
+        "before": {
+          "opacity": 0.9434205,
+          "visibility": 0.3807186,
+          "withoutRearShadow": 0.3808142,
+          "gainPerSr": 0.09772222
+        },
+        "after": {
+          "opacity": 0.9434205,
+          "visibility": 0.1265424,
+          "withoutRearShadow": 0.3498604,
+          "gainPerSr": 0.03255653
+        },
+        "recovered": 0.8785953
+      },
+      "box": [
+        861,
+        106,
+        883,
+        114
+      ],
+      "raw": {
+        "before": 2.145153,
+        "after": 1.216374,
+        "ratio": 0.5670336,
+        "bounds": [
+          0.5054378,
+          0.6509985
+        ],
+        "lower": 49
+      },
+      "print": {
+        "before": 230.8403,
+        "after": 214.7593,
+        "ratio": 0.9303367,
+        "bounds": [
+          0.9212618,
+          0.9462175
+        ],
+        "lower": 49
+      }
+    },
+    "upperBlue": {
+      "box": [
+        787,
+        27,
+        804,
+        53
+      ],
+      "raw": {
+        "before": 0.3506718,
+        "after": 0.3506831,
+        "ratio": 1.000032,
+        "bounds": [
+          0.9996199,
+          1.000178
+        ],
+        "lower": 21
+      },
+      "print": {
+        "before": 158.1993,
+        "after": 158.2156,
+        "ratio": 1.000103,
+        "bounds": [
+          1.000071,
+          1.000171
+        ],
+        "lower": 0
+      }
+    }
+  }
+}

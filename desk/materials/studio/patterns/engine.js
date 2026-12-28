@@ -129,20 +129,30 @@
   }
   function fail(...args){throw new InputError(...args)}
   // JSON.parse accepts repeated property names. Reject these before they can hide an edit.
-  function parse(text){
-    if(typeof text!=='string')fail('INVALID_JSON','','Expected JSON text.');
-    const raw=text.replace(/^\uFEFF/,'');
+  // Decode bytes before parsing so malformed labels cannot acquire replacement characters.
+  function parse(input){
+    let raw;
+    if(typeof input==='string')raw=input.replace(/^\uFEFF/,'');
+    else if(ArrayBuffer.isView(input)||input instanceof ArrayBuffer){
+      try{raw=new TextDecoder('utf-8',{fatal:true}).decode(input)}
+      catch{fail('ENCODING','','Expected UTF-8 JSON text.')}
+    }else fail('INVALID_JSON','','Expected JSON text.');
     let data;
     try {data=JSON.parse(raw)}catch{fail('INVALID_JSON','','Malformed JSON. Check names, commas and quotation marks.')}
     const stack=[];
-    for(const m of raw.matchAll(/"(?:[^"\\]|\\.)*"|[{}]/g)){
-      const token=m[0];
-      if(token==='{')stack.push(new Set());
-      else if(token==='}')stack.pop();
-      else if(/^\s*:/.test(raw.slice(m.index+token.length))){
-        const key=JSON.parse(token),names=stack[stack.length-1];
-        if(names.has(key))fail('DUPLICATE_FIELD','/'+key,'Duplicate JSON key '+key+'.');
-        names.add(key);
+    for(const m of raw.matchAll(/"(?:[^"\\]|\\.)*"|[{}[\],]/g)){
+      const token=m[0],parent=stack.at(-1);
+      if(token==='{'||token==='[')stack.push({key:0,names:token==='{'?new Set():null});
+      else if(token==='}'||token===']')stack.pop();
+      else if(token===','){if(!parent.names)parent.key++;}
+      else if(parent?.names&&/^\s*:/.test(raw.slice(m.index+token.length))){
+        const key=JSON.parse(token);
+        parent.key=key;
+        if(parent.names.has(key)){
+          const path=stack.map(item=>'/'+String(item.key).replace(/~/g,'~0').replace(/\//g,'~1')).join('');
+          fail('DUPLICATE_FIELD',path,'Duplicate JSON key '+key+'.');
+        }
+        parent.names.add(key);
       }
     }
     return data;

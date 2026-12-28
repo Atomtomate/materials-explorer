@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Inside the Tide Gate · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="../../inventory/inventory.css">
+  <link rel="stylesheet" href="harbour.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="picking.js"></script>
+  <script defer src="joint/data.js"></script>
+  <script defer src="fitted/data.js"></script>
+  <script defer src="../../inventory/levels.js"></script>
+  <script defer src="sections.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header id="mx-context" role="group">
+    <div class="mx-tools">
+      <a href="#inventory" id="browse">Table</a>
+      <a href="objects.csv" download class="outline full-csv" aria-label="Download object table as CSV"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>CSV</a>
+    </div>
+  </header>
+  <main class="page">
+    <noscript>Read the <a href="TABLE.md">full table</a> or download <a href="parts.csv">every part</a> without JavaScript.</noscript>
+    <div class="intro" id="top">
+      <div>
+        <p class="eyebrow">Harbour &nbsp;/&nbsp; Scene 02</p>
+        <h1>Inside the Tide Gate</h1>
+      </div>
+      <div class="mood-controls">
+        <div class="edition" id="build-select">
+          <span>Assembly</span>
+          <div class="mode" id="editions" role="group" aria-label="Assembly">
+            <button type="button" data-assembly="original" aria-pressed="true">Original</button>
+            <button type="button" data-assembly="joint" aria-pressed="false">Joint study</button>
+            <button type="button" data-assembly="fitted" aria-pressed="false" title="All eight workshop meshes with the enclosed work lamp">Fitted</button>
+          </div>
+        </div>
+        <div class="edition">
+          <span>Lighting study</span>
+          <div class="mode" id="moods" role="group" aria-label="Lighting study"></div>
+        </div>
+        <label><span>Inspect</span>
+          <select id="layer"><option value="hull">Harbour surfaces</option><option value="through">Through glass and water</option></select>
+        </label>
+      </div>
+    </div>
+    <section class="study" aria-label="Inspect the harbour">
+      <div class="inspect">
+        <div class="image" id="image">
+          <img id="scene" width="1024" height="576" alt="A blue signal globe overlooks a hydrofoil crossing the inlet between the waterfall and the celestial gate.">
+          <canvas id="mask" aria-hidden="true"></canvas>
+          <div id="locate" hidden></div>
+          <div id="markers" aria-label="Study markers"></div>
+          <span id="tooltip" hidden></span>
+        </div>
+        <div class="image-bar">
+          <span id="hint">Select a surface or choose an item in the table.</span>
+          <button type="button" id="full-split" aria-haspopup="dialog">Compare builds</button>
+          <button type="button" id="three" aria-haspopup="dialog">Compare light</button>
+          <button type="button" id="pins" aria-pressed="true" aria-controls="markers">Markers</button>
+          <button type="button" id="expand">Enlarge ↗</button>
+        </div>
+        <p id="stage-note"></p>
+        <div id="related" aria-label="Related features"></div>
+      </div>
+      <aside id="focus" aria-label="Selected object">
+        <div class="switcher" role="group" aria-label="Object investigations"></div>
+        <div class="selection">
+          <div class="overline"><span id="group-label" class="eyebrow"></span><button id="copy" aria-label="Copy link to selection" title="Copy link to selection"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m8 16 8-8M9 5l2-2a6 6 0 0 1 8 8l-3 3m-6-4-2 2a6 6 0 0 1-8-8l3-3"/></svg></button></div>
+          <h2 id="item-name"></h2>
+          <p id="role"></p>
+          <div id="metrics"></div>
+          <div id="verdict">
+            <span class="tag" id="review"></span>
+            <p id="construction"></p>
+            <p id="check"></p>
+            <div id="visual-score"></div>
+          </div>
+          <div class="item-actions">
+            <button type="button" class="gold" id="compare-link">Compare study ↓</button>
+            <a id="study-link" class="gold" hidden></a>
+            <button type="button" id="later-link" hidden>Later trials ↗</button>
+            <button type="button" id="parts-link"></button>
+            <a id="evidence">Evidence ↗</a>
+            <button type="button" id="row-link">Find in table ↓</button>
+          </div>
+          <p id="status" role="status"></p>
+        </div>
+      </aside>
+    </section>
+    <section id="proof" aria-label="Object study" hidden>
+      <div class="subhead"><h2 id="proof-heading"></h2><div class="mode" id="choices" role="group" aria-label="Comparison"></div></div>
+      <p id="lesson"></p>
+      <div class="plates">
+        <figure><figcaption>Original</figcaption><button id="before" aria-label="Enlarge original"><img alt=""></button></figure>
+        <figure><figcaption>Refinement</figcaption><button id="after" aria-label="Enlarge refinement"><img alt=""></button></figure>
+      </div>
+      <div class="image-bar"><span id="settings"></span><a id="in-place">In the harbour ↗</a><button id="split" class="outline">Slide to compare ↗</button></div>
+      <p id="decision"></p>
+      <details id="sections" hidden>
+        <summary>Check the hidden joints</summary>
+        <div id="section-buttons" role="group" aria-label="Measured details"></div>
+        <div class="section-columns">
+          <div>
+            <p class="eyebrow">Saved model &nbsp;/&nbsp; Geometry</p>
+            <h3 id="measure-title"></h3>
+            <p id="measure-note"></p>
+            <a href="INVESTIGATION.md#hidden-joints">How this was measured ↗</a>
+          </div>
+          <div id="measure-plot"></div>
+        </div>
+      </details>
+    </section>
+    <section id="reference" aria-labelledby="reference-title" hidden>
+      <div class="subhead">
+        <h2 id="reference-title"></h2>
+        <a id="reference-record">Study notes ↗</a>
+      </div>
+      <p id="reference-look"></p>
+      <div id="reference-plates">
+        <figure>
+          <figcaption id="reference-caption"></figcaption>
+          <a id="reference-file"><img id="reference-image" alt=""></a>
+        </figure>
+        <figure>
+          <figcaption id="inlet-caption"></figcaption>
+          <button type="button" id="reference-crop" aria-label="Compare this area in three lights"></button>
+        </figure>
+      </div>
+      <p id="reference-limits"></p>
+      <div id="reference-links"></div>
+    </section>
+    <section id="inventory" aria-labelledby="inv-title">
+      <div class="subhead">
+        <div><h2 id="inv-title">Scene inventory</h2><p id="counts"></p></div>
+        <div class="tools">
+          <button type="button" id="scores">How to read the scores</button>
+          <button type="button" class="outline" id="download">Export rows ↓</button>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="mode" aria-label="Level of inspection" role="group">
+          <button type="button" data-mode="objects" aria-pressed="true">Objects</button>
+          <button type="button" data-mode="parts" aria-pressed="false">Every part</button>
+        </div>
+        <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 7 7"/></svg><input id="query" type="search" aria-label="Search objects or parts" placeholder="Find an object, part or material"></label>
+        <select id="section" aria-label="Group"><option value="">All groups</option></select>
+        <select id="filter" aria-label="Review filter"><option value="">All entries</option><option value="priority">Important gaps</option><option value="focal">Focal objects</option><option value="study">Studies</option><option value="gap">Below target</option><option value="hold">At target</option><option value="shared">Shared details</option></select>
+        <button type="button" id="reset">Clear</button>
+      </div>
+      <div id="filtered" role="status"></div>
+      <table class="with-drafts" aria-label="Object inventory"><thead><tr id="columns"></tr></thead><tbody id="rows"></tbody></table>
+      <div class="pagination"><span id="pages"></span><button type="button" class="outline" id="prev">Previous</button><button type="button" class="outline" id="next">Next</button></div>
+    </section>
+  </main>
+  <footer class="page">
+    <span>The Tide Gate</span><a href="objects.csv" download>Object table ↓</a><a href="parts.csv" download>Every part ↓</a>
+    <a href="joint/README.md">Joint study</a>
+    <a href="fitted/README.md">Fitted harbour</a>
+    <a href="TABLE.md">Full table</a><a href="TABLE.md#shared-views">Shared views</a><a href="README.md">Study guide</a><a href="INVESTIGATION.md">Investigation</a><a href="#top">Back to top ↑</a>
+  </footer>
+  <dialog id="about">
+    <form method="dialog"><h2>Reading the scores</h2><button aria-label="Close">Close ×</button></form>
+    <p>Compare <strong>Verified</strong> with <strong>Target</strong> to see how much construction detail is still needed. Both use a five-level scale. The target depends on the viewing distance. Importance describes the object’s role in the scene.</p>
+    <ol><li>Background atmosphere or a silhouette</li><li>Supporting detail with a recognisable surface</li><li>Context or an assembly of distinct parts</li><li>Directs the eye or holds up close</li><li>A focal subject or a verified, reusable study</li></ol>
+    <p><strong>Original</strong> is the starting level recorded in the table. <strong>Draft</strong> is a proposed level for a close view. Only independent review in the assembled harbour can change the verified level. The gap stays open even when the draft reaches the target.</p>
+    <p>Visual ratings use a separate ten-point scale and appear when available. A dash in the table means there is no assessment.</p>
+    <p>Original has 230 named objects. Joint study has 249 and includes six revised meshes. Fitted has 255 and includes all eight with the enclosed work lamp. Each build has its own parts and surface map. All three share the reference scores. Lighting, atmosphere and other objects changed too. Use the paired close views to judge one fitting. Open Later trials for the intermediate view with 258 objects and the revised landing.</p>
+    <p>Brass, water and sky share the original inlet camera. Harbour surfaces stops at the glass or water. Switch to Through glass and water, or Shift-click, to follow a straight ray beyond it. Reflections, refraction and wisps of mist can move the apparent edge. Use the table to reach small, hidden and shared details.</p>
+  </dialog>
+  <dialog id="detail"><form method="dialog"><h2 id="detail-title"></h2><button aria-label="Close">Close ×</button></form><div id="detail-body"></div></dialog>
+  <dialog id="lights" aria-labelledby="lights-title">
+    <form method="dialog"><h2 id="lights-title">Light across the harbour</h2><button aria-label="Close">Close ×</button></form>
+    <div id="light-choice" class="mode" role="group" aria-label="Crop comparison">
+      <button id="light-hours" type="button">Original lighting</button>
+      <button id="light-versions" type="button">Compare builds</button>
+      <button id="light-later" type="button" hidden>Later trials</button>
+    </div>
+    <div id="later-choice" class="mode" role="group" aria-label="Later lighting" hidden></div>
+    <p id="lights-intro"></p>
+    <div id="watch"></div>
+    <p id="light-check"></p>
+    <div id="light-links"></div>
+  </dialog>
+  <dialog id="viewer">
+    <form method="dialog"><h2 id="viewer-title"></h2><button aria-label="Close">Close ×</button></form>
+    <div id="viewport"><img id="left" alt=""><img id="right" alt=""><div id="seam"></div></div>
+    <label id="slide"><span id="before-label">Original</span> <input id="cut" type="range" min="0" max="100" value="50" aria-label="Width of original in percent"> <span id="after-label">Refinement</span></label>
+  </dialog>
+</body>
+</html>

@@ -12,15 +12,21 @@ async function save(id,col,resp){
  await tex(resp).png().toFile(p+id+'-channels.png')
 }
 async function index(){
- const list=require('./entries.js'),reviews=require('./reviews.js'),hashes={},data=[]
+ const list=require('./entries.js'),reviews=require('./reviews.js'),reviewed=require('./reviewed.json'),hashes={},data=[]
  if(new Set(list.map(r=>r.id)).size!==list.length||Object.keys(reviews).length!==list.length)throw Error('Check record count and unique IDs')
  await fs.mkdir('catalog/thumbs',{recursive:true})
  for(const row of list){
   const files=[]
   for(const [label,file] of Object.entries(row.maps)){
     const target=path.resolve('catalog',file),buf=await fs.readFile(target),m=await sharp(buf).metadata()
-    files.push({label,file,width:m.width,height:m.height,bytes:buf.length,sha256:crypto.createHash('sha256').update(buf).digest('hex')})
-    hashes[file]=files.at(-1).sha256
+    const sha256=crypto.createHash('sha256').update(buf).digest('hex')
+    const map={label,file,width:m.width,height:m.height,bytes:buf.length,sha256}
+    if(reviewed[file]!==sha256){
+      map.unreviewedAtIndex=true
+      console.warn('Visual recheck needed for '+file)
+    }
+    files.push(map)
+    hashes[file]=sha256
   }
   const photo=sharp(path.resolve('catalog',files[0].file))
   if(row.id==='book')photo.extract({left:140,top:842,width:334,height:182})

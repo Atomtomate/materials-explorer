@@ -1,0 +1,448 @@
+{
+  "blend": "090ce3d41cc2e802d98d6e3f94c54e067a971dc8692409adbf4c6a2e744af0b0",
+  "source": "0756868a9a5e9c25c8e3739896aca784821124af936d71dd81e68571a8c03a11",
+  "device": {
+    "backend": "CPU",
+    "device": "CPU"
+  },
+  "observed": {
+    "cups": {
+      "around": 192,
+      "axis": "Z",
+      "lower": [
+        {
+          "radiusMm": 132,
+          "original": [
+            9.9155,
+            10.116
+          ],
+          "fitted": [
+            0.3533,
+            0.5517
+          ],
+          "medianMm": [
+            10.0505,
+            0.4876
+          ]
+        },
+        {
+          "radiusMm": 135,
+          "original": [
+            9.8234,
+            9.9876
+          ],
+          "fitted": [
+            0.3852,
+            0.5471
+          ],
+          "medianMm": [
+            9.9082,
+            0.4688
+          ]
+        },
+        {
+          "radiusMm": 138,
+          "original": [
+            9.7057,
+            9.8748
+          ],
+          "fitted": [
+            0.3897,
+            0.5578
+          ],
+          "medianMm": [
+            9.7952,
+            0.4792
+          ]
+        },
+        {
+          "radiusMm": 141.5,
+          "original": [
+            9.6115,
+            9.7919
+          ],
+          "fitted": [
+            0.3655,
+            0.5447
+          ],
+          "medianMm": [
+            9.7157,
+            0.4697
+          ]
+        },
+        {
+          "radiusMm": 145,
+          "original": [
+            9.0659,
+            9.2852
+          ],
+          "fitted": [
+            0.3649,
+            0.5711
+          ],
+          "medianMm": [
+            9.2108,
+            0.5062
+          ]
+        },
+        {
+          "radiusMm": 148.5,
+          "original": [
+            8.294,
+            8.4587
+          ],
+          "fitted": [
+            0.3911,
+            0.5423
+          ],
+          "medianMm": [
+            8.3859,
+            0.4763
+          ]
+        },
+        {
+          "radiusMm": 152,
+          "original": [
+            7.4887,
+            7.679
+          ],
+          "fitted": [
+            0.3821,
+            0.5597
+          ],
+          "medianMm": [
+            7.5971,
+            0.4839
+          ]
+        },
+        {
+          "radiusMm": 155.5,
+          "original": [
+            6.7161,
+            6.9536
+          ],
+          "fitted": [
+            0.3295,
+            0.5541
+          ],
+          "medianMm": [
+            6.8576,
+            0.4648
+          ]
+        },
+        {
+          "radiusMm": 158,
+          "original": [
+            6.2706,
+            6.4436
+          ],
+          "fitted": [
+            0.3983,
+            0.5581
+          ],
+          "medianMm": [
+            6.3674,
+            0.4861
+          ]
+        }
+      ],
+      "upper": [
+        {
+          "radiusMm": 132,
+          "original": [
+            9.9156,
+            10.1159
+          ],
+          "fitted": [
+            0.3536,
+            0.5515
+          ],
+          "medianMm": [
+            10.0507,
+            0.4877
+          ]
+        },
+        {
+          "radiusMm": 135,
+          "original": [
+            9.8233,
+            9.9874
+          ],
+          "fitted": [
+            0.3853,
+            0.5469
+          ],
+          "medianMm": [
+            9.9082,
+            0.469
+          ]
+        },
+        {
+          "radiusMm": 138,
+          "original": [
+            9.7058,
+            9.8748
+          ],
+          "fitted": [
+            0.3898,
+            0.5577
+          ],
+          "medianMm": [
+            9.7953,
+            0.4793
+          ]
+        },
+        {
+          "radiusMm": 141.5,
+          "original": [
+            9.6114,
+            9.7919
+          ],
+          "fitted": [
+            0.3655,
+            0.5448
+          ],
+          "medianMm": [
+            9.7156,
+            0.4697
+          ]
+        },
+        {
+          "radiusMm": 145,
+          "original": [
+            9.0659,
+            9.2854
+          ],
+          "fitted": [
+            0.365,
+            0.5713
+          ],
+          "medianMm": [
+            9.2107,
+            0.5062
+          ]
+        },
+        {
+          "radiusMm": 148.5,
+          "original": [
+            8.2943,
+            8.4589
+          ],
+          "fitted": [
+            0.3912,
+            0.5424
+          ],
+          "medianMm": [
+            8.386,
+            0.4764
+          ]
+        },
+        {
+          "radiusMm": 152,
+          "original": [
+            7.489,
+            7.679
+          ],
+          "fitted": [
+            0.3819,
+            0.5596
+          ],
+          "medianMm": [
+            7.5972,
+            0.4836
+          ]
+        },
+        {
+          "radiusMm": 155.5,
+          "original": [
+            6.7163,
+            6.9537
+          ],
+          "fitted": [
+            0.3295,
+            0.5541
+          ],
+          "medianMm": [
+            6.8579,
+            0.4649
+          ]
+        },
+        {
+          "radiusMm": 158,
+          "original": [
+            6.2706,
+            6.4437
+          ],
+          "fitted": [
+            0.3982,
+            0.5581
+          ],
+          "medianMm": [
+            6.3676,
+            0.486
+          ]
+        }
+      ]
+    },
+    "bonnet": {
+      "joints": [
+        {
+          "below": "Tide • Satin brass",
+          "above": "T0 · Cobalt glaze",
+          "axialOverlapMm": 0.9999,
+          "crossedPairs": 144
+        },
+        {
+          "below": "T0 · Cobalt glaze",
+          "above": "Tide • Satin brass",
+          "axialOverlapMm": 3.0,
+          "crossedPairs": 64
+        },
+        {
+          "below": "Tide • Satin brass",
+          "above": "T0 · Cast brass",
+          "axialOverlapMm": 12.0001,
+          "crossedPairs": 64
+        },
+        {
+          "below": "T0 · Cast brass",
+          "above": "T0 · Burnished edges",
+          "axialOverlapMm": 3.0,
+          "crossedPairs": 32
+        }
+      ],
+      "tipHeightMm": 2651.0
+    },
+    "ticks": {
+      "front": {
+        "count": 96,
+        "suspended": 0,
+        "hidden": 0,
+        "shortestEntryMm": 0.3797,
+        "leastRaisedMm": 0.9038,
+        "spansMm": {
+          "6.63": 48,
+          "10.66": 24,
+          "16.12": 24
+        }
+      },
+      "inclined": {
+        "count": 96,
+        "suspended": 0,
+        "hidden": 0,
+        "shortestEntryMm": 0.447,
+        "leastRaisedMm": 0.8363,
+        "spansMm": {
+          "4.59": 48,
+          "7.38": 24,
+          "11.16": 24
+        }
+      }
+    },
+    "gear": {
+      "ends": [
+        {
+          "rail": "T0 · Burnished edges",
+          "side": "right",
+          "insertionMm": [
+            1.882,
+            9.6252
+          ],
+          "vertices": 9
+        },
+        {
+          "rail": "T0 · Burnished edges",
+          "side": "left",
+          "insertionMm": [
+            1.8819,
+            9.6251
+          ],
+          "vertices": 9
+        },
+        {
+          "rail": "T0 · Cast brass",
+          "side": "right",
+          "insertionMm": [
+            11.0002,
+            16.4205
+          ],
+          "vertices": 9
+        },
+        {
+          "rail": "T0 · Cast brass",
+          "side": "left",
+          "insertionMm": [
+            11.0002,
+            16.4205
+          ],
+          "vertices": 9
+        }
+      ],
+      "pegs": 35,
+      "bridged": 35
+    },
+    "equator": {
+      "original": {
+        "samples": 720,
+        "radialGapMm": [
+          0.5626,
+          0.563
+        ],
+        "medianMm": 0.5628,
+        "crossedPairs": 0
+      },
+      "fitted": {
+        "samples": 720,
+        "radialGapMm": [
+          2.0444,
+          2.0448
+        ],
+        "medianMm": 2.0445,
+        "crossedPairs": 0
+      }
+    },
+    "feed": {
+      "inlet": {
+        "vertices": 48,
+        "centreMm": [
+          53.0,
+          -260.0,
+          1263.9999
+        ],
+        "radiusMm": [
+          8.9999,
+          9.0001
+        ],
+        "errorMm": 0.0001
+      },
+      "original": {
+        "vertices": 14,
+        "centreMm": [
+          53.0,
+          -260.0,
+          1264.0002
+        ],
+        "radiusMm": [
+          8.9999,
+          9.0002
+        ],
+        "errorMm": 0.0001,
+        "edgeDifferenceMm": 0.2257
+      },
+      "fitted": {
+        "vertices": 20,
+        "centreMm": [
+          53.0,
+          -260.0,
+          1264.0002
+        ],
+        "radiusMm": [
+          8.9998,
+          9.0001
+        ],
+        "errorMm": 0.0001,
+        "edgeDifferenceMm": 0.1108
+      }
+    }
+  }
+}

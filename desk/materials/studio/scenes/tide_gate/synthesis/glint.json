@@ -1,0 +1,624 @@
+{
+  "boxes": {
+    "inner": [
+      864,
+      345,
+      911,
+      496
+    ],
+    "main": [
+      840,
+      330,
+      928,
+      512
+    ],
+    "wide": [
+      800,
+      315,
+      944,
+      576
+    ]
+  },
+  "results": [
+    {
+      "run": "model-3",
+      "receipt": "3d4ccde24a341480a8a8cc01df16252ecff42f5786798518e28b6c437acd767c",
+      "sourceSet": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic world, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 0.3803993,
+      "median": 0.157895,
+      "topPixels": 590,
+      "topShare": 0.2852811,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.2678355,
+          "contribution": 0.1018844,
+          "meanElsewhere": 0.2819069
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.2963916,
+          "contribution": 0.1127472,
+          "meanElsewhere": 0.2751228
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.3372309,
+          "contribution": 0.1282824,
+          "meanElsewhere": 0.2692753
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.002658328,
+          "contribution": 0.001011226,
+          "meanElsewhere": 0.3794575
+        }
+      }
+    },
+    {
+      "run": "model-4",
+      "receipt": "483bd541298430bac32edf06f5b230012d4045fb0f57ea4f32d0985b50e1f1c7",
+      "sourceSet": "8172e10d35a00e2c2a007062ca5b262e74f30d86ad35c4cff7356a3393c6e7dd",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic world, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 0.3798141,
+      "median": 0.1456207,
+      "topPixels": 590,
+      "topShare": 0.3504325,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.3261339,
+          "contribution": 0.1238703,
+          "meanElsewhere": 0.259061
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.3434527,
+          "contribution": 0.1304482,
+          "meanElsewhere": 0.2563262
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.3807608,
+          "contribution": 0.1446183,
+          "meanElsewhere": 0.2512026
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.002657363,
+          "contribution": 0.001009304,
+          "meanElsewhere": 0.3788742
+        }
+      }
+    },
+    {
+      "run": "model-5",
+      "receipt": "6b7f42652492541baf2af719054b0052f113259ec308f0337eb498ea8a991dec",
+      "sourceSet": "1a4d51d8c1bd23c214fe4e3a7b501dc2eb7b2b04b5e9fc62a38b02eb55f7efb1",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic world with high streaks, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.010955,
+      "median": 0.1051683,
+      "topPixels": 590,
+      "topShare": 0.7716213,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.7418314,
+          "contribution": 0.7499578,
+          "meanElsewhere": 0.2641754
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.7595729,
+          "contribution": 0.7678937,
+          "meanElsewhere": 0.2498452
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7925144,
+          "contribution": 0.801196,
+          "meanElsewhere": 0.2240342
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.004668878,
+          "contribution": 0.004720024,
+          "meanElsewhere": 1.006419
+        }
+      }
+    },
+    {
+      "run": "model-6b",
+      "receipt": "b34cc03382068d650c788dc149bcdd7a38388e0ba398ef8e564d32a62e0d513d",
+      "sourceSet": "bbbebebb3389a93989fdf736c962eb91fa311e6cfe1d0bcd711c955efbf85e29",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic world with western cloud and high streaks, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.12957,
+      "median": 0.2243362,
+      "topPixels": 590,
+      "topShare": 0.6949593,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.6681447,
+          "contribution": 0.7547163,
+          "meanElsewhere": 0.3794191
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.6869378,
+          "contribution": 0.7759444,
+          "meanElsewhere": 0.3634959
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7191257,
+          "contribution": 0.8123028,
+          "meanElsewhere": 0.3388596
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.004181622,
+          "contribution": 0.004723434,
+          "meanElsewhere": 1.125053
+        }
+      }
+    },
+    {
+      "run": "model-7c",
+      "receipt": "9adb04ab47674830aafc0c372cf1f04e0d1c221eaba6fefc6f8740cd0584c79d",
+      "sourceSet": "8ab0c82ff4eb25448e3b2206d378ebc83dea964d16197d1f1824b49813d91c13",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 0.9294236,
+      "median": 0.136712,
+      "topPixels": 590,
+      "topShare": 0.7281187,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.6761268,
+          "contribution": 0.6284082,
+          "meanElsewhere": 0.3046815
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.7190989,
+          "contribution": 0.6683475,
+          "meanElsewhere": 0.2683632
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7511308,
+          "contribution": 0.6981187,
+          "meanElsewhere": 0.2470469
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.005084107,
+          "contribution": 0.004725289,
+          "meanElsewhere": 0.9248677
+        }
+      }
+    },
+    {
+      "run": "model-8",
+      "receipt": "fda58a11782edfd39640367a4c1f801e864b62b73e74cbb760c8be71e9571841",
+      "sourceSet": "04ab1dd5328f2f059c24860e1937899969cceeee9cc2bbd12e3222e1caea112d",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 36,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 0.9274827,
+      "median": 0.1362852,
+      "topPixels": 590,
+      "topShare": 0.7296438,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.6775411,
+          "contribution": 0.6284076,
+          "meanElsewhere": 0.3027174
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.7205969,
+          "contribution": 0.6683412,
+          "meanElsewhere": 0.2663746
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7526668,
+          "contribution": 0.6980854,
+          "meanElsewhere": 0.2450094
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.005094744,
+          "contribution": 0.004725287,
+          "meanElsewhere": 0.9229264
+        }
+      }
+    },
+    {
+      "run": "model-9",
+      "receipt": "5e8d13c73378d3d84983efa83de74ce6a4aa5bdfa793d2ea7f1cac5e1c73bf73",
+      "sourceSet": "8c158fca3a0be7a9fa035e64d89f2f33afe85bcf3e40aa607b5fae6d8431ccd8",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 40,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.034483,
+      "median": 0.1394631,
+      "topPixels": 590,
+      "topShare": 0.7525688,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.7112275,
+          "contribution": 0.7357528,
+          "meanElsewhere": 0.3023685
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.7469208,
+          "contribution": 0.7726769,
+          "meanElsewhere": 0.2691137
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.777141,
+          "contribution": 0.8039392,
+          "meanElsewhere": 0.246234
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.004563228,
+          "contribution": 0.004720582,
+          "meanElsewhere": 1.029951
+        }
+      }
+    },
+    {
+      "run": "model-10",
+      "receipt": "3e9910265ea83fcd5d280769e42b0096c957e714b5cf186bc41ad71fc20960ea",
+      "sourceSet": "56b0b3f69691667d0f3eb5292603e9bde4e65a8bea94b02c2e8f938155daa411",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 40,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.032592,
+      "median": 0.1386106,
+      "topPixels": 590,
+      "topShare": 0.7540779,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.7126745,
+          "contribution": 0.735902,
+          "meanElsewhere": 0.3003035
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.7484547,
+          "contribution": 0.7728484,
+          "meanElsewhere": 0.2669936
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.778772,
+          "contribution": 0.8041539,
+          "meanElsewhere": 0.2439852
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.004573052,
+          "contribution": 0.004722097,
+          "meanElsewhere": 1.028058
+        }
+      }
+    },
+    {
+      "run": "coast-11",
+      "receipt": "cce6237d5cb7f28b906e65acb3c34450776075a9a1db4c2739994c697ae2a98d",
+      "sourceSet": "e75702860d048ac1edba54b0db11db8f6233a9f6ceb68a60e5857f91f34b792d",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 40,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        22.5,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.03237,
+      "median": 0.1388666,
+      "topPixels": 590,
+      "topShare": 0.7542402,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.7128279,
+          "contribution": 0.735902,
+          "meanElsewhere": 0.3000785
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.7486157,
+          "contribution": 0.7728482,
+          "meanElsewhere": 0.2667653
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7789399,
+          "contribution": 0.8041541,
+          "meanElsewhere": 0.2437475
+        },
+        "disc": {
+          "pixels": 108,
+          "share": 0.004574036,
+          "contribution": 0.004722097,
+          "meanElsewhere": 1.027836
+        }
+      }
+    },
+    {
+      "run": "model-12",
+      "receipt": "2055f84b0b5f4b57f5284cc222c50f6b4dd5b129660b3ca326c2a4f611d984b1",
+      "sourceSet": "6a161989b8667b9573fd5f5db557a9fb151b3bd0935c9e0b42c07c731f9475c9",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 40,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        21,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.269226,
+      "median": 0.1373534,
+      "topPixels": 590,
+      "topShare": 0.7789973,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.1294505,
+          "contribution": 0.164302,
+          "meanElsewhere": 1.118381
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.6555871,
+          "contribution": 0.8320885,
+          "meanElsewhere": 0.4493392
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7949247,
+          "contribution": 1.008939,
+          "meanElsewhere": 0.2780014
+        },
+        "disc": {
+          "pixels": 107,
+          "share": 0.003656594,
+          "contribution": 0.004641046,
+          "meanElsewhere": 1.264815
+        }
+      }
+    },
+    {
+      "run": "model-13",
+      "receipt": "733d1ebf1b0b26a4478f5edc3d76f1c29687bf4464773e919e070e8f8090601d",
+      "sourceSet": "4f6e69e40f9c4c26f9206de9b0de7fd6c645f054e232c55eda80994992461e9a",
+      "size": [
+        1024,
+        576
+      ],
+      "seed": 1827,
+      "samples": 40,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        21,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.016551,
+      "median": 0.1306704,
+      "topPixels": 590,
+      "topShare": 0.7439842,
+      "regions": {
+        "inner": {
+          "pixels": 7097,
+          "share": 0.127925,
+          "contribution": 0.1300422,
+          "meanElsewhere": 0.8973053
+        },
+        "main": {
+          "pixels": 16016,
+          "share": 0.5629414,
+          "contribution": 0.5722586,
+          "meanElsewhere": 0.4566932
+        },
+        "wide": {
+          "pixels": 37584,
+          "share": 0.7477213,
+          "contribution": 0.7600967,
+          "meanElsewhere": 0.2739077
+        },
+        "disc": {
+          "pixels": 107,
+          "share": 0.004565359,
+          "contribution": 0.00464092,
+          "meanElsewhere": 1.012093
+        }
+      }
+    },
+    {
+      "run": "model-13-desk",
+      "receipt": "0026c5b5726f5431cf498731c1de146be75c3af3c65f78b0b0c266678441dd82",
+      "sourceSet": "4f6e69e40f9c4c26f9206de9b0de7fd6c645f054e232c55eda80994992461e9a",
+      "size": [
+        1152,
+        648
+      ],
+      "seed": 1827,
+      "samples": 48,
+      "exposure": 0,
+      "volumeBounces": 5,
+      "environment": "Analytic sky, clear east, broken western light, RGB",
+      "sun": [
+        21,
+        8.2,
+        6.35,
+        0.65
+      ],
+      "mean": 1.034893,
+      "median": 0.1307042,
+      "topPixels": 747,
+      "topShare": 0.7425716,
+      "regions": {
+        "inner": {
+          "pixels": 9010,
+          "share": 0.1440601,
+          "contribution": 0.1490868,
+          "meanElsewhere": 0.8966286
+        },
+        "main": {
+          "pixels": 20295,
+          "share": 0.550666,
+          "contribution": 0.5698806,
+          "meanElsewhere": 0.4780083
+        },
+        "wide": {
+          "pixels": 47628,
+          "share": 0.7437974,
+          "contribution": 0.769751,
+          "meanElsewhere": 0.2832118
+        },
+        "disc": {
+          "pixels": 133,
+          "share": 0.004463406,
+          "contribution": 0.004619149,
+          "meanElsewhere": 1.030458
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "lenses": [
+    {
+      "angle": 0.125,
+      "weight": 0.34,
+      "nominal": 1.9858,
+      "r": 2,
+      "sigma": 2.44949
+    },
+    {
+      "angle": 0.48,
+      "weight": 0.34,
+      "nominal": 7.625638,
+      "r": 7,
+      "sigma": 7.483315
+    },
+    {
+      "angle": 1.32,
+      "weight": 0.23,
+      "nominal": 20.97373,
+      "r": 20,
+      "sigma": 20.4939
+    },
+    {
+      "angle": 3.75,
+      "weight": 0.09,
+      "nominal": 59.65912,
+      "r": 59,
+      "sigma": 59.4979
+    }
+  ],
+  "results": {
+    "day": {
+      "receipt": "2e070b140abcb2c134250ac748a555660bc73fc0dd17b119fcf6f05e6af174c9",
+      "proof": "cf589a8a9722d0d8854eef091e4718aa5b2c000c6854a0dc3f74bcd8dc8aca47",
+      "rings": {
+        "Round the star": {
+          "count": 6116,
+          "raw": {
+            "before": 0.3880733,
+            "after": 0.3922194,
+            "imported": 0.1520022,
+            "exported": 0.1478561,
+            "streak": 8.18045e-20
+          },
+          "reconstructed": {
+            "before": 0.3855145,
+            "after": 0.3832308,
+            "imported": 0.1447027,
+            "exported": 0.1469863,
+            "streak": 8.105323e-20
+          },
+          "groups": {
+            "Natural": 0.1520022,
+            "Star": 0,
+            "Pilot": 0,
+            "Cabin": 0,
+            "Buoys": 0,
+            "Beam": 0,
+            "Near": 0,
+            "Far": 0,
+            "Watch": 0
+          },
+          "display": {
+            "0": 154.5958,
+            "0.01": 154.7129,
+            "0.04": 155.0689,
+            "0.12": 155.9658
+          }
+        },
+        "Near the lamp": {
+          "count": 1700,
+          "raw": {
+            "before": 0.1502003,
+            "after": 0.1773175,
+            "imported": 0.1051892,
+            "exported": 0.078072,
+            "streak": -6.086384e-18
+          },
+          "reconstructed": {
+            "before": 0.1463377,
+            "after": 0.1730366,
+            "imported": 0.1026833,
+            "exported": 0.07598435,
+            "streak": -6.181194e-18
+          },
+          "groups": {
+            "Natural": 0.1051892,
+            "Star": 0,
+            "Pilot": 0,
+            "Cabin": 0,
+            "Buoys": 0,
+            "Beam": 0,
+            "Near": 0,
+            "Far": 0,
+            "Watch": 0
+          },
+          "display": {
+            "0": 95.67647,
+            "0.01": 95.95959,
+            "0.04": 96.77665,
+            "0.12": 98.79987
+          }
+        },
+        "Nearest buoy": {
+          "count": 1188,
+          "raw": {
+            "before": 1.123896,
+            "after": 0.739691,
+            "imported": 0.1851915,
+            "exported": 0.5693961,
+            "streak": 0.02481029
+          },
+          "reconstructed": {
+            "before": 1.120771,
+            "after": 0.7368165,
+            "imported": 0.1840791,
+            "exported": 0.5680337,
+            "streak": 0.02458838
+          },
+          "groups": {
+            "Natural": 0.1851915,
+            "Star": 0,
+            "Pilot": 0,
+            "Cabin": 0,
+            "Buoys": 0,
+            "Beam": 0,
+            "Near": 0,
+            "Far": 0,
+            "Watch": 0
+          },
+          "display": {
+            "0": 129.609,
+            "0.01": 130.9536,
+            "0.04": 134.3089,
+            "0.12": 140.8894
+          },
+          "daylight": {
+            "count": 12,
+            "linearBefore": 1.120771,
+            "linearAfter": 1.074697,
+            "medianBefore": 0.2492951,
+            "medianAfter": 0.2928994,
+            "topChange": -0.07245722,
+            "restChange": 0.02638266,
+            "peakBefore": 149.0393,
+            "peakAfter": 132.0965,
+            "above": 937,
+            "aboveDisplay": 938
+          }
+        }
+      }
+    },
+    "dawn": {
+      "receipt": "3e9910265ea83fcd5d280769e42b0096c957e714b5cf186bc41ad71fc20960ea",
+      "proof": "5e9a1e93c17e9302163e52dc10c0ba19be94a525b9c58f92e79e65d01f144a43",
+      "rings": {
+        "Round the star": {
+          "count": 6116,
+          "raw": {
+            "before": 0.2753053,
+            "after": 0.2751602,
+            "imported": 0.1041668,
+            "exported": 0.1043119,
+            "streak": 4.140808e-18
+          },
+          "reconstructed": {
+            "before": 0.2731211,
+            "after": 0.272413,
+            "imported": 0.1029095,
+            "exported": 0.1036176,
+            "streak": 3.328873e-18
+          },
+          "groups": {
+            "Natural": 0.07700039,
+            "Star": 0.02018718,
+            "Pilot": 0.006630748,
+            "Cabin": 0.00001722858,
+            "Buoys": 0.00002603517,
+            "Beam": 0.000008003963,
+            "Near": 0.000004641156,
+            "Far": 0.000001575699,
+            "Watch": 0.0002910311
+          },
+          "display": {
+            "0": 134.8242,
+            "0.01": 134.9307,
+            "0.04": 135.2448,
+            "0.12": 136.0369
+          }
+        },
+        "Near the lamp": {
+          "count": 1700,
+          "raw": {
+            "before": 0.2014149,
+            "after": 0.5389131,
+            "imported": 0.4427991,
+            "exported": 0.1053009,
+            "streak": -6.520512e-16
+          },
+          "reconstructed": {
+            "before": 0.1942974,
+            "after": 0.5322255,
+            "imported": 0.4395051,
+            "exported": 0.101577,
+            "streak": -5.333971e-16
+          },
+          "groups": {
+            "Natural": 0.05896626,
+            "Star": 0.0001456275,
+            "Pilot": 0.3836685,
+            "Cabin": 0.000005414033,
+            "Buoys": 0.000001087162,
+            "Beam": 0.000004846842,
+            "Near": 0.000002221897,
+            "Far": 4.909715e-7,
+            "Watch": 0.000004644613
+          },
+          "display": {
+            "0": 87.16012,
+            "0.01": 89.20456,
+            "0.04": 94.88166,
+            "0.12": 107.7153
+          }
+        },
+        "Nearest buoy": {
+          "count": 1188,
+          "raw": {
+            "before": 0.1985207,
+            "after": 1.518173,
+            "imported": 1.423596,
+            "exported": 0.1039436,
+            "streak": 0.934574
+          },
+          "reconstructed": {
+            "before": 0.1932197,
+            "after": 1.307742,
+            "imported": 1.215678,
+            "exported": 0.1011555,
+            "streak": 0.7454535
+          },
+          "groups": {
+            "Natural": 1.032253,
+            "Star": 0.00001013184,
+            "Pilot": 0.0002618245,
+            "Cabin": 0.0000760482,
+            "Buoys": 0.3860621,
+            "Beam": 0.004497903,
+            "Near": 0.000229536,
+            "Far": 0.000194997,
+            "Watch": 0.00001072875
+          },
+          "display": {
+            "0": 101.8045,
+            "0.01": 106.8573,
+            "0.04": 119.7482,
+            "0.12": 143.8509
+          }
+        }
+      }
+    },
+    "night": {
+      "receipt": "5d230d2f887d5b975f3335bb27d7a1cc608ca91b1607c392d1f0ba090f54af56",
+      "proof": "7a36b8047f5f02e4499b6d1415b4992379f38d66bd596a9ac2ae5927c5825ef5",
+      "rings": {
+        "Round the star": {
+          "count": 6116,
+          "raw": {
+            "before": 0.1411867,
+            "after": 0.1474108,
+            "imported": 0.05978131,
+            "exported": 0.05355725,
+            "streak": 1.644047e-20
+          },
+          "reconstructed": {
+            "before": 0.1401089,
+            "after": 0.1459835,
+            "imported": 0.05898065,
+            "exported": 0.05310602,
+            "streak": 1.581014e-20
+          },
+          "groups": {
+            "Natural": 0.03250323,
+            "Star": 0.02017522,
+            "Pilot": 0.006752834,
+            "Cabin": 0.00001658739,
+            "Buoys": 0.00002592964,
+            "Beam": 0.000010026,
+            "Near": 0.000004424794,
+            "Far": 0.000001610848,
+            "Watch": 0.0002914466
+          },
+          "display": {
+            "0": 87.1258,
+            "0.01": 87.28731,
+            "0.04": 87.74137,
+            "0.12": 88.92271
+          }
+        },
+        "Near the lamp": {
+          "count": 1700,
+          "raw": {
+            "before": 0.1390913,
+            "after": 0.4696024,
+            "imported": 0.4035193,
+            "exported": 0.07300816,
+            "streak": -1.591554e-18
+          },
+          "reconstructed": {
+            "before": 0.1345411,
+            "after": 0.4648485,
+            "imported": 0.4008526,
+            "exported": 0.07054532,
+            "streak": -1.428552e-18
+          },
+          "groups": {
+            "Natural": 0.01930613,
+            "Star": 0.000151025,
+            "Pilot": 0.3840432,
+            "Cabin": 0.000006985178,
+            "Buoys": 0.000001087202,
+            "Beam": 0.000004520598,
+            "Near": 0.000001281512,
+            "Far": 4.327703e-7,
+            "Watch": 0.000004571775
+          },
+          "display": {
+            "0": 53.55759,
+            "0.01": 56.51517,
+            "0.04": 64.25141,
+            "0.12": 80.66533
+          }
+        },
+        "Nearest buoy": {
+          "count": 1188,
+          "raw": {
+            "before": 0.09950389,
+            "after": 0.458047,
+            "imported": 0.4106584,
+            "exported": 0.05211532,
+            "streak": 0.004145774
+          },
+          "reconstructed": {
+            "before": 0.09420324,
+            "after": 0.4513951,
+            "imported": 0.4065988,
+            "exported": 0.04940688,
+            "streak": 0.004048415
+          },
+          "groups": {
+            "Natural": 0.01957288,
+            "Star": 0.000009696262,
+            "Pilot": 0.0002577722,
+            "Cabin": 0.00007991569,
+            "Buoys": 0.3860871,
+            "Beam": 0.004232132,
+            "Near": 0.0002298789,
+            "Far": 0.0001778619,
+            "Watch": 0.00001122489
+          },
+          "display": {
+            "0": 50.76006,
+            "0.01": 53.84239,
+            "0.04": 61.75635,
+            "0.12": 78.18935
+          }
+        }
+      }
+    }
+  }
+}

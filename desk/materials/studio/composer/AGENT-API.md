@@ -14,9 +14,10 @@ For a visual brief or critique, start with the [Concepts library](../concepts/RE
 
 Run `node examples/compare-handles.cjs` for a [complete example](examples/compare-handles.cjs) with bundled previews. It changes both handles to copper, locks the light and adds wear to the left handle. It checks the diff and prints two comparison image URLs, a ZIP URL and an editor link. If the required previews are unavailable, the example stops before requesting a render.
 
-Start with `node cli.cjs describe` for a short index of paths, components, recipes and selectable assets. The following PowerShell commands save a cabinet with copper handles, set the left handle to 35 degrees and inspect the effective values.
+Start with `node cli.cjs describe` for a short index of paths, components, recipes and selectable assets. These PowerShell commands save a cabinet with copper handles, set the left handle to 35 degrees and inspect the effective values. The first line preserves Unicode labels in Windows PowerShell 5.1 pipelines.
 
 ```powershell
+$OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
 '{"model":"nocturne.cabinet@1","changes":{"materials.hardware.alloy":"copper","handles.left.angleDeg":35}}' |
   node cli.cjs patch - | Set-Content -Encoding utf8 design.json
 node cli.cjs validate design.json
@@ -24,10 +25,15 @@ node cli.cjs resolve design.json
 node cli.cjs link design.json
 ```
 
-To compare all twelve lighting and shared alloy combinations, sweep both fields. Sweeping returns specifications only. Each render is explicit.
+Sweep both fields to compare all twelve lighting and shared alloy combinations offline. The result contains specifications only.
 
 ```powershell
 '["scene.lighting","materials.hardware.alloy"]' | node cli.cjs sweep design.json -
+```
+
+The 35° copper design has no bundled preview. Complete [renderer setup](RENDERER.md) before running either command below. Both need Blender and prepared materials on a fresh checkout.
+
+```powershell
 node cli.cjs render design.json --job-id --out cabinet.webp
 '{"views":["cabinet","left","dial"]}' | node cli.cjs export design.json - --out cabinet.zip
 ```
@@ -66,17 +72,17 @@ Each command accepts one JSON parameter object. Keys marked `?` are optional. Al
 | Command | Parameters | Result |
 | --- | --- | --- |
 | `describe` | `model?`, one optional selector `path`, `component` or `asset` | Short index, field definition and samples, component controls or asset record with map hashes |
-| `catalog` | `model?`, `library` or `concepts` | Model assets and axes, cross-model designs, or techniques and combinations by need |
+| `catalog` | `model?`, `library?`, `concepts?`, `design?`, `objects?` | Model catalog. Pass `library` or `concepts` alone for a cross-model search. Use `design` with the placement model and `objects` with the room model |
 | `schema` | `model?` | JSON Schema for complete specifications |
-| `references` | `model?` | Seven rendered recipe studies with Studio-relative WebP paths. Instrument and station results include the matching recipe IDs |
-| `new` | `model?`, `values?`, `locks?` | Default specification with any provided values and locks |
+| `references` | `model?` | The cabinet default returns seven wrist-cuff WebPs with Studio-relative paths and no cabinet recipes. Specify the [instrument or station model](../library/AGENTS-API.md#find-and-try-the-seven-reference-recipes) for matching recipe IDs |
+| `new` | `model?`, `values?`, `locks?`, `design?`, `example?` | Default specification with supplied values and locks. Placements require exactly one of `design` or `example` and take locks from the design |
 | `validate` | `spec` | Validated specification in canonical field order |
 | `resolve` | `spec` | Canonical spec, effective values, source paths and camera |
 | `patch` | Exactly one of `spec` or `model`, plus `changes` | Atomic edit of the input specification or model defaults |
 | `lock` | `spec`, `locks` | Replaces the lock list. An empty array removes all locks |
 | `sweep` | `spec`, `axes` | Up to 64 specifications |
 | `diff` | `a`, `b` | Deltas for authored values, locks and effective values |
-| `recipe` | `id` or both `name` and `changes`, plus `spec?` | Named recipe. Supplying a spec returns the edited specification |
+| `recipe` | `model?`, `id` or both `name` and `changes`, plus `spec?` | Named recipe. Supplying a spec returns the edited specification |
 | `link` | `spec` | Local editor file URL in `url` |
 | `render` | `spec`, `options?` | Single labelled WebP job |
 | `export` | `spec`, `options?` | ZIP job containing one or more views |
@@ -95,9 +101,11 @@ Use `node cli.cjs METHOD [PARAMS]` with a JSON filename, an inline JSON object o
 
 Start the loopback HTTP server with `node cli.cjs serve`. The default port is 47321. Use `--port 0` to request an available port. Send a JSON POST to `/api/studio` on the printed origin with a body such as `{"method":"describe","params":{"component":"dial"}}`. Responses wrap the result in `result`, or an issue in `error`.
 
-For MCP use the stdio command `node` with the absolute path to `mcp.mjs` as its sole argument. Run `node -p "require.resolve('./mcp.mjs')"` to get that path. The server exposes the same 17 names and accepts the parameter objects directly. It returns JSON text plus `structuredContent`. The two array results use the keys `specs` for sweep and `references` for references. The SDK validates tool arguments before the shared engine runs.
+For MCP use the stdio command `node` with the absolute path to `mcp.mjs` as its sole argument. Run `node -p "require.resolve('./mcp.mjs')"` to get that path. The server exposes the same commands and accepts the parameter objects directly. It returns JSON text plus `structuredContent`. The two array results use the keys `specs` for sweep and `references` for references.
 
-Failures include a code, field path and message, with allowed values when available. For example, changing a shared alloy while its inherited left handle is locked can return
+Send a single argument object with distinct property names. The MCP SDK parses each message before the tool sees it. Repeated keys collapse to the last value and the SDK drops `__proto__`. Use the CLI or HTTP endpoint to check the original JSON bytes for duplicate names.
+
+For a failed tool call, including an argument object rejected by the input schema, check `isError` and read `structuredContent.error`. The JSON text carries the same `code`, `path`, `message` and optional `allowed` values. Handle protocol errors such as an unknown tool separately. For example, changing a shared alloy while its inherited left handle is locked can return
 
 ```json
 {"error":{"code":"LOCKED","path":"/values/handles.left.alloy","message":"handles.left.alloy is locked and inherits from materials.hardware.alloy."}}
@@ -105,7 +113,7 @@ Failures include a code, field path and message, with allowed values when availa
 
 ## Jobs and packages
 
-Render options accept `quality` (`preview` or `final`) and `width` (720, 900, 1120, 1600 or 2320). The default preview is 900 by 540. The default final is 2320 by 1392. Export also accepts a nonempty `views` array drawn from `cabinet`, `dial`, `left`, `right`, `ornament` and `plaque`. Each view must be unique. The default is the current view.
+Render options accept `quality` (`preview` or `final`) and `width` (720, 900, 1120, 1600 or 2320). The default preview is 900 by 540. The default final is 2320 by 1392. Export also accepts a nonempty `views` array drawn from `cabinet`, `dial`, `left`, `right`, `ornament` and `plaque`. Each view must be unique. Omitting `views` records the current view. With `scene.view` locked, only that view can be exported.
 
 HTTP, MCP and Node return a job immediately. Poll `status` with its `id` until `complete`, `failed` or `canceled`. Running jobs report `stage` and `progress`. Keep the initiating process open until completion. The CLI waits for completion. Pass `--job-id` to print the initial job ID on standard error for use with `status` or `cancel` in another process. Use `--out FILE` to copy a finished WebP or ZIP to a new file. Existing files are preserved.
 
@@ -117,7 +125,7 @@ Archive dates and entry order are fixed. Reproduce the same settings, renderer b
 
 ## Check a saved ZIP
 
-Run `node verify.cjs cabinet.zip` locally. This optional, read-only command accepts a Nocturne ZIP of up to 100 MiB. It checks stored entries and CRCs, validates the design and material recipe, decodes each WebP and checks its dimensions, digest and view order. It also checks camera projections, lettering and render keys against the recorded settings and provenance when the required code versions match. The check runs without extraction or rendering.
+Run `node verify.cjs cabinet.zip` locally. This optional, read-only command accepts a Nocturne ZIP of up to 100 MiB. It checks stored entries and CRCs, validates the design, material recipe and replay instructions, then checks each WebP’s dimensions, digest and view order. It also checks camera projections, lettering and render keys against the recorded settings and provenance when the required code versions match. The check runs without extraction or rendering.
 
 On success the command prints one JSON receipt with `ok: true`, the ZIP `sha256`, manifest `key`, settings and views. Compare the digest and key to a trusted export receipt to establish that this is the same package. `rawVerified` lists the views whose underlying image digest could be checked against an unlettered view, a matching bundled preview or a verified local cache entry. The ZIP carries the finished images.
 

@@ -45,7 +45,8 @@ def revised(job):
     tags = {}
 
     def tagged_module(path):
-        study = path.split('.')[-2].replace('_', '-')
+        # A selected study can live in a nested example package.
+        study = path.split('.')[2].replace('_', '-')
         builder = import_module(path)
         assert study in TARGETS
 

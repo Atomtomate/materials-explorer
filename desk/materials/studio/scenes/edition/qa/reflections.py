@@ -36,7 +36,7 @@ def prepare(snapshot):
     check = lambda: geometry.sources(mode, directory)['sourceSHA256'] == plan['sourceSHA256']
     assert check(), 'Inputs differ from the planned job'
     print('Preparing', plan['frame'], plan['sourceSHA256'], flush=True)
-    with replacements(plan['only'], build) as defaults:
+    with replacements(plan['only'], build, edition=not snapshot) as defaults:
         scene, materials = build.prepare(plan)
     scene.render.threads = 1
     build.lighting.build(materials, plan)
@@ -53,12 +53,13 @@ def prepare(snapshot):
 def region(obj, material):
     # Keep the original and revised finishes on the same physical pieces.
     if obj.get('partId') == 'shade':
-        if material.endswith(('Kiln blue · shade', 'Kiln blue · shade · formed')):
+        if material.endswith(('Kiln blue · shade', 'Kiln blue · shade · formed', 'Glass return · inset',
+                              'Kiln blue · clear surface and body colour')):
             return 'lamp-band'
-        if material.endswith(('Bell · radial brush', 'Bell · radial brush · lapped')):
+        if material.endswith(('Bell · radial brush', 'Bell · radial brush · lapped', 'Worked sheet · burnished')):
             return 'lamp-metal'
     piece = obj.get('pieceId')
-    if piece == 'equator.face' and material.endswith(('fired midnight dial', 'cobalt over turned silver')):
+    if piece == 'equator.face' and material.endswith(('fired midnight dial', 'cobalt over turned silver', 'vitreous cobalt')):
         return 'dial-blue'
     if piece == 'equator.recess':
         return 'dial-recess'

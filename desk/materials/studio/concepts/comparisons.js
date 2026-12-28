@@ -3,9 +3,9 @@
 ((factory) => {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(require('../composer/previews.js'), require('../library/previews.js'),
-      require('../library/station/previews.js'));
-  } else globalThis.ConceptComparisons = factory(CabinetPlates, InstrumentPlates, StationPlates);
-})((cabinet, instrument, station) => {
+      require('../library/station/previews.js'), require('./library.js').bench);
+  } else globalThis.ConceptComparisons = factory(CabinetPlates, InstrumentPlates, StationPlates, DesignConcepts.bench);
+})((cabinet, instrument, station, benchPairs) => {
   'use strict';
   function plate(pack, changes) {
     const keys = Object.keys(changes);
@@ -55,7 +55,8 @@
     city: sketch('Empty quay', 'City blocks'),
     ocean: sketch('Calm', 'Wind & swell'),
     rays: sketch('Haze', 'Sun shafts'),
-    clouds: sketch('Clear sky', 'Cloud cover'),
+    ...Object.fromEntries(Object.entries(benchPairs).map(([id,[,subject,left,right,a,b]]) =>
+      [id,pair(subject,left,right,'transport/plates/'+a+'.webp','transport/plates/'+b+'.webp')])),
     vapor: sketch('Clear air', 'Low vapor'),
     particles: sketch('Still snow', 'Spray'),
     blur: sketch('Short exposure', 'Long exposure'),

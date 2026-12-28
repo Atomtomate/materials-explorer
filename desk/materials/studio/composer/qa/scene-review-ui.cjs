@@ -110,6 +110,7 @@ async function view(browser,dir,portable,width){
   assert(!await page.locator('dialog').isVisible());
   await click('#method summary');
   assert((await page.locator('#mounts').textContent()).includes('453,224'));
+  if(!portable && !await page.isVisible('nav a[href="#files"]'))await click('#mx-toggle');
   await click('nav a[href="#files"]');
   await shot('files');
   const urls=await page.locator('a[href]').evaluateAll(links=>links.map(a=>a.getAttribute('href')));

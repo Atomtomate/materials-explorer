@@ -1,0 +1,115 @@
+{
+  "paper": {
+    "a": {
+      "filename": "atlas/opaque.webp",
+      "sha": "246b79b08660613d6cc8ad30af9e0f4625394a27b9c5eb44c45ad28f74a4adad",
+      "centre": {
+        "margin": 211.0724,
+        "shade": 190.6227,
+        "loupe": 104.7698
+      }
+    },
+    "b": {
+      "filename": "atlas/stock.webp",
+      "sha": "028c5bdeb0650113a483524b23f187c1869a0b137f043cd0efbf41baf0215ac5",
+      "centre": {
+        "margin": 208.1539,
+        "shade": 192.3013,
+        "loupe": 104.7948
+      }
+    },
+    "centre": -4.5971,
+    "min": -5.216052,
+    "max": -4.243593
+  },
+  "globe": {
+    "a": {
+      "filename": "reading_lamp/evidence/fitting/pilot-dawn-bulb-release.webp",
+      "sha": "2ac06004517085b696440277847e2f601191e4cb728b13c0ce1a535b69fe7ad9",
+      "centre": {
+        "pane": 179.1588,
+        "flank": 175.9194,
+        "upper": 178.9376,
+        "lower": 181.4984
+      }
+    },
+    "b": {
+      "filename": "reading_lamp/evidence/fitting/pilot-dawn-bulb-cool.webp",
+      "sha": "459dc5bce4cd4bb1883e5c8ac63f93116bc827f82e95df88ce94532ef669f6c3",
+      "centre": {
+        "pane": 177.0482,
+        "flank": 170.1419,
+        "upper": 185.0562,
+        "lower": 183.3778
+      }
+    },
+    "centre": 3.66697,
+    "min": 3.027777,
+    "max": 4.51667
+  },
+  "film": {
+    "a": {
+      "filename": "star_glass/plates/physics-detail-refraction.webp",
+      "sha": "764a570c1806fac74ae5cdc87da31bbac76a6c4f45d28d90f946858663ec7bdf",
+      "centre": {
+        "glare": 168.151
+      },
+      "line": [
+        {
+          "shift": -1,
+          "stroke": 196.0858,
+          "above": 170.3931,
+          "below": 178.4218,
+          "gap": 21.67838
+        },
+        {
+          "shift": 0,
+          "stroke": 200.7975,
+          "above": 175.8117,
+          "below": 182.0771,
+          "gap": 21.85312
+        },
+        {
+          "shift": 1,
+          "stroke": 191.118,
+          "above": 177.8185,
+          "below": 184.4544,
+          "gap": 9.981565
+        }
+      ]
+    },
+    "b": {
+      "filename": "star_glass/plates/physics-detail-coating.webp",
+      "sha": "41efc5593ffc3cbdc17f9b9003b6f484584fb33630d87438b57bdb5cf6174c04",
+      "centre": {
+        "glare": 66.1352
+      },
+      "line": [
+        {
+          "shift": -1,
+          "stroke": 163.3054,
+          "above": 91.31661,
+          "below": 107.823,
+          "gap": 63.73561
+        },
+        {
+          "shift": 0,
+          "stroke": 182.1264,
+          "above": 108.4444,
+          "below": 122.1484,
+          "gap": 66.83004
+        },
+        {
+          "shift": 1,
+          "stroke": 159.9289,
+          "above": 118.8967,
+          "below": 135.9957,
+          "gap": 32.48265
+        }
+      ]
+    },
+    "centre": -102.0158,
+    "min": -104.5886,
+    "max": -99.3381
+  }
+}

@@ -2,7 +2,7 @@
 // Run with node composer/qa/archive.cjs. No server, worker or downloads required.
 const assert=require('node:assert/strict');
 const path=require('node:path');
-const {file,launch}=require('../../../../../tools/browser.cjs');
+const {file,launch,navigationLink}=require('../../../../../tools/browser.cjs');
 const C=require('../design.js');
 const url=name=>file(path.resolve(__dirname,'../..',name));
 const editor=url('index.html'),studies=url('studies.html');
@@ -54,6 +54,13 @@ async function run() {
       await page.waitForURL(target);
     };
     const spec=C.create({'scene.lighting':'lamp'});
+    const resume=async()=>{
+      const link=await navigationLink(page,'#mx-choices [data-mx-to=cabinet]');
+      await link.click();
+      await page.waitForURL(u=>u.pathname===new URL(editor).pathname);
+      await images(page,'#current img');
+      assert.deepEqual(C.fromHash(new URL(page.url()).hash),spec);
+    };
     const linked=new URL(C.link(spec),editor).href;
     await page.goto(linked);
     await images(page,'#current img');
@@ -77,7 +84,7 @@ async function run() {
         else await chapter(page,id);
       }
     }
-    await follow('nav a.back',editor);
+    await resume();
     await images(page,'#current img');
     await follow('footer a[href="patterns/index.html"]',dial);
     await images(page,'#image');
@@ -85,13 +92,14 @@ async function run() {
     await images(page,'#image, #control');
     await follow('#use',studies+'#touch');
     await scene(page,'touch');
-    await follow('nav a.back',editor);
+    await resume();
     await follow('footer a[href="catalog/index.html"]',catalog);
-    await follow('nav a.back',editor);
+    await resume();
     await images(page,'#current img');
     route=editor+'#textures';
+    const query=new URL(page.url()).search;
     await page.evaluate(()=>{location.hash='textures'});
-    await page.waitForURL(studies+'#textures');
+    await page.waitForURL(studies+query+'#textures');
     await chapter(page,'textures');
     assert.deepEqual(errors,[]);
     console.log('Offline archive passed: '+keys.length+' scenes and '+sections.length+

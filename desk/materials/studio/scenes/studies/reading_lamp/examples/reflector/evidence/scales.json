@@ -1,0 +1,614 @@
+{
+  "dawn-part-revised": {
+    "pngSHA256": "5cf6ea6c85be5a23a5cac9e52821e83a91d50475981da6be96ac3530efb0870c",
+    "levels": {
+      "240": {
+        "glassVsLiner": 49.22,
+        "mean": 143.84,
+        "ripple": 10.66,
+        "valley": 5.59
+      },
+      "360": {
+        "glassVsLiner": 49.45,
+        "mean": 144.95,
+        "ripple": 10.99,
+        "valley": 6.12
+      },
+      "390": {
+        "glassVsLiner": 49.15,
+        "mean": 145,
+        "ripple": 10.96,
+        "valley": 6.72
+      },
+      "560": {
+        "glassVsLiner": 49.67,
+        "mean": 144.44,
+        "ripple": 11.08,
+        "valley": 6.84
+      },
+      "894": {
+        "glassVsLiner": 49.79,
+        "mean": 144.5,
+        "ripple": 11.09,
+        "valley": 6.91
+      },
+      "1608": {
+        "glassVsLiner": 49.76,
+        "mean": 144.61,
+        "ripple": 11.04,
+        "valley": 7.15,
+        "at254": 0,
+        "red255": 0,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "dawn-part-dressed": {
+    "pngSHA256": "defe1264ec461243e2256e6b43aa1d8958abfd4314c819d904d38a82cf8a6dc8",
+    "levels": {
+      "240": {
+        "glassVsLiner": -12.78,
+        "mean": 140.44,
+        "ripple": 3.1,
+        "valley": 0.93
+      },
+      "360": {
+        "glassVsLiner": -12.3,
+        "mean": 141.53,
+        "ripple": 3.11,
+        "valley": 1.14
+      },
+      "390": {
+        "glassVsLiner": -12.53,
+        "mean": 141.54,
+        "ripple": 3.07,
+        "valley": 1.25
+      },
+      "560": {
+        "glassVsLiner": -12.24,
+        "mean": 141.01,
+        "ripple": 3.17,
+        "valley": 1.12
+      },
+      "894": {
+        "glassVsLiner": -12.13,
+        "mean": 141.1,
+        "ripple": 3.28,
+        "valley": 1.09
+      },
+      "1608": {
+        "glassVsLiner": -12.19,
+        "mean": 141.21,
+        "ripple": 3.33,
+        "valley": 1.06,
+        "at254": 0,
+        "red255": 0,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "night-part-revised": {
+    "pngSHA256": "18f01d178156f452932037bcf292300f723458ec0b3cd5f8fced2e60c1fa7644",
+    "levels": {
+      "240": {
+        "glassVsLiner": 14.89,
+        "mean": 68.54,
+        "ripple": 9.14,
+        "valley": 9.93
+      },
+      "360": {
+        "glassVsLiner": 14.84,
+        "mean": 69.54,
+        "ripple": 9.32,
+        "valley": 10.37
+      },
+      "390": {
+        "glassVsLiner": 14.83,
+        "mean": 69.56,
+        "ripple": 9.26,
+        "valley": 10.78
+      },
+      "560": {
+        "glassVsLiner": 15.01,
+        "mean": 69,
+        "ripple": 9.21,
+        "valley": 10.8
+      },
+      "894": {
+        "glassVsLiner": 14.94,
+        "mean": 69,
+        "ripple": 9.15,
+        "valley": 11.05
+      },
+      "1608": {
+        "glassVsLiner": 14.89,
+        "mean": 69.06,
+        "ripple": 9.08,
+        "valley": 11.52,
+        "at254": 1224,
+        "red255": 1132,
+        "green255": 1132,
+        "blue255": 964
+      }
+    }
+  },
+  "night-part-dressed": {
+    "pngSHA256": "5265f3ef0f5262a3ccf422392e378a8d1444c47583b33ce373ff97ca2b160d49",
+    "levels": {
+      "240": {
+        "glassVsLiner": 123.87,
+        "mean": 57.1,
+        "ripple": 2.98,
+        "valley": 2.41
+      },
+      "360": {
+        "glassVsLiner": 123.86,
+        "mean": 58.19,
+        "ripple": 2.91,
+        "valley": 3.1
+      },
+      "390": {
+        "glassVsLiner": 123.68,
+        "mean": 58.17,
+        "ripple": 2.9,
+        "valley": 2.75
+      },
+      "560": {
+        "glassVsLiner": 123.98,
+        "mean": 57.77,
+        "ripple": 3.05,
+        "valley": 2.57
+      },
+      "894": {
+        "glassVsLiner": 124.06,
+        "mean": 57.82,
+        "ripple": 3.11,
+        "valley": 2.66
+      },
+      "1608": {
+        "glassVsLiner": 124.13,
+        "mean": 57.84,
+        "ripple": 3.07,
+        "valley": 2.47,
+        "at254": 0,
+        "red255": 35,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "dawn-whole-revised": {
+    "pngSHA256": "cdb9d11e7c82a8122d9b0ec6d7e204303895147b720116e8e64f78d64ef1c499",
+    "levels": {
+      "240": {
+        "glassVsLiner": 46.81,
+        "mean": 144.79,
+        "ripple": 10.36
+      },
+      "360": {
+        "glassVsLiner": 46.89,
+        "mean": 144.79,
+        "ripple": 10.6,
+        "valley": 5.7
+      },
+      "390": {
+        "glassVsLiner": 46.73,
+        "mean": 144.88,
+        "ripple": 10.56,
+        "valley": 5.01
+      },
+      "560": {
+        "glassVsLiner": 47.07,
+        "mean": 144.9,
+        "ripple": 10.82,
+        "valley": 5.92
+      },
+      "860": {
+        "glassVsLiner": 47.03,
+        "mean": 145.16,
+        "ripple": 10.89,
+        "valley": 5.96,
+        "at254": 0,
+        "red255": 0,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "dawn-whole-dressed": {
+    "pngSHA256": "21646de033ea290327aca13718e78131ac248f3f734cbbe9b4741f5de004775f",
+    "levels": {
+      "240": {
+        "glassVsLiner": -20.74,
+        "mean": 141.41,
+        "ripple": 3.03
+      },
+      "360": {
+        "glassVsLiner": -20.87,
+        "mean": 141.31,
+        "ripple": 3.2,
+        "valley": 0.23
+      },
+      "390": {
+        "glassVsLiner": -21.02,
+        "mean": 141.45,
+        "ripple": 3.11,
+        "valley": 1.06
+      },
+      "560": {
+        "glassVsLiner": -20.75,
+        "mean": 141.36,
+        "ripple": 3.17,
+        "valley": 0.66
+      },
+      "860": {
+        "glassVsLiner": -20.93,
+        "mean": 141.58,
+        "ripple": 3.14,
+        "valley": 0.79,
+        "at254": 0,
+        "red255": 0,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "night-whole-revised": {
+    "pngSHA256": "768a66afbe9c6a3207684062660ae26e7daa32799b8ed2a47a355c5c4b05fd93",
+    "levels": {
+      "240": {
+        "glassVsLiner": 15.21,
+        "mean": 69.67,
+        "ripple": 8.79
+      },
+      "360": {
+        "glassVsLiner": 15,
+        "mean": 69.69,
+        "ripple": 8.94,
+        "valley": 10.51
+      },
+      "390": {
+        "glassVsLiner": 14.92,
+        "mean": 69.68,
+        "ripple": 8.96,
+        "valley": 10.05
+      },
+      "560": {
+        "glassVsLiner": 14.84,
+        "mean": 69.69,
+        "ripple": 9.09,
+        "valley": 10.98
+      },
+      "860": {
+        "glassVsLiner": 14.82,
+        "mean": 69.77,
+        "ripple": 9.05,
+        "valley": 11.2,
+        "at254": 132,
+        "red255": 121,
+        "green255": 121,
+        "blue255": 101
+      }
+    }
+  },
+  "night-whole-dressed": {
+    "pngSHA256": "e8b73a411be6b9a7d329811ebcfd912c1c837f6571a83f1b325b3825fb3f8a9a",
+    "levels": {
+      "240": {
+        "glassVsLiner": 123.51,
+        "mean": 57.73,
+        "ripple": 2.91
+      },
+      "360": {
+        "glassVsLiner": 123.52,
+        "mean": 57.71,
+        "ripple": 2.93,
+        "valley": 0.16
+      },
+      "390": {
+        "glassVsLiner": 123.53,
+        "mean": 57.76,
+        "ripple": 2.9,
+        "valley": 1.76
+      },
+      "560": {
+        "glassVsLiner": 123.7,
+        "mean": 57.77,
+        "ripple": 2.9,
+        "valley": 1.33
+      },
+      "860": {
+        "glassVsLiner": 123.66,
+        "mean": 57.83,
+        "ripple": 2.94,
+        "valley": 0.55,
+        "at254": 0,
+        "red255": 2,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "dawn-flare-fitting": {
+    "pngSHA256": "12e87739c1964ba53c7c11e01a47826dc4842804b53d2a634fa9a3f6dc03fd3c",
+    "levels": {
+      "390": {
+        "valley": 8.63
+      },
+      "894": {
+        "valley": 8.58
+      },
+      "1440": {
+        "valley": 8.52
+      }
+    }
+  },
+  "dawn-flare-dressed": {
+    "pngSHA256": "d07fe256ae4dc55d10ce168e2f4522b6c3d9ec29c2eb153858636affd38a3994",
+    "levels": {
+      "390": {
+        "valley": 1.82
+      },
+      "894": {
+        "valley": 1.74
+      },
+      "1440": {
+        "valley": 1.74
+      }
+    }
+  },
+  "night-flare-fitting": {
+    "pngSHA256": "216e83967eb4dfceea0e233972ff2c0b3608a30a3e5c59b2f3ea691df4dfd016",
+    "levels": {
+      "390": {
+        "valley": 15.15
+      },
+      "894": {
+        "valley": 15.12
+      },
+      "1440": {
+        "valley": 15.21
+      }
+    }
+  },
+  "night-flare-dressed": {
+    "pngSHA256": "84461264a6ce2914ea34551ffabcb9decbbd8c4000ae2a1ccb6ab2b72c94f555",
+    "levels": {
+      "390": {
+        "valley": 4.68
+      },
+      "894": {
+        "valley": 4.55
+      },
+      "1440": {
+        "valley": 4.5
+      }
+    }
+  },
+  "dawn-bulb-revised": {
+    "pngSHA256": "5893267f2cdcfb0ee467f11d2a70795c771edd88e614aec1f643ad660aa5d97b",
+    "levels": {
+      "390": {
+        "centre": 176.06,
+        "down": 23.64,
+        "across": 24.96
+      },
+      "894": {
+        "centre": 176.22,
+        "down": 23.64,
+        "across": 24.94
+      },
+      "1476": {
+        "centre": 176.37,
+        "down": 23.66,
+        "across": 24.98,
+        "at254": 0,
+        "red255": 0,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "dawn-bulb-dressed": {
+    "pngSHA256": "4b0fc9b9edb6b0c8fda1beb42c215f00cd37cc566bb9d8ef0b9b40ce60dad9c2",
+    "levels": {
+      "390": {
+        "centre": 136.93,
+        "down": 39.1,
+        "across": 31.63
+      },
+      "894": {
+        "centre": 137.04,
+        "down": 39.16,
+        "across": 31.62
+      },
+      "1476": {
+        "centre": 137.17,
+        "down": 39.16,
+        "across": 31.66,
+        "at254": 0,
+        "red255": 0,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "night-bulb-revised": {
+    "pngSHA256": "fb465d7e1b884ee1af5d0baf64225d59cfca41c17be70c6d50cab4b14fc8fb0f",
+    "levels": {
+      "390": {
+        "centre": 254.72,
+        "down": 0.17,
+        "across": 0.07
+      },
+      "894": {
+        "centre": 254.83,
+        "down": 0.07,
+        "across": 0.04
+      },
+      "1476": {
+        "centre": 254.91,
+        "down": 0.06,
+        "across": 0.02,
+        "at254": 10800,
+        "red255": 9888,
+        "green255": 9888,
+        "blue255": 8848
+      }
+    }
+  },
+  "night-bulb-dressed": {
+    "pngSHA256": "1cffa0aa82c8c17a395a4b53b132c20c78a10bbf7ab19e35eab7f1e12f3c7325",
+    "levels": {
+      "390": {
+        "centre": 225.23,
+        "down": 19.2,
+        "across": 13.45
+      },
+      "894": {
+        "centre": 225.38,
+        "down": 19.24,
+        "across": 13.41
+      },
+      "1476": {
+        "centre": 225.53,
+        "down": 19.24,
+        "across": 13.4,
+        "at254": 0,
+        "red255": 282,
+        "green255": 0,
+        "blue255": 0
+      }
+    }
+  },
+  "dawn-reading-fitting": {
+    "pngSHA256": "c793205a886dc66bd742d1b77eb9cafb43f4266cfeb87c84de372eb5b0e87be8",
+    "levels": {
+      "240": {
+        "glassVsLiner": 38.46,
+        "mean": 149.23
+      },
+      "360": {
+        "glassVsLiner": 41.28,
+        "mean": 148.55
+      },
+      "390": {
+        "glassVsLiner": 42.08,
+        "mean": 147.88
+      },
+      "560": {
+        "glassVsLiner": 44.49,
+        "mean": 146.51
+      },
+      "894": {
+        "glassVsLiner": 45.51,
+        "mean": 146.12,
+        "ripple": 9.63
+      },
+      "1664": {
+        "glassVsLiner": 46.27,
+        "mean": 146.54,
+        "ripple": 9.88,
+        "valley": 12.92
+      }
+    }
+  },
+  "dawn-reading-dressed": {
+    "pngSHA256": "d141c73e8d963251376605e6dbb214f40604e1bfa5ea018273724aec80cebbd1",
+    "levels": {
+      "240": {
+        "glassVsLiner": -21.95,
+        "mean": 145.62
+      },
+      "360": {
+        "glassVsLiner": -22.97,
+        "mean": 145.3
+      },
+      "390": {
+        "glassVsLiner": -23,
+        "mean": 144.54
+      },
+      "560": {
+        "glassVsLiner": -22.09,
+        "mean": 143.41
+      },
+      "894": {
+        "glassVsLiner": -22.48,
+        "mean": 142.98,
+        "ripple": 3.1
+      },
+      "1664": {
+        "glassVsLiner": -22.58,
+        "mean": 142.8,
+        "ripple": 3.31,
+        "valley": 0.45
+      }
+    }
+  },
+  "night-reading-fitting": {
+    "pngSHA256": "bdb5be36c0e9bf0de30182b0f6ee29276ea10068bb473786c3d7dd38c47a4e9d",
+    "levels": {
+      "240": {
+        "glassVsLiner": 11.28,
+        "mean": 73.27
+      },
+      "360": {
+        "glassVsLiner": 15.51,
+        "mean": 73.28
+      },
+      "390": {
+        "glassVsLiner": 16.07,
+        "mean": 73.27
+      },
+      "560": {
+        "glassVsLiner": 15.24,
+        "mean": 72.23
+      },
+      "894": {
+        "glassVsLiner": 15.12,
+        "mean": 72.03,
+        "ripple": 8.13
+      },
+      "1664": {
+        "glassVsLiner": 15.23,
+        "mean": 72.31,
+        "ripple": 8.33,
+        "valley": 18.3
+      }
+    }
+  },
+  "night-reading-dressed": {
+    "pngSHA256": "1dddbcf49727626213f562df8fb1def64b5775ce5fb607faee6c34f1b736b581",
+    "levels": {
+      "240": {
+        "glassVsLiner": 122.22,
+        "mean": 59.07
+      },
+      "360": {
+        "glassVsLiner": 129.71,
+        "mean": 59.26
+      },
+      "390": {
+        "glassVsLiner": 128.62,
+        "mean": 59.14
+      },
+      "560": {
+        "glassVsLiner": 126.03,
+        "mean": 58.19
+      },
+      "894": {
+        "glassVsLiner": 126.88,
+        "mean": 57.92,
+        "ripple": 3.26
+      },
+      "1664": {
+        "glassVsLiner": 127.14,
+        "mean": 57.91,
+        "ripple": 3.44,
+        "valley": 1.69
+      }
+    }
+  }
+}

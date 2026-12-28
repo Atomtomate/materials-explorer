@@ -9,10 +9,14 @@
     ?StarGlassMap(R,StarGlassRevisedPick,StarGlassData.assignments):null;
   const byOriginal=new Map(reviewed?.items.filter(n=>n.originalName).map(n=>[n.originalName,n]));
   const atelier=StarGlassAtelierLayer(window.StarGlassAtelierRoom,R);
-  const label=source=>source===atelier?'Atelier':source.revised?'Revised':'Original';
-  const layers={original,studies:reviewed,atelier};
+  const observatory=StarGlassAtelierLayer(window.StarGlassObservatoryRoom,R,'observatory');
+  const currentPrint=observatory||atelier;
+  const isPrint=source=>!!source?.edition;
+  const label=source=>source.title||(source.revised?'Revised':'Original');
+  const layers={original,studies:reviewed,atelier,observatory};
+  const hasDrafts=R.rows.some(row=>row.draftDetail!=null);
   let layer=original,edition='original',cut=50;
-  const registry=()=>layer===atelier?atelier:R;
+  const registry=()=>isPrint(layer)?layer:R;
   const lastPart=new Map();
   const fmt=n=>n.toLocaleString('en-US');
   const controls={query:$('#query'),section:$('#section'),filter:$('#filter')};
@@ -54,10 +58,10 @@
       node.jointId,node.parent,node.originalName,node.collection,node.lightData];
   }
   function terms(source,row,node){
-    const names=source===atelier?surfaceNames(row,source):source.parts(row);
+    const names=isPrint(source)?surfaceNames(row,source):source.parts(row);
     const members=node?identity(node):names.flatMap(name=>identity(source.node(name)));
     return [row.id,row.name,row.group,row.role,row.revisedIdentity?.name,row.revisedIdentity?.role,
-      row.evidence,source===atelier?row.status:'',...members].join(' ').toLowerCase();
+      row.evidence,isPrint(source)?row.status:'',...members].join(' ').toLowerCase();
   }
   // Several marks that were separate meshes are printed onto a leaf in the
   // revised atlas. Point to their supporting surface without inventing parts.
@@ -81,7 +85,7 @@
   }
   function remember(){
     const hash=new URLSearchParams({item:active.id});
-    if(reviewed||atelier){
+    if(reviewed||currentPrint){
       hash.set('edition',edition);
       if(edition==='split')hash.set('source',layer.revised?'studies':'original');
       if(edition==='split'||cut!==50)hash.set('cut',cut);
@@ -99,10 +103,21 @@
     inspection?.save(hash);
     history.replaceState(null,'','#'+hash.toString().replaceAll('%3A',':'));
     savedHash=location.hash;
-    if(active.studyPath)$('#study-link').href='../'+active.studyPath+'?register='+encodeURIComponent(savedHash.slice(1));
-    for(const a of [$('#mood'),$('#room')])a.href=moodURL();
+    // A related object can be explored at any review stage. studyPath is
+    // reserved for accepted evidence and must not control navigation.
+    const study=R.study(active.study||active.anchor);
+    const target='/index.html?register='+encodeURIComponent(savedHash.slice(1));
+    if(study)$('#study-link').setAttribute('href','../studies/'+study.path+target);
+    const trial=$('#method-experiment');
+    if(active.study&&study?.experiment)
+      trial.setAttribute('href','../studies/'+study.path+'/'+study.experiment.path+target);
+    else trial.removeAttribute('href');
+    const mood=moodURL();
+    for(const a of [$('#mood'),$('#room'),...document.querySelectorAll('#mx-primary [data-mx-to="scenes"]')])a.href=mood;
+    for(const a of document.querySelectorAll('#mx-sections [data-mx-to="lighting"]'))
+      a.href='../lighting/index.html#'+new URLSearchParams({mood:mood.split('#')[1]});
   }
-  function restore(){
+  function restore(event){
     const args=new URLSearchParams(location.hash.slice(1));
     // A pasted link can change rooms while a different part list is open.
     if($('#detail').open)$('#detail').close();
@@ -113,8 +128,11 @@
     const mood=new URLSearchParams(originalHash);
     const linked=args.get('edition');
     const fromOriginal=originalHash||original.node(args.get('part'));
+    // Open the current painting from Mood. Keep explicit links to older prints
+    // and to the studio studies on their own maps.
     const incoming=originalHash&&!args.has('edition')&&!args.has('part')&&!args.has('method')&&!args.has('zoom');
-    edition=atelier&&(linked==='atelier'||incoming)?'atelier':
+    edition=incoming&&currentPrint?currentPrint.edition:
+      linked==='observatory'&&observatory?'observatory':linked==='atelier'&&atelier?'atelier':
       !reviewed?'original':['original','studies','split'].includes(linked)?linked:
       fromOriginal?'original':'studies';
     cut=Number(args.get('cut')??50);
@@ -140,25 +158,31 @@
     }
     const key=args.get('sort');
     sort=$$('[data-sort]').some(btn=>btn.dataset.sort===key)?key:'';
-    if(layer===atelier&&sort==='verified')sort='detail';
+    if(sort==='draftDetail'&&!hasDrafts)sort='verified';
+    if(isPrint(layer)&&['verified','draftDetail'].includes(sort))sort='detail';
     descending=args.get('desc')==='1';
     page=Math.max(0,parseInt(args.get('page'),10)-1||0);
     loadRoom();
     const unknown=args.has('item')&&!linkedItem&&!part;
     selection(args.has('method')?(unknown?'':args.get('method')):undefined);
-    inspection?.restore(layer===atelier?new URLSearchParams():args);
+    inspection?.restore(isPrint(layer)?new URLSearchParams():args);
     refresh();
-    if(args.get('card')==='1'&&!args.has('method')&&!args.has('zoom')&&!unknown)focusCard();
+    if(!args.has('method')&&!args.has('zoom')&&!unknown){
+      if(args.get('card')==='1')focusCard();
+      // Following an item link while the table is scrolled reuses this
+      // document. Bring the room back into view just like a fresh visit.
+      else if(event?.type==='hashchange'&&args.has('item'))window.scrollTo(0,0);
+    }
     if(invalid)announce('Showing first light. The linked settings were invalid.');
   }
   function frameURL(source,key){
-    if(source===atelier)return '../atelier/'+key+'.webp';
+    if(isPrint(source))return '../'+source.edition+'/'+key+'.webp';
     return '../'+(source.revised?'edition/':'')+'frames/'+key+'.webp';
   }
   function preload(source,key){
     return new Promise((resolve,reject)=>{
       const img=new Image();
-      img.onload=()=>resolve(img.src);
+      img.onload=()=>resolve(img);
       img.onerror=()=>reject(source);
       img.src=frameURL(source,key);
     });
@@ -172,32 +196,34 @@
       $(selector).disabled=locked;
       $(selector).title=locked?'Locked in Mood. Return there to unlock.':'';
     }
-    $('#lamp option').textContent='Auto · '+(here.rig.reading.on?'On':'Off');
+    $('#lamp option[value=auto]').textContent='Auto · '+(M.entries[here.index].lamp?'On':'Off');
     for(const button of $$('[data-edition]'))setPressed(button,button.dataset.edition===edition);
     image.setAttribute('aria-busy','true');
     $('#expand').disabled=true;
-    image.classList.toggle('changing-room',frame.dataset.camera!==(layer===atelier?'atelier':'study'));
-    const sources=edition==='atelier'?[atelier]:edition==='original'?[original]:[original,reviewed];
+    const camera=layer.edition||'study';
+    image.classList.toggle('changing-room',frame.dataset.camera!==camera);
+    const sources=isPrint(layer)?[layer]:edition==='original'?[original]:[original,reviewed];
     Promise.all(sources.map(source=>preload(source,key))).then(([base,next])=>{
       if(n!==ticket)return;
       displayedRoom=room;
-      frame.src=base;
-      frame.dataset.camera=layer===atelier?'atelier':'study';
+      frame.src=base.src;
+      frame.dataset.camera=camera;
+      big.style.setProperty('--native-width',base.naturalWidth+'px');
       image.classList.remove('changing-room');
-      if(next)revisedFrame.src=next;
+      if(next)revisedFrame.src=next.src;
       revisedFrame.hidden=!next;
-      frame.alt=(layer===atelier?'The Atelier observatory':'The original Star Glass observatory')+
+      frame.alt=(isPrint(layer)?label(layer)+' painting':'The original Star Glass observatory')+
         ' at '+room.mood.time+' with the reading lamp '+(here.rig.reading.on?'on.':'off.');
       frame.setAttribute('aria-hidden',String(edition==='studies'));
       revisedFrame.alt='Revised Star Glass observatory at '+room.mood.time+' with the reading lamp '+(here.rig.reading.on?'on.':'off.');
       image.setAttribute('aria-busy','false');
       $('#expand').disabled=false;
-      if(layer!==atelier)methods?.updateFrames(here.frame,room);
+      if(!isPrint(layer))methods?.updateFrames(here.frame,room);
       updateCut();
       if(large.open)largeView();
     },missing=>{
       if(n!==ticket)return;
-      if(missing===atelier||missing.revised){
+      if(isPrint(missing)||missing.revised){
         switchEdition('original');
         announce('The '+label(missing)+' frame is unavailable. Showing the original for this time.');
         return;
@@ -267,36 +293,42 @@
     if(part&&layer.owning(part.name)!==active)part=null;
   }
   function configureRoom(){
-    const staged=layer===atelier;
+    const staged=isPrint(layer);
     const group=controls.section.value;
     controls.section.length=1;
     for(const name of registry().groups)controls.section.add(new Option(name,name,false,name===group));
-    const accepted=$('#filter option[value=accepted]');
-    accepted.hidden=accepted.disabled=staged;
-    if(staged&&accepted.selected)controls.filter.value='';
-    if(staged&&sort==='verified')sort='detail';
+    for(const key of ['accepted','revise']){
+      const option=$('#filter option[value='+key+']');
+      option.hidden=option.disabled=staged||(key==='revise'&&!R.rows.some(row=>row.status==='Revise'));
+      if(option.disabled&&option.selected)controls.filter.value='';
+    }
+    if(staged&&['verified','draftDetail'].includes(sort))sort='detail';
     document.body.classList.toggle('atelier',staged);
     $('#atelier-note').hidden=!staged;
+    if(staged)text('#atelier-note',label(layer)+' scores are provisional. Painted edges can differ from the surfaces you select.');
     $('#verified-csv').hidden=staged||!reviewed;
-    $('.full-csv').href=staged?'staged/objects.csv':'objects.csv';
-    $('#parts-csv').href=staged?'staged/parts.csv':'parts.csv';
-    text('#parts-csv',staged?'Atelier parts · CSV':'Original parts · CSV');
-    $('#room-log').href=staged?'staged/README.md':'README.md';
-    text('#room-log',staged?'Atelier notes':'Review log');
-    text('#counts',staged?fmt(atelier.rows.length)+' entries in '+atelier.groups.length+' groups · '+
-      fmt(atelier.items.length)+' Atelier objects · '+atelier.rows.filter(r=>r.status==='Absent').length+' absent roles':
+    const prefix=staged?layer.folder+'/':'';
+    $('.full-csv').href=prefix+'objects.csv';
+    $('#parts-csv').href=prefix+'parts.csv';
+    text('#parts-csv',staged?label(layer)+' parts · CSV':'Original parts · CSV');
+    $('#room-log').href=prefix+'README.md';
+    text('#room-log',staged?label(layer)+' notes':'Review log');
+    text('#counts',staged?fmt(layer.rows.length)+' entries in '+layer.groups.length+' groups · '+
+      fmt(layer.items.length)+' '+label(layer)+' objects · '+layer.rows.filter(r=>r.status==='Absent').length+' absent roles':
       fmt(R.count.rows)+' entries in '+R.count.groups+' groups · '+
       fmt(R.count.parts)+' original Blender objects'+(reviewed?' · '+fmt(reviewed.items.length)+' revised':'')+
       ' · '+R.count.effects+' procedural details');
     text('[data-sort=detail]',staged?'Detail':'Original');
     text('[data-sort=status]',staged?'Status':'Review');
     $('[data-sort=verified]').parentElement.hidden=staged;
+    $('[data-sort=draftDetail]').parentElement.hidden=staged||!hasDrafts;
+    $('#inventory table').classList.toggle('with-drafts',!staged&&hasDrafts);
     for(const canvas of [mask.canvas,$('#large-mask')]){
-      canvas.width=staged?atelier.width:P.width;
-      canvas.height=staged?atelier.height:P.height;
+      canvas.width=staged?layer.width:P.width;
+      canvas.height=staged?layer.height:P.height;
     }
     for(const pin of $$('.pin')){
-      const sample=staged&&atelier.marker(pin.dataset.item);
+      const sample=staged&&layer.marker(pin.dataset.item);
       pin.hidden=staged&&!sample;
       if(sample){
         pin.style.setProperty('--stage-x',sample[0]*100+'%');
@@ -307,7 +339,7 @@
   function switchEdition(next){
     if(edition===next||!(next==='split'?reviewed:layers[next]))return;
     let unmatched;
-    if(edition==='atelier'||next==='atelier'){
+    if(isPrint(layer)||isPrint(layers[next])){
       // Only a semantic role can cross cameras. A similarly named part may
       // be an entirely different mesh, and samples belong to the old map.
       layer=next==='split'?reviewed:layers[next];
@@ -323,7 +355,7 @@
     loadRoom();
     selection();
     refresh(true);
-    if(unmatched)announce(unmatched+' appears only in Atelier. Showing '+active.name+'.');
+    if(unmatched)announce(unmatched+' has no counterpart in '+label(layer)+'. Showing '+active.name+'.');
   }
   function updateLargeLabel(){
     const name=part?.name||R.identity(active,layer).name;
@@ -356,12 +388,7 @@
     updateCut();
   }
 
-  function bars(n,colour=''){
-    return '<span class="level '+colour+'" aria-hidden="true">'+[1,2,3,4,5].map(x=>'<i'+(x<=n?' class="on"':'')+'></i>').join('')+'</span>';
-  }
-  function metric(label,n,colour){
-    return '<div class="metric"><span>'+label+'</span>'+bars(n,colour)+'<b>'+n+' / 5</b></div>';
-  }
+  const {detailGap,score}=window.SceneLevels;
   function showMask(which,exact=null,source=layer){
     const {width,height}=mask.canvas;
     mask.clearRect(0,0,width,height);
@@ -390,13 +417,15 @@
   function selection(method){
     const guide=R.study(active.study);
     const {name,role}=R.identity(active,layer);
-    const staged=layer===atelier, absent=active.status==='Absent';
+    const staged=isPrint(layer), absent=active.status==='Absent';
     inspection?.selection();
     const count=surfaceNames(active,layer).length;
     for(const b of itemControls)setPressed(b,(active.study||active.anchor)===b.dataset.item);
-    text('#group-label',(reviewed||atelier?label(layer)+' · ':'')+(part?name:active.group));
+    text('#group-label',(reviewed||currentPrint?label(layer)+' · ':'')+(part?name:active.group));
     text('#item-name',part?.name||name);
     text('#method-return','Back to '+(part?.name||name));
+    $('#method-experiment').hidden=!guide?.experiment;
+    text('#method-experiment',guide?.experiment?.title||'');
     for(const [selector,file] of [['#method-guide','AGENT-GUIDE.md'],['#method-investigation','INVESTIGATION.md']]){
       if(guide)$(selector).href='../studies/'+guide.path+'/'+file;
       else $(selector).removeAttribute('href');
@@ -404,19 +433,18 @@
     text('#role',absent?'This role appears only in the study room.':
       part?[role,part.material].filter(Boolean).join(' '):role);
     $('#metrics').hidden=absent;
-    $('#metrics').innerHTML=absent?'':metric('Importance',active.importance,'')+
-      (staged?metric('Detail',active.detail,'detail'):metric('Verified detail',active.verified,'detail'))+
-      metric('Target detail',active.target,'target');
-    const before=!staged&&active.verified!==active.detail?'Original detail '+active.detail+'/5. ':'';
-    $('#verdict').innerHTML=chip(active.status)+'<p>'+escape(before+active.reason)+'</p>';
+    if(absent)$('#metrics').replaceChildren();
+    else window.SceneLevels.render($('#metrics'),active,staged);
+    $('#verdict').innerHTML=chip(active.status)+'<p>'+escape(active.reason)+'</p>';
     const link=$('#study-link');
-    link.hidden=!active.studyPath;
+    const related=guide||R.study(active.anchor);
+    link.hidden=!related;
     if(link.hidden)link.removeAttribute('href');
-    else link.textContent=guide.name+' study →';
+    else link.textContent=(staged?'Related study · ':'')+related.name+(staged?' →':' study →');
     $('#study-room').hidden=!staged||!(active.anchor||absent);
     $('#more').textContent=count?'Inspect parts':absent?'View notes':guide?'Review notes':'How it is made';
     text('#hint',part?(part.visible?part.type.toLowerCase()+' · '+part.name:'No visible front surface in this view.'):
-      (absent?'No matching surface in Atelier.':shared(active)?.note)||
+      (absent?'No matching surface in '+label(layer)+'.':shared(active)?.note)||
       (edition==='split'?'Select either side to inspect its parts.':'Select a surface or choose an item in the table.'));
     text('#status','');
     showMask(active,part?.name);
@@ -491,7 +519,8 @@
     if(filter==='focal')return row.importance===5;
     if(filter==='study')return node?!!(row.study||row.anchor):row.primary;
     if(filter==='accepted')return row.status==='Accepted';
-    if(filter==='gap')return (row.verified??row.detail)<row.target;
+    if(filter==='revise')return row.status==='Revise';
+    if(filter==='gap')return detailGap(row)>0;
     const visible=node?!!node.visible:surfaceNames(row,layer).some(p=>layer.node(p).visible);
     return filter==='visible'?visible:!visible;
   }
@@ -523,7 +552,7 @@
       else b.parentElement.removeAttribute('aria-sort');
     }
     text('[data-sort="name"]',byPart?'Blender name':'Object');
-    const staged=layer===atelier;
+    const staged=isPrint(layer);
     text('[data-sort="quantity"]',byPart?'Type':staged?'Objects':reviewed?'Original qty.':'Quantity');
     $('#filter option[value=study]').textContent=staged?(byPart?'Focal assemblies':'Three anchors'):
       byPart?'Study parts':'Three studies';
@@ -535,9 +564,13 @@
     page=Math.min(page,Math.max(0,Math.ceil(n/pageSize)-1));
     const lo=page*pageSize,hi=Math.min(n,lo+pageSize);
     val($('#range'),n?fmt(lo+1)+'–'+fmt(hi)+' of '+fmt(n):'0 matches');
-    const unit=byPart?(staged?'Atelier':label(layer).toLowerCase())+(n===1?' part':' parts'):(n===1?'entry':'entries');
-    const note=staged?(byPart?'Scores follow the object.':'Provisional scores out of five. Absent items are unscored.'):
-      byPart?'Each inherits its object’s scores.':'Importance and detail out of five.';
+    const unit=byPart?(staged?label(layer):label(layer).toLowerCase())+(n===1?' part':' parts'):(n===1?'entry':'entries');
+    let note=byPart?'Parts inherit their object’s construction levels.':'Construction targets apply to verified detail. Visual reviews use a separate ten-point scale.';
+    if(staged)note=byPart?'Scores follow the object.':'Provisional scores out of five. Absent items are unscored.';
+    else if(controls.filter.value==='revise'&&n){
+      const below=filtered.filter(entry=>detailGap(entry.row)>0).length;
+      note=fmt(below)+' below the detail target'+(below<n?' · '+fmt(n-below)+' at target with open review issues':'');
+    }else if(controls.filter.value==='gap')note='Verified construction detail is below target. Only approved changes count.';
     text('#filtered',fmt(n)+' '+unit+' · '+note);
     if(edition==='split'&&byPart){
       const sourceButton=document.createElement('button');
@@ -558,17 +591,17 @@
       const sub=node?[R.identity(r,layer).name,node.material,node.pieceId||node.partId||node.jointId||node.componentId,
         node.parent?'Parent '+node.parent:null].filter(Boolean).join(' · '):shared(r)?.note||'';
       const quantity=layer.revised&&r.revisedIdentity?'Original qty. '+r.quantity:r.quantity;
-      const review=r.status==='Original'&&r.target>r.verified?'Below target':r.status;
-      const visual=node?'':[r.userVisual&&'User '+(r.userVisual.approximate?'≈':'')+r.userVisual.score+'/10',
-        r.reviewVisual&&(r.status==='Accepted'?'Revised ':'Draft ')+r.reviewVisual.score+'/10'].filter(Boolean).join(' · ');
+      const visual=node?'':[r.reviewVisual&&(r.status==='Accepted'?'Revised ':'Draft ')+r.reviewVisual.score+'/'+r.reviewVisual.outOf,
+        r.userVisual&&'Earlier user rating '+(r.userVisual.approximate?'≈':'')+r.userVisual.score+'/'+r.userVisual.outOf].filter(Boolean).join(' · ');
       return '<tr data-id="'+r.id+'"'+(node?' data-part="'+escape(node.name)+'"':'')+'>'+
         '<td><button type="button">'+escape(name)+'</button>'+(sub?'<small>'+escape(sub)+'</small>':'')+
         (visual?'<small>Visual · '+escape(visual)+'</small>':'')+'</td>'+
         '<td>'+escape(r.group)+'</td><td>'+escape(node?node.type.toLowerCase():quantity)+'</td>'+
-        '<td data-label="Importance">'+(r.importance==null?'—':r.importance+bars(r.importance))+'</td>'+
-        '<td data-label="'+(staged?'Detail':'Original')+'">'+(r.detail??'—')+'</td>'+
-        (staged?'<td hidden></td>':'<td data-label="Verified">'+r.verified+'</td>')+
-        '<td data-label="Target">'+(r.target??'—')+'</td><td>'+chip(review)+'</td></tr>';
+        '<td data-label="Importance">'+score(r.importance)+'</td>'+
+        '<td data-label="'+(staged?'Detail':'Original')+'">'+score(r.detail)+'</td>'+
+        (staged?'<td hidden></td>':'<td data-label="Verified">'+score(r.verified)+'</td>')+
+        (!staged&&hasDrafts?'<td data-label="Draft">'+score(r.draftDetail)+'</td>':'')+
+        '<td data-label="Target">'+score(r.target)+'</td><td>'+chip(r.status)+'</td></tr>';
     }).join('');
     markRow();
     remember();
@@ -602,10 +635,10 @@
     $('#results button')?.focus({preventScroll:true});
   }
   function download(){
-    const csv=layer===atelier?atelier.csv(mode,filtered):
+    const csv=isPrint(layer)?layer.csv(mode,filtered):
       mode==='parts'?R.exportParts(filtered.map(r=>r.node),layer):R.exportRows(filtered.map(r=>r.row));
     const link=document.createElement('a');
-    link.download='star-glass-'+(layer===atelier?'atelier-':mode==='parts'&&layer.revised?'revised-':'')+mode+'.csv';
+    link.download='star-glass-'+(isPrint(layer)?layer.edition+'-':mode==='parts'&&layer.revised?'revised-':'')+mode+'.csv';
     link.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));
     document.body.append(link);
     link.click();
@@ -622,21 +655,25 @@
   }
   function scores(){
     const scale=R.reviews;
-    if(layer===atelier){
-      dialog('Atelier scores',
+    if(isPrint(layer)){
+      dialog(label(layer)+' scores',
         '<p>All scores in this room are provisional. Importance measures how much the scene depends on an item. Detail describes its current construction. Target is the useful level for this view.</p>'+
         '<h3>Importance</h3><ol>'+scale.importance.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ol>'+
         '<h3>Detail</h3><ol>'+scale.levels.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ol>'+
         '<p>Each native part counts once, under its owner. Shared marks can use another item’s surface. Effects can be procedural. Absent roles have no scores.</p>'+
-        '<p>Study identifies parts built from the lamp or atlas designs. Their detailed reviews and enlarged renders apply to the study room.</p>');
+        '<p>Study identifies parts that came from an object study. Its detailed review and enlarged renders apply to the study room.</p>');
       return;
     }
+    const study=R.study(active.study);
     dialog('Reading the scores',
+      (study?'<h3>Review goal · '+escape(study.name)+'</h3><p>'+escape(study.criterion)+'</p>':'')+
       '<p><strong>Importance</strong> describes how much the room depends on the item. A background feature can be complete at a low detail level.</p>'+
       '<ol>'+scale.importance.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ol>'+
       '<h3>Detail</h3><ol>'+scale.levels.map(x=>'<li>'+escape(x)+'</li>').join('')+'</ol>'+
-      '<p><strong>Original</strong> rates the fixed reference room. <strong>Verified</strong> starts at the same score. It changes after independent review of the design, fit, actual renders and controls. <strong>Target</strong> is the level useful for this room.</p>'+
-        '<h3>Visual quality</h3><p>The ten-point ratings record visual judgements of a whole study. The approximate user rating came before the latest revisions. A separate review judges the revised design in the room and up close against the clock studies. An unrated item has no visual score.</p>'+
+      '<p><strong>Original</strong> rates the fixed reference room. <strong>Verified</strong> starts at that level. <strong>Draft</strong> shows a proposed change. Only independent approval of the design, fit, renders and controls can update the verified level.</p>'+
+      '<p><strong>Target</strong> is the useful construction level for this room. The Below detail target filter compares it with verified detail. A dash means no rating.</p>'+
+      '<h3>Visual quality</h3><p>Visual reviews rate the appearance of a whole object out of ten. The linked rating opens the reviewed image. Earlier user feedback can refer to a different version.</p>'+
+      '<p><strong>Needs revision</strong> follows the reviewer’s decision. Even at its construction target an object may need changes to how it looks, fits or works.</p>'+
       '<p>Object quantities describe the original build. Select <strong>Every part</strong> to see the individual objects, lights and camera for the selected room. Repeated fasteners can share a mesh. A sky motif or light effect can share a surface without its own object.</p>'+
       (reviewed?'<p>In Compare, select either side of the divider to switch the part list and its CSV export. Printed details can share a page in the revised volume.</p>':'')+
       '<p>The picker samples the nearest visible geometric surface. It can miss fine or concealed detail. Search the table to find those parts.</p>');
@@ -645,16 +682,16 @@
     const s=R.study(active.study);
     const subject=s&&R.get(s.id);
     const {name,role}=R.identity(active,layer);
-    const construction=layer===atelier?'Atelier construction':'Original construction'+(name===active.name?'':' · '+escape(active.name));
+    const construction=isPrint(layer)?label(layer)+' construction':'Original construction'+(name===active.name?'':' · '+escape(active.name));
     let html='<p>'+escape(role)+'</p><h3>'+construction+'</h3><p>'+escape(active.evidence)+'</p>';
-    if(active.source)html+='<p>'+(layer===atelier?escape(active.quantity)+' owned':
-      'Original quantity '+escape(active.quantity))+' · '+(layer===atelier?'':'Original source ')+
+    if(active.source)html+='<p>'+(isPrint(layer)?escape(active.quantity)+' owned':
+      'Original quantity '+escape(active.quantity))+' · '+(isPrint(layer)?'':'Original source ')+
       '<code>'+escape(active.source)+'</code></p>';
     if(s){
-      const latest=active.status==='Accepted'?active:subject;
+      const latest=active.status==='Original'?subject:active;
       html+='<h3>Latest assessment'+(latest===active?'':' · '+escape(s.name))+'</h3>'+
         '<p id="latest-assessment">'+escape(latest.reason)+'</p>';
-      if(subject.studyPath)html+='<p><a href="'+escape($('#study-link').getAttribute('href'))+'">Open the verified study →</a></p>';
+      if(!$('#study-link').hidden)html+='<p><a href="'+escape($('#study-link').getAttribute('href'))+'">Open the '+escape(s.name)+' study →</a></p>';
       const n=s.history.length;
       if(n)html+='<details id="review-history"><summary>Review history <span>· '+n+(n===1?' entry':' entries')+
         '</span></summary><p><strong>'+escape(s.name)+'</strong> · '+escape(s.criterion)+'</p><ol>'+
@@ -685,7 +722,7 @@
       html+='<h3>In this assembly</h3>'+related.map(r=>'<button class="chip" data-id="'+r.id+'">'+escape(R.identity(r,layer).name)+'</button>').join('');
     }
     const objects={id:active.id};
-    if(layer===atelier)objects.edition='atelier';
+    if(isPrint(layer))objects.edition=layer.edition;
     html+='<h3>Agent request</h3><p>Send this to the Studio command interface.</p>'+
       '<code>'+escape(JSON.stringify({method:'catalog',params:{model:M.model,objects}}))+'</code>';
     dialog(name,html);
@@ -710,10 +747,11 @@
   }
 
   for(const entry of M.entries)$('#time').add(new Option(entry.time+' · '+entry.name,entry.time));
-  if(reviewed||atelier){
+  if(reviewed||currentPrint){
     $('#edition').hidden=false;
     $('#verified-csv').href='revised-parts.csv';
     $('[data-edition=atelier]').hidden=!atelier;
+    $('[data-edition=observatory]').hidden=!observatory;
     $('[data-edition=studies]').hidden=$('[data-edition=split]').hidden=!reviewed;
     $('#study-room').onclick=()=>{
       switchEdition(reviewed?'studies':'original');
@@ -778,7 +816,7 @@
   };
   for(const b of $$('[data-sort]'))b.onclick=()=>{
     const column=b.dataset.sort;
-    descending=sort===column?!descending:['importance','detail','verified','target'].includes(column);
+    descending=sort===column?!descending:['importance','detail','verified','draftDetail','target'].includes(column);
     sort=column;
     page=0;
     refresh();

@@ -139,8 +139,12 @@
     // The fallback is a front elevation, independent of the scene camera.
     const support=rail?'<rect x="-145" y="46" width="290" height="14" rx="4"/><path d="M-48 35V53M48 35V53" stroke-width="8"/>':
       '<rect x="-145" y="35" width="290" height="14"/>';
+    function socket(id,radius){
+      const [cx,cy]=scene.spec.design.instances.find(part=>part.id===id).transform.translationMm;
+      return '<circle cx="'+cx+'" cy="'+(-cy)+'" r="'+radius+'"/>';
+    }
     const part=cuff?'<path d="M-90 35H-70L-51 9H54L79 35H116V31H80L55 5H-53L-72 31H-90Z"/><rect x="-21" y="-7" width="42" height="12" rx="3"/>':
-      '<rect x="-73" y="-35" width="146" height="70" rx="5"/><circle cx="-24" cy="0" r="20"/><circle cx="39" cy="-3" r="13"/>';
+      '<rect x="-73" y="-35" width="146" height="70" rx="5"/>'+socket('gauge',20)+socket('lamp',13);
     holder.innerHTML='<svg viewBox="-145 -95 290 190" aria-hidden="true"><g fill="#283b36" stroke="#718f80">'+support+
       '</g><path stroke="#aac4af" stroke-dasharray="2 3" d="M0 -59V66"/><g stroke="#edcd93" fill="#534631" transform="translate('+x+' 0)">'+part+
       '</g></svg><span>Front elevation · '+x+' mm</span>';

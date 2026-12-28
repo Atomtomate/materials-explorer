@@ -1,0 +1,730 @@
+{
+  "variants": [
+    {
+      "directions": {
+        "camera": {
+          "visible": 2991,
+          "samples": 4355,
+          "percent": 68.68
+        },
+        "valve": {
+          "visible": 3500,
+          "samples": 4501,
+          "percent": 77.76
+        },
+        "gauge": {
+          "visible": 3194,
+          "samples": 4414,
+          "percent": 72.36
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 0,
+      "rodRadiusMm": 3.1,
+      "hoopRadiusMm": 2.15,
+      "angleDeg": 0,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3315,
+          "samples": 4355,
+          "percent": 76.12
+        },
+        "valve": {
+          "visible": 3615,
+          "samples": 4501,
+          "percent": 80.32
+        },
+        "gauge": {
+          "visible": 3541,
+          "samples": 4414,
+          "percent": 80.22
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 5.5,
+      "rodRadiusMm": 2.45,
+      "hoopRadiusMm": 1.75,
+      "angleDeg": 0,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3391,
+          "samples": 4355,
+          "percent": 77.86
+        },
+        "valve": {
+          "visible": 3646,
+          "samples": 4501,
+          "percent": 81.0
+        },
+        "gauge": {
+          "visible": 3616,
+          "samples": 4414,
+          "percent": 81.92
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": 0,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3350,
+          "samples": 4355,
+          "percent": 76.92
+        },
+        "valve": {
+          "visible": 3587,
+          "samples": 4501,
+          "percent": 79.69
+        },
+        "gauge": {
+          "visible": 3575,
+          "samples": 4414,
+          "percent": 80.99
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7,
+      "rodRadiusMm": 2.65,
+      "hoopRadiusMm": 1.55,
+      "angleDeg": 0,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3409,
+          "samples": 4355,
+          "percent": 78.28
+        },
+        "valve": {
+          "visible": 3633,
+          "samples": 4501,
+          "percent": 80.72
+        },
+        "gauge": {
+          "visible": 3647,
+          "samples": 4414,
+          "percent": 82.62
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": 0,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3441,
+          "samples": 4355,
+          "percent": 79.01
+        },
+        "valve": {
+          "visible": 3651,
+          "samples": 4501,
+          "percent": 81.12
+        },
+        "gauge": {
+          "visible": 3684,
+          "samples": 4414,
+          "percent": 83.46
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 8,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.5,
+      "angleDeg": 0,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3405,
+          "samples": 4355,
+          "percent": 78.19
+        },
+        "valve": {
+          "visible": 3598,
+          "samples": 4501,
+          "percent": 79.94
+        },
+        "gauge": {
+          "visible": 3502,
+          "samples": 4414,
+          "percent": 79.34
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": -10,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3391,
+          "samples": 4355,
+          "percent": 77.86
+        },
+        "valve": {
+          "visible": 3620,
+          "samples": 4501,
+          "percent": 80.43
+        },
+        "gauge": {
+          "visible": 3543,
+          "samples": 4414,
+          "percent": 80.27
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": -5,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3394,
+          "samples": 4355,
+          "percent": 77.93
+        },
+        "valve": {
+          "visible": 3655,
+          "samples": 4501,
+          "percent": 81.2
+        },
+        "gauge": {
+          "visible": 3653,
+          "samples": 4414,
+          "percent": 82.76
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": 5,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3438,
+          "samples": 4355,
+          "percent": 78.94
+        },
+        "valve": {
+          "visible": 3699,
+          "samples": 4501,
+          "percent": 82.18
+        },
+        "gauge": {
+          "visible": 3506,
+          "samples": 4414,
+          "percent": 79.43
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": -10,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3422,
+          "samples": 4355,
+          "percent": 78.58
+        },
+        "valve": {
+          "visible": 3722,
+          "samples": 4501,
+          "percent": 82.69
+        },
+        "gauge": {
+          "visible": 3548,
+          "samples": 4414,
+          "percent": 80.38
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": -5,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3415,
+          "samples": 4355,
+          "percent": 78.42
+        },
+        "valve": {
+          "visible": 3747,
+          "samples": 4501,
+          "percent": 83.25
+        },
+        "gauge": {
+          "visible": 3619,
+          "samples": 4414,
+          "percent": 81.99
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": 0,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3424,
+          "samples": 4355,
+          "percent": 78.62
+        },
+        "valve": {
+          "visible": 3756,
+          "samples": 4501,
+          "percent": 83.45
+        },
+        "gauge": {
+          "visible": 3657,
+          "samples": 4414,
+          "percent": 82.85
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": 5,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3466,
+          "samples": 4355,
+          "percent": 79.59
+        },
+        "valve": {
+          "visible": 3761,
+          "samples": 4501,
+          "percent": 83.56
+        },
+        "gauge": {
+          "visible": 3508,
+          "samples": 4414,
+          "percent": 79.47
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": -10,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3448,
+          "samples": 4355,
+          "percent": 79.17
+        },
+        "valve": {
+          "visible": 3789,
+          "samples": 4501,
+          "percent": 84.18
+        },
+        "gauge": {
+          "visible": 3548,
+          "samples": 4414,
+          "percent": 80.38
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": -5,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3442,
+          "samples": 4355,
+          "percent": 79.04
+        },
+        "valve": {
+          "visible": 3818,
+          "samples": 4501,
+          "percent": 84.83
+        },
+        "gauge": {
+          "visible": 3619,
+          "samples": 4414,
+          "percent": 81.99
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": 0,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3446,
+          "samples": 4355,
+          "percent": 79.13
+        },
+        "valve": {
+          "visible": 3822,
+          "samples": 4501,
+          "percent": 84.91
+        },
+        "gauge": {
+          "visible": 3659,
+          "samples": 4414,
+          "percent": 82.9
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 6.5,
+      "rodRadiusMm": 2.25,
+      "hoopRadiusMm": 1.7,
+      "angleDeg": 5,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3433,
+          "samples": 4355,
+          "percent": 78.83
+        },
+        "valve": {
+          "visible": 3586,
+          "samples": 4501,
+          "percent": 79.67
+        },
+        "gauge": {
+          "visible": 3527,
+          "samples": 4414,
+          "percent": 79.9
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": -10,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3406,
+          "samples": 4355,
+          "percent": 78.21
+        },
+        "valve": {
+          "visible": 3607,
+          "samples": 4501,
+          "percent": 80.14
+        },
+        "gauge": {
+          "visible": 3560,
+          "samples": 4414,
+          "percent": 80.65
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": -5,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3416,
+          "samples": 4355,
+          "percent": 78.44
+        },
+        "valve": {
+          "visible": 3641,
+          "samples": 4501,
+          "percent": 80.89
+        },
+        "gauge": {
+          "visible": 3698,
+          "samples": 4414,
+          "percent": 83.78
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": 5,
+      "capScale": 1.0
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3467,
+          "samples": 4355,
+          "percent": 79.61
+        },
+        "valve": {
+          "visible": 3686,
+          "samples": 4501,
+          "percent": 81.89
+        },
+        "gauge": {
+          "visible": 3531,
+          "samples": 4414,
+          "percent": 80.0
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": -10,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3436,
+          "samples": 4355,
+          "percent": 78.9
+        },
+        "valve": {
+          "visible": 3708,
+          "samples": 4501,
+          "percent": 82.38
+        },
+        "gauge": {
+          "visible": 3562,
+          "samples": 4414,
+          "percent": 80.7
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": -5,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3436,
+          "samples": 4355,
+          "percent": 78.9
+        },
+        "valve": {
+          "visible": 3734,
+          "samples": 4501,
+          "percent": 82.96
+        },
+        "gauge": {
+          "visible": 3648,
+          "samples": 4414,
+          "percent": 82.65
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": 0,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3446,
+          "samples": 4355,
+          "percent": 79.13
+        },
+        "valve": {
+          "visible": 3742,
+          "samples": 4501,
+          "percent": 83.14
+        },
+        "gauge": {
+          "visible": 3703,
+          "samples": 4414,
+          "percent": 83.89
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": 5,
+      "capScale": 0.86
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3495,
+          "samples": 4355,
+          "percent": 80.25
+        },
+        "valve": {
+          "visible": 3746,
+          "samples": 4501,
+          "percent": 83.23
+        },
+        "gauge": {
+          "visible": 3534,
+          "samples": 4414,
+          "percent": 80.06
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": -10,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3460,
+          "samples": 4355,
+          "percent": 79.45
+        },
+        "valve": {
+          "visible": 3775,
+          "samples": 4501,
+          "percent": 83.87
+        },
+        "gauge": {
+          "visible": 3563,
+          "samples": 4414,
+          "percent": 80.72
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": -5,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3461,
+          "samples": 4355,
+          "percent": 79.47
+        },
+        "valve": {
+          "visible": 3803,
+          "samples": 4501,
+          "percent": 84.49
+        },
+        "gauge": {
+          "visible": 3649,
+          "samples": 4414,
+          "percent": 82.67
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": 0,
+      "capScale": 0.75
+    },
+    {
+      "directions": {
+        "camera": {
+          "visible": 3468,
+          "samples": 4355,
+          "percent": 79.63
+        },
+        "valve": {
+          "visible": 3807,
+          "samples": 4501,
+          "percent": 84.58
+        },
+        "gauge": {
+          "visible": 3704,
+          "samples": 4414,
+          "percent": 83.91
+        }
+      },
+      "surfaceCrossings": 0,
+      "dropMm": 7.5,
+      "rodRadiusMm": 2.35,
+      "hoopRadiusMm": 1.6,
+      "angleDeg": 5,
+      "capScale": 0.75
+    }
+  ],
+  "opal": {
+    "faces": 1152,
+    "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+  },
+  "circuit": "Pilot",
+  "strength": 13.7,
+  "original": {
+    "directions": {
+      "camera": {
+        "visible": 3418,
+        "samples": 4355,
+        "percent": 78.48
+      },
+      "valve": {
+        "visible": 3820,
+        "samples": 4501,
+        "percent": 84.87
+      },
+      "gauge": {
+        "visible": 3537,
+        "samples": 4414,
+        "percent": 80.13
+      }
+    },
+    "surfaceCrossings": 288
+  }
+}

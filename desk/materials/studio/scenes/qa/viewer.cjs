@@ -11,7 +11,8 @@ const site=path.resolve(__dirname,'../../../../..');
 const base=path.resolve(process.env.STAR_GLASS_CACHE||path.join(__dirname,'../../.work/star-glass'));
 const qa=path.join(base,'screens');
 const http=process.argv.includes('--server'),portable=process.argv.includes('--portable');
-const edition=fs.readFileSync(path.resolve(__dirname,'../index.html'),'utf8').includes('src="atelier/samples.js"')?'atelier':'frames';
+const html=fs.readFileSync(path.resolve(__dirname,'../index.html'),'utf8');
+const edition=['observatory','atelier','frames'].find(set=>html.includes('src="'+set+'/samples.js"'));
 const records=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../'+edition+'/index.json')));
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const hash=p=>new URLSearchParams(new URL(p.url()).hash.slice(1));
@@ -37,7 +38,7 @@ async function check(p,t,lamp='auto',ref=null){
     if(!frame)continue;
     const image=p.locator('#'+which+' img');
     await image.evaluate(e=>e.decode());
-    assert.deepEqual(await image.evaluate(e=>[e.dataset.frame,e.naturalWidth,e.naturalHeight]),[frame,1664,936]);
+    assert.deepEqual(await image.evaluate(e=>[e.dataset.frame,e.naturalWidth,e.naturalHeight]),[frame,records.width,records.height]);
     if(!portable)assert.equal(await image.getAttribute('src'),edition+'/'+frame+'.webp');
   }
 }
@@ -46,7 +47,7 @@ async function layout(page,width,height,save){
   await settle(page);
   await wait(page);
   const result=await page.evaluate(()=>{
-    const elements=document.querySelectorAll('body,header,.workspace,.tools,.presets,.meter,.lamp,button,dialog[open]');
+    const elements=document.querySelectorAll('body,header,.titlebar,.workspace,.tools,.presets,.meter,.lamp,.shade,.models,button,dialog[open]');
     const overflow=[...elements].filter(e=>e.clientWidth&&e.clientWidth<e.scrollWidth-1)
       .map(e=>[e.id||e.className||e.tagName,e.scrollWidth,e.clientWidth]);
     const box=document.querySelector('#stage').getBoundingClientRect();
@@ -103,7 +104,7 @@ async function run(){
     const entry=portable?file(path.join(base,'portable','The Star Glass.html')):origin?origin+'/index.html':file(path.join(site,'index.html'));
     await page.goto(entry,{waitUntil:'load'});
     if(!portable){
-      const link=page.locator('nav a[href$="/scenes/index.html"]');
+      const link=page.locator('#mx-primary [data-mx-tab=scenes][href$="/scenes/index.html"]');
       assert.equal(await link.textContent(),'Scenes');
       await link.click();
       await page.waitForURL(/\/scenes\/index\.html/);
@@ -161,7 +162,23 @@ async function run(){
       assert.equal(await page.getAttribute('#current img','data-frame'),'0000-on');
       await click('#art');await choose('06:15');
     }
-    if(edition==='atelier'){
+    if(portable)assert.equal(await page.locator('[data-notebook]').count(),0);
+    else if(edition==='observatory'){
+      await click('#without');
+      await lock('lamp');
+      const original=page.url();
+      await page.click('[data-notebook]');
+      await page.waitForSelector('#pictures[aria-busy=false] img');
+      assert.equal(hash(page).get('page'),'joins');
+      await page.click('#back');
+      await wait(page);
+      assert.equal(page.url(),original);
+      assert.equal(await page.getAttribute('#reference img','data-set'),'no-occlusion');
+      await lock('lamp');
+      await click('#without');
+      await check(page,'06:15');
+    }
+    if(edition!=='frames'){
       await click('#first-model');
       assert.equal(hash(page).get('match'),'frames');
       for(const hour of ['00:00','12:00','06:15']){
@@ -170,7 +187,7 @@ async function run(){
           await lamp(power);
           assert.equal(await page.getAttribute('#reference img','data-frame'),await page.getAttribute('#current img','data-frame'));
           assert.equal(await page.getAttribute('#reference img','data-set'),'frames');
-          assert.equal(await page.getAttribute('#current img','data-set'),'atelier');
+          assert.equal(await page.getAttribute('#current img','data-set'),edition);
         }
       }
       await layout(page,1440,900,'first-model');
@@ -178,10 +195,85 @@ async function run(){
       assert.match(await page.textContent('#reading-a'),/first model/i);
       const measured=await page.locator('#readings tbody tr td').allTextContents();
       const a=require('../frames/samples.js').values['0615-off'];
-      const b=require('../atelier/samples.js').values['0615-off'];
+      const b=require('../'+edition+'/samples.js').values['0615-off'];
       assert.deepEqual(measured,a.flatMap((v,i)=>[v.toFixed(1),b[i].toFixed(1)]));
       await esc();
       await click('#compare');await check(page,'06:15');
+    }
+    if(edition==='observatory'){
+      // Exact hour and switch through the comparison sets, even across a
+      // reload. The mask is invariant. The bypass is a separate print.
+      const now=require('../observatory/samples.js').values;
+      const base=require('../no-occlusion/samples.js').values;
+      for(const [angle,item] of [['press','cobalt-press'],['library','bookcase']]){
+        await click('[data-view='+angle+']');
+        assert.equal(hash(page).get('view'),angle);
+        assert.equal(await page.inputValue('#detail'),angle);
+        if(!portable){
+          const href=await page.getAttribute('.objects-link','href');
+          assert.equal(new URLSearchParams(href.split('#')[1]).get('item'),item);
+        }
+        await layout(page,1440,900,angle);
+      }
+      await click('#previous');
+      assert.equal(hash(page).get('match'),'atelier');
+      assert.equal(await page.getAttribute('#reference img','data-set'),'atelier');
+      assert.equal(await page.getAttribute('#current img','data-set'),edition);
+      assert.equal(await page.locator('#reference img').evaluate(i=>i.naturalWidth),1664);
+      await layout(page,1440,900,'previous-room');
+      await choose('00:00');
+      assert.equal(await page.getAttribute('#reference img','data-frame'),'0000-on');
+      await click('#native');
+      assert.equal(hash(page).get('match'),'unpainted');
+      assert.equal(await page.inputValue('#ref-choose'),'unpainted');
+      assert.equal(await page.getAttribute('#reference img','data-set'),'unpainted');
+      assert.equal(await page.getAttribute('#reference img','data-frame'),'0000-on');
+      assert.equal(await page.locator('#reference img').evaluate(i=>i.naturalWidth),records.width);
+      await layout(page,1440,900,'before-brushwork');
+      await click('#meter-button');
+      assert.match(await page.textContent('#reading-note'),/Blender render/);
+      const native=require('../unpainted/samples.js').values;
+      assert.deepEqual(await page.locator('#readings tbody tr td').allTextContents(),
+        native['0000-on'].flatMap((v,i)=>[v.toFixed(1),now['0000-on'][i].toFixed(1)]));
+      await esc();
+      await click('#without');
+      assert.equal(hash(page).get('match'),'no-occlusion');
+      assert.equal(await page.inputValue('#ref-choose'),'no-occlusion');
+      assert(await page.isHidden('#swap'));
+      await lamp('off');
+      assert.equal(await page.getAttribute('#reference img','data-frame'),'0000-off');
+      await page.reload();await wait(page);
+      assert.equal(await page.getAttribute('#reference img','data-set'),'no-occlusion');
+      assert.equal(await page.getAttribute('#reference img','data-frame'),'0000-off');
+      assert.equal(await page.getAttribute('#current img','data-frame'),'0000-off');
+      assert.equal(await page.getAttribute('[data-view=library]','aria-pressed'),'true');
+      await click('#meter-button');
+      assert.match(await page.textContent('#reading-note'),/ambient occlusion/i);
+      assert.deepEqual(await page.locator('#readings tbody tr td').allTextContents(),
+        base['0000-off'].flatMap((v,i)=>[v.toFixed(1),now['0000-off'][i].toFixed(1)]));
+      await esc();
+      await click('[data-view=press]');
+      await choose('06:15');await lamp('auto');
+      await layout(page,1440,900,'ambient-occlusion');
+      await click('#mask');
+      assert.equal(await page.inputValue('#split'),'68');
+      assert.equal(hash(page).get('match'),'shelter');
+      assert.equal(await page.getAttribute('#reference img','data-frame'),'shelter');
+      assert.equal(await page.getAttribute('#reference img','data-set'),'shelter');
+      await choose('12:00');
+      assert.equal(await page.getAttribute('#reference img','data-frame'),'shelter');
+      await layout(page,1440,900,'hemisphere');
+      await click('#meter-button');
+      assert.match(await page.textContent('#reading-note'),/opposite lamp/i);
+      await esc();
+      await layout(page,390,844);
+      await page.selectOption('#detail','library');
+      assert.equal(hash(page).get('view'),'library');
+      await page.selectOption('#ref-choose','atelier');await wait(page);
+      assert.equal(await page.getAttribute('#reference img','data-set'),'atelier');
+      await layout(page,1440,900);
+      await click('[data-view=room]');
+      await click('#compare');await choose('06:15');await check(page,'06:15');
     }
     await click('#compare');
     await check(page,'06:15','auto','00:00,auto');
@@ -268,7 +360,7 @@ async function run(){
       const [tab]=await Promise.all([context.waitForEvent('page'),page.click('#still')]);
       await tab.waitForLoadState('load');
       assert.equal(tab.url(),new URL(edition+'/1200-on.webp',address).href);
-      assert.equal(await tab.locator('img').evaluate(i=>i.naturalWidth),1664);
+      assert.equal(await tab.locator('img').evaluate(i=>i.naturalWidth),records.width);
       await tab.close();
     }
     await page.click('#agent');
@@ -328,7 +420,7 @@ async function run(){
     assert(!hash(page).has('view'));
     for(const name of ['window','glass']){
       await click('[data-study='+name+']');
-      if(name==='glass'&&edition==='atelier'){
+      if(name==='glass'&&edition!=='frames'){
         await check(page,'19:15','off','18:30,off');
         assert.equal(await page.inputValue('#split'),'33');
         await layout(page,1440,900,'sunset-glint');
@@ -338,7 +430,12 @@ async function run(){
     await click('#wide');
     assert(await page.evaluate(()=>document.body.classList.contains('expanded')));
     await layout(page,320,720);
-    await esc();await esc();
+    await esc();
+    assert(!await page.evaluate(()=>document.body.classList.contains('expanded')));
+    assert.equal(await page.getAttribute('#compare','aria-pressed'),'true');
+    await esc();
+    await wait(page);
+    assert.equal(await page.getAttribute('#compare','aria-pressed'),'false');
     assert(!hash(page).has('ref'));
     await click('#method');assert(await page.isVisible('#notes'));await esc();
     await page.goto(address+'#time=24:62&view=nothing');

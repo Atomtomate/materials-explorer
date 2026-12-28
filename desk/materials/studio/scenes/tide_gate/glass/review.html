@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Signal glass · The Tide Gate · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="../../../concepts/transport/bench.css">
+  <style>
+    #proof{max-width:1180px;width:94%;margin:auto;padding:20px 0 42px}
+    #proof header,#proof .row,#proof nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    #proof header{padding-bottom:12px}
+    #proof nav{font-size:.92em;gap:22px}
+    #proof h1{font:500 clamp(31px,4.2vw,51px)/1.07 var(--serif);color:var(--milk);letter-spacing:-.02em}
+    #proof h2{font:500 24px/1.1 var(--serif);color:var(--milk)}
+    #proof .headline{padding:21px 0}
+    #proof label{font-size:14px;color:var(--muted)}
+    #proof select,#proof button{font:inherit;font-weight:500;min-height:44px;background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:7px 14px}
+    #proof select{display:block;color:var(--milk);padding-right:20px;width:min(100%,360px)}
+    #proof .tools{justify-content:flex-start;gap:6px;padding:0 0 14px}
+    #proof button[aria-pressed=true]{color:var(--gold);border-color:var(--ochre)}
+    #proof #blind{margin-left:auto}
+    #proof .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px}
+    #proof .well{display:grid;place-items:center;min-height:15rem;background:color-mix(in srgb,var(--panel),var(--bg));border-block:1px solid var(--line);padding-block:12px;overflow:hidden}
+    #proof img{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:1/1}
+    #proof .native img{width:auto;max-width:100%}
+    #proof .pair:not(.native) img{transform-origin:var(--u,50%) var(--v,50%);transform:scale(2.4)}
+    #proof .fig{display:flex;gap:10px;justify-content:center;align-items:baseline;color:var(--text);min-height:44px;padding-bottom:10px}
+    #proof .letter{font:500 14px/1.3 var(--mono);color:var(--gold)}
+    #proof #wipe{max-width:540px;margin:auto}
+    #proof #stack{position:relative;max-width:100%;margin:auto}
+    #proof #stack .over{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+    #proof input{width:100%;margin:0;display:block;min-height:40px;accent-color:var(--gold)}
+    #proof .detail{display:grid;grid-template-columns:1.04fr 1fr;gap:36px;margin-top:22px;align-items:start}
+    #proof .detail p{max-width:60ch;margin-top:10px;color:var(--muted)}
+    #proof table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;text-align:right;font-size:15px}
+    #proof tr{border-bottom:1px solid var(--line)}
+    #proof th{font-weight:500;color:var(--gold)}
+    #proof td,#proof th{padding:5px 8px;white-space:nowrap}
+    #proof tr :first-child{text-align:left;padding-left:0;white-space:normal}
+    #proof .foot{font:400 12px/1.6 var(--mono);padding-top:18px;margin-top:24px;border-top:1px solid var(--line);color:var(--muted);overflow-wrap:anywhere}
+    #proof .selector{max-width:100%;min-width:0}
+    @media(max-width:720px){
+      #proof .detail{grid-template-columns:minmax(0,1fr);gap:10px}
+      #proof .pair{gap:7px}
+      #proof .well{min-height:unset;padding-block:6px}
+      #proof .fig{align-items:flex-start;font-size:14px;min-height:3.8em;gap:6px}
+      #proof #blind{margin-left:0}
+      #proof select,#proof button{font-size:15px;padding-inline:10px}
+      #proof .selector{width:100%}
+      #proof table{font-size:14px}
+    }
+  </style>
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="crown"></script>
+</head>
+<body>
+<header id="mx-context" role="group">
+  <a data-mx-link="harbour" href="../inventory/index.html#item=crown">Harbour objects</a>
+  <nav class="mx-extra" aria-label="Related studies"><a href="../index.html#study=glass">Crown glass experiment</a></nav>
+</header>
+<main id="proof">
+  <header>
+    <div class="eyebrow">The Tide Gate &nbsp; / &nbsp; 04 &nbsp; · &nbsp; Signal glass</div>
+    <nav aria-label="Investigation"><a href="REVIEW.md">Field notes</a><a href="GLASSES.md">Glass grades</a><a href="README.md">First study</a></nav>
+  </header>
+  <div class="row headline">
+    <h1>Through the crown</h1>
+    <label class="selector">Comparison<select id="choose"></select></label>
+  </div>
+  <div class="row tools" role="group" aria-label="View">
+    <button id="native" aria-pressed="true">Full pair</button>
+    <button id="fill" aria-pressed="false">Detail</button>
+    <button id="slide" aria-pressed="false">Slide</button>
+    <button id="blind" aria-pressed="false">Blind test</button>
+  </div>
+  <noscript>Enable JavaScript for the comparison, or open the field notes for the plates.</noscript>
+  <div id="pair" class="pair native">
+    <figure><div class="fig"><span class="letter">A</span><span id="leftLabel"></span></div>
+      <div class="well"><img id="a" alt="First glass sample"></div></figure>
+    <figure><div class="fig"><span class="letter">B</span><span id="rightLabel"></span></div>
+      <div class="well"><img id="b" alt="Second glass sample"></div></figure>
+  </div>
+  <div id="wipe" hidden>
+    <div class="row fig"><span id="first"></span><span id="last"></span></div>
+    <div id="stack"><img id="under" alt="Right sample"><img id="over" class="over" alt="Left sample"></div>
+    <input id="seam" aria-label="Amount of sample A" type="range" min="0" max="100" value="50">
+  </div>
+  <div id="notice" role="alert" hidden>One of the plates could not be opened.</div>
+  <div id="notes" class="detail" aria-live="polite">
+    <div><h2 id="finding"></h2><p id="observe"></p></div>
+    <table aria-label="Measurements on the two samples">
+      <thead><tr><th>Measure</th><th>A</th><th>B</th></tr></thead>
+      <tbody id="metrics"></tbody>
+    </table>
+  </div>
+  <p id="blindNote" hidden>The camera and light match within each pair. The order stays fixed as you switch views. Reveal the labels to check your choice.</p>
+  <div class="foot" id="recipe"></div>
+</main>
+<script src="review/pairs.js"></script>
+<script>
+  'use strict';
+  const element = id=>document.getElementById(id);
+  const select = element('choose');
+  const requested=new URLSearchParams(location.search);
+  let blind=requested.has('blind'),reverse=blind&&Math.random()<.5;
+  const sections=new Map();
+  for (const [i,pair] of glassPairs.entries()) {
+    if(pair.group && !sections.has(pair.group)) {
+      const group=document.createElement('optgroup');
+      group.label=pair.group;
+      sections.set(pair.group,group);
+      select.append(group);
+    }
+    (sections.get(pair.group)||select).append(new Option(pair.name,i));
+  }
+  const start=glassPairs.findIndex(pair=>pair.id===requested.get('pair'));
+  if(start>=0) select.value=String(start);
+  function display() {
+    const current=glassPairs[+select.value];
+    const [u,v]=current.focus||[50,50];
+    element('pair').style.setProperty('--u',u+'%');
+    element('pair').style.setProperty('--v',v+'%');
+    const sides=reverse?[1,0]:[0,1];
+    const [left,right]=sides.map(i=>current.images[i]);
+    element('notice').hidden=true;
+    const source=(id,side)=>{
+      const img=element(id);
+      img.onerror=()=>{element('notice').hidden=false};
+      img.src=side[1];
+    };
+    source('a',left);source('b',right);source('over',left);source('under',right);
+    element('leftLabel').textContent=blind?'':left[0];
+    element('rightLabel').textContent=blind?'':right[0];
+    element('first').textContent=blind?'A':'A · '+left[0];
+    element('last').textContent=blind?'B':'B · '+right[0];
+    element('recipe').textContent=blind?'':current.recipe;
+    element('finding').textContent=current.finding;
+    element('observe').textContent=current.observe;
+    const table=element('metrics');
+    table.replaceChildren();
+    for(const [text,a,b] of current.rows) {
+      const row=table.insertRow();
+      for(const field of [text,...sides.map(k=>[a,b][k])]) row.insertCell().textContent=field;
+    }
+    element('notes').hidden=blind;
+    element('blindNote').hidden=!blind;
+    element('blind').textContent=blind?'Reveal labels':'Blind test';
+    element('blind').setAttribute('aria-pressed',String(blind));
+  }
+  function show(mode) {
+    for(const id of ['native','fill','slide']) element(id).setAttribute('aria-pressed',String(id===mode));
+    element('pair').hidden=mode==='slide';
+    element('pair').classList.toggle('native',mode==='native');
+    element('wipe').hidden=mode!=='slide';
+  }
+  function rememberPair() {
+    requested.set('pair',glassPairs[+select.value].id);
+    if(blind) requested.set('blind','1');
+    else requested.delete('blind');
+    history.replaceState(null,'','?'+requested+location.hash);
+  }
+  for(const id of ['native','fill','slide']) element(id).onclick=()=>show(id);
+  element('seam').oninput=e=>{element('over').style.clipPath='inset(0 '+(100-e.target.value)+'% 0 0)'};
+  element('blind').onclick=()=>{
+    blind=!blind;
+    if(blind) reverse=Math.random()<.5;
+    rememberPair();
+    display();
+  };
+  select.onchange=()=>{
+    if(!blind) reverse=false;
+    rememberPair();
+    display();
+  };
+  display();
+</script>
+</body>
+</html>

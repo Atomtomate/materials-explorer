@@ -147,6 +147,31 @@ test('study IDs resolve to the Concepts library and keep visual feedback separat
   }
 });
 
+test('only primary object details link to trials, separately from the assessed image',t=>{
+  const {pathToFileURL}=require('node:url');
+  const {objects}=api.execute('catalog',{model});
+  const read=fs.readFileSync;
+  t.mock.method(fs,'readFileSync',(file,...args)=>{
+    assert.doesNotMatch(String(file),/\.(md|html)$/i,'An object lookup read study documents');
+    return read(file,...args);
+  });
+  const roots=['star-glass','reading-lamp'];
+  assert(!objects.fields.includes('experiment'));
+  assert(!catalog({ids:roots}).items.some(r=>'experiment' in r));
+  for(const id of roots){
+    const item=catalog({id}),s=R.study(id);
+    const url=pathToFileURL(path.resolve(__dirname,'../../scenes/studies',s.path,s.experiment.path,'index.html')).href;
+    assert.deepEqual(item.experiment,{title:s.experiment.title,url});
+    assert(fs.statSync(new URL(url)).isFile());
+    assert.deepEqual(item.reviewVisual,s.reviewVisual);
+    assert.notEqual(new URL(item.reviewVisual.proof,item.url).href,url);
+    for(const edition of ['atelier','observatory'])if(objects[edition])
+      assert(!('experiment' in catalog({edition,id})));
+  }
+  for(const id of ['atlas','meridian','lamp-foot',R.rows.find(r=>!r.study).id])
+    assert(!('experiment' in catalog({id})),id);
+});
+
 test('a reviewed room pairs every original frame and keeps exact names separate',()=>{
   const {objects}=api.execute('catalog',{model});
   const present=!!R.reviews.edition;
@@ -225,7 +250,7 @@ test('reject mixed catalogs and malformed filters with precise paths',()=>{
     [{id:'atlas',limit:1},'/id'],[{ids:['atlas','atlas']},'/ids'],[{ids:['atlas','other']},'/ids/1'],
     [{underTarget:1},'/underTarget'],[{reviewed:'true'},'/reviewed'],[{offset:-1},'/offset'],
     [{minImportance:0},'/minImportance'],[{maxDetail:2.5},'/maxDetail'],[{limit:51},'/limit'],
-    [{'light/lamp':true},'/light~1lamp']]){
+    [{experiment:true},'/experiment'],[{'light/lamp':true},'/light~1lamp']]){
     assert.throws(()=>catalog(objects),e=>api.issue(e).path==='/objects'+at);
   }
   for(const extra of [{},{model:api.models[0]},{model:api.placementModel}]){
@@ -259,6 +284,13 @@ test('a portable room works alone and only accepted evidence changes a score',t=
   assert.equal(detail.detail,R.get('atlas').detail);
   assert.equal(detail.studyPath,'studies/atlas/index.html');
   assert.equal(detail.reason,review.assessment);
+  assert(!('draftDetail' in detail));
+  const proposed=q.query({id:'vernier'});
+  assert.equal(proposed.draftDetail,finding.score);
+  assert.equal(proposed.verified,proposed.detail);
+  assert.equal(proposed.reason,finding.assessment);
+  assert.equal(proposed.status,'Review');
+  assert.equal(q.query({ids:['vernier'],reviewed:false}).items[0].draftDetail,finding.score);
   assert.deepEqual(ids(q.query({reviewed:true}).items),['atlas','atlas-cords']);
   assert.equal(q.query({ids:['atlas'],maxDetail:4}).total,0);
   const register=require(path.join(dir,'inventory/register.js'));
@@ -300,7 +332,7 @@ test('CLI, local HTTP and MCP return the same room object register and errors',a
   const topics=catalog({id:component,guide:'index'});
   extra.push({id:component,guide:'recipe'},{id:component,guide:'index'});
   if(topics.available)extra.push({id:component,guide:'section',section:topics.sections[0].id});
-  for(const objects of [{id:'atlas'},{q:'lamp',limit:2},{part:'Sheet.001'},...extra,{id:'missing'}]){
+  for(const objects of [{id:'atlas'},{id:'reading-lamp'},{q:'lamp',limit:2},{part:'Sheet.001'},...extra,{id:'missing'}]){
     const params={model,objects};
     const failed=objects.id==='missing';
     let expected;
@@ -314,8 +346,9 @@ test('CLI, local HTTP and MCP return the same room object register and errors',a
     });
     assert.equal(run.status,failed?2:0,run.error?.message||run.stderr);
     assert.deepEqual(failed?JSON.parse(run.stderr).error:JSON.parse(run.stdout),expected);
+    // The next spawnSync can block this server's event loop past its idle timeout.
     const http=await fetch('http://127.0.0.1:'+server.address().port+'/api/studio',{
-      method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({method:'catalog',params})
+      method:'POST',headers:{'Content-Type':'application/json',Connection:'close'},body:JSON.stringify({method:'catalog',params})
     });
     assert.equal(http.status,failed?400:200);
     assert.deepEqual(await http.json(),failed?{error:expected}:{result:expected});

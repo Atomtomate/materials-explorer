@@ -70,6 +70,14 @@
     function active(){if(signal?.aborted)throw new DOMException('Canceled','AbortError')}
     active();
     if(cacheKey){
+      const saved=session.get(cacheKey);
+      if(saved){
+        // The service checks the artifact digest even for a HEAD request.
+        const response=await fetch(saved.url,{method:'HEAD',cache:'no-store',signal}).catch(()=>null);
+        active();
+        if(!response?.ok&&response?.status!==404)throw new Error('Could not verify the saved preview. Check the local renderer and retry.');
+        if(!response.ok&&session.get(cacheKey)===saved)session.delete(cacheKey);
+      }
       const entry=bundled(doc,chosen);
       const ready=session.get(cacheKey)||(entry&&{url:entry.file,sha256:entry.sha256,settings:settings(chosen,doc)});
       if(ready){
@@ -128,17 +136,16 @@
       // Read only the bounded, stored first member. Never extract paths.
       const size=head.getUint32(18,true),nameLen=head.getUint16(26,true);
       const offset=30+nameLen+head.getUint16(28,true);
-      check(head.getUint16(6,true)===0&&head.getUint16(8,true)===0&&head.getUint32(22,true)===size&&
-        size>0&&size<=65536&&offset+size<=file.size&&await file.slice(30,30+nameLen).text()==='design.json',
-        'PACKAGE','','Choose a Nocturne package with design.json first.');
+      check(head.getUint16(8,true)===0&&size>0&&size<=65536&&offset+size<=file.size&&
+        await file.slice(30,30+nameLen).text()==='design.json','PACKAGE','','Choose a Nocturne package with design.json first.');
       const bytes=new Uint8Array(await file.slice(offset,offset+size).arrayBuffer());
       let crc=-1;
       for(const b of bytes){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
       check(((crc^-1)>>>0)===head.getUint32(14,true),'CORRUPT','','The saved specification is damaged.');
-      return {data:I.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes)),archive:true};
+      return {data:I.parse(bytes),archive:true};
     }
     check(file.size<=65536,'SIZE','','Choose an instrument JSON file, recipe or package.');
-    return {data:I.parse(await file.text()),archive:false};
+    return {data:I.parse(await file.arrayBuffer()),archive:false};
   }
   async function importFile(file,base){
     const {data,archive}=await parseFile(file);

@@ -1,0 +1,2496 @@
+{
+  "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+  "study": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+  "joint": {
+    "sha256": "91b87fd463d956eeea1a0d82162417179e11dfdda375803793dc5efebc7665e0",
+    "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+    "expose": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "common": [
+      5,
+      7,
+      30,
+      34,
+      45,
+      54,
+      60,
+      68,
+      91,
+      93,
+      131,
+      144,
+      188,
+      196,
+      199,
+      203,
+      216,
+      229,
+      232
+    ],
+    "lost": [
+      0,
+      48,
+      49,
+      95,
+      135,
+      140,
+      225
+    ],
+    "gained": [
+      8,
+      9,
+      20,
+      61,
+      87,
+      94,
+      132,
+      141,
+      153,
+      162,
+      165,
+      227
+    ],
+    "xy203": [
+      1090.4411315917969,
+      470.320200920105
+    ],
+    "priorAngle": {
+      "centre": {
+        "azimuth": 25,
+        "elevation": 8.2,
+        "open": 26,
+        "blockers": {
+          "T0 · Water towers": 26
+        }
+      },
+      "samples": 197,
+      "diameter": 0.65,
+      "anyPart": 47,
+      "sunlit": 0,
+      "full": 0,
+      "otherBlockers": {
+        "T0 · Water towers": 5390,
+        "T0 · Celestial gate": 67
+      },
+      "203": {
+        "index": 203,
+        "cabinet": 181,
+        "clear": 0
+      },
+      "cabinet": 5457,
+      "clear": 0
+    },
+    "dawn": {
+      "centre": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "open": 31,
+        "blockers": {
+          "clear": 31
+        }
+      },
+      "samples": 197,
+      "diameter": 0.65,
+      "anyPart": 52,
+      "sunlit": 52,
+      "full": 15,
+      "otherBlockers": {
+        "T0 · Celestial gate": 3
+      },
+      "203": {
+        "index": 203,
+        "cabinet": 197,
+        "clear": 197
+      },
+      "cabinet": 6096,
+      "clear": 6093
+    },
+    "shut": {
+      "centre": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "open": 0,
+        "blockers": {}
+      },
+      "samples": 197,
+      "diameter": 0.65,
+      "anyPart": 0,
+      "sunlit": 0,
+      "full": 0,
+      "geometricEquivalent": 0.0,
+      "otherBlockers": {},
+      "envelope": null,
+      "byFleck": []
+    },
+    "integrated": {
+      "measure": "4b8f241481553952d5f823bc52b86571a98598cf5e330e1590b092fbf37ff9b7",
+      "fibres": "45606f25b051a4988e65367de1dfb7a7e2dd7c54a80cebe450e3234096aca6a4",
+      "size": [
+        1440,
+        810
+      ],
+      "seeds": [
+        1827,
+        948
+      ],
+      "samples": 112,
+      "energy": 6.35,
+      "disks": {
+        "threshold": 0.025,
+        "blankTests": 333,
+        "blankP99": 0.0106805,
+        "blankMax": 0.0184869,
+        "blankAbove": 0,
+        "visible": 233,
+        "direct": {
+          "n": 31,
+          "medianDecrease": 0.435674,
+          "brighterOpen": 31,
+          "brighterOnRepeat": 31,
+          "netAboveFloor": 30,
+          "medianOpen": 0.537458,
+          "medianShut": 0.0504788,
+          "medianRepeat": 0.473038,
+          "both": 30,
+          "split": 0,
+          "shut": 27
+        },
+        "large": {
+          "n": 25,
+          "medianDecrease": 0.618439,
+          "brighterOpen": 25,
+          "brighterOnRepeat": 25,
+          "netAboveFloor": 25,
+          "medianOpen": 0.667067,
+          "medianShut": 0.0765689,
+          "medianRepeat": 0.704277,
+          "both": 25,
+          "split": 0,
+          "shut": 24
+        },
+        "small": {
+          "n": 6,
+          "medianDecrease": 0.0803011,
+          "brighterOpen": 6,
+          "brighterOnRepeat": 6,
+          "netAboveFloor": 5,
+          "medianOpen": 0.0943767,
+          "medianShut": 0.0166586,
+          "medianRepeat": 0.113777,
+          "both": 5,
+          "split": 0,
+          "shut": 3
+        },
+        "partial": {
+          "n": 21,
+          "medianDecrease": 0.0400297,
+          "brighterOpen": 19,
+          "brighterOnRepeat": 14,
+          "netAboveFloor": 8,
+          "medianOpen": 0.122366,
+          "medianShut": 0.0627262,
+          "medianRepeat": 0.133201,
+          "both": 19,
+          "split": 2,
+          "shut": 16
+        },
+        "shadow": {
+          "n": 181,
+          "medianDecrease": 7.99e-05,
+          "brighterOpen": 91,
+          "brighterOnRepeat": 49,
+          "netAboveFloor": 1,
+          "medianOpen": 0.0400392,
+          "medianShut": 0.0460732,
+          "medianRepeat": 0.0470869,
+          "both": 103,
+          "split": 35,
+          "shut": 119
+        },
+        "strongest": {
+          "id": 203,
+          "x": 1090.44,
+          "y": 470.32,
+          "area": 10.3155,
+          "sun": true,
+          "samples": 197,
+          "open": 3.96423,
+          "closed": 0.399492,
+          "repeat": 4.04244
+        }
+      },
+      "strips": {
+        "shaft": {
+          "field": 0.0198277,
+          "closed": 0.00283214,
+          "air": 0.0197911,
+          "closed-air": 0.00279227,
+          "control": 0.000837181,
+          "closed-clear": 0.000836584,
+          "repeat": 0.0198745,
+          "repeat-air": 0.0198323,
+          "pixels": 17712,
+          "open": 0.0189539,
+          "shut": 0.00195569,
+          "interaction": 0.0169982,
+          "loss": 0.857162
+        },
+        "above": {
+          "field": 0.00250334,
+          "closed": 0.00223362,
+          "air": 0.00243266,
+          "closed-air": 0.00216567,
+          "control": 0.000728319,
+          "closed-clear": 0.000726247,
+          "repeat": 0.00253849,
+          "repeat-air": 0.0024684,
+          "pixels": 17712,
+          "open": 0.00170434,
+          "shut": 0.00143942,
+          "interaction": 0.00026492,
+          "loss": 0.107744
+        }
+      }
+    },
+    "isolated19": {
+      "n": 19,
+      "medianFractionLost": 0.9502658901908988,
+      "positive": 19,
+      "witnesses": [
+        {
+          "id": "132",
+          "x": "419.0500975",
+          "y": "184.3584931",
+          "nearestPx": "10.9266981",
+          "lengthMM": "0.3839981",
+          "widthMM": "0.0867919",
+          "areaPx": "0.0501745",
+          "centreSun": "0",
+          "rimHits": "4",
+          "open": "3.85e-05",
+          "shut": "-7.7e-06",
+          "repeat": "0.0004055"
+        },
+        {
+          "id": "203",
+          "x": "545.2205658",
+          "y": "235.1601005",
+          "nearestPx": "11.110702",
+          "lengthMM": "1.664664",
+          "widthMM": "0.8430172",
+          "areaPx": "2.5788861",
+          "centreSun": "1",
+          "rimHits": "9",
+          "open": "0.8773091",
+          "shut": "0.0474316",
+          "repeat": "0.9114219"
+        }
+      ]
+    },
+    "integrated19": {
+      "n": 19,
+      "medianFractionLost": 0.9064995442114858,
+      "positive": 19,
+      "witnesses": [
+        {
+          "id": "132",
+          "x": "838.1",
+          "y": "368.717",
+          "area": "0.200698",
+          "sun": "true",
+          "samples": "91",
+          "open": "0.0156506",
+          "closed": "0.0057316",
+          "repeat": "0.00682905"
+        },
+        {
+          "id": "203",
+          "x": "1090.44",
+          "y": "470.32",
+          "area": "10.3155",
+          "sun": "true",
+          "samples": "197",
+          "open": "3.96423",
+          "closed": "0.399492",
+          "repeat": "4.04244"
+        }
+      ]
+    }
+  },
+  "denoiser": 20500,
+  "visibleContrast": 0.01,
+  "pairedFloor": 0.025,
+  "box": [
+    224,
+    16,
+    688,
+    352
+  ],
+  "frames": {
+    "double-173": {
+      "case": "double",
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 32,
+      "scale": 2,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "linear": "e1262fe00355b79f9aa7f34059c4d74142e12715d3ea0a1b0e4a2d4a31a6ee27",
+      "elapsedWithQueue": 476.8
+    },
+    "double-881": {
+      "case": "double",
+      "seed": 881,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 32,
+      "scale": 2,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "linear": "d47edd9f9d7fd18ec6ebdf492ad70171878436aaad8f4517d45eba1de27a4c76",
+      "elapsedWithQueue": 452.93
+    },
+    "double-air-173": {
+      "case": "double-air",
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 32,
+      "scale": 2,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "linear": "9570f6b0ab85c149611da66287690c2b293124a7084ff2063c9e5ad857a12fd1",
+      "elapsedWithQueue": 462.19
+    },
+    "double-air-881": {
+      "case": "double-air",
+      "seed": 881,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 32,
+      "scale": 2,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "linear": "8d43b7b1523a08eff153b05640cbc81b356636b9ba440743b1c3389b5f222c2a",
+      "elapsedWithQueue": 465.33
+    },
+    "tuft-173": {
+      "case": "tuft",
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 128,
+      "scale": 1,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "treatment": "b540f66e17e40b74d7f339a6cf69db743963b9e1424f97e4417c2ac00604fdea",
+      "change": {
+        "pieces": 234,
+        "areaRatio": 1.0000187818865107,
+        "linearRescale": 1.194799239510728,
+        "lengthMM": [
+          0.6127565066484794,
+          0.8265732408153896,
+          1.2863978345092557
+        ],
+        "widthMM": [
+          0.1391883472310342,
+          0.387534324756418,
+          0.7629675410285961
+        ],
+        "projectedPxAt720": 136.26777929547038
+      },
+      "linear": "673f0cb7379658e45611467b3c3950464d4d4c909acd75471001b7623bc4e0d2",
+      "elapsedWithQueue": 543.01
+    },
+    "tuft-881": {
+      "case": "tuft",
+      "seed": 881,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 128,
+      "scale": 1,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "treatment": "b540f66e17e40b74d7f339a6cf69db743963b9e1424f97e4417c2ac00604fdea",
+      "change": {
+        "pieces": 234,
+        "areaRatio": 1.0000187818865107,
+        "linearRescale": 1.194799239510728,
+        "lengthMM": [
+          0.6127565066484794,
+          0.8265732408153896,
+          1.2863978345092557
+        ],
+        "widthMM": [
+          0.1391883472310342,
+          0.387534324756418,
+          0.7629675410285961
+        ],
+        "projectedPxAt720": 136.26777929547038
+      },
+      "linear": "0c0c9dc7e55e5354f3d85ce94c7e0d903613f819696f64b3d2e2fc7cde688e02",
+      "elapsedWithQueue": 583.92
+    },
+    "fibre-173": {
+      "case": "fibre",
+      "seed": 173,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 128,
+      "scale": 1,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "treatment": "b540f66e17e40b74d7f339a6cf69db743963b9e1424f97e4417c2ac00604fdea",
+      "change": {
+        "pieces": 4317,
+        "areaRatio": 0.9999913226391747,
+        "linearRescale": 1.0000840460910865,
+        "lengthMM": [
+          0.38022073698735237,
+          1.0468281412469473,
+          1.6757547664571097
+        ],
+        "widthMM": [
+          0.018415451046865667,
+          0.02002426958043374,
+          0.021934560351596355
+        ],
+        "projectedPxAt720": 136.2640375550917
+      },
+      "linear": "b93377bc4598773a2d406a62d235636dbd9c85a45e9110b42a8665032324bdde",
+      "elapsedWithQueue": 512.86
+    },
+    "fibre-881": {
+      "case": "fibre",
+      "seed": 881,
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "samples": 128,
+      "scale": 1,
+      "box": [
+        224,
+        16,
+        688,
+        352
+      ],
+      "blender": "5.2.6 LTS",
+      "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "runner": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+      "base": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+      "layout": 727,
+      "treatment": "b540f66e17e40b74d7f339a6cf69db743963b9e1424f97e4417c2ac00604fdea",
+      "change": {
+        "pieces": 4317,
+        "areaRatio": 0.9999913226391747,
+        "linearRescale": 1.0000840460910865,
+        "lengthMM": [
+          0.38022073698735237,
+          1.0468281412469473,
+          1.6757547664571097
+        ],
+        "widthMM": [
+          0.018415451046865667,
+          0.02002426958043374,
+          0.021934560351596355
+        ],
+        "projectedPxAt720": 136.2640375550917
+      },
+      "linear": "279ad954175c60b1cdc052bc25ce9b1bdf03a9857c05a2475e268ace0928a1f4",
+      "elapsedWithQueue": 605.7
+    }
+  },
+  "scores": {
+    "native": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 19,
+        "seenOnce": 1,
+        "pairedBoth": 21,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.006732982685750773,
+          0.025735448254742634,
+          0.07937987047993736
+        ],
+        "medianChange": 0.11311843806966206,
+        "medianAbsSeedDelta": 0.003038530498510359,
+        "maxNull": 0.0011415636190369345
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 12,
+        "seenOnce": 0,
+        "pairedBoth": 13,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.007409249330455738,
+          0.03032448979734173,
+          0.07937987047993736
+        ],
+        "medianChange": 0.13479310050867496,
+        "medianAbsSeedDelta": 0.00403000935341289,
+        "maxNull": 0.0011415636190369345
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 7,
+        "seenOnce": 1,
+        "pairedBoth": 8,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.006153696694570269,
+          0.023311282038425973,
+          0.04981246422805427
+        ],
+        "medianChange": 0.0875608990588691,
+        "medianAbsSeedDelta": 0.0025425731831927555,
+        "maxNull": 0.0006207885987246052
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 3,
+        "seenOnce": 3,
+        "pairedBoth": 8,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0011475484713298545,
+          0.0046691594138295964,
+          0.015807767744608126
+        ],
+        "medianChange": 0.024263648988213427,
+        "medianAbsSeedDelta": 0.002308350720049576,
+        "maxNull": 0.0009662239541335226
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 6,
+        "seenOnce": 7,
+        "pairedBoth": 23,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -9.477565461768023e-05,
+          0.0013872717086136697,
+          0.006633181891782726
+        ],
+        "medianChange": 0.006282641302704723,
+        "medianAbsSeedDelta": 0.0009249713901584885,
+        "maxNull": 0.002884733250127362
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0005293062949985028,
+          -2.4922794758006506e-05,
+          0.0004794352609036016
+        ],
+        "medianChange": -7.33835645028158e-10,
+        "medianAbsSeedDelta": 0.0004450827642887964,
+        "maxNull": 0.00225549032142139
+      }
+    },
+    "half": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 7,
+        "seenOnce": 1,
+        "pairedBoth": 22,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0018075242432731395,
+          0.007171679924134872,
+          0.028253287584590184
+        ],
+        "medianChange": 0.11254755779653787,
+        "medianAbsSeedDelta": 0.0009553170278532937,
+        "maxNull": 0.0007362025859825316
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 5,
+        "seenOnce": 1,
+        "pairedBoth": 14,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0018075242432731395,
+          0.008563750361884974,
+          0.028253287584590184
+        ],
+        "medianChange": 0.14024068890251215,
+        "medianAbsSeedDelta": 0.0008663716135444057,
+        "maxNull": 0.0007306764256304402
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 2,
+        "seenOnce": 0,
+        "pairedBoth": 8,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0022401735672973482,
+          0.0062155002727801514,
+          0.0183516231576914
+        ],
+        "medianChange": 0.08694713018536569,
+        "medianAbsSeedDelta": 0.0009553170278532937,
+        "maxNull": 0.0007362025859825316
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 7,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0001823138080551223,
+          0.0016252651950163337,
+          0.004207039221976502
+        ],
+        "medianChange": 0.02243707162300125,
+        "medianAbsSeedDelta": 0.0006445510817307248,
+        "maxNull": 0.0006183599324078304
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 25,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00020974809429647742,
+          0.00043166807072453204,
+          0.002463381128048768
+        ],
+        "medianChange": 0.0062602841255720645,
+        "medianAbsSeedDelta": 0.0003726674040842339,
+        "maxNull": 0.001141397175884538
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00040598337482920284,
+          -1.859457987406709e-05,
+          0.0003712529674301463
+        ],
+        "medianChange": -2.0046719839683647e-10,
+        "medianAbsSeedDelta": 0.00023083108460901416,
+        "maxNull": 0.00107556555097868
+      }
+    },
+    "native-oidn": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 9,
+        "seenOnce": 3,
+        "pairedBoth": 14,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00034577837917753977,
+          0.0059296767467073574,
+          0.07165142837203597
+        ],
+        "medianChange": 0.04184669736353683,
+        "medianAbsSeedDelta": 0.0015998375191018932,
+        "maxNull": 0.00016738222358017932
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 7,
+        "seenOnce": 2,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00034577837917753977,
+          0.011839409210947522,
+          0.07165142837203597
+        ],
+        "medianChange": 0.07191150205256416,
+        "medianAbsSeedDelta": 0.001722046894050859,
+        "maxNull": 0.00016738222358017932
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 2,
+        "seenOnce": 1,
+        "pairedBoth": 4,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.000382916915353869,
+          0.002097684234237503,
+          0.042142703356323245
+        ],
+        "medianChange": 0.02172054548058655,
+        "medianAbsSeedDelta": 0.0013128028171062274,
+        "maxNull": 0.0001616425331228289
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 1,
+        "pairedBoth": 1,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -8.241762800659377e-05,
+          0.00013749054735232805,
+          0.0016979874130423995
+        ],
+        "medianChange": 0.003071054906817139,
+        "medianAbsSeedDelta": 5.3028308699966734e-05,
+        "maxNull": 0.00017684420511781835
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 1,
+        "seenOnce": 4,
+        "pairedBoth": 7,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -8.609299737370393e-05,
+          4.478371949883438e-05,
+          0.0017912811499782581
+        ],
+        "medianChange": 0.0011361080969334563,
+        "medianAbsSeedDelta": 6.758636498361572e-05,
+        "maxNull": 0.0003347059216842977
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -8.24640960676757e-05,
+          3.5279444540721547e-06,
+          8.882831737078529e-05
+        ],
+        "medianChange": 0.00043940592412837487,
+        "medianAbsSeedDelta": 4.117461897632478e-05,
+        "maxNull": 0.00026138488721234084
+      }
+    },
+    "double": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 25,
+        "seenOnce": 1,
+        "pairedBoth": 22,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.022619187676038228,
+          0.08074436190501352,
+          0.21940047040348573
+        ],
+        "medianChange": 0.10748970270294234,
+        "medianAbsSeedDelta": 0.00896794107369936,
+        "maxNull": 0.0024803914616022688
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 15,
+        "seenOnce": 1,
+        "pairedBoth": 13,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.026295674508114354,
+          0.09928988368387748,
+          0.21940047040348573
+        ],
+        "medianChange": 0.12382410402846292,
+        "medianAbsSeedDelta": 0.010798601267672476,
+        "maxNull": 0.0024803914616022688
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 10,
+        "seenOnce": 0,
+        "pairedBoth": 9,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.023348060496943893,
+          0.07352543548993128,
+          0.12396812964452147
+        ],
+        "medianChange": 0.09551566107797793,
+        "medianAbsSeedDelta": 0.007056747443510314,
+        "maxNull": 0.0017583054623206505
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 12,
+        "seenOnce": 4,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.004952876561855786,
+          0.01641642918635769,
+          0.03765871530551174
+        ],
+        "medianChange": 0.015137438741323617,
+        "medianAbsSeedDelta": 0.005367767000183297,
+        "maxNull": 0.004353090180473305
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 29,
+        "seenOnce": 20,
+        "pairedBoth": 25,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00030352644227962295,
+          0.004737548215677902,
+          0.016618423096806514
+        ],
+        "medianChange": 0.006330047612505652,
+        "medianAbsSeedDelta": 0.002883468680741458,
+        "maxNull": 0.005130062708080631
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0008774540558484735,
+          4.338829216804941e-05,
+          0.0010863663250826232
+        ],
+        "medianChange": 0.0,
+        "medianAbsSeedDelta": 0.0010510843160158956,
+        "maxNull": 0.004040426795339136
+      }
+    },
+    "reduced": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 20,
+        "seenOnce": 0,
+        "pairedBoth": 22,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.007673902488315297,
+          0.02870283936319786,
+          0.08369181005628715
+        ],
+        "medianChange": 0.10755939004225659,
+        "medianAbsSeedDelta": 0.002117241212673175,
+        "maxNull": 0.0013792804212907107
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 12,
+        "seenOnce": 0,
+        "pairedBoth": 13,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.007673902488315297,
+          0.03177648981143637,
+          0.08369181005628715
+        ],
+        "medianChange": 0.12518314747288822,
+        "medianAbsSeedDelta": 0.0022687138924278767,
+        "maxNull": 0.0013792804212907107
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 8,
+        "seenOnce": 0,
+        "pairedBoth": 9,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.007871914712738638,
+          0.02838784629960327,
+          0.05236761696055573
+        ],
+        "medianChange": 0.09407336443865207,
+        "medianAbsSeedDelta": 0.002043580978055662,
+        "maxNull": 0.0009683610647702127
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 4,
+        "seenOnce": 2,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0008884672596476762,
+          0.004398604579437378,
+          0.014276873735174299
+        ],
+        "medianChange": 0.014390551940305168,
+        "medianAbsSeedDelta": 0.0016147850275862463,
+        "maxNull": 0.0021850787998706073
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 11,
+        "seenOnce": 1,
+        "pairedBoth": 25,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.000225118423062868,
+          0.0014836079353620216,
+          0.006649404916955839
+        ],
+        "medianChange": 0.006423008121177534,
+        "medianAbsSeedDelta": 0.0010590782134162482,
+        "maxNull": 0.002479824840925941
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0004420183108494504,
+          -9.737468112181943e-06,
+          0.0004323012014997438
+        ],
+        "medianChange": 0.0,
+        "medianAbsSeedDelta": 0.0005392632756261462,
+        "maxNull": 0.0018265781467792942
+      }
+    },
+    "phase10": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 20,
+        "seenOnce": 4,
+        "pairedBoth": 22,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.009505868473170762,
+          0.02535587093537059,
+          0.0926164639728834
+        ],
+        "medianChange": 0.10891396653847765,
+        "medianAbsSeedDelta": 0.0025112259838051924,
+        "maxNull": 0.0016871548359223276
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 12,
+        "seenOnce": 3,
+        "pairedBoth": 13,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.009573280302965994,
+          0.030654202378669296,
+          0.0926164639728834
+        ],
+        "medianChange": 0.12277247214410457,
+        "medianAbsSeedDelta": 0.0028860989429909858,
+        "maxNull": 0.0016871548359223276
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 8,
+        "seenOnce": 1,
+        "pairedBoth": 9,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.009170343491659586,
+          0.02324201636211153,
+          0.05816826028908049
+        ],
+        "medianChange": 0.0962593124406761,
+        "medianAbsSeedDelta": 0.0015863043548610635,
+        "maxNull": 0.0010734345817454936
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 5,
+        "seenOnce": 1,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0007632154499454505,
+          0.004698854596559185,
+          0.013805629215954109
+        ],
+        "medianChange": 0.014254041440726714,
+        "medianAbsSeedDelta": 0.0012492840822571835,
+        "maxNull": 0.0012718512745547583
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 10,
+        "seenOnce": 2,
+        "pairedBoth": 23,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00014520993600476207,
+          0.0014881605240445223,
+          0.0068724585581383885
+        ],
+        "medianChange": 0.006347000075635153,
+        "medianAbsSeedDelta": 0.0010528599402072738,
+        "maxNull": 0.0015557763564999876
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00042402040720820823,
+          1.5717311713695815e-05,
+          0.0005022428398258356
+        ],
+        "medianChange": 0.0,
+        "medianAbsSeedDelta": 0.0005175948853396277,
+        "maxNull": 0.0016221696869423066
+      }
+    },
+    "phase01": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 21,
+        "seenOnce": 0,
+        "pairedBoth": 22,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.006288442369245318,
+          0.028589274191665976,
+          0.08680892171131566
+        ],
+        "medianChange": 0.10622765606697646,
+        "medianAbsSeedDelta": 0.002523019851600224,
+        "maxNull": 0.0012344843784965337
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 13,
+        "seenOnce": 0,
+        "pairedBoth": 13,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.006565303566199677,
+          0.0330103160839317,
+          0.08680892171131566
+        ],
+        "medianChange": 0.12112417910993097,
+        "medianAbsSeedDelta": 0.002523019851600224,
+        "maxNull": 0.0012344843784965337
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 8,
+        "seenOnce": 0,
+        "pairedBoth": 9,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.006378939537061243,
+          0.02563454824306279,
+          0.04562217182190702
+        ],
+        "medianChange": 0.09585282404400643,
+        "medianAbsSeedDelta": 0.0026588342617659454,
+        "maxNull": 0.0010463257396113616
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 4,
+        "seenOnce": 2,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0012125921972040402,
+          0.004016073749151673,
+          0.015743653216541677
+        ],
+        "medianChange": 0.015053579907957457,
+        "medianAbsSeedDelta": 0.0017026717154102703,
+        "maxNull": 0.002207476050866598
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 10,
+        "seenOnce": 2,
+        "pairedBoth": 25,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00018002049905742356,
+          0.0015329238762015656,
+          0.007104946773580695
+        ],
+        "medianChange": 0.006531751933100167,
+        "medianAbsSeedDelta": 0.000992283796834361,
+        "maxNull": 0.00204076411051155
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00047680193546178974,
+          -3.3804380276948945e-05,
+          0.0005449292373323301
+        ],
+        "medianChange": 0.0,
+        "medianAbsSeedDelta": 0.0005136378066866211,
+        "maxNull": 0.001809145530528378
+      }
+    },
+    "phase11": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 21,
+        "seenOnce": 1,
+        "pairedBoth": 22,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.007354956981282546,
+          0.025622389619961623,
+          0.09467051644716591
+        ],
+        "medianChange": 0.10519074362181127,
+        "medianAbsSeedDelta": 0.0026754558474942416,
+        "maxNull": 0.0014589892781057892
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 13,
+        "seenOnce": 1,
+        "pairedBoth": 13,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.008371600229780247,
+          0.029337764370235442,
+          0.09467051644716591
+        ],
+        "medianChange": 0.12244732263744812,
+        "medianAbsSeedDelta": 0.002837392356411882,
+        "maxNull": 0.0014589892781057892
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 8,
+        "seenOnce": 0,
+        "pairedBoth": 9,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.007288590535534396,
+          0.020811511517120688,
+          0.05049328419954782
+        ],
+        "medianChange": 0.09449043055879883,
+        "medianAbsSeedDelta": 0.0024161615602827785,
+        "maxNull": 0.0011697881855430546
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 5,
+        "seenOnce": 1,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0013977353563777396,
+          0.0053180111827197795,
+          0.014683839258440724
+        ],
+        "medianChange": 0.015726474909042013,
+        "medianAbsSeedDelta": 0.0013834815320343807,
+        "maxNull": 0.0015639347952856927
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 10,
+        "seenOnce": 2,
+        "pairedBoth": 24,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -9.630093626793092e-05,
+          0.0015159150542370422,
+          0.007509563622295398
+        ],
+        "medianChange": 0.00637466696387564,
+        "medianAbsSeedDelta": 0.0011397548182649287,
+        "maxNull": 0.0018521503586636338
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00045689593626417976,
+          -1.4775111677812905e-05,
+          0.0004946497500378366
+        ],
+        "medianChange": 0.0,
+        "medianAbsSeedDelta": 0.0005288554686784502,
+        "maxNull": 0.0018346070031587322
+      }
+    },
+    "double-oidn": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 16,
+        "seenOnce": 3,
+        "pairedBoth": 17,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0004667610131952268,
+          0.056684920112787376,
+          0.21767276258706936
+        ],
+        "medianChange": 0.0896863498208579,
+        "medianAbsSeedDelta": 0.008533635253684842,
+        "maxNull": 0.00012610293236903908
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 10,
+        "seenOnce": 2,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0011243425119080597,
+          0.07034874769610036,
+          0.21767276258706936
+        ],
+        "medianChange": 0.12002294789606244,
+        "medianAbsSeedDelta": 0.007960428852972469,
+        "maxNull": 0.00012610293236903908
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 6,
+        "seenOnce": 1,
+        "pairedBoth": 7,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0002742950312220023,
+          0.04455007836854051,
+          0.12425759703319542
+        ],
+        "medianChange": 0.06950808629600796,
+        "medianAbsSeedDelta": 0.009006236907093401,
+        "maxNull": 5.8990314082796313e-05
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 4,
+        "seenOnce": 1,
+        "pairedBoth": 4,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -8.140862533739541e-06,
+          0.00011529906972790284,
+          0.023097934130908045
+        ],
+        "medianChange": 0.00156227372465656,
+        "medianAbsSeedDelta": 6.259187681635203e-05,
+        "maxNull": 0.000123968413051425
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 13,
+        "seenOnce": 4,
+        "pairedBoth": 15,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -1.5317664138662565e-05,
+          7.10506119549841e-05,
+          0.005673546896957626
+        ],
+        "medianChange": 0.0010006391985341936,
+        "medianAbsSeedDelta": 6.680239529629388e-05,
+        "maxNull": 0.00023378208779383305
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -3.802671594734666e-05,
+          -1.361752607996502e-06,
+          3.830169999565984e-05
+        ],
+        "medianChange": 3.726799451687912e-05,
+        "medianAbsSeedDelta": 3.43683968941624e-05,
+        "maxNull": 0.0001512436043733384
+      }
+    },
+    "oidn-before-reduction": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 16,
+        "seenOnce": 0,
+        "pairedBoth": 17,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0004198735037456015,
+          0.02209634533712892,
+          0.08375047912948852
+        ],
+        "medianChange": 0.09061741750687358,
+        "medianAbsSeedDelta": 0.0030547122078869726,
+        "maxNull": 0.00023164635029977038
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 10,
+        "seenOnce": 0,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.000807847817548757,
+          0.02456124977396463,
+          0.08375047912948852
+        ],
+        "medianChange": 0.1194746925462968,
+        "medianAbsSeedDelta": 0.0027120192643434946,
+        "maxNull": 0.00023164635029977038
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 6,
+        "seenOnce": 0,
+        "pairedBoth": 7,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0002584271158744413,
+          0.019052011492134778,
+          0.05332040969080992
+        ],
+        "medianChange": 0.06998368575097993,
+        "medianAbsSeedDelta": 0.003981110456156965,
+        "maxNull": 0.0001375111448549942
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 2,
+        "seenOnce": 2,
+        "pairedBoth": 4,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -7.175391167213874e-05,
+          7.97057634455648e-05,
+          0.010870484523086275
+        ],
+        "medianChange": 0.0014831761321984355,
+        "medianAbsSeedDelta": 8.350314711251441e-05,
+        "maxNull": 0.00016468117385656572
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 7,
+        "seenOnce": 2,
+        "pairedBoth": 15,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -5.398481008501245e-05,
+          6.781159229573441e-05,
+          0.003056763637127915
+        ],
+        "medianChange": 0.0010949526620679523,
+        "medianAbsSeedDelta": 9.360784677667515e-05,
+        "maxNull": 0.00034398307771125493
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -9.17544997899867e-05,
+          -1.3985519797415392e-06,
+          9.021300511920511e-05
+        ],
+        "medianChange": 4.460358010837523e-05,
+        "medianAbsSeedDelta": 4.762292537624372e-05,
+        "maxNull": 0.00024319199081028475
+      }
+    },
+    "oidn-after-reduction": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 5,
+        "seenOnce": 2,
+        "pairedBoth": 9,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00017390399359223864,
+          0.0010803098393357717,
+          0.07417696848393555
+        ],
+        "medianChange": 0.014068368623219418,
+        "medianAbsSeedDelta": 0.0008679358004079207,
+        "maxNull": 0.0002073862356491759
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 4,
+        "seenOnce": 2,
+        "pairedBoth": 7,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00019679536417967734,
+          0.002313428874715531,
+          0.07417696848393555
+        ],
+        "medianChange": 0.02525756653808056,
+        "medianAbsSeedDelta": 0.0014096230667196823,
+        "maxNull": 0.0002073862356491759
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 1,
+        "seenOnce": 0,
+        "pairedBoth": 2,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00017522150250557543,
+          0.0002902329823469855,
+          0.022817530989248873
+        ],
+        "medianChange": 0.006295288608456018,
+        "medianAbsSeedDelta": 0.0001319946579825572,
+        "maxNull": 0.0001807504585412678
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -9.911088407110703e-05,
+          7.53258833609432e-05,
+          0.001879483050180081
+        ],
+        "medianChange": 0.001610748994024469,
+        "medianAbsSeedDelta": 5.6529176311898716e-05,
+        "maxNull": 0.00020650879092180873
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 3,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -6.310831143748093e-05,
+          4.815671163156091e-05,
+          0.0007878573472189164
+        ],
+        "medianChange": 0.0012995438451412905,
+        "medianAbsSeedDelta": 8.068435941969922e-05,
+        "maxNull": 0.00037145784010281756
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00010002139706707541,
+          -6.529935170870339e-07,
+          0.0001143389957585532
+        ],
+        "medianChange": 0.0004238156713079651,
+        "medianAbsSeedDelta": 4.0282871310894086e-05,
+        "maxNull": 0.00023855305689294594
+      }
+    },
+    "tuft": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 23,
+        "seenOnce": 2,
+        "pairedBoth": 26,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.011606745371228515,
+          0.03474187246043378,
+          0.06346260806666451
+        ],
+        "medianChange": 0.15861022154791277,
+        "medianAbsSeedDelta": 0.003420936777015342,
+        "maxNull": 0.0011415636190369345
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 14,
+        "seenOnce": 1,
+        "pairedBoth": 16,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.010634581618780965,
+          0.0369453905629271,
+          0.06346260806666451
+        ],
+        "medianChange": 0.1718523781844415,
+        "medianAbsSeedDelta": 0.0035997149679504667,
+        "maxNull": 0.0011415636190369345
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 9,
+        "seenOnce": 1,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.012421102585541103,
+          0.029553369751469643,
+          0.04496084792029054
+        ],
+        "medianChange": 0.13257065780803098,
+        "medianAbsSeedDelta": 0.0030342798878975185,
+        "maxNull": 0.0006207885987246052
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 8,
+        "seenOnce": 1,
+        "pairedBoth": 11,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0017499617223453597,
+          0.00619049891417413,
+          0.015942662490060766
+        ],
+        "medianChange": 0.03751665763726925,
+        "medianAbsSeedDelta": 0.0018323534478529666,
+        "maxNull": 0.0009662239541335226
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 2,
+        "seenOnce": 7,
+        "pairedBoth": 24,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00014705938857295447,
+          0.0020385490775910236,
+          0.006556787357799493
+        ],
+        "medianChange": 0.009444407140481054,
+        "medianAbsSeedDelta": 0.0011405763953566384,
+        "maxNull": 0.002884733250127362
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0005252852017164466,
+          -3.52772527656487e-05,
+          0.00046753291229469025
+        ],
+        "medianChange": -4.021095803552477e-09,
+        "medianAbsSeedDelta": 0.0004228540037344128,
+        "maxNull": 0.00225549032142139
+      }
+    },
+    "tuft-half": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 13,
+        "seenOnce": 2,
+        "pairedBoth": 26,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.002944426109693995,
+          0.010541888841758742,
+          0.023911952369407574
+        ],
+        "medianChange": 0.16021034940220416,
+        "medianAbsSeedDelta": 0.0010880682714180826,
+        "maxNull": 0.0007362025859825316
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 10,
+        "seenOnce": 1,
+        "pairedBoth": 16,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.002944426109693995,
+          0.011767096256915952,
+          0.023911952369407574
+        ],
+        "medianChange": 0.17390686790756885,
+        "medianAbsSeedDelta": 0.0010849045453904162,
+        "maxNull": 0.0007306764256304402
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 3,
+        "seenOnce": 1,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0034593617753577973,
+          0.008415881248099763,
+          0.015989093926331896
+        ],
+        "medianChange": 0.12978830081764603,
+        "medianAbsSeedDelta": 0.0011787740324615053,
+        "maxNull": 0.0007362025859825316
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0005042973937510959,
+          0.0018643762798875026,
+          0.005156125912566183
+        ],
+        "medianChange": 0.03753161624856293,
+        "medianAbsSeedDelta": 0.0006417527177390399,
+        "maxNull": 0.0006183599324078304
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 23,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -6.250281124349039e-05,
+          0.0005740990453226471,
+          0.002243295347276372
+        ],
+        "medianChange": 0.0093962298276136,
+        "medianAbsSeedDelta": 0.0004145767721135149,
+        "maxNull": 0.001141397175884538
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0003852686133887021,
+          -2.616959489341701e-05,
+          0.0003748980105915406
+        ],
+        "medianChange": -3.2085459671093997e-09,
+        "medianAbsSeedDelta": 0.00022381751103988908,
+        "maxNull": 0.00107556555097868
+      }
+    },
+    "tuft-oidn": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 15,
+        "seenOnce": 1,
+        "pairedBoth": 18,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0016914933711338195,
+          0.016831185554063544,
+          0.05839301460109465
+        ],
+        "medianChange": 0.11145327647496014,
+        "medianAbsSeedDelta": 0.0029403700251728684,
+        "maxNull": 0.00016738222358017932
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 11,
+        "seenOnce": 1,
+        "pairedBoth": 12,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0015412024024997607,
+          0.023312976658463918,
+          0.05839301460109465
+        ],
+        "medianChange": 0.12493345175553114,
+        "medianAbsSeedDelta": 0.0029403700251728684,
+        "maxNull": 0.00016738222358017932
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 4,
+        "seenOnce": 0,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0028146800576531305,
+          0.0051240205196683855,
+          0.03698462449074117
+        ],
+        "medianChange": 0.050529591500479726,
+        "medianAbsSeedDelta": 0.0030323813881997716,
+        "maxNull": 0.0001616425331228289
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 1,
+        "pairedBoth": 3,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -3.2229300211325355e-05,
+          0.00018233638502416485,
+          0.003439496998552784
+        ],
+        "medianChange": 0.005045789202349264,
+        "medianAbsSeedDelta": 0.0001174377721236998,
+        "maxNull": 0.00017684420511781835
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 2,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -6.421149060313342e-05,
+          6.444969811032829e-05,
+          0.0016009582230262329
+        ],
+        "medianChange": 0.001393241479247808,
+        "medianAbsSeedDelta": 8.423586238551304e-05,
+        "maxNull": 0.0003347059216842977
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -8.927541364758083e-05,
+          3.6844000943147756e-06,
+          9.716521932969583e-05
+        ],
+        "medianChange": 0.0005315084283356638,
+        "medianAbsSeedDelta": 4.272496093460625e-05,
+        "maxNull": 0.00026138488721234084
+      }
+    },
+    "fibre": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 3,
+        "seenOnce": 0,
+        "pairedBoth": 18,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.001252171465428773,
+          0.0031983342212780017,
+          0.01137463436088731
+        ],
+        "medianChange": 0.05986069879850839,
+        "medianAbsSeedDelta": 0.001606646624509333,
+        "maxNull": 0.0011415636190369345
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 2,
+        "seenOnce": 0,
+        "pairedBoth": 12,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.001647162552026983,
+          0.0031604615289283437,
+          0.01137463436088731
+        ],
+        "medianChange": 0.07511755929668432,
+        "medianAbsSeedDelta": 0.0013994280929057867,
+        "maxNull": 0.0011415636190369345
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 1,
+        "seenOnce": 0,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0010427967786660903,
+          0.003375941713483344,
+          0.007072118308790882
+        ],
+        "medianChange": 0.046003181640338134,
+        "medianAbsSeedDelta": 0.0018529599488032226,
+        "maxNull": 0.0006207885987246052
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 5,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00015559486754714025,
+          0.0006793765693203914,
+          0.003180681654196057
+        ],
+        "medianChange": 0.005842743482999478,
+        "medianAbsSeedDelta": 0.0008721113480785439,
+        "maxNull": 0.0009662239541335226
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 5,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00039375751347499576,
+          0.0002338420231159454,
+          0.0010910963117371272
+        ],
+        "medianChange": 0.003268395995398172,
+        "medianAbsSeedDelta": 0.0005666442177326145,
+        "maxNull": 0.002884733250127362
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0004645747537865703,
+          -1.4509179816931533e-05,
+          0.0004787898750890949
+        ],
+        "medianChange": -8.48062328695498e-10,
+        "medianAbsSeedDelta": 0.0004638275682308044,
+        "maxNull": 0.00225549032142139
+      }
+    },
+    "fibre-half": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 3,
+        "seenOnce": 1,
+        "pairedBoth": 18,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0007960499343532229,
+          0.0028882613028344004,
+          0.011070844354911853
+        ],
+        "medianChange": 0.05030405839998275,
+        "medianAbsSeedDelta": 0.0006481489428760263,
+        "maxNull": 0.0007362025859825316
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 2,
+        "seenOnce": 1,
+        "pairedBoth": 12,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0007960499343532229,
+          0.0035393254057709675,
+          0.011070844354911853
+        ],
+        "medianChange": 0.06785618393309414,
+        "medianAbsSeedDelta": 0.00033581541378494614,
+        "maxNull": 0.0007306764256304402
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 1,
+        "seenOnce": 0,
+        "pairedBoth": 6,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.0008385577679988244,
+          0.002519918115429654,
+          0.0049342607504840015
+        ],
+        "medianChange": 0.038848544457089164,
+        "medianAbsSeedDelta": 0.0009019873627389651,
+        "maxNull": 0.0007362025859825316
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 3,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00026167285681140233,
+          0.00044047715880761906,
+          0.002593817689719625
+        ],
+        "medianChange": 0.009606521820556373,
+        "medianAbsSeedDelta": 0.0005214755520421381,
+        "maxNull": 0.0006183599324078304
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 5,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.0002529931639135329,
+          0.00020099612552730432,
+          0.0008483695865173137
+        ],
+        "medianChange": 0.003237911778874704,
+        "medianAbsSeedDelta": 0.0002588023697790145,
+        "maxNull": 0.001141397175884538
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -0.00040039989586425616,
+          -4.519417347412539e-05,
+          0.00034596669386679607
+        ],
+        "medianChange": -4.7286972393312254e-09,
+        "medianAbsSeedDelta": 0.00023445569785871955,
+        "maxNull": 0.00107556555097868
+      }
+    },
+    "fibre-oidn": {
+      "direct": {
+        "n": 26,
+        "seenBoth": 3,
+        "seenOnce": 0,
+        "pairedBoth": 14,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          9.175396738797731e-05,
+          0.0016479943066428976,
+          0.011651301548605456
+        ],
+        "medianChange": 0.033150845789862785,
+        "medianAbsSeedDelta": 0.0005966850927007833,
+        "maxNull": 0.00016738222358017932
+      },
+      "full": {
+        "n": 16,
+        "seenBoth": 2,
+        "seenOnce": 0,
+        "pairedBoth": 10,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          0.00013309295423463144,
+          0.002396904111758178,
+          0.011651301548605456
+        ],
+        "medianChange": 0.049536097568646076,
+        "medianAbsSeedDelta": 0.0005263969383191318,
+        "maxNull": 0.00016738222358017932
+      },
+      "partial": {
+        "n": 10,
+        "seenBoth": 1,
+        "seenOnce": 0,
+        "pairedBoth": 4,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          5.618019388002108e-05,
+          0.001085334867875288,
+          0.004249944083049621
+        ],
+        "medianChange": 0.02325649485411123,
+        "medianAbsSeedDelta": 0.0006941197328695047,
+        "maxNull": 0.0001616425331228289
+      },
+      "rim": {
+        "n": 21,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 1,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -7.299940030909818e-05,
+          4.7105440838126397e-05,
+          0.00041931441859559965
+        ],
+        "medianChange": 0.0028146929201670196,
+        "medianAbsSeedDelta": 8.358464388631259e-05,
+        "maxNull": 0.00017684420511781835
+      },
+      "shadow": {
+        "n": 186,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 3,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -7.399559396892817e-05,
+          1.0580466968530193e-05,
+          0.00021006563199840733
+        ],
+        "medianChange": 0.0011114220974268313,
+        "medianAbsSeedDelta": 4.0167445506470714e-05,
+        "maxNull": 0.0003347059216842977
+      },
+      "blank": {
+        "n": 283,
+        "seenBoth": 0,
+        "seenOnce": 0,
+        "pairedBoth": 0,
+        "noLintAny": 0,
+        "noLintBoth": 0,
+        "contrastP10_50_90": [
+          -8.213376877017558e-05,
+          5.546793571231234e-07,
+          8.38221066173484e-05
+        ],
+        "medianChange": 0.000636151863448323,
+        "medianAbsSeedDelta": 3.09537968023587e-05,
+        "maxNull": 0.00026138488721234084
+      }
+    }
+  },
+  "grain": {
+    "native": {
+      "1": {
+        "mean": 9.593728441480879e-05,
+        "p999": 0.01931923237811145,
+        "sharedRMS": 0.0024798568528700687,
+        "max": 0.23993243592083452
+      },
+      "4": {
+        "mean": 9.809643353183259e-05,
+        "p999": 0.011175805170039884,
+        "sharedRMS": 0.0011307274389544004,
+        "max": 0.05407692107050461
+      },
+      "12": {
+        "mean": 9.603194380672238e-05,
+        "p999": 0.004846022961133547,
+        "sharedRMS": 0.00040761098479783446,
+        "max": 0.005990519494064694
+      },
+      "24": {
+        "mean": 9.024990785500415e-05,
+        "p999": 0.0014504177454421026,
+        "sharedRMS": 0.00020611966599286987,
+        "max": 0.0015098469859446012
+      }
+    },
+    "native-oidn": {
+      "1": {
+        "mean": 0.000126179246720758,
+        "p999": 0.008995928939976448,
+        "sharedRMS": 0.0020909343089317587,
+        "max": 0.24077238047644495
+      },
+      "4": {
+        "mean": 0.00012892775280634063,
+        "p999": 0.01115532627901164,
+        "sharedRMS": 0.001042835931688738,
+        "max": 0.05454114186997613
+      },
+      "12": {
+        "mean": 0.00012817541707803187,
+        "p999": 0.005032774418482933,
+        "sharedRMS": 0.00039935478567839814,
+        "max": 0.006049766261367929
+      },
+      "24": {
+        "mean": 0.00012398794047201452,
+        "p999": 0.0014803837864777788,
+        "sharedRMS": 0.00021509790088449147,
+        "max": 0.0015318148437514537
+      }
+    },
+    "reduced": {
+      "1": {
+        "mean": 9.697476001555354e-05,
+        "p999": 0.020029190917412905,
+        "sharedRMS": 0.00276158758532446,
+        "max": 0.2712502998024225
+      },
+      "4": {
+        "mean": 9.938240253287794e-05,
+        "p999": 0.012460453237682573,
+        "sharedRMS": 0.0011302148435540968,
+        "max": 0.052636819756315525
+      },
+      "12": {
+        "mean": 9.686052002757614e-05,
+        "p999": 0.00484358401592051,
+        "sharedRMS": 0.0004112237500920463,
+        "max": 0.005896467623365566
+      },
+      "24": {
+        "mean": 9.012673321495286e-05,
+        "p999": 0.0014216828790048956,
+        "sharedRMS": 0.00020203224765681955,
+        "max": 0.0014830075029085763
+      }
+    },
+    "oidn-before-reduction": {
+      "1": {
+        "mean": 8.95792396367597e-05,
+        "p999": 0.014304730374075855,
+        "sharedRMS": 0.0026486114001165705,
+        "max": 0.29264574134424326
+      },
+      "4": {
+        "mean": 9.164206596257149e-05,
+        "p999": 0.012822500222834002,
+        "sharedRMS": 0.0011212578372233708,
+        "max": 0.05396635758903866
+      },
+      "12": {
+        "mean": 8.868553141309308e-05,
+        "p999": 0.004983548337809165,
+        "sharedRMS": 0.0004207999207300758,
+        "max": 0.006053928575260862
+      },
+      "24": {
+        "mean": 8.19278485976943e-05,
+        "p999": 0.0014584680805025116,
+        "sharedRMS": 0.00020705098829533334,
+        "max": 0.0015220549252311076
+      }
+    },
+    "oidn-after-reduction": {
+      "1": {
+        "mean": 0.00011029089237804639,
+        "p999": 0.005919762225672832,
+        "sharedRMS": 0.0021522875149585724,
+        "max": 0.2657692974947393
+      },
+      "4": {
+        "mean": 0.00011251756785251227,
+        "p999": 0.011717399007100384,
+        "sharedRMS": 0.0009921549047617196,
+        "max": 0.05174348029332178
+      },
+      "12": {
+        "mean": 0.00011027465425315658,
+        "p999": 0.004918068668197341,
+        "sharedRMS": 0.00038089774996357735,
+        "max": 0.005813385084622132
+      },
+      "24": {
+        "mean": 0.00010539160436418471,
+        "p999": 0.0014390379922206596,
+        "sharedRMS": 0.00019791185893817156,
+        "max": 0.0014833965340486231
+      }
+    },
+    "tuft": {
+      "1": {
+        "mean": 9.938421014525989e-05,
+        "p999": 0.022378068446485412,
+        "sharedRMS": 0.002240720535612202,
+        "max": 0.1527280905723572
+      },
+      "4": {
+        "mean": 0.00010159433921374402,
+        "p999": 0.012131647532448553,
+        "sharedRMS": 0.0009262545484318856,
+        "max": 0.03225932927337199
+      },
+      "12": {
+        "mean": 9.954605683294643e-05,
+        "p999": 0.003011021315750464,
+        "sharedRMS": 0.0003262330170423009,
+        "max": 0.003593396341855704
+      },
+      "24": {
+        "mean": 9.369237083859834e-05,
+        "p999": 0.000996190886189002,
+        "sharedRMS": 0.00017378321330704323,
+        "max": 0.0010054222264829957
+      }
+    },
+    "tuft-oidn": {
+      "1": {
+        "mean": 0.00012935589448720064,
+        "p999": 0.010278330636531984,
+        "sharedRMS": 0.001607215591398189,
+        "max": 0.14734293602444232
+      },
+      "4": {
+        "mean": 0.00013213220843731808,
+        "p999": 0.010735259943797086,
+        "sharedRMS": 0.0007601712690076418,
+        "max": 0.0305565801939214
+      },
+      "12": {
+        "mean": 0.00013134359101358252,
+        "p999": 0.003059305278639172,
+        "sharedRMS": 0.00030240792290546183,
+        "max": 0.0034296266898991433
+      },
+      "24": {
+        "mean": 0.000127331960104428,
+        "p999": 0.0010849492113978155,
+        "sharedRMS": 0.00018150768860119386,
+        "max": 0.0011070707577904816
+      }
+    },
+    "fibre": {
+      "1": {
+        "mean": 9.779534786678473e-05,
+        "p999": 0.01595582097314485,
+        "sharedRMS": 0.0009257930141790829,
+        "max": 0.047029581714980305
+      },
+      "4": {
+        "mean": 9.995810304651842e-05,
+        "p999": 0.008786584407639889,
+        "sharedRMS": 0.0006662370681344592,
+        "max": 0.022294289070996454
+      },
+      "12": {
+        "mean": 9.623743116665623e-05,
+        "p999": 0.0033230538469172684,
+        "sharedRMS": 0.0003206044003060729,
+        "max": 0.0034312378122134963
+      },
+      "24": {
+        "mean": 9.27952762402114e-05,
+        "p999": 0.001023245647344278,
+        "sharedRMS": 0.0001807921925656972,
+        "max": 0.0010348343912246847
+      }
+    },
+    "fibre-oidn": {
+      "1": {
+        "mean": 0.00013636324811072787,
+        "p999": 0.01273615155040133,
+        "sharedRMS": 0.0008114992512327474,
+        "max": 0.039006266012974085
+      },
+      "4": {
+        "mean": 0.00013906826800509013,
+        "p999": 0.008510353770816399,
+        "sharedRMS": 0.0006295138004104075,
+        "max": 0.02183236580606317
+      },
+      "12": {
+        "mean": 0.00013716586323092562,
+        "p999": 0.003498210409827256,
+        "sharedRMS": 0.0003288505193284236,
+        "max": 0.0037505587031424507
+      },
+      "24": {
+        "mean": 0.00013389852673459976,
+        "p999": 0.0011190091128437073,
+        "sharedRMS": 0.0002053537112032925,
+        "max": 0.0011272894908347453
+      }
+    }
+  },
+  "source": {
+    "resolution.py": "e456ca089043bb7eae099a3f7c38c80c4209fdc4878614ebd974d09a4e10ea0f",
+    "transition.py": "17692895d452c415978519f42c8e49fab4714c4203583e3225cbd4d92dc08343",
+    "treatment.py": "b540f66e17e40b74d7f339a6cf69db743963b9e1424f97e4417c2ac00604fdea",
+    "denoise.py": "ad3725b8e82831c8e1e80f6794c2a0c2a77d13cd7ed551608e80f30d759d2ec0"
+  }
+}

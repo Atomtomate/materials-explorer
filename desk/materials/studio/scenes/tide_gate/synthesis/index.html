@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Seven matched experiments trace light through the Tide Gate, from marine haze to a bright fibre inside the hoist.">
+  <title>Light at the Tide Gate · Field notes</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../../../fonts.css">
+  <link rel="stylesheet" href="fieldnotes.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
+  <script defer src="observations.js"></script>
+  <script defer src="sites.js"></script>
+  <script defer src="fieldnotes.js"></script>
+</head>
+<body>
+  <header id="mx-context" role="group">
+    <a data-mx-link="harbourBook" href="../index.html#study=air">Notebook</a>
+  </header>
+  <div class="field-notes">
+  <header>
+    <div class="mast">
+      <svg viewBox="0 0 42 42" width="42" height="42" aria-hidden="true" fill="none" stroke="currentColor">
+        <circle cx="21" cy="21" r="17"/>
+        <path d="M21 0v42M0 21h42M9 33 33 9M9 9l24 24"/>
+        <path d="m21 0 3 18 18 3-18 3-3 18-3-18-18-3 18-3z" fill="currentColor" stroke="none"/>
+      </svg>
+      <div>
+        <div class="folio">Field notes</div>
+        <h1>Light at the Tide Gate</h1>
+      </div>
+    </div>
+    <div class="links">
+      <a id="experiment" href="../index.html#study=air">Open experiment <span aria-hidden="true">→</span></a>
+      <button id="print" type="button">Print all seven</button>
+    </div>
+  </header>
+  <nav id="topics" aria-label="Studies"></nav>
+  <main>
+    <div id="announcer" class="sr" aria-live="polite"></div>
+    <noscript>These comparisons use a local script. <a href="README.md">Open the written conclusions.</a></noscript>
+  </main>
+  <footer>
+    <p>These are rendered experiments. Each pair has its own measurement scale.</p>
+    <div class="links">
+      <a href="README.md">Conclusions</a>
+      <a href="HARBOUR.md">Harbour trials</a>
+      <a href="../LEDGER.md">Decisions</a>
+      <a href="AGENT-GUIDE.md">Agent guide</a>
+    </div>
+  </footer>
+  </div>
+  <dialog id="plateOverlay" aria-labelledby="compareTitle">
+    <div class="dialogHead">
+      <h2 id="compareTitle">Compare plates</h2>
+      <button type="button" id="close">Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div id="comparison">
+      <img id="imageB" alt="">
+      <img id="imageA" alt="">
+      <i aria-hidden="true"></i>
+      <input id="reveal" type="range" min="0" max="100" step="1" value="50" aria-label="Portion of plate A revealed">
+    </div>
+    <div class="legend">
+      <button id="onlyA" type="button"></button>
+      <button id="half" type="button">Half &amp; half</button>
+      <button id="onlyB" type="button"></button>
+    </div>
+    <p id="slideCue">Drag across the image or use the arrow keys to move the dividing line.</p>
+  </dialog>
+</body>
+</html>

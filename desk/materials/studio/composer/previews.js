@@ -37,6 +37,35 @@
    ".work/rub-color.png": "128aaa19989685866aa6fc5d84ca511b4f48c4add6ee9a4fe2d127ad80f6f21a"
   }
  },
+ "defaults": {
+  "scene.lighting": "window",
+  "scene.yawDeg": 0,
+  "scene.view": "cabinet",
+  "frame.wood": "table",
+  "backing.hide": "forest",
+  "backing.roughness": 0.58,
+  "materials.hardware.alloy": "brass",
+  "materials.hardware.wear": 0.5,
+  "materials.hardware.roughness": 0.225,
+  "handles.left.alloy": null,
+  "handles.left.wear": null,
+  "handles.left.roughness": null,
+  "handles.left.angleDeg": 0,
+  "handles.right.alloy": null,
+  "handles.right.wear": null,
+  "handles.right.roughness": null,
+  "handles.right.angleDeg": 0,
+  "plaque.alloy": "brass",
+  "plaque.wear": 0.5,
+  "plaque.roughness": 0.31,
+  "plaque.label": "Music",
+  "dial.alloy": "brass",
+  "dial.label": "Halden Row",
+  "ornaments.alloy": "brass",
+  "ornaments.enamel": "teal",
+  "ornaments.jewel": "ruby",
+  "ornaments.relief": "raised"
+ },
  "plates": [
   {
    "changes": {},

@@ -9,19 +9,27 @@ const path=require('node:path');
 const sharp=require('node:module').createRequire(require.resolve('../../composer/package.json'))('sharp');
 const scene=path.resolve(__dirname,'..');
 const [mode,label,...extra]=process.argv.slice(2);
-assert(!extra.length&&(!mode||(['--proof','--process'].includes(mode)&&label)),
-  'Pass no arguments, --proof NAME or --process NAME');
-const {screens:folder,picture:read}=require('./pictures.cjs').review(label);
+assert(!extra.length&&(!mode||(mode==='--observatory'&&!label)||(['--proof','--process','--shade'].includes(mode)&&label)),
+  'Choose --observatory, --proof NAME, --process NAME or --shade NAME');
+const {screens:folder,picture:read,edition}=require('./pictures.cjs').review(label,
+  mode==='--observatory'?'observatory':'atelier');
+const shadowView=mode==='--shade',latest=edition==='observatory';
+if(shadowView)assert(latest,'Choose a chamber with paired exposures');
 const processView=mode==='--process';
 const observations=[['0615-off','First light','06:15'],['0000-on','Midnight','00:00']];
-const rows=[
+const rows=shadowView?[
+  ['physical','I','The Blender render','The two occlusion fields are active'],
+  ['no-occlusion','II','Without ambient occlusion','Same shadows, reflections and brushwork, without the extra shading'],
+  [edition,'III','With ambient occlusion','The same finish with both fields restored']
+]:[
   ['paintings','I','The original paintings','The room that inspired the study'],
   processView?['physical','II','Light and materials','The Cycles render before brushwork']:
+    latest?['atelier','II','The previous room','The earlier 3D study in the same light']:
     ['frames','II','The first model','The first lighting study in 3D'],
-  ['atelier','III','The new room','Cycles lighting and brushwork guided by the surfaces']
+  [edition,'III','The new room','Cycles lighting and brushwork guided by the surfaces']
 ];
 function picture(set,[id,title,hour]){
-  const {filename:p}=read(processView&&set==='atelier'?'print':set,id);
+  const {filename:p}=read(processView&&set===edition?'print':set,id);
   return `<figure><img alt="${title}" src="${file(p)}">
     <figcaption><time>${hour}</time>${title}</figcaption></figure>`;
 }
@@ -54,7 +62,7 @@ ${rows.map(([set,n,title,desc])=>`<section><div><small>${n}</small><h2>${title}<
 </html>`;
 async function run(){
   fs.mkdirSync(folder,{recursive:true});
-  const proof=path.join(folder,processView?'compare-brush.html':'compare-room.html');
+  const proof=path.join(folder,shadowView?'compare-occlusion.html':processView?'compare-brush.html':'compare-room.html');
   fs.writeFileSync(proof,markup);
   const browser=await launch();
   try{
@@ -66,8 +74,8 @@ async function run(){
       [...document.images].every(img=>img.naturalWidth>=1664)&&document.documentElement.scrollWidth===2180);
     assert(ok,'Missing image or clipped comparison');
     const capture=await page.screenshot({fullPage:true});
-    const result=await sharp(capture).webp({quality:96,effort:5,smartSubsample:true}).toFile(path.join(folder,processView?'Cycles and brushwork.webp':'Painting and model.webp'));
-    await sharp(capture).resize(1080).png().toFile(path.join(folder,processView?'brush-review.png':'comparison-review.png'));
+    const result=await sharp(capture).webp({quality:96,effort:5,smartSubsample:true}).toFile(path.join(folder,shadowView?'The two ray fields.webp':processView?'Cycles and brushwork.webp':'Painting and model.webp'));
+    await sharp(capture).resize(1080).png().toFile(path.join(folder,shadowView?'occlusion-review.png':processView?'brush-review.png':'comparison-review.png'));
     console.log('Six complete pictures.',result.width,result.height,result.size);
   }finally{await browser.close();}
 }

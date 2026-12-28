@@ -1,0 +1,98 @@
+{
+  "id": "fluids",
+  "ready": true,
+  "status": "verified",
+  "title": "Twin sights at the Tide Gate",
+  "control": "Public control removes only both liquids’ bulk absorption. Indices, menisci, bubbles and glass are retained.",
+  "field": "Public field restores the dyes. The opal pilot, twin rear light strips and ruby backing share tidePilot. The optional curved cartridge and slotted sleeve remain separate.",
+  "held": "Matched dawn dye pair holds geometry, camera, sky, lamp and exposure. Separate hatch-3/code host pairs hold the work lamp and integrated source output fixed within each mood and view.",
+  "result": "In the original dawn crop, the pilot raises oil Y from .025 to .286 and aqua Y from .029 to .288. The separate 45° chart gives 22.58 and 18.68 mm edge shifts. On the frozen host the arc passes 54/54 tick checks at the 1600 px estimate, up from 21/54.",
+  "limits": "Reference indices, authored colours, static menisci and bubbles. The public flat strips miss the oblique sight line. The arc still loses fine ticks in the left 1024 px estimate. Host crops omit the distant harbour.",
+  "next": "Use candidate.py for general reading. CARTRIDGE.md covers nine matched host pairs. DEPTH.md tests a 45% sleeve for rounder glass at night. Check it in daylight and from the right before wider adoption.",
+  "plates": [
+    {
+      "file": "plates/control.webp",
+      "label": "Same levels · dyes removed"
+    },
+    {
+      "file": "plates/field.webp",
+      "label": "Amber and aqua · dawn"
+    },
+    {
+      "file": "plates/off.webp",
+      "label": "Pilot off · same dawn"
+    },
+    {
+      "file": "plates/day.webp",
+      "label": "Day · switch held on"
+    },
+    {
+      "file": "plates/night.webp",
+      "label": "Night · pilot on"
+    },
+    {
+      "file": "plates/angle.webp",
+      "label": "Dawn · angled view"
+    },
+    {
+      "file": "plates/flat.webp",
+      "label": "Both menisci flattened"
+    },
+    {
+      "file": "plates/solid.webp",
+      "label": "Air pockets removed"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://tsapps.nist.gov/srmext/certificates/archives/1922.pdf",
+      "title": "NIST SRM 1922, Table 1",
+      "use": "Reference mineral oil, 589.3 nm and 20 °C. Proxy for hydraulic oil."
+    },
+    {
+      "title": "OIML R 142, Annex 4, Table 4",
+      "url": "https://www.oiml.org/en/files/pdf_r/r142-e08.pdf/%40%40download/file/R142-e08.pdf",
+      "use": "Water at zero sucrose, 589 nm and 20 °C, rounded to 1.33299."
+    },
+    {
+      "url": "https://www.schott.com/-/media/project/onex/products/d/duran-glass-tubing/downloads/datasheet/schott-tubing-datasheet-duran-english.pdf",
+      "title": "SCHOTT DURAN tubing",
+      "use": "Nominal tube index at 587.6 nm."
+    },
+    {
+      "url": "https://www.wika.com/en-nl/lgi.WIKA",
+      "title": "WIKA LGI",
+      "use": "Illuminating the phase boundary."
+    },
+    {
+      "url": "https://us.shop.schott.com/advanced-optics/en/Matt-Filter-Plates/RG630/c/glass-RG630",
+      "title": "SCHOTT RG630",
+      "use": "Filter index and spectral reference. No direct mapping to RGB."
+    },
+    {
+      "url": "https://www.edmundoptics.com/knowledge-center/frequently-asked-questions/optics/windows-and-diffusers/what-is-the-difference-between-ground-glass-and-opal-glass-diffusers/",
+      "title": "Edmund Optics on opal and ground glass",
+      "use": "Surface frost and a white diffuser play different roles."
+    },
+    {
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission",
+      "title": "PBRT, Specular Reflection and Transmission",
+      "use": "Fresnel and Snell checks."
+    },
+    {
+      "url": "https://www.wika.com/media/Brochures-and-flyers/Products_Services/br_level_measurement_en_us.pdf",
+      "title": "WIKA level measurement, p. 4",
+      "use": "Rear illumination for transparent indicators."
+    },
+    {
+      "title": "Lopez et al., Sensors, Table 5",
+      "url": "https://www.mdpi.com/1424-8220/18/7/2015",
+      "use": "Fresh lubricant measured in a 1 mm cuvette. Separate path-length extrapolation in LIQUIDS.md."
+    },
+    {
+      "title": "Prahl, methylene blue in water",
+      "url": "https://omlc.org/spectra/mb/mb-water.html",
+      "use": "Measured 10 µM spectrum used for the separate 36 mm reference calculation."
+    }
+  ]
+}

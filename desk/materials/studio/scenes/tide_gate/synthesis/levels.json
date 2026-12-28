@@ -1,0 +1,290 @@
+{
+  "native": {
+    "exr": "da8c255d86a7a0049465e7b6f293334642fdcea8caeb2bccc5959f92c94d4904",
+    "webp": "75a3a88a4beb7236438850745eb820e86eb2855d47ebcadec3d79be54fc85403",
+    "oil": {
+      "x": 110,
+      "projectedY": 76.885,
+      "raw": {
+        "middle": {
+          "split": 76,
+          "score": 0.5204596
+        },
+        "includingCaps": {
+          "split": 44,
+          "score": 0.7948486
+        },
+        "guarded": {
+          "split": 76,
+          "score": 0.5204596
+        },
+        "guardedRange": [
+          76,
+          76
+        ],
+        "smallest": 76,
+        "largest": 76,
+        "variants": 15
+      },
+      "displayCodes": {
+        "middle": {
+          "split": 76,
+          "score": 0.2210745
+        },
+        "includingCaps": {
+          "split": 44,
+          "score": 0.4570229
+        },
+        "guarded": {
+          "split": 76,
+          "score": 0.2210745
+        },
+        "guardedRange": [
+          76,
+          76
+        ],
+        "smallest": 76,
+        "largest": 76,
+        "variants": 15
+      }
+    },
+    "aqua": {
+      "x": 67,
+      "projectedY": 108.419,
+      "raw": {
+        "middle": {
+          "split": 108,
+          "score": 0.5443291
+        },
+        "includingCaps": {
+          "split": 60,
+          "score": 0.8115339
+        },
+        "guarded": {
+          "split": 108,
+          "score": 0.5443291
+        },
+        "guardedRange": [
+          108,
+          108
+        ],
+        "smallest": 108,
+        "largest": 108,
+        "variants": 15
+      },
+      "displayCodes": {
+        "middle": {
+          "split": 62,
+          "score": 0.2038411
+        },
+        "includingCaps": {
+          "split": 33,
+          "score": 0.5304733
+        },
+        "guarded": {
+          "split": 108,
+          "score": 0.193873
+        },
+        "guardedRange": [
+          108,
+          108
+        ],
+        "smallest": 62,
+        "largest": 108,
+        "variants": 15
+      }
+    }
+  },
+  "native-day": {
+    "exr": "909677a7da8a4408e406412707fca22cc0aacbb95a0bc0d24442072655d96105",
+    "webp": "f6b0bc873c691e4ae99908c4a277d915da3992344c2c43bdc6bc5fda114aafda",
+    "oil": {
+      "x": 110,
+      "projectedY": 76.885,
+      "raw": {
+        "middle": {
+          "split": 76,
+          "score": 0.4568651
+        },
+        "includingCaps": {
+          "split": 149,
+          "score": 0.7602243
+        },
+        "guarded": {
+          "split": 76,
+          "score": 0.4568651
+        },
+        "guardedRange": [
+          76,
+          76
+        ],
+        "smallest": 76,
+        "largest": 76,
+        "variants": 15
+      },
+      "displayCodes": {
+        "middle": {
+          "split": 76,
+          "score": 0.3361349
+        },
+        "includingCaps": {
+          "split": 149,
+          "score": 0.5741162
+        },
+        "guarded": {
+          "split": 76,
+          "score": 0.3361349
+        },
+        "guardedRange": [
+          76,
+          76
+        ],
+        "smallest": 76,
+        "largest": 76,
+        "variants": 15
+      }
+    },
+    "aqua": {
+      "x": 67,
+      "projectedY": 108.419,
+      "raw": {
+        "middle": {
+          "split": 108,
+          "score": 0.3209599
+        },
+        "includingCaps": {
+          "split": 32,
+          "score": 0.8732707
+        },
+        "guarded": {
+          "split": 108,
+          "score": 0.3209599
+        },
+        "guardedRange": [
+          107,
+          108
+        ],
+        "smallest": 107,
+        "largest": 108,
+        "variants": 15
+      },
+      "displayCodes": {
+        "middle": {
+          "split": 108,
+          "score": 0.2637842
+        },
+        "includingCaps": {
+          "split": 150,
+          "score": 0.5723282
+        },
+        "guarded": {
+          "split": 108,
+          "score": 0.2637842
+        },
+        "guardedRange": [
+          108,
+          108
+        ],
+        "smallest": 108,
+        "largest": 108,
+        "variants": 15
+      }
+    }
+  },
+  "native-night": {
+    "exr": "34ae6ee2fc3c6c18d6e99a132a45c72061e53ea11084d83f42c2c027680b43f5",
+    "webp": "6649d9dd3ba3546b52bce6dd45fcb5736a78d73ef2e1a1f00c73f9935f0d27f6",
+    "oil": {
+      "x": 110,
+      "projectedY": 76.885,
+      "raw": {
+        "middle": {
+          "split": 76,
+          "score": 0.524485
+        },
+        "includingCaps": {
+          "split": 43,
+          "score": 0.9473186
+        },
+        "guarded": {
+          "split": 76,
+          "score": 0.524485
+        },
+        "guardedRange": [
+          76,
+          76
+        ],
+        "smallest": 76,
+        "largest": 76,
+        "variants": 15
+      },
+      "displayCodes": {
+        "middle": {
+          "split": 76,
+          "score": 0.2398617
+        },
+        "includingCaps": {
+          "split": 43,
+          "score": 0.8085201
+        },
+        "guarded": {
+          "split": 76,
+          "score": 0.2398617
+        },
+        "guardedRange": [
+          76,
+          76
+        ],
+        "smallest": 76,
+        "largest": 76,
+        "variants": 15
+      }
+    },
+    "aqua": {
+      "x": 67,
+      "projectedY": 108.419,
+      "raw": {
+        "middle": {
+          "split": 108,
+          "score": 0.5608637
+        },
+        "includingCaps": {
+          "split": 59,
+          "score": 0.955736
+        },
+        "guarded": {
+          "split": 108,
+          "score": 0.5608637
+        },
+        "guardedRange": [
+          108,
+          108
+        ],
+        "smallest": 108,
+        "largest": 108,
+        "variants": 15
+      },
+      "displayCodes": {
+        "middle": {
+          "split": 62,
+          "score": 0.2579504
+        },
+        "includingCaps": {
+          "split": 59,
+          "score": 0.8147287
+        },
+        "guarded": {
+          "split": 108,
+          "score": 0.2198308
+        },
+        "guardedRange": [
+          108,
+          108
+        ],
+        "smallest": 62,
+        "largest": 108,
+        "variants": 15
+      }
+    }
+  }
+}

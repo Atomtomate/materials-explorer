@@ -9,6 +9,9 @@
   <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-sans.css">
   <link rel="stylesheet" href="../../../../assets/fonts/ibm-plex-mono.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
   <script defer src="engine.js"></script>
   <script defer src="references.js"></script>
   <script defer src="app.js"></script>
@@ -37,17 +40,12 @@
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
   <symbol id="i-model" viewBox="0 0 24 24"><path d="M5 3h7v5H5Zm3 5v11h5m-5-6h5m0-3h7v5h-7Zm0 7h7v5h-7Z"/></symbol>
 </defs></svg>
-<header>
-  <div class="shell head">
-    <a class="brand" href="../index.html" title="Return to Materials studio"><svg aria-hidden="true"><use href="#seal"/></svg>Nocturne</a>
-    <span class="subbrand">Pattern study</span>
-    <a class="instrument" href="../library/index.html">Instrument editor<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    <nav aria-label="Resources">
-      <button id="shelf"><svg><use href="#i-gallery"/></svg>Recipes</button>
-      <button id="inspect"><svg><use href="#i-model"/></svg>Model</button>
-      <button id="spec" class="accent"><svg><use href="#i-code"/></svg>JSON</button>
-    </nav>
-  </div>
+<header id="mx-context" role="group">
+  <nav class="mx-tools" aria-label="Resources">
+    <button id="shelf"><svg><use href="#i-gallery"/></svg>Recipes</button>
+    <button id="inspect"><svg><use href="#i-model"/></svg>Model</button>
+    <button id="spec" class="accent"><svg><use href="#i-code"/></svg>JSON</button>
+  </nav>
 </header>
 <main class="shell">
   <div class="titlebar">

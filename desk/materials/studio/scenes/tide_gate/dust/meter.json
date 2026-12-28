@@ -1,0 +1,311 @@
+{
+  "width": 720,
+  "height": 405,
+  "samples": 128,
+  "blender": "5.2.6 LTS",
+  "device": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "module": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+  "runner": "064e28f849d49eb6a6d810dd22ad8dfd5bc5e368be64981d4f1d462a70b298fb",
+  "sun": {
+    "azimuth": 25,
+    "elevation": 8.2,
+    "energy": 4.8,
+    "diameter": 0.65,
+    "rgb": [
+      1,
+      0.68,
+      0.385
+    ]
+  },
+  "sky": [
+    0.17,
+    0.3,
+    0.56
+  ],
+  "sigma": 0.35,
+  "g": 0.5,
+  "builds": [
+    {
+      "meta": {
+        "state": "field",
+        "mood": "dawn",
+        "motes": 234,
+        "layoutSeed": 727,
+        "scatterPerMetre": 0.35,
+        "anisotropy": 0.5,
+        "shutter": "open",
+        "emitters": 0,
+        "objects": 27
+      },
+      "geometry": "5aee837cad373b50d620d10129017286ec8366d8bef3d6aea7a07b18728bf199",
+      "maxRadius": 0.4770000042020587,
+      "z": [
+        0.8050000071525574,
+        1.1970000267028809
+      ]
+    },
+    {
+      "meta": {
+        "state": "control",
+        "mood": "day",
+        "motes": 0,
+        "layoutSeed": 727,
+        "scatterPerMetre": 0,
+        "anisotropy": 0.5,
+        "shutter": "open",
+        "emitters": 0,
+        "objects": 27
+      },
+      "geometry": "5aee837cad373b50d620d10129017286ec8366d8bef3d6aea7a07b18728bf199",
+      "maxRadius": 0.4770000042020587,
+      "z": [
+        0.8050000071525574,
+        1.1970000267028809
+      ]
+    },
+    {
+      "meta": {
+        "state": "field",
+        "mood": "night",
+        "motes": 234,
+        "layoutSeed": 727,
+        "scatterPerMetre": 0.35,
+        "anisotropy": 0.5,
+        "shutter": "open",
+        "emitters": 0,
+        "objects": 27
+      },
+      "geometry": "5aee837cad373b50d620d10129017286ec8366d8bef3d6aea7a07b18728bf199",
+      "maxRadius": 0.4770000042020587,
+      "z": [
+        0.8050000071525574,
+        1.1970000267028809
+      ]
+    }
+  ],
+  "strips": [
+    [
+      289.25933361053467,
+      276.7044858634472
+    ],
+    [
+      520.7095527648926,
+      196.47415459156036
+    ]
+  ],
+  "Y": {
+    "shaft": {
+      "control": 0.0005889738321295484,
+      "field": 0.016587537152678713,
+      "closed": 0.0015747064905339268,
+      "air": 0.016483055573316037,
+      "closed-air": 0.0015496338688339001,
+      "closed-clear": 0.0005869206346776732,
+      "repeat": 0.016615802686796986,
+      "repeat-air": 0.016495146079338757,
+      "pixels": 4176,
+      "netOpen": 0.015894081741186488,
+      "netShut": 0.000962713234156227,
+      "interaction": 0.014931368507030262
+    },
+    "above": {
+      "control": 0.0006409916550217071,
+      "field": 0.0018013326992332274,
+      "closed": 0.0016028644802094055,
+      "air": 0.0017692479862879973,
+      "closed-air": 0.0015737177966543702,
+      "closed-clear": 0.0006386028747252734,
+      "repeat": 0.00176824447642207,
+      "repeat-air": 0.0017397751943168892,
+      "pixels": 4176,
+      "netOpen": 0.0011282563312662902,
+      "netShut": 0.0009351149219290968,
+      "interaction": 0.00019314140933719345
+    }
+  },
+  "disks": {
+    "threshold": 0.025,
+    "blankP99": 0.002768780313964469,
+    "blankTests": 222,
+    "allVisible": 233,
+    "direct": {
+      "n": 26,
+      "medianOpen": 0.1030412351064384,
+      "medianShut": 0.005305258130509173,
+      "medianRepeat": 0.11764001901906448,
+      "medianAbsoluteSeedDelta": 0.015675139718013816,
+      "both": 21,
+      "bothThenBelow": 18,
+      "onlyOne": 4,
+      "shut": 3
+    },
+    "isolated": {
+      "n": 19,
+      "medianOpen": 0.08784252487448976,
+      "medianShut": 0.005467418553310564,
+      "medianRepeat": 0.09219000352495349,
+      "medianAbsoluteSeedDelta": 0.01660359150203876,
+      "both": 16,
+      "bothThenBelow": 14,
+      "onlyOne": 3,
+      "shut": 2
+    },
+    "thresholdCheck": [
+      {
+        "limit": 0.0125,
+        "both": 26
+      },
+      {
+        "limit": 0.025,
+        "both": 21
+      },
+      {
+        "limit": 0.05,
+        "both": 19
+      }
+    ],
+    "large": {
+      "n": 12,
+      "medianOpen": 0.1903187618140131,
+      "medianShut": 0.00791214349954971,
+      "medianRepeat": 0.1875241278253088,
+      "medianAbsoluteSeedDelta": 0.017577093624416784,
+      "both": 12,
+      "bothThenBelow": 9,
+      "onlyOne": 0,
+      "shut": 3
+    },
+    "small": {
+      "n": 14,
+      "medianOpen": 0.05141283014412039,
+      "medianShut": 0.0038447274057834867,
+      "medianRepeat": 0.06412860961132684,
+      "medianAbsoluteSeedDelta": 0.011823656552669122,
+      "both": 9,
+      "bothThenBelow": 9,
+      "onlyOne": 4,
+      "shut": 0
+    },
+    "shadow": {
+      "n": 186,
+      "medianOpen": 0.007050240192655477,
+      "medianShut": 0.0076483064333631775,
+      "medianRepeat": 0.006095339333893208,
+      "medianAbsoluteSeedDelta": 0.004219242684321951,
+      "both": 23,
+      "bothThenBelow": 0,
+      "onlyOne": 13,
+      "shut": 36
+    }
+  },
+  "meter": "6b403673145c6bb3bc621ec78f3018fcea9dc7fa29057de5e208c882da1e7016",
+  "survey": "7e6acf762a724b5b6b5519ea0a2ecc94aad7b9ccc80c6cb46a7e4e07c16b07fb",
+  "lengthsMM": [
+    0.3801887821201452,
+    0.6918098544536057,
+    1.6756139954644012
+  ],
+  "widthsMM": [
+    0.08679188521500304,
+    0.32567267510943254,
+    0.9765050394319575
+  ],
+  "lengthsAt1920": [
+    0.15813264092196513,
+    0.35495645164455386,
+    1.0207824401237093
+  ],
+  "centreRays": {
+    "visible": 233,
+    "sun": 26,
+    "shut": 0,
+    "day": 0,
+    "all": 234
+  },
+  "frames": {
+    "control": {
+      "seed": 173,
+      "shut": false,
+      "motes": 0,
+      "sigma": 0,
+      "plate": "b18400fd8f007e11b5ccb40af15eda8f69166c97aca08de5d5cc80c0c75fcf9c",
+      "linear": "d7092876be54fd30627b0565f0a7d617a6e305c1b725844f889bceafa3a8b215",
+      "elapsedWithQueue": 367.2
+    },
+    "field": {
+      "seed": 173,
+      "shut": false,
+      "motes": 234,
+      "sigma": 0.35,
+      "plate": "77295f18d5734efed32a6b7783a467e107c8819f0daa5222fd96faf4c464575c",
+      "linear": "f9f65a4b0bbf5c18f68e4cb7dc63382aba159c55d83930921671dea7392fb845",
+      "elapsedWithQueue": 416.34
+    },
+    "closed": {
+      "seed": 173,
+      "shut": true,
+      "motes": 234,
+      "sigma": 0.35,
+      "plate": "42794ff02d308e2bc4438ade1074e3de0c8117acb9162f1e7a3d1f24be6e3ab0",
+      "linear": "bb77bf13513be7bb9d4d9e93a1a615c58646db02e657bf549c808571aa680fa8",
+      "elapsedWithQueue": 453.5
+    },
+    "air": {
+      "seed": 173,
+      "shut": false,
+      "motes": 0,
+      "sigma": 0.35,
+      "plate": "ae2a07c620ed392c0213730ef4a85af392d932779502fbe328b7775bf7161ef7",
+      "linear": "687c623bbd0f0aa47c04cd372735464b36c32fc3fd85467cef4d038e2669aec4",
+      "elapsedWithQueue": 375.17
+    },
+    "closed-air": {
+      "seed": 173,
+      "shut": true,
+      "motes": 0,
+      "sigma": 0.35,
+      "plate": "c31268c9d4385139cc3b7482f7495939bbecb72b748b1f495f667020b1dc6d1e",
+      "linear": "b4b88a6891e4f8be8fbbd340a415161400d7619914e3dcc09d4539e45a39c7bc",
+      "elapsedWithQueue": 230.0
+    },
+    "closed-clear": {
+      "seed": 173,
+      "shut": true,
+      "motes": 0,
+      "sigma": 0,
+      "plate": "a70c807d85a12915a2f5bb21ba7e7624fa7040751375e9a16354ce624ace1fbe",
+      "linear": "633426e73f2c91e15fffa401254f4a7d7462850fc7ac05524d67b75d4601457c",
+      "elapsedWithQueue": 341.25
+    },
+    "repeat": {
+      "seed": 881,
+      "shut": false,
+      "motes": 234,
+      "sigma": 0.35,
+      "plate": "dc42ccc4cbac979bfd459ff271cfc22b5efde80ef194960c30f914439e7c2f4c",
+      "linear": "bb7dbaf77f71cde61e5980c8a3b1c8c4da58b64c3176aa77498938e0f59bc03f",
+      "elapsedWithQueue": 307.32
+    },
+    "repeat-air": {
+      "seed": 881,
+      "shut": false,
+      "motes": 0,
+      "sigma": 0.35,
+      "plate": "34c814648957e3eb7be382fb35f1adcd01558e05dc42f292e627233b883d858d",
+      "linear": "08b2924e286bfbb90c49576063ba91a7c0dfc662eb6c1d0072f060914c7112f2",
+      "elapsedWithQueue": 378.26
+    },
+    "drum": {
+      "seed": 173,
+      "shut": false,
+      "motes": 234,
+      "sigma": 0.35,
+      "plate": "d55d09579a2551b5c9873e7277e41a9b359e0a333856e91994bd8e77a1bae6c3",
+      "linear": "b4266050e717cfd065d911ee40d21b02d76c79e8851427b3abadc61bfea9a08f",
+      "elapsedWithQueue": 455.75
+    }
+  }
+}

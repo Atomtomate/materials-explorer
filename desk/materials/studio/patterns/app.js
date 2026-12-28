@@ -147,6 +147,8 @@
   $('image').onload=()=>{$('missing').hidden=true};
   function draw(){
     const resolved=K.resolve(current);
+    // Keep an edited dial reopenable after a detour through another study.
+    if(past.length || future.length) window.history.replaceState(null,'',resolved.href);
     $('undo').disabled=!past.length;
     $('redo').disabled=!future.length;
     if($('image').getAttribute('src')!==resolved.plate)$('image').src=resolved.plate;
@@ -266,7 +268,7 @@
         const home=document.createElement('a');
         home.href='index.html';home.textContent='Open the default dial';
         document.querySelector('main').replaceChildren(bad,home);
-        document.querySelector('nav').hidden=true;
+        document.querySelector('nav.mx-tools').hidden=true;
         return;
       }
     }

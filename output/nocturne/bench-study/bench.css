@@ -5,7 +5,8 @@
   color:var(--ink);background:var(--base);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;
   scroll-padding:16px
 }
-body{margin:auto;width:min(92%,1456px)}
+body{margin:0}
+body>main,body>footer{margin-inline:auto;width:min(92%,1456px)}
 h1,h2,h3,p,figure,dl,dd{margin:0}
 a,button,summary{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;text-underline-offset:.25em}
 button{border:0;background:transparent;padding:0}
@@ -98,11 +99,11 @@ dialog::backdrop{background:#050a0aee}
 #large{display:block;width:100%;height:auto;max-height:calc(97dvh - 128px);object-fit:contain}
 #close{padding:4px;color:var(--gold)}
 @media(max-width:980px){
-  body{width:94%}.toolbar{gap:10px}.group button,#detail{padding-inline:10px;font-size:14px}.intro>p{width:49%}
+  body>main,body>footer{width:94%}.toolbar{gap:10px}.group button,#detail{padding-inline:10px;font-size:14px}.intro>p{width:49%}
   figcaption .extra{display:none}.analysis,.rebuild{gap:22px}.note{font-size:15px}
 }
 @media(max-width:760px){
-  body{width:92%}.intro>p{width:100%;max-width:60ch}.intro{gap:10px}
+  body>main,body>footer{width:92%}.intro>p{width:100%;max-width:60ch}.intro{gap:10px}
   .pair,.analysis,.rebuild{grid-template-columns:minmax(0,1fr)}.pair{gap:20px}
   .toolbar>.group:first-child{width:100%;flex-wrap:nowrap}.toolbar>.group:first-child button{flex:1;padding-inline:4px;line-height:1.2}
   .toolbar{margin-bottom:12px}.group button{min-height:38px}#detail{min-height:46px;padding:5px 9px;gap:6px}

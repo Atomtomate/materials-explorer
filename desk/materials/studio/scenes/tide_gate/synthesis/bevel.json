@@ -1,0 +1,4378 @@
+{
+  "day": {
+    "photos": {
+      "base": "76a9831e41d05bd6b957d6f9873171fdc3060647dd3e6c2bb2ad384d8a79844b",
+      "cobalt": "4d976a9aad3a520dadd5dd6cdc67eaf826bc21e27228cef12d6492a58af7689e",
+      "pale": "7e8b5d3a514b16420e43804f5a8f021050c8385b6a8cf383e717fee0587fa3d3"
+    },
+    "native": {
+      "base": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 86,
+        "any": 79,
+        "all": 38,
+        "edge": 0.058859565251011096,
+        "centre": 0.06126452419863365
+      },
+      "cobalt": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 41,
+        "any": 38,
+        "all": 5,
+        "edge": 0.07018628415064028,
+        "centre": 0.07343710859537456
+      },
+      "pale": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 70,
+        "any": 69,
+        "all": 32,
+        "edge": 0.06807637777663418,
+        "centre": 0.07364314658501436
+      }
+    },
+    "half": [
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 39,
+          "any": 28,
+          "all": 18,
+          "edge": 0.07168649899114433,
+          "centre": 0.07739560233223539
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 38,
+          "any": 27,
+          "all": 13,
+          "edge": 0.05763393159493469,
+          "centre": 0.06569247922151449
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 17,
+          "any": 13,
+          "all": 7,
+          "edge": 0.08661891345483315,
+          "centre": 0.09780006434392939
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 39,
+          "any": 28,
+          "all": 17,
+          "edge": 0.06658872312090422,
+          "centre": 0.07362723448899038
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 26,
+          "any": 21,
+          "all": 6,
+          "edge": 0.05394937077178864,
+          "centre": 0.06258578982542522
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 20,
+          "any": 16,
+          "all": 6,
+          "edge": 0.08602398741927501,
+          "centre": 0.09500743831676067
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 28,
+          "any": 22,
+          "all": 14,
+          "edge": 0.0745765682320892,
+          "centre": 0.08023144234288188
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 36,
+          "any": 26,
+          "all": 13,
+          "edge": 0.05874957292095024,
+          "centre": 0.06892937528065676
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 9,
+          "any": 9,
+          "all": 3,
+          "edge": 0.08693004564689186,
+          "centre": 0.0939765476417738
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 32,
+          "any": 25,
+          "all": 17,
+          "edge": 0.06821389275606496,
+          "centre": 0.06949561959224476
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 28,
+          "any": 24,
+          "all": 6,
+          "edge": 0.061352058084014775,
+          "centre": 0.06801400342432094
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 11,
+          "any": 10,
+          "all": 4,
+          "edge": 0.08375156618543043,
+          "centre": 0.08588211171298837
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 40,
+          "any": 29,
+          "all": 20,
+          "edge": 0.07286165366843318,
+          "centre": 0.08006774023293332
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 40,
+          "any": 30,
+          "all": 12,
+          "edge": 0.056275035186844326,
+          "centre": 0.06446843825905789
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 16,
+          "any": 13,
+          "all": 6,
+          "edge": 0.09160527906915787,
+          "centre": 0.0993774092963658
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 40,
+          "any": 29,
+          "all": 18,
+          "edge": 0.06840247227378878,
+          "centre": 0.07303549205573001
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 39,
+          "any": 32,
+          "all": 8,
+          "edge": 0.05328241706020068,
+          "centre": 0.06018086773086431
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 21,
+          "any": 17,
+          "all": 7,
+          "edge": 0.087922261928407,
+          "centre": 0.09598626478782298
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 26,
+          "any": 21,
+          "all": 14,
+          "edge": 0.07514063604673457,
+          "centre": 0.08068518526364757
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 32,
+          "any": 24,
+          "all": 11,
+          "edge": 0.05766411023166905,
+          "centre": 0.0682043077294612
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 7,
+          "any": 7,
+          "all": 2,
+          "edge": 0.08739555126017085,
+          "centre": 0.09422017922352138
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 31,
+          "any": 25,
+          "all": 16,
+          "edge": 0.06995362952399885,
+          "centre": 0.0706169961205971
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 34,
+          "any": 29,
+          "all": 7,
+          "edge": 0.05881704814582083,
+          "centre": 0.06644428045011477
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 11,
+          "any": 10,
+          "all": 5,
+          "edge": 0.08509124361598021,
+          "centre": 0.08865263465159828
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 29,
+          "any": 22,
+          "all": 11,
+          "edge": 0.06988688519800346,
+          "centre": 0.07097575628557962
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 13,
+          "any": 11,
+          "all": 2,
+          "edge": 0.06795322930346416,
+          "centre": 0.07202849101456144
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 14,
+          "any": 13,
+          "all": 5,
+          "edge": 0.08471606329197329,
+          "centre": 0.08057787541139873
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 28,
+          "any": 23,
+          "all": 10,
+          "edge": 0.06639228348414107,
+          "centre": 0.07030000550652844
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 14,
+          "any": 13,
+          "all": 1,
+          "edge": 0.06536303525328062,
+          "centre": 0.07132773687034186
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 14,
+          "any": 13,
+          "all": 4,
+          "edge": 0.08101021022662504,
+          "centre": 0.08421972619899587
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 29,
+          "any": 23,
+          "all": 11,
+          "edge": 0.0713415751063079,
+          "centre": 0.0745765682320892
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 18,
+          "any": 14,
+          "all": 4,
+          "edge": 0.06946123239490105,
+          "centre": 0.07688470565158209
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 17,
+          "any": 16,
+          "all": 5,
+          "edge": 0.08422441031865495,
+          "centre": 0.0860108216799509
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 31,
+          "any": 23,
+          "all": 14,
+          "edge": 0.06722390002797711,
+          "centre": 0.06761482882345997
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 18,
+          "any": 17,
+          "all": 2,
+          "edge": 0.06348011811030067,
+          "centre": 0.07152065252619341
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 13,
+          "any": 13,
+          "all": 3,
+          "edge": 0.08086710567042064,
+          "centre": 0.08299985299943223
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 30,
+          "any": 23,
+          "all": 13,
+          "edge": 0.06969255323976749,
+          "centre": 0.06969255323976749
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 14,
+          "any": 13,
+          "all": 1,
+          "edge": 0.06703065857944059,
+          "centre": 0.07118427611460558
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 16,
+          "any": 15,
+          "all": 5,
+          "edge": 0.08302681984134214,
+          "centre": 0.07834164063065002
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 29,
+          "any": 24,
+          "all": 11,
+          "edge": 0.06577706830384927,
+          "centre": 0.06801913440144897
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 24,
+          "any": 22,
+          "all": 3,
+          "edge": 0.0643316863257018,
+          "centre": 0.06825650985691986
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 18,
+          "any": 17,
+          "all": 6,
+          "edge": 0.08107736012281658,
+          "centre": 0.0815735378834623
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 30,
+          "any": 25,
+          "all": 11,
+          "edge": 0.0710304435734432,
+          "centre": 0.07481826331792649
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 17,
+          "any": 14,
+          "all": 3,
+          "edge": 0.0680098250640699,
+          "centre": 0.07472533951042075
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 18,
+          "any": 17,
+          "all": 4,
+          "edge": 0.08163900439036463,
+          "centre": 0.0844342518859173
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 31,
+          "any": 24,
+          "all": 13,
+          "edge": 0.06638870740717892,
+          "centre": 0.0683587650058491
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 26,
+          "any": 24,
+          "all": 3,
+          "edge": 0.06136574056335516,
+          "centre": 0.06865438135505295
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 15,
+          "any": 15,
+          "all": 5,
+          "edge": 0.07989988510075952,
+          "centre": 0.08163490327556898
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 25,
+          "any": 22,
+          "all": 4,
+          "edge": 0.0669696883845785,
+          "centre": 0.06915456722813156
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 17,
+          "any": 16,
+          "all": 1,
+          "edge": 0.0697236986307998,
+          "centre": 0.07541122513975401
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 24,
+          "any": 23,
+          "all": 5,
+          "edge": 0.07307853038485858,
+          "centre": 0.07458113435771643
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 25,
+          "any": 23,
+          "all": 5,
+          "edge": 0.06639228348414107,
+          "centre": 0.07081130352790116
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 12,
+          "any": 12,
+          "all": 0,
+          "edge": 0.07133349242552933,
+          "centre": 0.07163393262824805
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 20,
+          "any": 20,
+          "all": 3,
+          "edge": 0.076142036534417,
+          "centre": 0.08094394854150787
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 31,
+          "any": 28,
+          "all": 4,
+          "edge": 0.06399520614739398,
+          "centre": 0.06405430223501841
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 14,
+          "any": 13,
+          "all": 2,
+          "edge": 0.07093796768514968,
+          "centre": 0.07392216157953867
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 32,
+          "any": 30,
+          "all": 4,
+          "edge": 0.06955655628006079,
+          "centre": 0.07637101135418634
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 31,
+          "any": 27,
+          "all": 6,
+          "edge": 0.06246228298193916,
+          "centre": 0.06514623803139451
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 14,
+          "any": 14,
+          "all": 0,
+          "edge": 0.07086878208503394,
+          "centre": 0.0752204634795631
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 33,
+          "any": 32,
+          "all": 5,
+          "edge": 0.07130540450383246,
+          "centre": 0.0720744786006745
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 32,
+          "any": 28,
+          "all": 8,
+          "edge": 0.06365950570813056,
+          "centre": 0.06910001283417679
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 17,
+          "any": 15,
+          "all": 1,
+          "edge": 0.0690569855099544,
+          "centre": 0.07406155224672328
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 29,
+          "any": 28,
+          "all": 6,
+          "edge": 0.06965076922234546,
+          "centre": 0.07377334004211483
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 28,
+          "any": 26,
+          "all": 5,
+          "edge": 0.06345893454400084,
+          "centre": 0.06742414392430107
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 13,
+          "any": 13,
+          "all": 1,
+          "edge": 0.07126861022713417,
+          "centre": 0.07243881104675075
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 24,
+          "any": 24,
+          "all": 5,
+          "edge": 0.07320891033297855,
+          "centre": 0.0788761820897606
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 33,
+          "any": 30,
+          "all": 5,
+          "edge": 0.061356919523325615,
+          "centre": 0.06195261199271652
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 13,
+          "any": 12,
+          "all": 1,
+          "edge": 0.07210298445039842,
+          "centre": 0.07385701700982435
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 31,
+          "any": 29,
+          "all": 2,
+          "edge": 0.0676967287398056,
+          "centre": 0.07347876856611371
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 38,
+          "any": 33,
+          "all": 7,
+          "edge": 0.06101645801093975,
+          "centre": 0.06366696514520873
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 12,
+          "any": 11,
+          "all": 0,
+          "edge": 0.07176324373950614,
+          "centre": 0.0746468415246853
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 38,
+          "any": 37,
+          "all": 7,
+          "edge": 0.06826621161598638,
+          "centre": 0.06995630451534003
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 22,
+          "any": 22,
+          "all": 1,
+          "edge": 0.06832295669270266,
+          "centre": 0.07579613311082427
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 13,
+          "any": 13,
+          "all": 3,
+          "edge": 0.06675325340696622,
+          "centre": 0.06804070632708015
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 19,
+          "any": 19,
+          "all": 2,
+          "edge": 0.07307853038485858,
+          "centre": 0.08001416194685168
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 20,
+          "any": 20,
+          "all": 4,
+          "edge": 0.06973428114792173,
+          "centre": 0.07973756664146249
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 16,
+          "any": 16,
+          "all": 1,
+          "edge": 0.06986461874726424,
+          "centre": 0.06986461874726424
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 19,
+          "any": 19,
+          "all": 4,
+          "edge": 0.0814663368170318,
+          "centre": 0.08736935959545565
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 24,
+          "any": 21,
+          "all": 3,
+          "edge": 0.05972392624941004,
+          "centre": 0.06566097507624766
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 14,
+          "any": 14,
+          "all": 1,
+          "edge": 0.07093796768514968,
+          "centre": 0.07392216157953867
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 25,
+          "any": 22,
+          "all": 2,
+          "edge": 0.06422302936573529,
+          "centre": 0.07699523870545222
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 21,
+          "any": 20,
+          "all": 3,
+          "edge": 0.06363202029456216,
+          "centre": 0.06738894522354899
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 11,
+          "any": 11,
+          "all": 0,
+          "edge": 0.06883398959360856,
+          "centre": 0.07146948942970245
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 28,
+          "any": 27,
+          "all": 5,
+          "edge": 0.07181535772428178,
+          "centre": 0.07597173347267194
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 26,
+          "any": 25,
+          "all": 4,
+          "edge": 0.0641790458960075,
+          "centre": 0.07103778472152542
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 16,
+          "any": 15,
+          "all": 4,
+          "edge": 0.06705599078490122,
+          "centre": 0.0671235993986127
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 25,
+          "any": 25,
+          "all": 3,
+          "edge": 0.06965076922234546,
+          "centre": 0.07762680291183745
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 25,
+          "any": 25,
+          "all": 4,
+          "edge": 0.06550577572719267,
+          "centre": 0.07434154335012866
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 15,
+          "any": 15,
+          "all": 1,
+          "edge": 0.06830064596356555,
+          "centre": 0.07040319408861678
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 24,
+          "any": 24,
+          "all": 5,
+          "edge": 0.07554882405573125,
+          "centre": 0.08143782785190413
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 27,
+          "any": 24,
+          "all": 3,
+          "edge": 0.05934400333762731,
+          "centre": 0.0631056411040807
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 14,
+          "any": 14,
+          "all": 1,
+          "edge": 0.07213648590414141,
+          "centre": 0.07718604223159965
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 25,
+          "any": 21,
+          "all": 1,
+          "edge": 0.06106116804061327,
+          "centre": 0.07357328895024148
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 28,
+          "any": 26,
+          "all": 4,
+          "edge": 0.062139474157563684,
+          "centre": 0.06370246766688875
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 10,
+          "any": 9,
+          "all": 0,
+          "edge": 0.06905683012490951,
+          "centre": 0.07176324373950614
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 34,
+          "any": 33,
+          "all": 6,
+          "edge": 0.06995630451534003,
+          "centre": 0.07055074071144435
+        }
+      }
+    ]
+  },
+  "day2": {
+    "photos": {
+      "base": "dbe42671afa9ed9fd24df2efd4a0dca9370fad31abb29f202e2e5ce072e9b255",
+      "cobalt": "c7ce3118ae7d5a7922f3af3d5977b35ea7490970b69e870030a37c9a9ea45985",
+      "pale": "921b99941e20130e11f0f7f53e3a40d6d63c278634a366e0903588ea37122d80"
+    },
+    "native": {
+      "base": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 92,
+        "any": 88,
+        "all": 41,
+        "edge": 0.061756573916730964,
+        "centre": 0.06607267588828254
+      },
+      "cobalt": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 46,
+        "any": 44,
+        "all": 4,
+        "edge": 0.06870321066417663,
+        "centre": 0.07462294628380037
+      },
+      "pale": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 72,
+        "any": 70,
+        "all": 36,
+        "edge": 0.07388067064383959,
+        "centre": 0.07697744038714005
+      }
+    },
+    "half": [
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 31,
+          "any": 25,
+          "all": 15,
+          "edge": 0.075884274304015,
+          "centre": 0.08052523020221197
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 50,
+          "any": 36,
+          "all": 15,
+          "edge": 0.05588498172766246,
+          "centre": 0.06262698057322516
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 14,
+          "any": 12,
+          "all": 6,
+          "edge": 0.09249678213785549,
+          "centre": 0.09835477214203947
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 43,
+          "any": 34,
+          "all": 22,
+          "edge": 0.07311826721322279,
+          "centre": 0.07894462108133038
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 41,
+          "any": 29,
+          "all": 13,
+          "edge": 0.05400117450125084,
+          "centre": 0.061955792414421576
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 16,
+          "any": 13,
+          "all": 6,
+          "edge": 0.0909607287915634,
+          "centre": 0.10066577454752362
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 29,
+          "any": 23,
+          "all": 16,
+          "edge": 0.07631535286764245,
+          "centre": 0.08279988008958176
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 43,
+          "any": 34,
+          "all": 13,
+          "edge": 0.05643028229653998,
+          "centre": 0.06595351723005283
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 8,
+          "any": 8,
+          "all": 2,
+          "edge": 0.09466528228983367,
+          "centre": 0.10276549307460026
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 27,
+          "any": 21,
+          "all": 15,
+          "edge": 0.07334577308183658,
+          "centre": 0.0796328262810271
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 33,
+          "any": 26,
+          "all": 14,
+          "edge": 0.059223204525976576,
+          "centre": 0.06642245860866118
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 7,
+          "any": 6,
+          "all": 1,
+          "edge": 0.09396218895261461,
+          "centre": 0.0963347837398121
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 34,
+          "any": 28,
+          "all": 18,
+          "edge": 0.07743794461132122,
+          "centre": 0.08051082522121711
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 56,
+          "any": 39,
+          "all": 18,
+          "edge": 0.054066238843138444,
+          "centre": 0.06100854652295585
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 13,
+          "any": 11,
+          "all": 5,
+          "edge": 0.09455107886063438,
+          "centre": 0.10126283532537451
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 39,
+          "any": 32,
+          "all": 20,
+          "edge": 0.07432150572921557,
+          "centre": 0.08003202761681133
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 44,
+          "any": 31,
+          "all": 14,
+          "edge": 0.051502397911170464,
+          "centre": 0.06064943294932401
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 17,
+          "any": 14,
+          "all": 7,
+          "edge": 0.09480548129316163,
+          "centre": 0.1024542134460274
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 29,
+          "any": 24,
+          "all": 16,
+          "edge": 0.07879736441547473,
+          "centre": 0.08301836250278662
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 48,
+          "any": 39,
+          "all": 14,
+          "edge": 0.054861546901254235,
+          "centre": 0.06467138098796
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 7,
+          "any": 7,
+          "all": 2,
+          "edge": 0.0968853108457423,
+          "centre": 0.10474105801741278
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 27,
+          "any": 21,
+          "all": 15,
+          "edge": 0.07452204083676076,
+          "centre": 0.08082815090670686
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 39,
+          "any": 32,
+          "all": 14,
+          "edge": 0.05714670825089303,
+          "centre": 0.06458589221072765
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 9,
+          "any": 8,
+          "all": 3,
+          "edge": 0.09451514340190664,
+          "centre": 0.09668423200570253
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 28,
+          "any": 23,
+          "all": 12,
+          "edge": 0.0733256801911167,
+          "centre": 0.07104751766522589
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 20,
+          "any": 16,
+          "all": 4,
+          "edge": 0.06371027419065525,
+          "centre": 0.06774062770866893
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 19,
+          "any": 18,
+          "all": 7,
+          "edge": 0.08673028064154277,
+          "centre": 0.08777940828350685
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 34,
+          "any": 29,
+          "all": 17,
+          "edge": 0.06910236218300171,
+          "centre": 0.0693988955933163
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 13,
+          "any": 12,
+          "all": 2,
+          "edge": 0.06404716536766897,
+          "centre": 0.07034841092180413
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 13,
+          "any": 12,
+          "all": 7,
+          "edge": 0.08715959093754,
+          "centre": 0.08817667440995942
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 28,
+          "any": 22,
+          "all": 13,
+          "edge": 0.07370338744306967,
+          "centre": 0.07569975355181478
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 27,
+          "any": 22,
+          "all": 8,
+          "edge": 0.06789964980863339,
+          "centre": 0.07135837846002029
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 13,
+          "any": 13,
+          "all": 4,
+          "edge": 0.08588810365655077,
+          "centre": 0.08936543488586428
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 25,
+          "any": 19,
+          "all": 12,
+          "edge": 0.06793814546898602,
+          "centre": 0.07072088052952122
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 19,
+          "any": 15,
+          "all": 7,
+          "edge": 0.06453691488069771,
+          "centre": 0.07046844528656288
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 11,
+          "any": 11,
+          "all": 0,
+          "edge": 0.08438809707986739,
+          "centre": 0.08832087054103924
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 32,
+          "any": 27,
+          "all": 15,
+          "edge": 0.07122570743085323,
+          "centre": 0.06984128677062076
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 28,
+          "any": 21,
+          "all": 6,
+          "edge": 0.06372493239073176,
+          "centre": 0.06648888997504615
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 18,
+          "any": 17,
+          "all": 6,
+          "edge": 0.08491680535186485,
+          "centre": 0.08543400373695759
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 35,
+          "any": 30,
+          "all": 18,
+          "edge": 0.06785524144845964,
+          "centre": 0.06785524144845964
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 18,
+          "any": 17,
+          "all": 3,
+          "edge": 0.06431575640028,
+          "centre": 0.0675748926860949
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 16,
+          "any": 15,
+          "all": 7,
+          "edge": 0.08342497985360428,
+          "centre": 0.083668456125459
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 29,
+          "any": 23,
+          "all": 14,
+          "edge": 0.0715792223828986,
+          "centre": 0.07412540393571204
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 32,
+          "any": 27,
+          "all": 9,
+          "edge": 0.06713600724761166,
+          "centre": 0.07031167266014239
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 16,
+          "any": 16,
+          "all": 4,
+          "edge": 0.08261694258166354,
+          "centre": 0.08671458248822521
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 25,
+          "any": 19,
+          "all": 12,
+          "edge": 0.0682629274218631,
+          "centre": 0.07046769687460504
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 25,
+          "any": 21,
+          "all": 8,
+          "edge": 0.06371662674141747,
+          "centre": 0.06844086943905699
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 15,
+          "any": 15,
+          "all": 3,
+          "edge": 0.0850199205599899,
+          "centre": 0.08547608550483056
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 27,
+          "any": 23,
+          "all": 7,
+          "edge": 0.06591603110449656,
+          "centre": 0.06968036823444379
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 18,
+          "any": 17,
+          "all": 2,
+          "edge": 0.06634760383457797,
+          "centre": 0.072989085159346
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 29,
+          "any": 28,
+          "all": 7,
+          "edge": 0.07860730693867522,
+          "centre": 0.08291064919704441
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 30,
+          "any": 27,
+          "all": 5,
+          "edge": 0.06021839420944242,
+          "centre": 0.06833565184899748
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 15,
+          "any": 15,
+          "all": 2,
+          "edge": 0.06809396889678003,
+          "centre": 0.07503447539650605
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 20,
+          "any": 20,
+          "all": 4,
+          "edge": 0.0676032115408301,
+          "centre": 0.07737767123570571
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 30,
+          "any": 25,
+          "all": 6,
+          "edge": 0.06734531557324608,
+          "centre": 0.06959328324136074
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 18,
+          "any": 15,
+          "all": 2,
+          "edge": 0.06897295588949341,
+          "centre": 0.06989159107179795
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 22,
+          "any": 22,
+          "all": 2,
+          "edge": 0.07367394448286499,
+          "centre": 0.0769457818246314
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 29,
+          "any": 25,
+          "all": 6,
+          "edge": 0.0646093310559944,
+          "centre": 0.07041020339894731
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 13,
+          "any": 11,
+          "all": 2,
+          "edge": 0.06804877162539194,
+          "centre": 0.07274585872140688
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 25,
+          "any": 25,
+          "all": 0,
+          "edge": 0.07733801709286627,
+          "centre": 0.08162508835138613
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 33,
+          "any": 30,
+          "all": 11,
+          "edge": 0.062324954885013224,
+          "centre": 0.06801291768606792
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 16,
+          "any": 12,
+          "all": 2,
+          "edge": 0.06633897330184732,
+          "centre": 0.07191744984865517
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 30,
+          "any": 29,
+          "all": 6,
+          "edge": 0.07347695735464871,
+          "centre": 0.08007252802683743
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 35,
+          "any": 32,
+          "all": 6,
+          "edge": 0.05976593315229841,
+          "centre": 0.06596641124446585
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 11,
+          "any": 11,
+          "all": 2,
+          "edge": 0.0670730105951906,
+          "centre": 0.07484559527354318
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 25,
+          "any": 25,
+          "all": 5,
+          "edge": 0.0669646950791729,
+          "centre": 0.07389484934603172
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 33,
+          "any": 29,
+          "all": 8,
+          "edge": 0.06478807923744928,
+          "centre": 0.06783369978713205
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 15,
+          "any": 12,
+          "all": 2,
+          "edge": 0.0684718289414209,
+          "centre": 0.07110701950169679
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 28,
+          "any": 28,
+          "all": 2,
+          "edge": 0.06795992487900315,
+          "centre": 0.0729784935743172
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 35,
+          "any": 31,
+          "all": 7,
+          "edge": 0.061926642608260134,
+          "centre": 0.06812276251522487
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 15,
+          "any": 13,
+          "all": 3,
+          "edge": 0.06717341664018617,
+          "centre": 0.07273088609973968
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 33,
+          "any": 33,
+          "all": 3,
+          "edge": 0.07091827653181636,
+          "centre": 0.07525017412629534
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 27,
+          "any": 25,
+          "all": 5,
+          "edge": 0.06463650573494481,
+          "centre": 0.07342221141008844
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 18,
+          "any": 17,
+          "all": 3,
+          "edge": 0.06452611191947304,
+          "centre": 0.0690631601804668
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 23,
+          "any": 23,
+          "all": 2,
+          "edge": 0.07452955503474015,
+          "centre": 0.08487153272384773
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 28,
+          "any": 27,
+          "all": 3,
+          "edge": 0.06787909288323603,
+          "centre": 0.07654254630807258
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 14,
+          "any": 14,
+          "all": 2,
+          "edge": 0.06882140674445111,
+          "centre": 0.07198965565959627
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 17,
+          "any": 17,
+          "all": 1,
+          "edge": 0.07250973917728754,
+          "centre": 0.08590132301765792
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 22,
+          "any": 21,
+          "all": 2,
+          "edge": 0.06313257672206274,
+          "centre": 0.0666133069153509
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 16,
+          "any": 16,
+          "all": 2,
+          "edge": 0.06789964980863339,
+          "centre": 0.06897295588949341
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 18,
+          "any": 17,
+          "all": 0,
+          "edge": 0.0719015705619808,
+          "centre": 0.07706195263098026
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 20,
+          "any": 19,
+          "all": 3,
+          "edge": 0.06506955324303389,
+          "centre": 0.0699884914525568
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 12,
+          "any": 10,
+          "all": 2,
+          "edge": 0.06491044046181031,
+          "centre": 0.07050080382825194
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 21,
+          "any": 20,
+          "all": 0,
+          "edge": 0.07946132362603044,
+          "centre": 0.08531121411305746
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 35,
+          "any": 33,
+          "all": 6,
+          "edge": 0.05975309770207747,
+          "centre": 0.06948602844848406
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 17,
+          "any": 13,
+          "all": 2,
+          "edge": 0.066629458531315,
+          "centre": 0.07164674463867228
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 24,
+          "any": 24,
+          "all": 1,
+          "edge": 0.06811067004704269,
+          "centre": 0.08075269377822045
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 34,
+          "any": 33,
+          "all": 3,
+          "edge": 0.06476332716687165,
+          "centre": 0.07160375168955806
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 11,
+          "any": 11,
+          "all": 1,
+          "edge": 0.06789928146648179,
+          "centre": 0.07261209808243214
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 21,
+          "any": 21,
+          "all": 3,
+          "edge": 0.07197810110524484,
+          "centre": 0.07927618064503306
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 28,
+          "any": 26,
+          "all": 4,
+          "edge": 0.06121114683919509,
+          "centre": 0.06588284449297716
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 12,
+          "any": 12,
+          "all": 2,
+          "edge": 0.0684718289414209,
+          "centre": 0.07029362336874144
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 23,
+          "any": 22,
+          "all": 1,
+          "edge": 0.0637362476259477,
+          "centre": 0.0729784935743172
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 28,
+          "any": 27,
+          "all": 4,
+          "edge": 0.062495107391182615,
+          "centre": 0.0682629274218631
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 11,
+          "any": 9,
+          "all": 1,
+          "edge": 0.06644656761416903,
+          "centre": 0.07005477109630665
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 28,
+          "any": 27,
+          "all": 2,
+          "edge": 0.07461671225167331,
+          "centre": 0.07823345872695904
+        }
+      }
+    ]
+  },
+  "dawn": {
+    "photos": {
+      "base": "ab052c81b120bd4419da75aac518e0daad517bf169f4453f4f41fa31f02d9896",
+      "cobalt": "f5845f5db4a8dfa4490957479c06dd11eaba37c845956794fd5aefbd58cdcd5d",
+      "pale": "e17a56504fa780049477ac2bca7b0ff4667358f6c871c3513df3fd27c20144cd"
+    },
+    "native": {
+      "base": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 105,
+        "any": 105,
+        "all": 57,
+        "edge": 0.08667715064316506,
+        "centre": 0.10080213264495223
+      },
+      "cobalt": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 67,
+        "any": 67,
+        "all": 45,
+        "edge": 0.09607772186787743,
+        "centre": 0.11131641445390147
+      },
+      "pale": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 104,
+        "any": 104,
+        "all": 56,
+        "edge": 0.08547950887064873,
+        "centre": 0.10143490824340974
+      }
+    },
+    "half": [
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 2,
+          "any": 2,
+          "all": 0,
+          "edge": 0.18512569731754883,
+          "centre": 0.20638911330097806
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 2,
+          "any": 2,
+          "all": 0,
+          "edge": 0.17705985938746446,
+          "centre": 0.19639923452443944
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 2,
+          "any": 2,
+          "all": 0,
+          "edge": 0.19060688253419952,
+          "centre": 0.2072532865348673
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.1878540672508242,
+          "centre": 0.204386296372835
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.1780604417527148,
+          "centre": 0.19691330946870347
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.1915166840991297,
+          "centre": 0.20585210207319146
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.2052281477195678,
+          "centre": 0.2098309671812797
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.19016727210289766,
+          "centre": 0.2027878302348401
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.20970557509000987,
+          "centre": 0.21253468285350058
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.20459770880535852,
+          "centre": 0.20498854562389449
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.1926497409025563,
+          "centre": 0.19650127441135062
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.20585594927350823,
+          "centre": 0.20872059490581274
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 2,
+          "any": 2,
+          "all": 0,
+          "edge": 0.19282343757981663,
+          "centre": 0.1995027867663663
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 2,
+          "any": 2,
+          "all": 0,
+          "edge": 0.18395390545930393,
+          "centre": 0.19457012415120917
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 2,
+          "any": 2,
+          "all": 0,
+          "edge": 0.19369423260440552,
+          "centre": 0.20316923789295807
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.19332799891271443,
+          "centre": 0.20013895798446749
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.18695285181566743,
+          "centre": 0.194617446384534
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.19619781526671654,
+          "centre": 0.20243942917289834
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.20343328568698463,
+          "centre": 0.20655034141193918
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.19853699381898987,
+          "centre": 0.19978424047780263
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.20432176360392754,
+          "centre": 0.20721766090056581
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2096455843378524,
+          "centre": 0.2036002221211563
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.1989426309689893,
+          "centre": 0.19598059821754188
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 1,
+          "edge": 0.21321948186964107,
+          "centre": 0.20645321369197012
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.1792029985507512,
+          "centre": 0.17921639918888713
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.17603155874486343,
+          "centre": 0.17763753925072512
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.17973410221530622,
+          "centre": 0.18064912070499065
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.18080858026898533,
+          "centre": 0.18147776485210734
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.17535401647541,
+          "centre": 0.1777583468080462
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.18249317497779932,
+          "centre": 0.18528289673003676
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.1729150379221022,
+          "centre": 0.1686172229721635
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.16764344154780841,
+          "centre": 0.1658546700655478
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.17248037287482088,
+          "centre": 0.17313714293038768
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.18600574552052876,
+          "centre": 0.18637651677807798
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.18280713587820902,
+          "centre": 0.17925717011292555
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.18912995975025448,
+          "centre": 0.1863457020249242
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.16731390211081182,
+          "centre": 0.17071282834775428
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.16963321478811172,
+          "centre": 0.16963321478811172
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.16698163722714085,
+          "centre": 0.17248770184849097
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.17398580796504182,
+          "centre": 0.17398580796504182
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.16834338291151715,
+          "centre": 0.1697596740162498
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.17615267580545177,
+          "centre": 0.17615267580545177
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.16177459459378288,
+          "centre": 0.15929986694965884
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.1601226643000182,
+          "centre": 0.15800235058082424
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.16292772459961705,
+          "centre": 0.1616779070811068
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.17686003922127308,
+          "centre": 0.17585988249097667
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.1771387084016512,
+          "centre": 0.1733852044478193
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 1,
+          "any": 1,
+          "all": 1,
+          "edge": 0.17449263118092898,
+          "centre": 0.17365112352349496
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 21,
+          "any": 20,
+          "all": 6,
+          "edge": 0.1259252664234199,
+          "centre": 0.12755681155613402
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 16,
+          "any": 16,
+          "all": 3,
+          "edge": 0.12308001044539958,
+          "centre": 0.12440552050017804
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 20,
+          "any": 19,
+          "all": 5,
+          "edge": 0.1266617575658377,
+          "centre": 0.12820920630541074
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 12,
+          "any": 11,
+          "all": 3,
+          "edge": 0.11573568559896719,
+          "centre": 0.1235548621457389
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 11,
+          "any": 10,
+          "all": 2,
+          "edge": 0.11509674411552957,
+          "centre": 0.1195226975753549
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 14,
+          "any": 13,
+          "all": 4,
+          "edge": 0.11474735641258016,
+          "centre": 0.12341047614388043
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 18,
+          "any": 18,
+          "all": 0,
+          "edge": 0.11014546446044651,
+          "centre": 0.12359859308564687
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 17,
+          "any": 17,
+          "all": 0,
+          "edge": 0.11316245990595737,
+          "centre": 0.11957862202026771
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 18,
+          "any": 18,
+          "all": 0,
+          "edge": 0.11261071653848354,
+          "centre": 0.1250621964498314
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 21,
+          "any": 21,
+          "all": 2,
+          "edge": 0.0985689871116486,
+          "centre": 0.12101613832148923
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 22,
+          "any": 22,
+          "all": 2,
+          "edge": 0.10168620953153103,
+          "centre": 0.11864187149520922
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 21,
+          "any": 21,
+          "all": 1,
+          "edge": 0.10104368564381107,
+          "centre": 0.1207313555144488
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 24,
+          "any": 23,
+          "all": 6,
+          "edge": 0.11131190086461597,
+          "centre": 0.11607045852691175
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 20,
+          "any": 20,
+          "all": 4,
+          "edge": 0.10998480413624784,
+          "centre": 0.11466374997688147
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 25,
+          "any": 24,
+          "all": 5,
+          "edge": 0.11188510430067593,
+          "centre": 0.11824514214584123
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 14,
+          "any": 13,
+          "all": 3,
+          "edge": 0.10549940170673297,
+          "centre": 0.11374375628555335
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 15,
+          "any": 14,
+          "all": 2,
+          "edge": 0.10554971913103241,
+          "centre": 0.11411722979260087
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 16,
+          "any": 15,
+          "all": 4,
+          "edge": 0.10535404306432875,
+          "centre": 0.11389857141957117
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 24,
+          "any": 24,
+          "all": 2,
+          "edge": 0.0942446136342724,
+          "centre": 0.10989014798241996
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 22,
+          "any": 22,
+          "all": 2,
+          "edge": 0.09898806381790182,
+          "centre": 0.11066998611664515
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 21,
+          "any": 21,
+          "all": 0,
+          "edge": 0.09507127701454449,
+          "centre": 0.11395755023663666
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 26,
+          "any": 26,
+          "all": 2,
+          "edge": 0.09102058462172999,
+          "centre": 0.11239668454905671
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 26,
+          "any": 26,
+          "all": 3,
+          "edge": 0.09163222896144066,
+          "centre": 0.11452685783303408
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 26,
+          "any": 26,
+          "all": 3,
+          "edge": 0.08985517496841877,
+          "centre": 0.1119586229991
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 37,
+          "any": 33,
+          "all": 6,
+          "edge": 0.08668098552755438,
+          "centre": 0.09454545830135516
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 31,
+          "any": 30,
+          "all": 3,
+          "edge": 0.08681893183696462,
+          "centre": 0.09511736411654019
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 37,
+          "any": 34,
+          "all": 6,
+          "edge": 0.08760698732577202,
+          "centre": 0.0968092042979406
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 24,
+          "any": 22,
+          "all": 6,
+          "edge": 0.09303416140413354,
+          "centre": 0.10485083355102916
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 23,
+          "any": 22,
+          "all": 5,
+          "edge": 0.09110658811200402,
+          "centre": 0.10216068490032294
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 28,
+          "any": 25,
+          "all": 7,
+          "edge": 0.09247420311331438,
+          "centre": 0.10366074789884946
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 37,
+          "any": 32,
+          "all": 6,
+          "edge": 0.08033094380497255,
+          "centre": 0.09891177109567251
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 38,
+          "any": 33,
+          "all": 7,
+          "edge": 0.08489895420812851,
+          "centre": 0.09836890145999798
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 38,
+          "any": 33,
+          "all": 6,
+          "edge": 0.08062885213499661,
+          "centre": 0.0985591599271357
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 28,
+          "any": 28,
+          "all": 4,
+          "edge": 0.08426228808747574,
+          "centre": 0.10193072605248243
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 28,
+          "any": 28,
+          "all": 4,
+          "edge": 0.08195118773746556,
+          "centre": 0.09870816973337118
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 26,
+          "any": 26,
+          "all": 3,
+          "edge": 0.08341582991056731,
+          "centre": 0.10118308083455066
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 40,
+          "any": 36,
+          "all": 6,
+          "edge": 0.0809640271868988,
+          "centre": 0.0883455478362936
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 34,
+          "any": 33,
+          "all": 4,
+          "edge": 0.08009525586255618,
+          "centre": 0.08779550041974434
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 41,
+          "any": 37,
+          "all": 6,
+          "edge": 0.079218366432451,
+          "centre": 0.09057485627917047
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 28,
+          "any": 25,
+          "all": 6,
+          "edge": 0.08850679779366716,
+          "centre": 0.10052514233085205
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 27,
+          "any": 26,
+          "all": 4,
+          "edge": 0.08966328470675787,
+          "centre": 0.09783248106415755
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 31,
+          "any": 28,
+          "all": 7,
+          "edge": 0.08640423315781351,
+          "centre": 0.1013896206284105
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 42,
+          "any": 37,
+          "all": 9,
+          "edge": 0.06996841093223022,
+          "centre": 0.09013899777098655
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 41,
+          "any": 36,
+          "all": 9,
+          "edge": 0.07593698359533052,
+          "centre": 0.09015292964546326
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 40,
+          "any": 35,
+          "all": 6,
+          "edge": 0.07168291781479846,
+          "centre": 0.08861499767614756
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 34,
+          "any": 34,
+          "all": 4,
+          "edge": 0.07316067321991614,
+          "centre": 0.09227725622996893
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 33,
+          "any": 33,
+          "all": 5,
+          "edge": 0.07406040692690927,
+          "centre": 0.09355938375665455
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 31,
+          "any": 31,
+          "all": 5,
+          "edge": 0.07584742744884661,
+          "centre": 0.09287534685486291
+        }
+      }
+    ]
+  },
+  "night": {
+    "photos": {
+      "base": "e69e185e0d24324c1e0dcdfae29c3866418ec40393756b2a5d339fd3dc976a85",
+      "cobalt": "def7c07ab6233547c28eac16a2aed78bfc28d23abae9d5af34d6b2d010f03e09",
+      "pale": "3c0f10cdb1a66cf45700344adcffb15e05692d968eefbad66e961aa654c57990"
+    },
+    "native": {
+      "base": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 46,
+        "any": 46,
+        "all": 31,
+        "edge": 0.13295382376726694,
+        "centre": 0.15142971281634085
+      },
+      "cobalt": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 29,
+        "any": 29,
+        "all": 20,
+        "edge": 0.14853180421350354,
+        "centre": 0.17068313373051291
+      },
+      "pale": {
+        "crossings": 490,
+        "centres": 354,
+        "weak": 49,
+        "any": 49,
+        "all": 32,
+        "edge": 0.13259872613931672,
+        "centre": 0.1478632603199512
+      }
+    },
+    "half": [
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.28572830899249396,
+          "centre": 0.32221851612479413
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.2813646326904662,
+          "centre": 0.31601460526373776
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.2903916033750695,
+          "centre": 0.32210537821440516
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.29105461051428244,
+          "centre": 0.3199752356517787
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2844755142979658,
+          "centre": 0.31290768784433504
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.28940136519953524,
+          "centre": 0.32126460526049416
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.30881369896452204,
+          "centre": 0.3164023878422403
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.3039538402731333,
+          "centre": 0.31246280837909357
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.3078468569890576,
+          "centre": 0.3188230813374473
+        }
+      },
+      {
+        "members": 1,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.3066772261010245,
+          "centre": 0.3146876794649787
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2983151058772283,
+          "centre": 0.3091777965271959
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.3065230813096386,
+          "centre": 0.3169618832468796
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.30207811457608036,
+          "centre": 0.30494668371652167
+        },
+        "cobalt": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.29570912228843627,
+          "centre": 0.30162875475874795
+        },
+        "pale": {
+          "crossings": 246,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.30158677820807556,
+          "centre": 0.307477214961582
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.30215834825130183,
+          "centre": 0.30606908920466513
+        },
+        "cobalt": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2958883788001606,
+          "centre": 0.30074964385717307
+        },
+        "pale": {
+          "crossings": 242,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.3028875131419644,
+          "centre": 0.3060866705104377
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.32310769637602804,
+          "centre": 0.3082020423334262
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.31698084689109307,
+          "centre": 0.30892767103797647
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 169,
+          "weak": 1,
+          "any": 1,
+          "all": 0,
+          "edge": 0.32561066976239883,
+          "centre": 0.3094990767223556
+        }
+      },
+      {
+        "members": 1,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 1,
+          "edge": 0.31909164524589734,
+          "centre": 0.315012337959461
+        },
+        "cobalt": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.3161344821581189,
+          "centre": 0.31223417349621135
+        },
+        "pale": {
+          "crossings": 238,
+          "centres": 171,
+          "weak": 1,
+          "any": 1,
+          "all": 1,
+          "edge": 0.32056917165527216,
+          "centre": 0.31569236288467173
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2779009567783881,
+          "centre": 0.2791101366563875
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.27884417151833524,
+          "centre": 0.27884417151833524
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2776720791158621,
+          "centre": 0.2792086268758239
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2835839269665449,
+          "centre": 0.2859755430088668
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.28366549299468263,
+          "centre": 0.28588133485143213
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2858969075716823,
+          "centre": 0.2862961142008305
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.27148087354871914,
+          "centre": 0.27031085338268424
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.271021337605243,
+          "centre": 0.27230762941925407
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2726145734349963,
+          "centre": 0.2691354017296581
+        }
+      },
+      {
+        "members": 2,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2907191884753597,
+          "centre": 0.28655095552024645
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.29196490079564996,
+          "centre": 0.2818241465096827
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.29136563162503554,
+          "centre": 0.28675839584591223
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.24281228554928405,
+          "centre": 0.2541034192245762
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.24493394797326978,
+          "centre": 0.25414280842028103
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 163,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.24084902859429588,
+          "centre": 0.2544078706527577
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.25561595115315694,
+          "centre": 0.25524258790664406
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.259060429365265,
+          "centre": 0.2539639052500796
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 161,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2541159387267936,
+          "centre": 0.25529056393422034
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2472990625420939,
+          "centre": 0.245592103634341
+        },
+        "cobalt": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.24645819437767058,
+          "centre": 0.24598805482940272
+        },
+        "pale": {
+          "crossings": 240,
+          "centres": 168,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.24438124818796914,
+          "centre": 0.24438124818796914
+        }
+      },
+      {
+        "members": 2,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 1,
+          "any": 1,
+          "all": 1,
+          "edge": 0.25995076329672145,
+          "centre": 0.25700148062311884
+        },
+        "cobalt": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 0,
+          "any": 0,
+          "all": 0,
+          "edge": 0.2639582967028633,
+          "centre": 0.2611581585248763
+        },
+        "pale": {
+          "crossings": 236,
+          "centres": 170,
+          "weak": 1,
+          "any": 1,
+          "all": 1,
+          "edge": 0.2609785275324587,
+          "centre": 0.2571158328954899
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 11,
+          "any": 11,
+          "all": 1,
+          "edge": 0.17193129657699655,
+          "centre": 0.17734648244605647
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 10,
+          "any": 10,
+          "all": 2,
+          "edge": 0.18177568472850095,
+          "centre": 0.17894188528211827
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 12,
+          "any": 12,
+          "all": 1,
+          "edge": 0.17122391077627314,
+          "centre": 0.17754538211484813
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 11,
+          "any": 11,
+          "all": 0,
+          "edge": 0.16530980689076252,
+          "centre": 0.18204427740454757
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 11,
+          "any": 11,
+          "all": 1,
+          "edge": 0.1654572916762115,
+          "centre": 0.18205221871279273
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 13,
+          "any": 13,
+          "all": 1,
+          "edge": 0.1649352115868083,
+          "centre": 0.18269505681851184
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 14,
+          "any": 14,
+          "all": 1,
+          "edge": 0.16680137498648517,
+          "centre": 0.18369460708172825
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 9,
+          "any": 9,
+          "all": 0,
+          "edge": 0.16986018487132645,
+          "centre": 0.18771953087851867
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 13,
+          "any": 13,
+          "all": 0,
+          "edge": 0.16708933295519682,
+          "centre": 0.18172714155502098
+        }
+      },
+      {
+        "members": 3,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 14,
+          "any": 14,
+          "all": 0,
+          "edge": 0.14268556893411727,
+          "centre": 0.17201879031707956
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 11,
+          "any": 11,
+          "all": 1,
+          "edge": 0.14938761150029956,
+          "centre": 0.17219789792285528
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 15,
+          "any": 15,
+          "all": 0,
+          "edge": 0.14443831562068848,
+          "centre": 0.17008690177439548
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 14,
+          "any": 14,
+          "all": 1,
+          "edge": 0.14106179424870094,
+          "centre": 0.14809506805444322
+        },
+        "cobalt": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 12,
+          "any": 12,
+          "all": 3,
+          "edge": 0.14197883437083716,
+          "centre": 0.14860793857595717
+        },
+        "pale": {
+          "crossings": 224,
+          "centres": 155,
+          "weak": 15,
+          "any": 15,
+          "all": 2,
+          "edge": 0.1413492497292985,
+          "centre": 0.1496116892985922
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 15,
+          "any": 15,
+          "all": 0,
+          "edge": 0.13439643211674973,
+          "centre": 0.16039371557243967
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 16,
+          "any": 16,
+          "all": 1,
+          "edge": 0.135286542871053,
+          "centre": 0.16171530465645287
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 156,
+          "weak": 17,
+          "any": 17,
+          "all": 1,
+          "edge": 0.13184488915193596,
+          "centre": 0.159452192541482
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 16,
+          "any": 16,
+          "all": 2,
+          "edge": 0.131362731470188,
+          "centre": 0.14769906871922373
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 13,
+          "any": 13,
+          "all": 3,
+          "edge": 0.13337793070348378,
+          "centre": 0.1527646586365183
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 156,
+          "weak": 16,
+          "any": 16,
+          "all": 2,
+          "edge": 0.1303177404664175,
+          "centre": 0.14757705383120992
+        }
+      },
+      {
+        "members": 3,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 23,
+          "any": 23,
+          "all": 4,
+          "edge": 0.11864238191317705,
+          "centre": 0.14513386981676799
+        },
+        "cobalt": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 19,
+          "any": 19,
+          "all": 2,
+          "edge": 0.12290830888507362,
+          "centre": 0.15122053433701713
+        },
+        "pale": {
+          "crossings": 230,
+          "centres": 159,
+          "weak": 21,
+          "any": 21,
+          "all": 1,
+          "edge": 0.12043802224399879,
+          "centre": 0.14683429647801755
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 29,
+          "any": 29,
+          "all": 1,
+          "edge": 0.11161557258227375,
+          "centre": 0.12788869505629274
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 27,
+          "any": 27,
+          "all": 2,
+          "edge": 0.11307373954640448,
+          "centre": 0.12752333898519563
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 29,
+          "any": 29,
+          "all": 1,
+          "edge": 0.1132234803080269,
+          "centre": 0.12963027266442842
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 25,
+          "any": 25,
+          "all": 3,
+          "edge": 0.11759990922364028,
+          "centre": 0.13958071022788515
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 24,
+          "any": 24,
+          "all": 3,
+          "edge": 0.1178964908203745,
+          "centre": 0.1414809436928755
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 25,
+          "any": 25,
+          "all": 4,
+          "edge": 0.11672321510878379,
+          "centre": 0.1443413307296733
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 34,
+          "any": 32,
+          "all": 6,
+          "edge": 0.10928569469155605,
+          "centre": 0.12525324994471349
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 27,
+          "any": 24,
+          "all": 5,
+          "edge": 0.11237439671232896,
+          "centre": 0.12370016760625879
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 34,
+          "any": 32,
+          "all": 5,
+          "edge": 0.11065047208087245,
+          "centre": 0.12793649921038652
+        }
+      },
+      {
+        "members": 4,
+        "linear": false,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 19,
+          "any": 19,
+          "all": 0,
+          "edge": 0.11118061412783235,
+          "centre": 0.13900718441237964
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 16,
+          "any": 16,
+          "all": 1,
+          "edge": 0.11274148375153252,
+          "centre": 0.13476282982760274
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 21,
+          "any": 21,
+          "all": 1,
+          "edge": 0.11036764184274915,
+          "centre": 0.13801169807363942
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 0,
+        "base": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 33,
+          "any": 33,
+          "all": 1,
+          "edge": 0.09359819243624153,
+          "centre": 0.11145928503522792
+        },
+        "cobalt": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 29,
+          "any": 29,
+          "all": 3,
+          "edge": 0.0975808107724766,
+          "centre": 0.11118560994433074
+        },
+        "pale": {
+          "crossings": 222,
+          "centres": 150,
+          "weak": 33,
+          "any": 33,
+          "all": 2,
+          "edge": 0.09347459883424247,
+          "centre": 0.11211653103731906
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 0,
+        "dy": 1,
+        "base": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 31,
+          "any": 31,
+          "all": 3,
+          "edge": 0.0985829564692829,
+          "centre": 0.1231479586331485
+        },
+        "cobalt": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 29,
+          "any": 29,
+          "all": 3,
+          "edge": 0.0986701067143491,
+          "centre": 0.12657724929834274
+        },
+        "pale": {
+          "crossings": 228,
+          "centres": 153,
+          "weak": 29,
+          "any": 29,
+          "all": 4,
+          "edge": 0.10017866492908449,
+          "centre": 0.12089236442465054
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 0,
+        "base": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 39,
+          "any": 35,
+          "all": 9,
+          "edge": 0.0893803658906069,
+          "centre": 0.10992194751311497
+        },
+        "cobalt": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 31,
+          "any": 28,
+          "all": 8,
+          "edge": 0.08846522080200785,
+          "centre": 0.1112014461175845
+        },
+        "pale": {
+          "crossings": 220,
+          "centres": 150,
+          "weak": 38,
+          "any": 34,
+          "all": 8,
+          "edge": 0.08961668515841588,
+          "centre": 0.11006845370345965
+        }
+      },
+      {
+        "members": 4,
+        "linear": true,
+        "dx": 1,
+        "dy": 1,
+        "base": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 31,
+          "any": 31,
+          "all": 5,
+          "edge": 0.08518975736503967,
+          "centre": 0.11692821268621073
+        },
+        "cobalt": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 24,
+          "any": 24,
+          "all": 2,
+          "edge": 0.0896269576955347,
+          "centre": 0.1194608573057608
+        },
+        "pale": {
+          "crossings": 214,
+          "centres": 152,
+          "weak": 31,
+          "any": 31,
+          "all": 3,
+          "edge": 0.08675448950785034,
+          "centre": 0.11977363846972551
+        }
+      }
+    ]
+  }
+}

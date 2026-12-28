@@ -4,6 +4,8 @@ The [earlier proofs](../../inventory/proofs/early.json) retain the original 12 s
 
 Each replay checks the original study files, settings, source digest, fixed geometry, rig and all 11 camera probes. The full target files differ because the 6× lamp window moved. The 18× gates must match exactly. The input guard checks the current runner, then reverses only its device calls in memory and verifies the last CPU runner hash. Omitting the three lines that exclude a generated atlas report must then reproduce the original archived hash.
 
+The archived run explicitly asks for the three original `study` modules from the frozen source directory. It checks where Python loaded them and checks the resulting geometry. The [current edition](../RENDERER.md) uses the vitreous globe, the second lamp fitting and atlas U. A shared study ID identifies the subject. Use the source and geometry digests to identify which model was actually measured.
+
 ## Full-frame differences
 
 These numbers compare the archived design `515c7fc04a8d` with production source `46e4f0e192ba2f23960ccccf6bfc266e9199e6a4ced71bb81422d60fdbdfa178`. They belong to these revisions. The check command prints the installed source hash with its measurements when the production images are available.
@@ -21,6 +23,18 @@ Each value averages the absolute difference across every decoded RGB channel and
 The first CUDA comparison used the same archived design and a revised assembly with source `f6f0c36b37a8` and geometry `3fdaac149a69`. Both sides used 28 samples, six threads and the same GTX 980 Ti. The differences were **13.486** for the dial, **12.353** for the lamp and **27.967** for the paper. All eleven registration probes in each view agreed within 0.003 pixels. This is a separate series from the CPU measurements above.
 
 The larger paper difference includes areas of desk revealed when several page tips settled lower. Inspect the [corner trials](../../studies/atlas/index.html#turn) to see the effect of profile and contact. A larger difference alone cannot establish that the paper looks more convincing.
+
+### Glass, second lamp fitting and atlas U
+
+The later room uses source `dceb9dad5c03` and geometry `295cc7510064`. Its three earlier CUDA controls have the same decoded pixels as their counterparts in the atlas R comparison. Each pair uses the same GTX 980 Ti, 28 samples, six threads, camera, light and seed 23. The revised images come from the combined room.
+
+| View | Mean absolute channel difference from earlier CUDA | Maximum registration error |
+| --- | ---: | ---: |
+| [Scale](../../inventory/index.html#item=star-glass&method=macro) | 16.756 | 0.00177 px |
+| [Lamp](../../inventory/index.html#item=reading-lamp&method=macro) | 22.264 | 0.00231 px |
+| [Page tips](../../inventory/index.html#item=atlas&method=macro) | 34.966 | 0.00185 px |
+
+The error column reports the largest discrepancy between the revised camera and its target rectangle at the eleven probes, rounded to five decimal places. Changing the height of the page tips uncovers more desk. This contributes to the large paper difference. Use the paired images to judge the result. The differences measure change across a window, including its background.
 
 ## Reproduce the checks
 

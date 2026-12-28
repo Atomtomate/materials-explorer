@@ -1,4 +1,14 @@
-# Scenes · The Star Glass
+# Scenes · The Star Glass and The Tide Gate
+
+| What to explore | Start here |
+| --- | --- |
+| How a room changes over a day | [The Star Glass](index.html) has 18 times, with the lamp on or off. Slide the divider between the painted room and the [Blender render](index.html#time=06:15&match=unpainted). |
+| How light travels across a harbour | [The Tide Gate](tide_gate/README.md) has dawn, day and night views. Isolate a group of lights, then trace its reflection on the water. |
+| How objects hold up at close range | [Three selected designs and the surrounding room](studies/README.md#the-latest-room-studies) show what changed in the glass, lamp, atlas and 150 other entries. |
+
+Both scenes work offline. In the extracted project, open [the room](index.html) or [the harbour](tide_gate/index.html) in a browser. The pictures are already rendered.
+
+## The Star Glass
 
 [Open the room](index.html) · [Dawn and midnight](index.html#time=00:00&ref=06:15,auto) · [The painting at dawn](index.html#time=06:15&ref=06:15,auto&match=paintings) · [The first model](index.html#time=00:00&ref=00:00,auto&match=frames) · [Only the lamp](index.html#time=00:00&ref=00:00,off&view=atlas) · [The last sun](index.html#time=19:15&lamp=off&ref=18:30,off&view=glass&cut=33) · [Explorer](../../../../index.html)
 
@@ -11,11 +21,17 @@ How does a room feel different at another hour when the objects stay exactly whe
 3. Choose **Isolate the lamp**. At the same hour, compare the light falling on the paper and the reflection on the brass. **Inspect light** shows five matching samples from both images. Without a comparison it shows the other lamp state automatically.
 4. Save the settings with **Save design**. Use **Save full image** for the current room. When browsing the source directly from disk, **Open full image** lets you save from a new tab. **Copy study view** keeps the crop and divider in a local address. **Copy agent request** copies a Studio request for the current design or pair. A local address only works where those files exist.
 
-Select **Painting** to put an illustration in similar light on the left. The gallery below the clock pairs the three pictures with first light, afterglow and midnight. Dawn and midnight are the original illustrations. Afterglow is a later concept study. Drag the divider to either edge to study a whole image. **First model** follows the current time and lamp on both sides. **Swap** applies when comparing two lighting states of the new room.
+Select **Painting** to put an illustration in similar light on the left. The gallery below the clock pairs the three pictures with first light, afterglow and midnight. Dawn and midnight are the original illustrations. Afterglow is a later concept study. Drag the divider to either edge to study a whole image.
+
+**First model** and **Previous room** show the original scene and Atelier at the same hour and lamp setting as the current Observatory. **Blender render** shows the current room before the brushwork. **Compare shading** removes the extra darkening around seams on the left. Try the shelf edges and the underside of the chair, then select **Occlusion map** to find the affected surfaces.
 
 The images and controls work directly from disk. No renderer is needed to explore them. Escape closes a dialog, leaves the expanded view, pauses playback or ends a comparison.
 
-**Objects** opens the [scene inventory](inventory/index.html) with the same time, lamp and locks. Use **Mood** to return to the comparison. The [object studies](../workstreams/OBSERVATORY.md) compare changes to the armillary instrument, lamp and atlas in their own version of the control room. The expressive room uses the lamp and atlas builders as recorded at staging time. Its crystal, press, paper feed, sky and lighting are specific to this composition. Later object edits cannot move anything in an already rendered day.
+**Scene objects** opens the [painted Observatory](inventory/index.html#item=star-glass&edition=observatory) at the same hour, lamp setting and locks. Pick a surface or browse its [382 entries](inventory/observatory/TABLE.md). **Lightroom** returns to the comparison. To inspect the previous painting, choose [Atelier](inventory/index.html#item=star-glass&edition=atelier). The [object studies](../workstreams/OBSERVATORY.md) compare changes to the armillary instrument, lamp and atlas in the first model’s camera. Each painting keeps the models it was built with. A part can have the same name in two rooms and serve different purposes.
+
+Switch to [The Tide Gate](tide_gate/index.html) to keep the current tool open in the harbour. In its Lightroom, play through Dawn, Day and Night or use **Compare** to hold a painting or another time on the left. The two scenes remember their own light settings within a tab. For individual studies and editors, choose [Objects](../objects/index.html) in the main bar.
+
+The [lighting notebook](lighting/index.html) lets you inspect individual lamps and controlled comparisons from the observatory studies. For a new experiment use the [short guide](chamber/README.md), [recorded results](chamber/INVESTIGATION.md) and [research brief](chamber/LIGHTING-RESEARCH.md).
 
 ## What Mood owns
 
@@ -47,31 +63,35 @@ The room is separate from the [instrument assembly](../library/scenes/engine.js)
 
 For a design brief, first consult the [Concepts library](../concepts/README.md) with the desired visual effect. For this room use the existing Studio commands over the CLI, MCP or local Studio HTTP interface. `describe` lists the optional `roomModel`. Supply `{"model":"nocturne.room@1"}` to `catalog` for the supported hours, switches and examples. The catalog of assemblies remains independent.
 
-Run these examples from `desk/materials/studio`. In PowerShell, each command below is a single line. Choose new filenames when saving.
+Run these examples from `desk/materials/studio`. In PowerShell, pipe the JSON to `-` so Windows PowerShell 5.1 also keeps its quotation marks. Choose new filenames when saving.
 
 ```powershell
-node composer/cli.cjs new '{"model":"nocturne.room@1"}' --out first-light.json
-node composer/cli.cjs patch first-light.json '{"mood.time":"00:00"}' --out midnight.json
-node composer/cli.cjs lock midnight.json '["mood.time"]' --out fixed-night.json
-node composer/cli.cjs patch fixed-night.json '{"mood.lamp":"off"}' --out lamp-off.json
+'{"model":"nocturne.room@1"}' | node composer/cli.cjs new - --out first-light.json
+'{"mood.time":"00:00"}' | node composer/cli.cjs patch first-light.json - --out midnight.json
+'["mood.time"]' | node composer/cli.cjs lock midnight.json - --out fixed-night.json
+'{"mood.lamp":"off"}' | node composer/cli.cjs patch fixed-night.json - --out lamp-off.json
 node composer/cli.cjs resolve midnight.json
 node composer/cli.cjs diff lamp-off.json fixed-night.json
 node composer/cli.cjs link first-light.json
 ```
 
-The result of `resolve` gives the original light rig, effective lamp and source, the frame path relative to Studio and five image readings. The additional `atelier` field identifies the displayed interpretation by its geometry and WebP hashes. Read `atelier.preview` and `atelier.relativeLuminancePercent` for the expressive room. The top-level `preview` and `relativeLuminancePercent` stay tied to the first model. A separate `revised` field, when installed, belongs to the object register. `diff` returns the changed values, lights, locks and frame paths with a local comparison URL. It uses A as a visual reference and keeps B's locks. `schema`, `validate` and `sweep` also work. A sweep of the two axes produces 54 designs sharing 36 rendered states. Invalid edits and protected changes are rejected as a unit. The room does not enqueue jobs on the placement or cabinet renderer.
+The result of `resolve` gives the original light rig, effective lamp and source, the frame path relative to Studio and five image readings. Read `observatory.preview` and `observatory.relativeLuminancePercent` for the painting shown in Mood. `atelier.preview` and `atelier.relativeLuminancePercent` refer to the earlier painting. The top-level `preview` and `relativeLuminancePercent` stay tied to the first model. A separate `revised` field, when installed, belongs to the object register. `diff` returns the changed values, lights, locks and frame paths with a local comparison URL. It uses A as a visual reference and keeps B's locks. `schema`, `validate` and `sweep` also work. A sweep of the two axes produces 54 designs sharing 36 rendered states. Invalid edits and protected changes are rejected as a unit. The room does not enqueue jobs on the placement or cabinet renderer.
 
 ## How to read the light
 
 The window, star glass, brass collar, walnut and atlas each use a fixed **96 × 48 px** patch. Their image brightness is the mean of `100 × (0.2126 R + 0.7152 G + 0.0722 B)` after decoding each sRGB channel to linear light. The [sampler](trial/sample.cjs) reads the actual WebP displayed in the study, after colour management, optical bloom and compression. The values describe relative luminance in the image. They cannot tell you the illuminance at a physical desk. Small changes in a dark patch can come from sampling and compression.
 
-The [print index](atelier/index.json) and the [first model’s index](frames/index.json) record the renderer, common geometry, camera and support checks, source fingerprints and each frame’s design and hashes. Each set has 36 full-room WebPs at 1664 × 936. The same patches can contain different objects across versions. With a concept painting pinned, Inspect light shows the current 3D room with the lamp both ways, since measurements at the same coordinates on the illustration would be misleading.
+The [Observatory](observatory/index.json), [Atelier](atelier/index.json) and [first model](frames/index.json) indexes record the renderer, common geometry, camera and support checks, source fingerprints and each frame’s design and hashes. Each set has 36 full-room WebPs. Observatory measures 2304 × 1296 pixels. Both earlier sets measure 1664 × 936. The same patches can contain different objects across versions. With a concept painting pinned, Inspect light shows the current 3D room with the lamp both ways, since measurements at the same coordinates on the illustration would be misleading.
 
 ## A brief reflection at sunset
 
 Choose **Follow a reflection**. At 18:30 there are two white stars. At 19:15 the broad, flat face of the glass reflects a small amber sun above them. The reading lamp is off in both frames. Move ahead one step to 19:45 and the reflection disappears. The [optical check](qa/atelier.test.cjs) uses the camera, the measured centre of the crystal and the sun direction to predict where the highlight should fall. It verifies both lamp settings in the displayed images.
 
-## How the new room is made
+## How the rooms are made
+
+The [Observatory lighting guide](chamber/README.md) covers the current picture, including the sky, lamp, shading and painted finish. The [experiment log](chamber/INVESTIGATION.md) records the settings and their effects. The rendered comparisons are ready to explore. Recreating the current room from its packed Blender file still needs a check at midnight. The dawn replay passed, but the midnight replay differed by up to four channel levels.
+
+### Atelier, the previous room
 
 The original paintings suggest a place that someone uses. The reading glass is tipped on its rim beside an open book. A short breath of steam escapes alongside the newly printed star chart. Worn gold and chipped enamel catch the sun at different angles. A folded throw, the lit bed alcove, a plant trailing over the shelves and a much smaller observatory across the clouds add a second and third distance to the view.
 
@@ -100,6 +120,8 @@ node scenes/cli.cjs replay .work/star-glass/studies/draft/0000-on.json --blend
 To regenerate the first model, run `node scenes/cli.cjs bake` and then `node scenes/cli.cjs pack`. Bake resumes verified frames in a private working folder. Pack verifies the complete set before replacing the bundled previews, samples and index. These are native renders. No source painting, AI model or remote image service is needed to reproduce them.
 
 ## Rebuild the expressive room
+
+See [Room units and replay checks](trial/README.md) before comparing a saved stage with a new build.
 
 The atlas additionally uses Pillow and the project’s Cinzel typeface. Use the same Studio setup as above. The default cache is `.work/star-glass`. Set `STAR_GLASS_CACHE` to a local working directory to place the packed room, proofs and offline build on another drive. Choose a fresh name when changing the model or light shaders. This example uses `north`. New sets prefer a GPU and fall back to CPU when no active card is found. Check `node composer/cycles.cjs` first. Use `--device GPU` to require acceleration or `--device CPU` for a CPU control. A resumed set keeps the backend from its first exposure. See [render device](../composer/RENDERER.md#render-device) for the other overrides and the study launcher.
 
@@ -140,7 +162,7 @@ node scenes/qa/viewer.cjs --portable
 
 The sequence check lays out all 18 automatic observations in one contact sheet under `.work/star-glass/screens`. The [desk check](qa/details.cjs) uses the [same film rectangles](edition/inspection/targets.json) as the object studies for the glass, lamp and open atlas. It keeps the original pixel scale from the viewer. Five lighting states and ten measured patches make it possible to spot a lost edge or a highlight that distracts from the book. This check is separate from the inspection camera’s higher-resolution views.
 
-The optional portable build creates `.work/star-glass/portable/The Star Glass.html` with local fonts, licence notices, both sets of 36 frames and the three comparison paintings. It contains the viewer and omits the independent object and concept libraries. Browser checks use the repository's [headless test helper](../../../../tools/browser.cjs).
+The portable build creates `.work/star-glass/portable/The Star Glass.html` by default. It contains five sets of 36 images each, the three comparison paintings, the occlusion map, fonts and notices. The five sets cover the first model, Atelier, Observatory, its Blender render and its version without added occlusion. Use the complete editor for the separate object and concept libraries. Browser checks use the repository's [headless test helper](../../../../tools/browser.cjs).
 
 With the native bake still available, verify the full PNGs and replay both anchors. The packed-file check reads only the two locally generated copies. The last step renders from each reopened file independently and reports exact equality and maximum channel error.
 

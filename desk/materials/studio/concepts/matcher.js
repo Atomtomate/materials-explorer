@@ -1,7 +1,7 @@
 // Shared between the offline viewer and the agent. Keep input text out of recommendations.
 (() => {
 'use strict';
-const {byId, sources, find} = typeof module === 'object' && module.exports
+const {byId, sources, find, bench} = typeof module === 'object' && module.exports
   ? require('./library.js') : globalThis.DesignConcepts;
 
 // Compare whole words and simple plurals. Return the original cue labels to
@@ -14,7 +14,7 @@ function normalize(text) {
     .replace(/\b(paper|book) leaves\b/g, '$1 leaf')
     // Let an explicit medium such as "light through fog" take precedence.
     .replace(/\bscatter(?:ing)? light through\b/g, 'light through')
-    .replace(/\blight (?:pass(?:es|ing) )?through (?:the |a )?(?:thin )?(paper|pages?)\b/g, 'light through $1')
+    .replace(/\blight (?:(?:pass(?:es|ing)|scatter(?:s|ing)?) )?through (?:the |a )?(?:thin )?(paper|pages?)\b/g, 'light through $1')
     // Keep singular nouns ending in s. The irregular plural “leaves” also
     // needs to stay distinct from the verb “leave”.
     .replace(/\b([a-z]{3,})(?<![siu])s\b/g, (word, stem) =>
@@ -32,6 +32,7 @@ const paperCues = {
 const subjects = new Set(['metal','brass','copper','nickel','iron','gold','silver','chrome','steel',
   'wood','wooden','leather','light','small','view','motion','angle','attached','grain']);
 const cues = new Map();
+const methodNames = new Map();
 for (const c of byId.values()) {
   const phrases = new Map();
   function add(label, weight, paper = false) {
@@ -40,12 +41,17 @@ for (const c of byId.values()) {
       phrases.set(phrase, {phrase, label, weight, paper});
   }
   add(c.title, 10);
-  add(c.need, 10);
   for (const source of Object.values(sources)) if (source.terms[c.id]) add(source.terms[c.id], 10);
+  for (const phrase of phrases.keys()) if (phrase.includes(' ')) methodNames.set(phrase,c.id);
+  add(c.need, 10);
   for (const label of c.cues) add(label, label.includes(' ') ? 6 : subjects.has(label) ? 1 : 3);
   for (const label of paperCues[c.id] || []) add(label, c.id === 'textures' ? 3 : 6, true);
   cues.set(c.id, [...phrases.values()].sort((a,b) => b.weight - a.weight || b.phrase.length - a.phrase.length));
 }
+// Only normalized library names enter this expression. Match longer names
+// first so “no contact shadows” leaves other shadow techniques available.
+methodNames.set('steam plume','condensation');
+const namedMethod = new RegExp('\\b(?:'+[...methodNames.keys()].sort((a,b)=>b.length-a.length).join('|')+')\\b','g');
 
 // The model supplies desired effects. Respect common exclusions in a short
 // brief as well. A symptom like "without glare" still calls for glare control.
@@ -54,6 +60,7 @@ function intent(task) {
   const text = task.toLowerCase().replace(/’/g,"'")
     .replace(/(^|[.!?,;]\s*|\bplease |\bto )(?:leave|cast|show) no (?=(?:cast )?shadows?\b)/g, '$1omit ')
     .replace(/\b(bright|white|reflected|shiny|specular) streaks?\b/g, 'glare')
+    .replace(/\bwhy (?:do not|don't) (?:we|i|you) see\b/g, 'why is it missing')
     .replace(/\bleave out\b/g, 'omit')
     .replace(/\b(?:without|avoid) (?:losing|obscuring|hiding|sacrificing|compromising)\b/g, 'keeping')
     // Keep an absent result in the description. An instruction such as
@@ -73,13 +80,20 @@ function intent(task) {
       const [desired, ...rest] = fixed.split(/\b(?:no|avoid|without|omit|skip|remove|disable|turn off|preserve|exclude|don't|do not)\b/);
       include.push(desired);
       for (const phrase of rest) {
-        omit.push(phrase);
-        include.push(...(phrase.match(/\b(?:glare|floating|clutter|plastic|hot spots?|harsh shadows?)\b/g) || []));
+        omit.push(phrase.replace(/\b(?:glare|floating|clutter|plastic|hot spots?|harsh shadows?)\b/g,
+          symptom => { include.push(symptom); return ' '; }));
       }
     }
     sentences.push(include.map(normalize).filter(Boolean).join(' | '));
   }
-  return {sentences,desired:sentences.join(' | '),omitted:omit.map(normalize).join(' | ')};
+  // Protect UV coordinates on a texture request. Keep “UV light” as the
+  // source of excitation even when mapping is mentioned in the same brief.
+  function radiation(s) {
+    return s.replace(/\buv (?=lamp|led|light|radiation|excitation|reactive|exposure|torch|ink|dye|beam|source|photon)/g,'ultraviolet ')
+      .replace(/\b(under|with|in|by) uv\b(?! (?:map\w*|unwrap\w*|texture\w*|coordinate\w*|seam\w*|channel\w*))/g,'$1 ultraviolet');
+  }
+  const clean = sentences.map(radiation);
+  return {sentences:clean,desired:clean.join(' | '),omitted:omit.map(normalize).map(radiation).join(' | ')};
 }
 const contains = (text, phrase) => (' ' + text + ' ').includes(' ' + phrase + ' ');
 const matchesCue = (text, cue) => contains(text, cue.phrase) &&
@@ -90,9 +104,14 @@ const matchesCue = (text, cue) => contains(text, cue.phrase) &&
 // is optional and appears only if a relevant method survives the filters.
 // The physical example and its notes are available without an object name.
 // A second catalog call with check.evidence reads just the relevant section.
+const sectionRequest = (id,section) => ({model:'nocturne.room@1',objects:{id,guide:'section',section}});
 function fromAtlas(anchor, section) {
   return {id:'atlas', href:'scenes/studies/atlas/progress.html#'+anchor,
-    evidence:{model:'nocturne.room@1', objects:{id:'atlas',guide:'section',section}}};
+    evidence:sectionRequest('atlas',section)};
+}
+function fromTrial(id,method,section) {
+  return {id, href:'scenes/inventory/index.html#item='+id+'&method='+method,
+    evidence:sectionRequest(id,section)};
 }
 
 const studies = {
@@ -135,8 +154,8 @@ const studies = {
   pull: {title:'Inspect a moving pull', href:'reflections/contact.html',
     apply:'Seat the mounting feet against the wood. Check that the grip blocks the main light and casts a separate shadow across the drawer.',
     check:'Lift the grip. Watch the shadow move across the grain while the mounting feet stay seated.'},
-  atlas: {evidence:{model:'nocturne.room@1',objects:{id:'atlas',guide:'section',section:'can-one-distinguish-the-leaves-at-room-distance'}},
-    title:'Inspect the page edges', href:'scenes/inventory/index.html#item=atlas&method=mesh',
+  atlas: {...fromTrial('atlas','mesh','can-one-distinguish-the-leaves-at-room-distance'),
+    title:'Inspect the page edges',
     apply:'Vary the lift of a few sheet edges. Let each raised lip cast a narrow shadow on the sheet below it.',
     check:'Follow a lifted sheet to its underside. Look for a shadow that tapers where the pages meet.'},
   'star-glass': {title:'Inspect the glass', href:'scenes/inventory/index.html#item=star-glass&method=optics',
@@ -145,18 +164,30 @@ const studies = {
   'reading-lamp': {title:'Compare the lamp on and off', href:'scenes/index.html#time=00:00&ref=00:00,off&view=atlas',
     apply:'Trace the light from the bulb past the rim of the shade. Aim the pool of light at the reading surface before increasing the brightness.',
     check:'Hold the hour fixed and switch the lamp. Check the light on the paper as well as the bulb.'},
-  'lamp-band': {id:'reading-lamp',title:'Compare the blue star band',
-    href:'scenes/inventory/index.html#item=reading-lamp&method=roughness',
+  'lamp-band': {...fromTrial('reading-lamp','roughness','what-did-more-roughness-do-by-itself'),
+    title:'Compare the blue star band',
     comparison:{id:'roughness',subject:'Blue star band',labels:['Earlier finish','Rougher by 0.095'],
       images:['scenes/studies/reading_lamp/evidence/finish/dawn-current.webp','scenes/studies/reading_lamp/evidence/finish/dawn-rough.webp']},
     apply:'Hold the shade, camera and window light fixed. Compare the brass reflection with the reflection in the blue enamel.',
     check:'The brass reflection softens. Can you see the small ripples beside the stars through the pale patch on the blue?'},
-  'globe-scale': {id:'star-glass',title:'Compare the numbered scale',
-    href:'scenes/inventory/index.html#item=star-glass&method=roughness',
+  'globe-scale': {...fromTrial('star-glass','roughness','does-more-roughness-make-the-blue-scale-read-as-enamel'),
+    title:'Compare the numbered scale',
     comparison:{id:'roughness',subject:'Numbered scale',labels:['Fired dial','Rougher by 0.125'],
       images:['scenes/studies/star_glass/plates/finish-fired.webp','scenes/studies/star_glass/plates/finish-rough.webp']},
     apply:'Keep the dial, camera and light fixed. Increase roughness and watch the two bright lines above 40.',
-    check:'The lines widen. Does the blue between the numeral and the gold diamond still look flat?'}
+    check:'The lines widen. Does the blue between the numeral and the gold diamond still look flat?'},
+  'silver-dial': {...fromTrial('star-glass','silver','does-actual-translucent-enamel-over-machined-silver-change-the-reading'),
+    title:'Compare enamel over silver',
+    comparison:{id:'silver',subject:'Enamel over silver',labels:['Earlier coating','Glass over cut silver'],
+      images:['scenes/studies/star_glass/examples/vitreous/plates/coat-dial.webp','scenes/studies/star_glass/examples/vitreous/plates/enamel-dial.webp']},
+    apply:'Compare a coated dial with a separate layer of translucent enamel over engraved silver in the same light.',
+    check:'Look below 40 for fine glints beneath the smooth reflection. The sliding rule also changes finish.'},
+  'band-tint': {...fromTrial('reading-lamp','tint','should-the-window-reflection-itself-be-blue'),
+    title:'Compare tint on and inside glass',
+    comparison:{id:'tint',subject:'Glass tint',labels:['Tinted surface','Colour within glass'],
+      images:['scenes/studies/reading_lamp/evidence/fitting/dawn-macro-foilfit.webp','scenes/studies/reading_lamp/evidence/fitting/dawn-macro-glassfit.webp']},
+    apply:'Keep the glass and engraved foil in place. Move the blue colour from the surface into the glass.',
+    check:'Follow the window across the middle star. Does the reflection stay pale as the left edge turns navy?'}
 };
 
 // Identify a part and its owner separately from the reported symptom.
@@ -195,6 +226,17 @@ function inspectFinish(text,context,add) {
 const hideName = /\b(leather|calfskin|cowhide|bookcalf|goatskin|calf skin|tooled hide)\b/;
 const paperName = /\b(paper|cardstock|card stock|stationery)\b/;
 function inspectMaterials(text, hardware, pagesJoined, add) {
+  // Require a layer relationship or a named band. Glass and silver alone
+  // can refer to unrelated objects in the same description.
+  const layers = text.replace(/\b(?:not|never) (?:an? |the )?(?:blue |cobalt |translucent |clear )?\w+\b/g,' | ');
+  if (/\b(?:enamel|glass) (?:layer )?(?:over|on|above|covering) (?:a |the )?(?:engraved|machined|cut|turned) silver\b/.test(layers) ||
+      /\b(?:engraved|machined|cut|turned) silver (?:under|beneath|below) (?:(?:blue|cobalt|translucent|clear) )?(?:glass|enamel)\b/.test(layers))
+    add('roughness','enamel over cut silver','silver-dial');
+  if (/\btint(?:ed|ing)? (?:(?:on|at|of) )?(?:a |the )?(?:glass surface|surface of (?:the )?glass)\b/.test(layers) ||
+      /\b(?:blue|cobalt|tinted) glass (?:on|over|in) (?:a |the )?star band\b/.test(layers) ||
+      /\bstar band (?:with|has|of) (?:blue|cobalt|tinted) glass\b/.test(layers))
+    add('pbr','glass surface tint','band-tint');
+
   const hide = hideName.test(text) && !/\bleather (?:is|are|must stay) (?:fixed|unchanged)\b/.test(text);
   const wrapped = /\b(wrap|wrapped|wrapping|turn in|fold|folded|covering|lining|seam|return|upholstery)\b/.test(text);
   const joint = /\b(attachment|attach|attached|attaching|detach|detached|joint|join|hinge|seam|gap|glued|fitted|floating|fit|foldover)\b/.test(text);
@@ -213,7 +255,7 @@ function inspectMaterials(text, hardware, pagesJoined, add) {
   if (/\b(research paper|paper (?:is|must stay) (?:fixed|unchanged)|paper title|paper clip|paper trail|white paper on|web page|page layout|paper size|a4|paper plane)\b/.test(text)) return;
   if (/\b(fiber|fibre|fibrous|deckle|deckled|torn|frayed|ragged|cut edge|paper edge|edge of (?:each |the |a )?paper)\b/.test(text)) {
     add('textures','paper fibres','paper-edge');
-  } else if (/\b(backlit|translucent|translucency|transmission|transmitted|light through (?:paper|page)|shine through|see through)\b/.test(text)) {
+  } else if (/\b(backlit|translucent|translucency|transmission|transmitted|light through (?:paper|page)|shine through|see through|show through (?:the |a )?(?:thin )?(?:paper|page))\b/.test(text)) {
     add('scattering','light through paper','paper-light');
   } else if (!pagesJoined && /\b(overlap|overlapping|curl|curling|curled|turning (?:a |the )?(?:sheet|page)|lifted)\b/.test(text)) {
     if (/\boverlap(?:ping)?\b/.test(text)) add('contact','sheet overlap','paper-lift');
@@ -222,6 +264,59 @@ function inspectMaterials(text, hardware, pagesJoined, add) {
       !/\b(unlit|shadow|dark|dim|lamp|bulb|light|illumination|beam|flashlight|glow|lighting)\b/.test(text)) {
     add('textures',/\bpaper (leaf|sheet)\b/.test(text) ? null : 'paper surface','paper-stock');
   }
+}
+
+// Read the path and the symptom together. “The paper transmits light”
+// should still reach the page study. UV light and UV mapping are distinct.
+function inspectTransport(text,context,add) {
+  const has = re => re.test(text);
+  const air = /\b(?:mist|haze|fog|air|dust|aerosol)\b/.test(context);
+  const dye = /\b(?:fluorescen\w*|fluorecent|flourescent|fluarecent|blacklight|ultraviolet)\b/;
+  const loss = /\b(?:los(?:s|e|ing)|lost|fade\w*|attenuat\w*|extinction|absorb\w*|absorption|disappear\w*|weaken\w*|dim\w*|darken\w*|darker|pass\w* through|travel\w* through|tint\w*|surviv\w*)\b/;
+  if (air && has(loss)) add('extinction','loss along an air path');
+  if (air && has(/\b(?:fade\w*|washed|wash out|horizon|layer|far|farther|distance|distant|contrast|black|pale|grey|gray|veil|milky)\b/))
+    add('airlight','contrast across air');
+  if (air && has(/\b(?:phase|direction|backlight\w*|backlit|anisotrop\w*|angle|toward\w* the (?:light|sun|lamp|window))\b/))
+    add('phase','directional haze');
+  if (has(/\bdusty?\b/) && has(/\b(?:catch\w*|fleck|speck|air|float\w*|mote|beam|shaft|window|light|haze|fine|suspend\w*|sun\w*)\b/))
+    add('dust','dust in a beam');
+  if (has(/\b(?:steam|condensation|vapour|vapor|droplet|wisp)\b/) &&
+      has(/\b(?:cup|kettle|mug|pot|plume|tea|hot drink|hot liquid|steam\w* coffee|rise\w*|rising|boil\w*|breath|curl\w*)\b/))
+    add('condensation','droplets above a source');
+  if (has(/\b(?:glass|pane|bottle|crystal)\b/) &&
+      (has(/\b(?:loss|thick\w*|green|absorp\w*|absorb\w*|low iron|edge tint|attenuat\w*|types? of glass|glass type)\b/) ||
+      has(loss) && has(/\b(?:path|face|edge|length|distance|longer|travels?|internal|bulk|inside|red light)\b/)))
+    add('absorption','light path inside glass');
+  if ((has(/\b(?:glass|pane|prism|crystal|bottle|lens)\b/) || has(/\babsorption and transmission\b/)) &&
+      has(/\b(?:refract\w*|bend\w*|shift\w*|displace\w*|transmit\w*|tilt\w*|ior|index|indices|boundary|interface|reflect\w*|transmission)\b/))
+    add('transmission','light across a glass boundary');
+  if (has(/\b(?:glass|pane|window|diffuser)\b/) &&
+      has(/\b(?:frost\w*|blur\w*|soften\w*|ground|fuzzy|cloudy|hazy)\b/))
+    add('frost','rough transmitting surface');
+  if (has(/\b(?:water|fluid|liquid|aquarium|ocean|lake|sea)\b/) &&
+      (has(loss) || has(/\b(?:depth|deep|metre|meter|red|blue|submerg\w*|column|turbid\w*|sediment|underwater)\b/)))
+    add('water','light path through liquid');
+  if (has(/\bcaustics?\b/) && has(/\b(?:wet|swim\w*|pool|shallows?|ripples?|rippled|waves?|submerged|floor|sunlight|ocean|oceanic|bed|sea|water)\b/))
+    add('water','sunlight focused through ripples');
+  const gauge = has(/\b(?:sight glass|gauge|level tube|scale|vial|column|measuring tube|phial|measuring cylinder)\b/);
+  if (gauge && has(/\b(?:meniscus|liquid|oil|fluid|dye|dyed)\b/)) {
+    add('transmission','liquid level behind glass');
+    if (has(/\b(?:dark\w*|dye\w*|colour\w*|color\w*|depth|opaque|tint\w*|loss)\b/))
+      add('absorption','light through a coloured liquid');
+  }
+  if (has(/\b(?:source of light|light coming (?:out|from)|light comes (?:out|from)|give off light)\b/) &&
+      has(/\b(?:reflect\w*|tube|glow\w*|light source|bulb|glass|star|marker|lamp|bead|emitter)\b/))
+    add('emission','visible source of light');
+  if (has(/\b(?:star|bead|gem|marker|dial|paint|ink|emitter)\b/) &&
+      has(/\b(?:glow\w*|emit\w*|give off|radiat\w*|light up|light the|luminous|self lit|shine on)\b/) &&
+      !has(dye))
+    add('emission','light from a surface');
+  if (has(/\b(?:uv|ultraviolet|blue light|blue lamp)\b/) &&
+      has(/\b(?:fluores\w*|respond\w*|react\w*|excite\w*|glow\w*|ink|pigment|dye|blacklight|ultraviolet)\b/))
+    add('fluorescence','response to exciting light');
+  if (has(/\b(?:glow\w*|luminous|radiat\w*|lit|bright|readable|visible|shining)\b/) &&
+      has(/\b(?:after|persist\w*|charg\w*|switch off|switched off|go\w* out|turned off|linger\w*|minute\w* later)\b/))
+    add('afterglow','response after switch-off');
 }
 
 function diagnose(sentences) {
@@ -243,6 +338,7 @@ function diagnose(sentences) {
     const context = i && /\b(it|they|them|its|this|these|that|those)\b/.test(text)
       ? sentences[i-1] + ' ' + text : text;
     inspectFinish(text,context,add);
+    inspectTransport(text,context,add);
     const hardware = /\b(handle|knob|hinge|fitting|pull|grip|hardware|bracket|mount|latch|rosette|escutcheon|mounting feet)\b/.test(context)
       || (/\b(metal|brass|copper|iron|steel)\b/.test(context) && /\b(wood|wooden|timber|oak|drawer)\b/.test(context));
     const pages = /\b(book|notebook|atlas|volume of|page|paper|sheet|folio|binding|spine|journal|manual|textbook|catalogue|ledger)\b/.test(context);
@@ -292,7 +388,7 @@ function diagnose(sentences) {
 
 // Prefer a specific phrase over the individual words inside it. Unrelated or
 // weak matches are never padded with arbitrary choices to fill the limit.
-function suggest(pool, task, limit) {
+function suggest(pool, task, limit = pool.length) {
   const exact = normalize(task);
   const exactMatch = pool.find(c => c.id === exact);
   if (exactMatch) return {hits:[{c:exactMatch,matched:[exact]}]};
@@ -300,11 +396,12 @@ function suggest(pool, task, limit) {
   const {signals,routes} = diagnose(sentences);
   const hits = [], excluded = new Set();
   // Related concepts can cross the search filters. Respect exclusions there too.
-  if (omitted) for (const [id,terms] of cues) {
+  const remaining = omitted.replace(namedMethod, name => { excluded.add(methodNames.get(name)); return ' | '; });
+  if (remaining) for (const [id,terms] of cues) {
     // Holding one material fixed still allows a different surface to change.
-    const otherMaterial = t => id==='textures' && ((t.phrase==='leather' && paperName.test(desired)) ||
-      (t.paper && hideName.test(desired)));
-    if (terms.some(t => matchesCue(omitted,t) && !otherMaterial(t))) excluded.add(id);
+    const otherMaterial = t => (id==='volume' && t.phrase==='steam' && /\b(?:mist|haze|fog)\b/.test(desired) && excluded.has('condensation')) || (id==='pbr' && t.phrase==='silver' && routes.has('band-tint')) ||
+      (id==='textures' && ((t.phrase==='leather' && paperName.test(desired)) || (t.paper && hideName.test(desired))));
+    if (terms.some(t => matchesCue(remaining,t) && !otherMaterial(t))) excluded.add(id);
   }
   for (const c of pool) {
     const matches = [];
@@ -315,12 +412,14 @@ function suggest(pool, task, limit) {
     }
     for (const cue of cues.get(c.id)) {
       if (!matchesCue(desired,cue)) continue;
+      // A cloudy flask describes its surface. Keep separate sky cues in mixed briefs.
+      if (c.id==='clouds' && cue.phrase==='cloudy' &&
+          !/\bcloudy\b/.test(desired.replace(/\bcloudy (?:(?!sky |and |over |with )[a-z]+ ){0,3}(?:pane|bottle|glass|window|flask|lens)\b/g,''))) continue;
       if (matches.some(term => contains(term.phrase,cue.phrase))) continue;
       matches.push(cue);
       score += cue.weight;
     }
-    if (score && (!excluded.has(c.id) || matches.some(({phrase}) => contains(omitted,phrase))))
-      hits.push({c, score, matches});
+    if (score && !excluded.has(c.id)) hits.push({c, score, matches});
   }
   // When two effects tie, keep the order of the problems we identified.
   // Page separation leads with contact, a missing shadow with the caster.
@@ -328,24 +427,26 @@ function suggest(pool, task, limit) {
   const ranked = hits.sort((a,b) => b.score - a.score ||
     (priority.get(a.c.id) ?? priority.size) - (priority.get(b.c.id) ?? priority.size));
   const selected = [], seen = new Set();
+  let total = 0;
   for (const {c,matches} of ranked) {
     if (matches.every(({phrase}) => seen.has(phrase))) continue;
-    selected.push({c,matched:matches.map(m => m.label)});
+    // Count all distinct matches but attach checks only to the visible ones.
+    total++;
+    if (total <= limit) selected.push({c,matched:matches.map(m => m.label)});
     for (const {phrase} of matches) {
       seen.add(phrase);
       for (const word of phrase.split(' ')) seen.add(word);
     }
-    if (selected.length === limit) break;
   }
   // A named detail links to a trial within its parent study. Respect an
   // excluded trial even if its broader method (e.g. PBR) is still relevant.
   const checks = [...routes].filter(([key,ids]) => !excluded.has(studies[key].comparison?.id) &&
       selected.some(({c})=>ids.has(c.id)))
     .map(([id,ids]) => ({id,...studies[id],methods:selected.filter(({c})=>ids.has(c.id)).map(({c})=>c.id)}));
-  return {hits:selected, excluded, checks};
+  return {hits:selected, total, excluded, checks};
 }
 
-function search(q, collection, group) {
+function search(q, collection, group, limit = 4) {
   const filter = c => !group || c.group === group;
   // “No shadows” can otherwise find unrelated words containing “no” in
   // a caption. Interpret an explicit exclusion before substring matching.
@@ -354,8 +455,12 @@ function search(q, collection, group) {
   if (!q?.trim()) return {rows};
   // A mention of leather in a camera caption used to hide the grain study.
   const words = normalize(q);
+  // A named bench study leads the literal matches, including broad words
+  // such as water which can also describe waves and planar reflections.
+  if (rows.length && Object.hasOwn(bench,words) && rows.includes(byId.get(words)))
+    return {rows:[byId.get(words),...rows.filter(c => c.id!==words)]};
   if (rows.length && !hideName.test(words) && !paperName.test(words) && !/\battachment\b/.test(words)) return {rows};
-  const selection = suggest(find('',collection).filter(filter),q,4);
+  const selection = suggest(find('',collection).filter(filter),q,limit);
   if (rows.length && !selection.checks?.some(check=>check.evidence)) return {rows};
   return {rows:selection.hits.map(hit=>hit.c),selection};
 }

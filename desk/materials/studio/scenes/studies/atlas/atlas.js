@@ -34,8 +34,26 @@
     {
       tab:'Corner', a:['corner-p','Fanned',null], b:['corner-r','Turned','Lantern'],
       title:'One page starts to turn',
-      note:'In the first version the six loose tips ended in a vertical line. The four lower leaves now settle against the book. A little light reaches the second sheet, while the top corner curls towards the reader.',
+      note:'In the first version the six loose tips ended in a vertical line. R settles the four lower leaves against the book. A little light reaches the second sheet, while the top corner curls towards the reader.',
       rows:[['Zoom','18× · 1,656 × 1,152 px'],['Held','Paper, ink and lighting'],['Changes','Cut, contact and lift']]
+    },
+    {
+      tab:'Edges', a:['evidence/edge-r-18-0615-off','R · Stepped',null], b:['evidence/edge-u-18-0615-off','U · Settled','Lantern'],
+      title:'Paper in close contact',
+      note:'Look at the two broad shelves on the right, below the lifted sheets. Reducing the shared offset of each gathering breaks those shelves into shorter overlaps. The printed face keeps the same bend.',
+      rows:[['Zoom','18× · First light'],['Median offset','0.499 → 0.218 mm'],['Held','Light, ink and lift']]
+    },
+    {
+      tab:'Midnight', a:['evidence/edge-r-18-0000-on','R · Stepped',null], b:['evidence/edge-u-18-0000-on','U · Settled','Lantern'],
+      title:'Two shadows at midnight',
+      note:'The two loose leaves cast separate shadows. Follow the shorter steps below them against the warm wood, then trace the rim under the printed ornament. The cut is thinner where that tip turns.',
+      rows:[['Zoom','18× · Lamp on'],['Tip depth','0.147 → 0.101 mm'],['Held','Light, ink and lift']]
+    },
+    {
+      tab:'Ends', a:['evidence/edge-t-cut-0615-off','T · Wide',null], b:['evidence/edge-u-cut-0615-off','U · Fine','Lantern'],
+      title:'How much fibre shows?',
+      note:'Just below the red ornament, a few broad bundles form sharp white teeth. The finer ends taper and turn back into the edge. The ink, cut and all the fibre roots are in the same place.',
+      rows:[['Zoom','42× · First light'],['Change','Fibre tips and tone'],['Right leaf','1,279 bundles']]
     },
     {
       tab:'Hinge', a:['joint-before','Central post',null], b:['hinge','Hollow back','Lantern'],

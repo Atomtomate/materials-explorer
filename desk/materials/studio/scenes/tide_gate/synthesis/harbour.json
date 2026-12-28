@@ -1,0 +1,278 @@
+[
+  {
+    "run": "model-3",
+    "tag": "day",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 36,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 38,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens"
+    ],
+    "sources": 18,
+    "sourceSet": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+    "receipt": "0294cb04a27c0f67d3821f91e9e10edc0d41917bef47839456e9ddebc0276c3b",
+    "weightedMeanAbsError": 4.222616e-10,
+    "relativeError": 9.015855e-10,
+    "peakAbsChannelError": 0.000007629395,
+    "meanY": {
+      "Natural": 0.4683498,
+      "Star": 0,
+      "Pilot": 0,
+      "Cabin": 0,
+      "Buoys": 0,
+      "Beam": 0,
+      "Near": 0,
+      "Far": 0,
+      "Watch": 0
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0
+        },
+        {
+          "pixels": 24,
+          "meanB": 0
+        },
+        {
+          "pixels": 32,
+          "meanB": 0
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0
+        },
+        {
+          "pixels": 22,
+          "meanB": 0
+        },
+        {
+          "pixels": 34,
+          "meanB": 0
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 0
+        },
+        {
+          "pixels": 37,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-3",
+    "tag": "dawn",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 36,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 22.5,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens"
+    ],
+    "sources": 18,
+    "sourceSet": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+    "receipt": "3d4ccde24a341480a8a8cc01df16252ecff42f5786798518e28b6c437acd767c",
+    "weightedMeanAbsError": 2.293972e-8,
+    "relativeError": 5.490526e-8,
+    "peakAbsChannelError": 0.0003601908,
+    "meanY": {
+      "Natural": 0.3803993,
+      "Star": 0.004029572,
+      "Pilot": 0.01623201,
+      "Cabin": 0.003443116,
+      "Buoys": 0.006042436,
+      "Beam": 0.003327177,
+      "Near": 0.001821275,
+      "Far": 0.0008371054,
+      "Watch": 0.001624644
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0.2022069
+        },
+        {
+          "pixels": 24,
+          "meanB": 0.2112951
+        },
+        {
+          "pixels": 32,
+          "meanB": 0.2016408
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0.1021522
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.1002887
+        },
+        {
+          "pixels": 34,
+          "meanB": 0.1008517
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 0
+        },
+        {
+          "pixels": 37,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-3",
+    "tag": "night",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 36,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 119,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens"
+    ],
+    "sources": 18,
+    "sourceSet": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+    "receipt": "6522795a166e45edb66ed4ab32ef08fff15451c86acb218c386f9a04d3fe0633",
+    "weightedMeanAbsError": 6.333446e-9,
+    "relativeError": 7.891984e-8,
+    "peakAbsChannelError": 0.00001249879,
+    "meanY": {
+      "Natural": 0.04288341,
+      "Star": 0.004038397,
+      "Pilot": 0.01623682,
+      "Cabin": 0.003439925,
+      "Buoys": 0.006050365,
+      "Beam": 0.003338367,
+      "Near": 0.001809223,
+      "Far": 0.0008309807,
+      "Watch": 0.001623878
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0.197372
+        },
+        {
+          "pixels": 24,
+          "meanB": 0.2058788
+        },
+        {
+          "pixels": 32,
+          "meanB": 0.2035989
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0.1045299
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.09923064
+        },
+        {
+          "pixels": 34,
+          "meanB": 0.1002395
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 6.658423e-13
+        },
+        {
+          "pixels": 21,
+          "meanB": 1.35225e-9
+        },
+        {
+          "pixels": 37,
+          "meanB": 7.674933e-10
+        }
+      ]
+    }
+  }
+]

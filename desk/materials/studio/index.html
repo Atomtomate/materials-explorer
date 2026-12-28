@@ -19,6 +19,9 @@
   <link rel="stylesheet" href="../../../assets/fonts/ibm-plex-sans.css">
   <link rel="stylesheet" href="../../../assets/fonts/ibm-plex-mono.css">
   <link rel="stylesheet" href="composer/style.css">
+  <link rel="stylesheet" href="../../navigation.css">
+  <script defer src="../../navigation.js"></script>
+  <script defer src="workspace.js"></script>
   <script defer src="patterns/engine.js"></script>
   <script defer src="composer/design.js"></script>
   <script defer src="catalog/inventory.js"></script>
@@ -27,7 +30,6 @@
   <script defer src="composer/runtime.js"></script>
   <script defer src="composer/rendering.js"></script>
   <script defer src="composer/app.js"></script>
-  <script defer src="workspace.js"></script>
   <link rel="stylesheet" href="composer/rendering.css">
 </head>
 <body>
@@ -76,28 +78,17 @@
  <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 1 1 14h12l1-14m-9 4v6m4-6v6"/></symbol>
 </defs>
 </svg>
-<header>
-  <div class="shell mast">
-    <a class="brand" href="../../../index.html" aria-label="Materials Explorer home"><svg aria-hidden="true"><use href="#mark"/></svg>Explorer</a>
-    <div class="workspace-switch" role="navigation" aria-label="Materials editors">
-      <a href="library/browse.html" data-browse title="Find a design, inspect its controls and open a variant">Library</a>
-      <span aria-current="page">Cabinet</span>
-      <a href="library/index.html" data-editor="instrument" title="Move one instrument between a control, wrist cuff and cabinet">Instrument</a>
-      <a class="compact-only" href="studies.html">Studies</a>
-    </div>
-    <nav aria-label="Studio">
-      <button data-action="library" title="Cabinet materials and source studies" aria-label="Cabinet materials"><svg><use href="#library"/></svg><span>Materials</span></button>
-      <button data-action="references" title="Instrument recipe studies" aria-label="Instrument studies"><svg><use href="#gallery"/></svg><span>Studies</span></button>
-      <a class="studies" href="studies.html">Studies<svg><use href="#out"/></svg></a>
-    </nav>
-    <div class="tools">
-      <button class="icon" data-action="undo" aria-label="Undo" title="Undo (Ctrl + Z)" disabled><svg><use href="#undo"/></svg></button>
-      <button class="icon" data-action="redo" aria-label="Redo" title="Redo (Ctrl + Shift + Z)" disabled><svg><use href="#redo"/></svg></button>
-      <button class="icon" data-action="history" aria-label="History" title="History"><svg><use href="#history"/></svg></button>
-      <button class="icon" data-action="import" aria-label="Import" title="Import JSON or package"><svg><use href="#import"/></svg></button>
-      <button class="accent" data-action="export" title="Export design" aria-label="Export"><svg><use href="#export"/></svg><span>Export</span></button>
-    </div>
-  </div>
+<header id="mx-context" role="group">
+  <a data-mx-link="cabinetStudies" class="studies" href="studies.html">Cabinet studies</a>
+  <div class="mx-tools"><button data-action="library" title="Cabinet materials and source studies" aria-label="Cabinet materials"><svg><use href="#library"/></svg><span>Materials</span></button>
+  <button data-action="references" title="Instrument recipe studies" aria-label="Instrument recipes"><svg><use href="#gallery"/></svg><span>Recipes</span></button>
+  <div class="tools">
+    <button class="icon" data-action="undo" aria-label="Undo" title="Undo (Ctrl + Z)" disabled><svg><use href="#undo"/></svg></button>
+    <button class="icon" data-action="redo" aria-label="Redo" title="Redo (Ctrl + Shift + Z)" disabled><svg><use href="#redo"/></svg></button>
+    <button class="icon" data-action="history" aria-label="History" title="History"><svg><use href="#history"/></svg></button>
+    <button class="icon" data-action="import" aria-label="Import" title="Import JSON or package"><svg><use href="#import"/></svg></button>
+    <button class="accent" data-action="export" title="Export design" aria-label="Export"><svg><use href="#export"/></svg><span>Export</span></button>
+  </div></div>
 </header>
 <noscript>This editor needs JavaScript. <a href="studies.html">Open the cabinet studies</a>.</noscript>
 <main class="shell" id="workspace">

@@ -40,7 +40,12 @@
     return quality+'-'+width+':'+rawIdentity(spec);
   }
   const offline=new Map(),session=new Map();
-  for(const entry of pack.plates)offline.set(rawIdentity(C.create(entry.changes)),entry);
+  // A plate's changes are relative to the defaults used to render that batch.
+  // If the pack predates those defaults, a new preview is safer than a false match.
+  if(pack.defaults)for(const entry of pack.plates){
+    const saved=C.create(Object.assign(Object.create(null),pack.defaults,entry.changes));
+    offline.set(rawIdentity(saved),entry);
+  }
   function bundled(spec,options){
     const s=settings(options);
     check(!s.views,'VIEWS','/options/views','Use export to request multiple views.');
@@ -87,6 +92,14 @@
     function aborted(){if(signal?.aborted)throw new DOMException('Canceled','AbortError')}
     aborted();
     if(method==='render'){
+      const saved=session.get(key);
+      if(saved){
+        // The service checks the artifact digest even for a HEAD request.
+        const response=await fetch(saved,{method:'HEAD',cache:'no-store',signal}).catch(()=>null);
+        aborted();
+        if(!response?.ok&&response?.status!==404)throw new Error('Could not verify the saved preview. Check the local renderer and retry.');
+        if(!response.ok&&session.get(key)===saved)session.delete(key);
+      }
       const ready=preview(doc,snapshot);
       if(ready){
         const result={url:ready,cached:true,status:'complete',stage:'Ready',progress:100};
@@ -141,10 +154,10 @@
       let crc=-1;
       for(const b of bytes){crc^=b;for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
       check(((crc^-1)>>>0)===head.getUint32(14,true),'CORRUPT','','The saved specification is damaged.');
-      return C.canonical(C.parse(new TextDecoder().decode(bytes)));
+      return C.canonical(C.parse(bytes));
     }
     check(file.size<=65536,'SIZE','','Choose a cabinet or recipe JSON file, or a Nocturne ZIP.');
-    return readDesign(C.parse(await file.text()),base);
+    return readDesign(C.parse(await file.arrayBuffer()),base);
   }
   return Object.freeze({online,settings,labels,rawIdentity,preview,bundled,launchURL,render,exportPackage,readDesign,importFile,rpc});
 });

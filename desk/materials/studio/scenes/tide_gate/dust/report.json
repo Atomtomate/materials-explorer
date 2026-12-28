@@ -1,0 +1,101 @@
+{
+  "id": "dust",
+  "ready": true,
+  "status": "verified",
+  "title": "Lint in the signal locker",
+  "control": "Same oak support, line, brake and open louvre with both dust populations hidden. No lights or emissive materials.",
+  "field": "Fine scattering volume plus 234 dry lint clumps. The optional sorted_lint.apply(scene) changes only the lint sizes after the standard build.",
+  "held": "80 mm close pose and layout 727. Isolated 25° dawn at 720 × 405, 128 spp and 0 EV, seeds 173 and 881. Resolution trial at 1440 and 32 spp, separate +2 EV details. Frozen hatch-3 dawn at 22.5°, 1440 × 810 gate, 848 × 592 crop, 112 spp and +1.75 EV. Open seeds 1827 and 948, shut seed 1827, CUDA GTX 980 Ti.",
+  "result": "At 25° the fine medium adds 0.01493 mean linear Y along the beam and 0.00019 above it. At 720, 19/26 direct points repeat in raw contrast, 23 with narrower sizes and 3 with loose fibres. At 22.5° the shut count changes from 27 to 8 using unscaled output pixel sums. Matching angle and native area gives the same 26/31 at both resolutions, with over 99.94% Natural. Open at 360, 12/31 repeat with original sizes and 18/31 with narrower ones.",
+  "limits": "The wear puff and enlarged clumps are artistic. The single shut pair cannot separate sky from bounces. One open native point differs between crop and archive, none after reduction. Two seeds test static sampling only. The later Pilot shield is outside this comparison.",
+  "next": "Keep the original geometry in every harbour reproduction. Reserve sorted_lint.apply(scene) after the standard build for a separately labelled reduction study. See blind/index.html for the blind pairs, FIT.md for pass sums and APERTURE.md for matched angular tests.",
+  "plates": [
+    {
+      "label": "Clear • open",
+      "file": "plates/control.webp"
+    },
+    {
+      "label": "Louvre open • fixed lint",
+      "file": "plates/field.webp"
+    },
+    {
+      "label": "Louvre shut • same lint",
+      "file": "plates/closed.webp"
+    },
+    {
+      "label": "Open • fine dust only",
+      "file": "plates/air.webp"
+    },
+    {
+      "label": "Shut • fine dust only",
+      "file": "plates/closed-air.webp"
+    },
+    {
+      "label": "Shut • clear",
+      "file": "plates/closed-clear.webp"
+    },
+    {
+      "label": "Louvre open • seed 881",
+      "file": "plates/repeat.webp"
+    },
+    {
+      "label": "Open • fine dust only • seed 881",
+      "file": "plates/repeat-air.webp"
+    },
+    {
+      "label": "Support drum • wider camera",
+      "file": "plates/drum.webp"
+    },
+    {
+      "label": "Resolution and fibres • 2× detail at +2 EV",
+      "file": "plates/detail.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PBRT • The equation of transfer, Fig. 14.2",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_II_Volume_Rendering/The_Equation_of_Transfer",
+      "use": "Separate redirected light from the surviving surface contribution."
+    },
+    {
+      "title": "Lant et al. • PLOS ONE, Table 8",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0265912#pone-0265912-t008",
+      "use": "Tape-lifted cotton fragments give a width reference. The rendered clumps represent many fibres."
+    },
+    {
+      "title": "Guo et al. • Discrete participating media, Fig. 18",
+      "url": "https://sites.cs.ucsb.edu/~lingqi/publications/paper_discrete_media.pdf#page=13",
+      "use": "A window-lit stairwell with enlarged patches informed the close inspection. Their images supply no data to this study."
+    },
+    {
+      "title": "Blender 5.2 • Volume Scatter",
+      "url": "https://docs.blender.org/manual/en/5.2/render/shader_nodes/shader/volume_scatter.html",
+      "use": "Scattering inputs and the meaning of anisotropy."
+    },
+    {
+      "title": "WMO • Haze",
+      "url": "https://cloudatlas.wmo.int/en/haze.html",
+      "use": "A dry suspension can have a collective optical effect while its individual particles remain invisible."
+    },
+    {
+      "title": "González-Pleiter et al. • Table S1",
+      "url": "https://rosal.web.uah.es/pub/Viable%20microorganisms%20on%20fibers%20collected%20within%20and%20beyond%20the%20planetary%20boundary%20layer.pdf#page=13",
+      "use": "Airborne cotton-cellulose examples inform the thin ribbon width only."
+    },
+    {
+      "title": "Dris et al. • Indoor and outdoor textile fibres",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27989388/",
+      "use": "Room concentrations show why the staged local burst cannot represent typical room air."
+    },
+    {
+      "title": "Wang et al. • Aerosol optical properties",
+      "url": "https://acp.copernicus.org/articles/18/2119/2018/",
+      "use": "A mineral aerosol scattering scale check. Actual cotton extinction is unknown."
+    },
+    {
+      "title": "Open Image Denoise",
+      "url": "https://www.openimagedenoise.org/documentation.html",
+      "use": "The colour-only CPU RT comparison tests denoising before and after reduction."
+    }
+  ]
+}

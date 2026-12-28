@@ -1,0 +1,2044 @@
+{
+  "program": "2b58e61a7c9bb6c89f072a819af43d0a65bece10715759abe295014d2c3abfd4",
+  "variant": "a4c2ee9eaa094df52cf61ce0d45738fe9beb32e494743548a106e585df6ba241",
+  "reader": "e0191c5ae8d0eef2d2265ad45818c004eeca5f71343915f875bd52a004aef7ad",
+  "baseline": "crop",
+  "source": {
+    "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+    "bench/paths.py": "30f880a27afc4834985c3c4d3f74ac19a4cac1ed4712f3df2145ed9fe24bcca8",
+    "bench/solar.py": "c036c6c200849aec917ab375466dd6e5bf31f17d431b36cfe4501c9691d85288",
+    "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+    "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+    "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+    "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+    "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+    "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "gardens.py": "7f5c7f04140d43ed501a23b3e0ed189f895b756ba01e7159e837fd270fbe6e32",
+    "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+    "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+    "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+    "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+    "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+    "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+  },
+  "seeds": [
+    1827,
+    948
+  ],
+  "threshold": 0.01,
+  "records": {
+    "graded": {
+      "files": {
+        "graded.png": "24afeb6ed849268ce65140efc1d743e8aca213d21753f80e12a9260126faa0a1",
+        "graded.exr": "c607da1fffa22824844e63826f0d72fc82ac3587826b00fed82a53d9f01391f2"
+      },
+      "version": "5.2.6 LTS",
+      "camera": [
+        [
+          -0.5958717284,
+          -1.2322293373,
+          1.116
+        ],
+        [
+          -0.8953148135,
+          -0.5053711401,
+          1.008
+        ],
+        80.0
+      ],
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "seed": 1827,
+      "exposure": 1.75,
+      "samples": 112,
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877097725868225,
+          0.914434015750885,
+          0.14262893795967102
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "volumeBounces": 5,
+      "clampIndirect": 36.0,
+      "lightgroups": [],
+      "fit": {
+        "case": "graded",
+        "box": [
+          496,
+          64,
+          1344,
+          656
+        ],
+        "runner": "e1b7623819d166e1dd5a108c5e7aa20dfc27d7582bfe04654cb67749b833530a",
+        "devicePolicy": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921",
+        "variant": "a4c2ee9eaa094df52cf61ce0d45738fe9beb32e494743548a106e585df6ba241",
+        "change": {
+          "treatment": "sorted_lint",
+          "pieces": 234,
+          "scale": 1.194799239510728
+        }
+      }
+    },
+    "graded-repeat": {
+      "files": {
+        "graded-repeat.png": "66638ee4b05b4c5f5d0844190f9540c31fe380f4596cfaf3821082ccb6d52c83",
+        "graded-repeat.exr": "4feeaff6dd540da920e9e94675423c3062a9ff8894b2b7b1f13dfec5a0e5fa85"
+      },
+      "version": "5.2.6 LTS",
+      "camera": [
+        [
+          -0.5958717284,
+          -1.2322293373,
+          1.116
+        ],
+        [
+          -0.8953148135,
+          -0.5053711401,
+          1.008
+        ],
+        80.0
+      ],
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "seed": 948,
+      "exposure": 1.75,
+      "samples": 112,
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877097725868225,
+          0.914434015750885,
+          0.14262893795967102
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "volumeBounces": 5,
+      "clampIndirect": 36.0,
+      "lightgroups": [],
+      "fit": {
+        "case": "graded-repeat",
+        "box": [
+          496,
+          64,
+          1344,
+          656
+        ],
+        "runner": "e1b7623819d166e1dd5a108c5e7aa20dfc27d7582bfe04654cb67749b833530a",
+        "devicePolicy": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921",
+        "variant": "a4c2ee9eaa094df52cf61ce0d45738fe9beb32e494743548a106e585df6ba241",
+        "change": {
+          "treatment": "sorted_lint",
+          "pieces": 234,
+          "scale": 1.194799239510728
+        }
+      }
+    },
+    "standard": {
+      "files": {
+        "standard.png": "56bcab036e0dd98d6bd7ff63dbe7fbb3a6d3f453fe91e8fb1ae2f7a4e5031431",
+        "standard.exr": "73d7a7ffdde259438cae33747cf083d72e3a3c07527f6f963c5a4ff4df03dda3"
+      },
+      "version": "5.2.6 LTS",
+      "camera": [
+        [
+          -0.5958717284,
+          -1.2322293373,
+          1.116
+        ],
+        [
+          -0.8953148135,
+          -0.5053711401,
+          1.008
+        ],
+        80.0
+      ],
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "seed": 1827,
+      "exposure": 1.75,
+      "samples": 112,
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877097725868225,
+          0.914434015750885,
+          0.14262893795967102
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "volumeBounces": 5,
+      "clampIndirect": 36.0,
+      "lightgroups": [],
+      "fit": {
+        "case": "standard",
+        "box": [
+          496,
+          64,
+          1344,
+          656
+        ],
+        "runner": "e1b7623819d166e1dd5a108c5e7aa20dfc27d7582bfe04654cb67749b833530a",
+        "devicePolicy": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921"
+      }
+    },
+    "standard-repeat": {
+      "files": {
+        "standard-repeat.png": "00df1e16463b0543a512ab559c994953b1a70404e953dc57bd5b056c86e521c3",
+        "standard-repeat.exr": "3350d6c4fd947b44a505609b5debf1c43f56d50bd83f08d0a6ed9ede03de752c"
+      },
+      "version": "5.2.6 LTS",
+      "camera": [
+        [
+          -0.5958717284,
+          -1.2322293373,
+          1.116
+        ],
+        [
+          -0.8953148135,
+          -0.5053711401,
+          1.008
+        ],
+        80.0
+      ],
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "seed": 948,
+      "exposure": 1.75,
+      "samples": 112,
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877097725868225,
+          0.914434015750885,
+          0.14262893795967102
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "volumeBounces": 5,
+      "clampIndirect": 36.0,
+      "lightgroups": [],
+      "fit": {
+        "case": "standard-repeat",
+        "box": [
+          496,
+          64,
+          1344,
+          656
+        ],
+        "runner": "e1b7623819d166e1dd5a108c5e7aa20dfc27d7582bfe04654cb67749b833530a",
+        "devicePolicy": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921"
+      }
+    },
+    "air": {
+      "files": {
+        "air.png": "2bebf15b7c40bf415909ce43ba7544495da4129ac02431f2f1fb3334599f2a6c",
+        "air.exr": "9499ec9cead6fbc190dd68681197556a43716b517e8c2b0fa51e81a9b4c527e4"
+      },
+      "version": "5.2.6 LTS",
+      "camera": [
+        [
+          -0.5958717284,
+          -1.2322293373,
+          1.116
+        ],
+        [
+          -0.8953148135,
+          -0.5053711401,
+          1.008
+        ],
+        80.0
+      ],
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "seed": 1827,
+      "exposure": 1.75,
+      "samples": 112,
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877097725868225,
+          0.914434015750885,
+          0.14262893795967102
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "volumeBounces": 5,
+      "clampIndirect": 36.0,
+      "lightgroups": [],
+      "fit": {
+        "case": "air",
+        "box": [
+          496,
+          64,
+          1344,
+          656
+        ],
+        "runner": "e1b7623819d166e1dd5a108c5e7aa20dfc27d7582bfe04654cb67749b833530a",
+        "devicePolicy": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921"
+      }
+    },
+    "repeat-air": {
+      "files": {
+        "repeat-air.png": "13e31b573be5e4b8559ed6fb8f8bcabaa5a207ae038972be39418696085ff0a0",
+        "repeat-air.exr": "8f9dc1f2a52b0697b2a4739a3022b25e376b7bd086b62b2c3e80d270be527569"
+      },
+      "version": "5.2.6 LTS",
+      "camera": [
+        [
+          -0.5958717284,
+          -1.2322293373,
+          1.116
+        ],
+        [
+          -0.8953148135,
+          -0.5053711401,
+          1.008
+        ],
+        80.0
+      ],
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "seed": 948,
+      "exposure": 1.75,
+      "samples": 112,
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.37877097725868225,
+          0.914434015750885,
+          0.14262893795967102
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "volumeBounces": 5,
+      "clampIndirect": 36.0,
+      "lightgroups": [],
+      "fit": {
+        "case": "repeat-air",
+        "box": [
+          496,
+          64,
+          1344,
+          656
+        ],
+        "runner": "e1b7623819d166e1dd5a108c5e7aa20dfc27d7582bfe04654cb67749b833530a",
+        "devicePolicy": "735187a320f7dae6da98e86ebeaf1c53e8ffa8f39596c766ff98ee6f8208b921"
+      }
+    }
+  },
+  "raw": {
+    "1440": {
+      "direct": {
+        "n": 31,
+        "original": {
+          "both": 30,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.023218379335239486,
+            0.1058589000721801,
+            0.2438086100265988
+          ],
+          "medianAbsDelta": 0.010070178704171498
+        },
+        "graded": {
+          "both": 31,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.03797170130473596,
+            0.14569561319839047,
+            0.22479025886206067
+          ],
+          "medianAbsDelta": 0.013203960452890462
+        },
+        "gain": 1,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0018294357232409904,
+            0.00025120226528447566,
+            0.001704804636463681
+          ],
+          "medianAbsDelta": 0.0020481805457624805
+        }
+      },
+      "separated": {
+        "n": 30,
+        "original": {
+          "both": 29,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.022933453172750157,
+            0.09945000078476496,
+            0.2488846125575499
+          ],
+          "medianAbsDelta": 0.0088011121453124
+        },
+        "graded": {
+          "both": 30,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.036498615826410924,
+            0.14730597751608387,
+            0.2267823539122735
+          ],
+          "medianAbsDelta": 0.014362342625563913
+        },
+        "gain": 1,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0018483303256795244,
+            0.0002304502720355411,
+            0.0017311619207946234
+          ],
+          "medianAbsDelta": 0.0020272596017712518
+        }
+      },
+      "full": {
+        "n": 15,
+        "original": {
+          "both": 15,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.07793154959331552,
+            0.13843879170772966,
+            0.3144142794187559
+          ],
+          "medianAbsDelta": 0.01138126641185741
+        },
+        "graded": {
+          "both": 15,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.1199849125663964,
+            0.1627239727784664,
+            0.2783618932207163
+          ],
+          "medianAbsDelta": 0.013203960452890462
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0012185537915424065,
+            -7.522437785104953e-05,
+            0.0016738997305740762
+          ],
+          "medianAbsDelta": 0.0020832246585149143
+        }
+      },
+      "partial": {
+        "n": 16,
+        "original": {
+          "both": 15,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.015465950684017751,
+            0.06484744617959945,
+            0.12939250652472262
+          ],
+          "medianAbsDelta": 0.005899876855309344
+        },
+        "graded": {
+          "both": 16,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.022855866128090187,
+            0.09600893541028199,
+            0.1500412163302074
+          ],
+          "medianAbsDelta": 0.013829924267900334
+        },
+        "gain": 1,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0019239087354336608,
+            0.0002895144702695449,
+            0.0016687978020927694
+          ],
+          "medianAbsDelta": 0.001998884572768116
+        }
+      },
+      "edge": {
+        "n": 21,
+        "original": {
+          "both": 14,
+          "split": 6,
+          "meanContrastP10_50_90": [
+            0.0109847604477445,
+            0.023075841208362143,
+            0.05410259324882396
+          ],
+          "medianAbsDelta": 0.008417687310389894
+        },
+        "graded": {
+          "both": 19,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.014321892877622937,
+            0.037883739710080785,
+            0.05626878828537486
+          ],
+          "medianAbsDelta": 0.008402260959102126
+        },
+        "gain": 5,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0018544573027167392,
+            0.00010014173765177277,
+            0.001495818820222183
+          ],
+          "medianAbsDelta": 0.0015368951492050345
+        }
+      },
+      "shade": {
+        "n": 181,
+        "original": {
+          "both": 65,
+          "split": 21,
+          "meanContrastP10_50_90": [
+            0.0012612445123938915,
+            0.008114450844147159,
+            0.030549777486879336
+          ],
+          "medianAbsDelta": 0.0033839751117744846
+        },
+        "graded": {
+          "both": 79,
+          "split": 29,
+          "meanContrastP10_50_90": [
+            0.0025050370051837205,
+            0.010646242427229252,
+            0.0356836665390291
+          ],
+          "medianAbsDelta": 0.0035302544743336037
+        },
+        "gain": 20,
+        "lost": 6,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0011942129533466343,
+            -0.00010595654538013888,
+            0.0013939436888350887
+          ],
+          "medianAbsDelta": 0.001003116515390663
+        }
+      },
+      "blank": {
+        "n": 283,
+        "original": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0012489561805590038,
+            -7.160620790739539e-06,
+            0.0012174653474474994
+          ],
+          "medianAbsDelta": 0.0010941646107100315
+        },
+        "graded": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0012529719772644578,
+            -2.611301947918511e-06,
+            0.0013346531310115758
+          ],
+          "medianAbsDelta": 0.001135916201982742
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.001261701110760672,
+            -1.978032893807508e-05,
+            0.0012830060364441736
+          ],
+          "medianAbsDelta": 0.001079656496328794
+        }
+      }
+    },
+    "720": {
+      "direct": {
+        "n": 31,
+        "original": {
+          "both": 25,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.007968420987849867,
+            0.030642679816366737,
+            0.08502376943421383
+          ],
+          "medianAbsDelta": 0.0030426990644695784
+        },
+        "graded": {
+          "both": 28,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.013803710500827121,
+            0.04694138136741333,
+            0.078398346407539
+          ],
+          "medianAbsDelta": 0.004465713339681793
+        },
+        "gain": 3,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0009007066088045357,
+            0.00012679197599605244,
+            0.0009054397075580149
+          ],
+          "medianAbsDelta": 0.0006159545949048668
+        }
+      },
+      "separated": {
+        "n": 25,
+        "original": {
+          "both": 20,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.00776716549510868,
+            0.02832202210690896,
+            0.07598044078223283
+          ],
+          "medianAbsDelta": 0.0028372591143190976
+        },
+        "graded": {
+          "both": 22,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.010347360197692425,
+            0.043947077671856474,
+            0.07716684941301157
+          ],
+          "medianAbsDelta": 0.004465713339681793
+        },
+        "gain": 2,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0008969189533728189,
+            -0.0001378794626478888,
+            0.0007049454439708246
+          ],
+          "medianAbsDelta": 0.0005665664525216062
+        }
+      },
+      "full": {
+        "n": 15,
+        "original": {
+          "both": 14,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.02098512793145587,
+            0.03971505642997501,
+            0.1258261962766608
+          ],
+          "medianAbsDelta": 0.003960392339451238
+        },
+        "graded": {
+          "both": 15,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.037277036430956395,
+            0.05513503972273739,
+            0.102981316630784
+          ],
+          "medianAbsDelta": 0.00459361251163936
+        },
+        "gain": 1,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0011584376087336533,
+            2.4017404352830174e-05,
+            0.0008561834014958427
+          ],
+          "medianAbsDelta": 0.0006159545949048668
+        }
+      },
+      "partial": {
+        "n": 16,
+        "original": {
+          "both": 11,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.005011179288518691,
+            0.021056163167657915,
+            0.052034406845435976
+          ],
+          "medianAbsDelta": 0.0024470760161863607
+        },
+        "graded": {
+          "both": 13,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.007654776771505259,
+            0.031825838633097334,
+            0.05530346432246322
+          ],
+          "medianAbsDelta": 0.0032393140216689653
+        },
+        "gain": 2,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.000729180630128745,
+            0.00016372434943035669,
+            0.0009856037564086083
+          ],
+          "medianAbsDelta": 0.0006276538939307763
+        }
+      },
+      "edge": {
+        "n": 21,
+        "original": {
+          "both": 9,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.0027487352929968676,
+            0.006462571420527785,
+            0.02204073895508664
+          ],
+          "medianAbsDelta": 0.0028054063525152564
+        },
+        "graded": {
+          "both": 10,
+          "split": 4,
+          "meanContrastP10_50_90": [
+            0.004998709072309392,
+            0.013083512333972699,
+            0.024269220969182444
+          ],
+          "medianAbsDelta": 0.0024457526815754383
+        },
+        "gain": 3,
+        "lost": 2,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0007559526233762224,
+            1.2616300893919172e-05,
+            0.000508951109091639
+          ],
+          "medianAbsDelta": 0.000640331354650389
+        }
+      },
+      "shade": {
+        "n": 181,
+        "original": {
+          "both": 24,
+          "split": 9,
+          "meanContrastP10_50_90": [
+            0.0002197385094758796,
+            0.0025852303327400074,
+            0.013449542138207073
+          ],
+          "medianAbsDelta": 0.0012670595859036436
+        },
+        "graded": {
+          "both": 21,
+          "split": 15,
+          "meanContrastP10_50_90": [
+            0.0007703026789666346,
+            0.003470800234550477,
+            0.012423173846444313
+          ],
+          "medianAbsDelta": 0.0013875164338514809
+        },
+        "gain": 6,
+        "lost": 9,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0007619796189598941,
+            -2.9021844589847013e-05,
+            0.000508408334185666
+          ],
+          "medianAbsDelta": 0.0005475603111045196
+        }
+      },
+      "blank": {
+        "n": 283,
+        "original": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0005415432781420336,
+            4.319658124954449e-05,
+            0.0007541366889599554
+          ],
+          "medianAbsDelta": 0.0004951217187618663
+        },
+        "graded": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0005484836670731384,
+            4.3919496718731804e-05,
+            0.0007791073903664185
+          ],
+          "medianAbsDelta": 0.0005157732457038156
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0005294310798404,
+            5.072260650462322e-05,
+            0.0006918366336153507
+          ],
+          "medianAbsDelta": 0.0004992467521598007
+        }
+      }
+    },
+    "360": {
+      "direct": {
+        "n": 31,
+        "original": {
+          "both": 12,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            0.0016057627928298332,
+            0.008773947378335364,
+            0.02771869781819795
+          ],
+          "medianAbsDelta": 0.0008984776324908236
+        },
+        "graded": {
+          "both": 18,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.003238512551983255,
+            0.013547460867524513,
+            0.02535546396940227
+          ],
+          "medianAbsDelta": 0.000806846920922766
+        },
+        "gain": 7,
+        "lost": 1,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0003094645080930977,
+            0.00019779180829701017,
+            0.0006810341848376943
+          ],
+          "medianAbsDelta": 0.0004327089842884671
+        }
+      },
+      "separated": {
+        "n": 12,
+        "original": {
+          "both": 4,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0030858993913025225,
+            0.007844151194625414,
+            0.014250248183368168
+          ],
+          "medianAbsDelta": 0.0007456531705622178
+        },
+        "graded": {
+          "both": 7,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.007721486648162775,
+            0.013128933593096461,
+            0.020377810944995165
+          ],
+          "medianAbsDelta": 0.0011180321861309576
+        },
+        "gain": 3,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0005685871878571095,
+            0.00023113405334865495,
+            0.000642744668942179
+          ],
+          "medianAbsDelta": 0.00035392709615262013
+        }
+      },
+      "full": {
+        "n": 15,
+        "original": {
+          "both": 8,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.005472888086827914,
+            0.012026188138685702,
+            0.04337957999716063
+          ],
+          "medianAbsDelta": 0.0010159797878222625
+        },
+        "graded": {
+          "both": 12,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.00929694703606365,
+            0.01602915474444237,
+            0.034252853947652304
+          ],
+          "medianAbsDelta": 0.0009067479527269245
+        },
+        "gain": 4,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.000329661163706867,
+            0.00018495872855611196,
+            0.0007413197132143497
+          ],
+          "medianAbsDelta": 0.0004714705111058294
+        }
+      },
+      "partial": {
+        "n": 16,
+        "original": {
+          "both": 4,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            0.0010801273222594905,
+            0.005374973577103217,
+            0.01414986798651937
+          ],
+          "medianAbsDelta": 0.0008950428263489727
+        },
+        "graded": {
+          "both": 6,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.0024639567357825935,
+            0.00827436676466787,
+            0.0163413423803424
+          ],
+          "medianAbsDelta": 0.0007518394181341087
+        },
+        "gain": 3,
+        "lost": 1,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00028005446170670896,
+            0.00020204856800425282,
+            0.0006111927391625723
+          ],
+          "medianAbsDelta": 0.00040089256780743553
+        }
+      },
+      "edge": {
+        "n": 21,
+        "original": {
+          "both": 1,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0004978297408053936,
+            0.0018111924742808191,
+            0.008518458896362716
+          ],
+          "medianAbsDelta": 0.0009357493400048503
+        },
+        "graded": {
+          "both": 1,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0011237513268485895,
+            0.0041935033099837265,
+            0.005974647366879304
+          ],
+          "medianAbsDelta": 0.0009110953364766918
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0003655443977399592,
+            -6.642525480706103e-05,
+            0.00045731108753458913
+          ],
+          "medianAbsDelta": 0.0003042145437395869
+        }
+      },
+      "shade": {
+        "n": 181,
+        "original": {
+          "both": 1,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            -0.00024315674734586988,
+            0.0007452254829215173,
+            0.004339305438008315
+          ],
+          "medianAbsDelta": 0.0003979837409742494
+        },
+        "graded": {
+          "both": 0,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            -5.434477939754434e-05,
+            0.0009079761067139157,
+            0.004064282950556452
+          ],
+          "medianAbsDelta": 0.0004650973266630762
+        },
+        "gain": 0,
+        "lost": 1,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00043354863333207056,
+            -2.760597225926571e-05,
+            0.00048628665906434807
+          ],
+          "medianAbsDelta": 0.00031529306370540284
+        }
+      },
+      "blank": {
+        "n": 283,
+        "original": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0005098592417195499,
+            -4.360244491537625e-05,
+            0.00046485581834487203
+          ],
+          "medianAbsDelta": 0.00029603069559656133
+        },
+        "graded": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0005020449700638807,
+            -5.0776869177699855e-05,
+            0.00046305231301668905
+          ],
+          "medianAbsDelta": 0.00029196759486154345
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0003797706200192655,
+            -1.1961046422059342e-05,
+            0.00047469275494809685
+          ],
+          "medianAbsDelta": 0.000284998461628716
+        }
+      }
+    }
+  },
+  "check": {
+    "original": [
+      {
+        "max": 0.062149076256901026,
+        "p99": 0.00041946873650886257,
+        "rmse": 0.0002805726218308239,
+        "fractionExact": 0.3764362092044875,
+        "minOnePixelRMSE": 0.009999200033302633
+      },
+      {
+        "max": 0.06851442133483943,
+        "p99": 0.00037857042625546533,
+        "rmse": 0.00026394133126731155,
+        "fractionExact": 0.3761453818204997,
+        "minOnePixelRMSE": 0.010105642840361036
+      }
+    ],
+    "air": [
+      {
+        "max": 0.06214907648973167,
+        "p99": 0.00031224489735905576,
+        "rmse": 0.0002601973416822293,
+        "fractionExact": 0.3779215536291008,
+        "minOnePixelRMSE": 0.009410772468307385
+      },
+      {
+        "max": 0.06851442133483943,
+        "p99": 0.0003128352994099269,
+        "rmse": 0.00025569975547308325,
+        "fractionExact": 0.3772867797042325,
+        "minOnePixelRMSE": 0.009506683451453269
+      }
+    ]
+  },
+  "archiveCheck": {
+    "1440": {
+      "sameCount": 30,
+      "n": 31,
+      "archiveOnly": 0,
+      "cropOnly": 1
+    },
+    "720": {
+      "sameCount": 31,
+      "n": 31,
+      "archiveOnly": 0,
+      "cropOnly": 0
+    },
+    "360": {
+      "sameCount": 31,
+      "n": 31,
+      "archiveOnly": 0,
+      "cropOnly": 0
+    }
+  },
+  "denoiser": 20500,
+  "clean": {
+    "1440": {
+      "direct": {
+        "n": 31,
+        "original": {
+          "both": 20,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            0.0003288242090194425,
+            0.04492051481475144,
+            0.2263627388089428
+          ],
+          "medianAbsDelta": 0.011252893894671103
+        },
+        "graded": {
+          "both": 26,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.006230227001102756,
+            0.12698717988610853,
+            0.20854709812707978
+          ],
+          "medianAbsDelta": 0.011860662615205492
+        },
+        "gain": 6,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -1.6839088519416887e-05,
+            1.0307605605424514e-05,
+            6.960957444114742e-05
+          ],
+          "medianAbsDelta": 4.2279461966034104e-05
+        }
+      },
+      "separated": {
+        "n": 30,
+        "original": {
+          "both": 19,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            0.00031783126723558205,
+            0.04348334240260932,
+            0.2343368708411757
+          ],
+          "medianAbsDelta": 0.009755883951777497
+        },
+        "graded": {
+          "both": 25,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.005809506331419839,
+            0.1272474739335108,
+            0.212331764877015
+          ],
+          "medianAbsDelta": 0.01310237406740982
+        },
+        "gain": 6,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -1.8682646351127373e-05,
+            9.191356697304913e-06,
+            6.862473044001694e-05
+          ],
+          "medianAbsDelta": 4.5148312361891624e-05
+        }
+      },
+      "full": {
+        "n": 15,
+        "original": {
+          "both": 12,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.001990384118171387,
+            0.11220964377016435,
+            0.33309280146738246
+          ],
+          "medianAbsDelta": 0.01598423572616555
+        },
+        "graded": {
+          "both": 15,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.0832421346467017,
+            0.13295618464759523,
+            0.2899064788222717
+          ],
+          "medianAbsDelta": 0.015408326722313057
+        },
+        "gain": 3,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -6.009979677808544e-06,
+            1.5956507566953007e-05,
+            7.219304430557404e-05
+          ],
+          "medianAbsDelta": 5.526816586800404e-05
+        }
+      },
+      "partial": {
+        "n": 16,
+        "original": {
+          "both": 8,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            0.00018473567555406765,
+            0.027306706296635033,
+            0.1284452876230121
+          ],
+          "medianAbsDelta": 0.006258849464002708
+        },
+        "graded": {
+          "both": 11,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0016995239612118407,
+            0.08069676865636528,
+            0.14240794422926067
+          ],
+          "medianAbsDelta": 0.011343682994002804
+        },
+        "gain": 3,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -2.605687767796936e-05,
+            9.191356697304913e-06,
+            6.856165719955776e-05
+          ],
+          "medianAbsDelta": 2.919973025070164e-05
+        }
+      },
+      "edge": {
+        "n": 21,
+        "original": {
+          "both": 8,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            8.455601074019124e-05,
+            0.003819483146858739,
+            0.053628403674430426
+          ],
+          "medianAbsDelta": 0.0033520242758038055
+        },
+        "graded": {
+          "both": 11,
+          "split": 5,
+          "meanContrastP10_50_90": [
+            0.0001505196296472137,
+            0.02109558959150455,
+            0.04920603085841876
+          ],
+          "medianAbsDelta": 0.008651378280121861
+        },
+        "gain": 4,
+        "lost": 1,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -2.0164527462260533e-05,
+            3.850091552350023e-06,
+            0.00010441639915996677
+          ],
+          "medianAbsDelta": 2.35195480318166e-05
+        }
+      },
+      "shade": {
+        "n": 181,
+        "original": {
+          "both": 29,
+          "split": 10,
+          "meanContrastP10_50_90": [
+            3.26967568433853e-06,
+            0.00016518532775291984,
+            0.022769615587473677
+          ],
+          "medianAbsDelta": 0.00014845839927098148
+        },
+        "graded": {
+          "both": 31,
+          "split": 16,
+          "meanContrastP10_50_90": [
+            2.6616406794332734e-05,
+            0.00038948813983682475,
+            0.022611041978457903
+          ],
+          "medianAbsDelta": 0.00036621668570202374
+        },
+        "gain": 7,
+        "lost": 5,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -3.6847634935837856e-05,
+            -4.896504839572817e-07,
+            4.6481574719572406e-05
+          ],
+          "medianAbsDelta": 1.6543953622842958e-05
+        }
+      },
+      "blank": {
+        "n": 283,
+        "original": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -3.3377587239869724e-05,
+            -1.01524763051683e-06,
+            4.550629211134425e-05
+          ],
+          "medianAbsDelta": 2.1864686937779574e-05
+        },
+        "graded": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -3.669726142714134e-05,
+            -9.672542211516637e-08,
+            5.5239956092754945e-05
+          ],
+          "medianAbsDelta": 2.5017171084869803e-05
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -2.9314603961871564e-05,
+            -1.3361150045122089e-06,
+            3.3408085304446195e-05
+          ],
+          "medianAbsDelta": 2.0505641476126213e-05
+        }
+      }
+    },
+    "720": {
+      "direct": {
+        "n": 31,
+        "original": {
+          "both": 18,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            0.00017434891002889204,
+            0.01731857721048319,
+            0.08247677572670026
+          ],
+          "medianAbsDelta": 0.0035521564515790475
+        },
+        "graded": {
+          "both": 25,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            0.0032749137099760137,
+            0.04010730467729963,
+            0.07528078286872592
+          ],
+          "medianAbsDelta": 0.005757483267398923
+        },
+        "gain": 7,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -2.4267734071539357e-05,
+            5.0919437229523384e-05,
+            0.0001396396801548183
+          ],
+          "medianAbsDelta": 4.0037017161462934e-05
+        }
+      },
+      "separated": {
+        "n": 25,
+        "original": {
+          "both": 13,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            0.00018878426782279156,
+            0.015318069255499714,
+            0.07293815973528571
+          ],
+          "medianAbsDelta": 0.002896843173838523
+        },
+        "graded": {
+          "both": 20,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            0.005521755210493159,
+            0.03886062402819606,
+            0.0751780132796179
+          ],
+          "medianAbsDelta": 0.005767851314533057
+        },
+        "gain": 7,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -5.246628242861273e-05,
+            5.4328855624958226e-05,
+            0.000134846250275672
+          ],
+          "medianAbsDelta": 3.537260968822231e-05
+        }
+      },
+      "full": {
+        "n": 15,
+        "original": {
+          "both": 12,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.0011888053643325381,
+            0.03336796388296812,
+            0.12830583078799715
+          ],
+          "medianAbsDelta": 0.00506011218407669
+        },
+        "graded": {
+          "both": 14,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.029006531450018764,
+            0.05075183745995329,
+            0.10363146434066188
+          ],
+          "medianAbsDelta": 0.005757483267398923
+        },
+        "gain": 2,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -1.964848180540414e-05,
+            3.928464239462935e-05,
+            0.0001234741151517102
+          ],
+          "medianAbsDelta": 5.188289272947677e-05
+        }
+      },
+      "partial": {
+        "n": 16,
+        "original": {
+          "both": 6,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            0.0001382787661088282,
+            0.011024521870224964,
+            0.05163276842186293
+          ],
+          "medianAbsDelta": 0.00317232083832214
+        },
+        "graded": {
+          "both": 11,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0009941192443512986,
+            0.0285718229086447,
+            0.05375392305479985
+          ],
+          "medianAbsDelta": 0.005036207290388076
+        },
+        "gain": 5,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -3.7071898567875555e-05,
+            6.731055770206e-05,
+            0.00016181036944624364
+          ],
+          "medianAbsDelta": 2.7505102416326005e-05
+        }
+      },
+      "edge": {
+        "n": 21,
+        "original": {
+          "both": 6,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            -8.14524105053607e-06,
+            0.0015960824581801245,
+            0.021952530714999734
+          ],
+          "medianAbsDelta": 0.0024493299660424146
+        },
+        "graded": {
+          "both": 5,
+          "split": 5,
+          "meanContrastP10_50_90": [
+            9.121059076705896e-05,
+            0.007015669413888101,
+            0.02259933717928867
+          ],
+          "medianAbsDelta": 0.003309150486954313
+        },
+        "gain": 1,
+        "lost": 2,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -6.672478647234796e-05,
+            -8.938292421235231e-06,
+            0.00017684954709540172
+          ],
+          "medianAbsDelta": 3.0158533185188456e-05
+        }
+      },
+      "shade": {
+        "n": 181,
+        "original": {
+          "both": 16,
+          "split": 7,
+          "meanContrastP10_50_90": [
+            -1.3454384117176851e-05,
+            0.00014173507500292448,
+            0.009943897968168936
+          ],
+          "medianAbsDelta": 0.00012220368382988983
+        },
+        "graded": {
+          "both": 14,
+          "split": 8,
+          "meanContrastP10_50_90": [
+            8.080345119463976e-06,
+            0.0003024459552140058,
+            0.009398958257412543
+          ],
+          "medianAbsDelta": 0.00024182922888628736
+        },
+        "gain": 3,
+        "lost": 5,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -7.33656606861123e-05,
+            -1.370167188455458e-06,
+            0.00010223711031094249
+          ],
+          "medianAbsDelta": 2.2134395944644735e-05
+        }
+      },
+      "blank": {
+        "n": 283,
+        "original": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -7.301338000727103e-05,
+            -1.9481530527864707e-06,
+            0.00010783702944761541
+          ],
+          "medianAbsDelta": 3.642476669825801e-05
+        },
+        "graded": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -7.556544069724623e-05,
+            -3.030665916658841e-06,
+            0.00011072133782913327
+          ],
+          "medianAbsDelta": 3.648961145500448e-05
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -6.498572144247178e-05,
+            -1.0383180375438637e-06,
+            8.592138554110279e-05
+          ],
+          "medianAbsDelta": 2.4253020354626526e-05
+        }
+      }
+    },
+    "360": {
+      "direct": {
+        "n": 31,
+        "original": {
+          "both": 11,
+          "split": 2,
+          "meanContrastP10_50_90": [
+            0.00032543727634075717,
+            0.0055777623409636636,
+            0.027382136477877753
+          ],
+          "medianAbsDelta": 0.0009653342983678807
+        },
+        "graded": {
+          "both": 18,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0011556739555277562,
+            0.01296229020990018,
+            0.02496271286557014
+          ],
+          "medianAbsDelta": 0.0013210473752889723
+        },
+        "gain": 8,
+        "lost": 1,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -6.660117695264992e-05,
+            0.00013926770365537203,
+            0.00044132579530859264
+          ],
+          "medianAbsDelta": 0.00013036901835968007
+        }
+      },
+      "separated": {
+        "n": 12,
+        "original": {
+          "both": 4,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.00021245696363357628,
+            0.004295481869391555,
+            0.013955322747022736
+          ],
+          "medianAbsDelta": 0.000526407124270812
+        },
+        "graded": {
+          "both": 7,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.004732771656728025,
+            0.012347972857007023,
+            0.019315454696624705
+          ],
+          "medianAbsDelta": 0.0015010400747085244
+        },
+        "gain": 3,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -7.568972332255197e-05,
+            0.00015069265001472262,
+            0.0003423129289527658
+          ],
+          "medianAbsDelta": 0.00011860823599523472
+        }
+      },
+      "full": {
+        "n": 15,
+        "original": {
+          "both": 7,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0005383032148991367,
+            0.009809900140726623,
+            0.04443116155781891
+          ],
+          "medianAbsDelta": 0.0015330385306746921
+        },
+        "graded": {
+          "both": 12,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.00784391526454866,
+            0.014657258384084808,
+            0.035121915064720406
+          ],
+          "medianAbsDelta": 0.0013210473752889723
+        },
+        "gain": 5,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -3.0609635046427436e-05,
+            0.00017891684908784636,
+            0.00043519201899023185
+          ],
+          "medianAbsDelta": 0.00014143447784392693
+        }
+      },
+      "partial": {
+        "n": 16,
+        "original": {
+          "both": 4,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            6.633595043682478e-05,
+            0.0035998930169726397,
+            0.014112484986009286
+          ],
+          "medianAbsDelta": 0.00042089382826203565
+        },
+        "graded": {
+          "both": 6,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            0.0008388668429709549,
+            0.007744371255516773,
+            0.01593185348480476
+          ],
+          "medianAbsDelta": 0.001526377287075692
+        },
+        "gain": 3,
+        "lost": 1,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00012175454164846562,
+            0.00012056686047700596,
+            0.00040333218399113153
+          ],
+          "medianAbsDelta": 0.00010344178744262165
+        }
+      },
+      "edge": {
+        "n": 21,
+        "original": {
+          "both": 1,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00022671101444345174,
+            0.0008646699498482658,
+            0.008585278639029524
+          ],
+          "medianAbsDelta": 0.000516672310956378
+        },
+        "graded": {
+          "both": 1,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            0.00014469951041058866,
+            0.002769976901796675,
+            0.005881318729580172
+          ],
+          "medianAbsDelta": 0.0009252839189583259
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00024290478687647148,
+            -4.318461608221686e-05,
+            0.0003570531065104753
+          ],
+          "medianAbsDelta": 4.3791704562947537e-05
+        }
+      },
+      "shade": {
+        "n": 181,
+        "original": {
+          "both": 0,
+          "split": 3,
+          "meanContrastP10_50_90": [
+            -0.00041433551270491416,
+            0.00015321699550608497,
+            0.003454849400735669
+          ],
+          "medianAbsDelta": 0.00013768574602093277
+        },
+        "graded": {
+          "both": 0,
+          "split": 1,
+          "meanContrastP10_50_90": [
+            -0.000364586723644764,
+            0.00019092458723291147,
+            0.003428628113181844
+          ],
+          "medianAbsDelta": 0.00021128855931686064
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0003344856985502628,
+            -1.511109961034032e-06,
+            0.0002789982102660801
+          ],
+          "medianAbsDelta": 3.024348278098327e-05
+        }
+      },
+      "blank": {
+        "n": 283,
+        "original": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.0003076742847046947,
+            -1.771015957374852e-05,
+            0.00029119319889243494
+          ],
+          "medianAbsDelta": 6.353321099950016e-05
+        },
+        "graded": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00033958089384312286,
+            -2.4054505764423313e-05,
+            0.0002829156112410062
+          ],
+          "medianAbsDelta": 6.396566871655612e-05
+        },
+        "gain": 0,
+        "lost": 0,
+        "air": {
+          "both": 0,
+          "split": 0,
+          "meanContrastP10_50_90": [
+            -0.00025231945516477803,
+            -3.637286595244301e-06,
+            0.0002746743731005541
+          ],
+          "medianAbsDelta": 4.0403688662189394e-05
+        }
+      }
+    }
+  },
+  "paired": {
+    "1440": {
+      "original": {
+        "n": 31,
+        "both": 30,
+        "blankAbs99": 0.010980886022824116,
+        "medians": [
+          0.5365690370947122,
+          0.47071364586371933
+        ]
+      },
+      "graded": {
+        "n": 31,
+        "both": 31,
+        "blankAbs99": 0.008681618397612133,
+        "medians": [
+          0.7653318564252929,
+          0.7933541262624785
+        ]
+      }
+    },
+    "720": {
+      "original": {
+        "n": 31,
+        "both": 26,
+        "blankAbs99": 0.007219622742449856,
+        "medians": [
+          0.13201891937926413,
+          0.1179787099704146
+        ]
+      },
+      "graded": {
+        "n": 31,
+        "both": 30,
+        "blankAbs99": 0.007428790780433472,
+        "medians": [
+          0.19638601872120054,
+          0.18834172955621037
+        ]
+      }
+    }
+  }
+}

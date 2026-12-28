@@ -38,7 +38,7 @@
     }
     const href = base ? I.link(base) : 'index.html';
     $('return').setAttribute('href', href);
-    $('home').setAttribute('href', href);
+    $('return').textContent = base && location.hash ? 'Return to design' : 'Instrument editor';
     if (base) {
       const params = new URLSearchParams({host:base.values['scene.host'], case:I.matrixId(base), returnSpec:JSON.stringify(base)});
       $('comparison').setAttribute('href', 'comparison.html#' + params);

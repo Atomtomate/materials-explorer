@@ -12,7 +12,7 @@ button,select {font:inherit;background:transparent;border:0}
 :focus-visible {outline:2px solid var(--blue);outline-offset:3px}
 svg {fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px}
 .defs,[hidden] {display:none!important}
-img {width:100%;display:block}
+img {width:100%;height:auto;display:block}
 header {border-bottom:1px solid var(--rule)}
 .page {width:min(92%,1504px);margin-inline:auto}
 .mast,.brand,nav,.intro,.choices,.bar,#zoom,.section-head,.measure,.code-top,#download,footer {
@@ -31,6 +31,7 @@ nav a:hover {color:var(--gold)}
 h1,h2 {font:400 clamp(36px,3.4vw,52px)/1 var(--serif);color:var(--ivory);letter-spacing:-.028em;margin-top:8px}
 h1 {font-size:clamp(52px,5vw,78px)}
 h1 i {color:var(--gold)}
+.intro h1 + a {display:inline-block;margin-top:10px}
 .choices {gap:3px;flex-wrap:wrap}
 button {border:1px solid transparent;border-radius:4px;padding:8px 13px;color:var(--muted);font-size:15px;min-height:40px}
 button[aria-pressed=true] {border-color:#66563f;color:var(--gold);background:#292520}

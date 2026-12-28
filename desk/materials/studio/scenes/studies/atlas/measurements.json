@@ -4,7 +4,8 @@
   "commands": [
     "python -B -m scenes.studies.atlas.fit",
     "python -B -m scenes.studies.atlas.fit --settings '{\"gatherings\":20}'",
-    "python -B -m scenes.studies.atlas.fit --settings '{\"route\":\"exposed\"}'"
+    "python -B -m scenes.studies.atlas.fit --settings '{\"route\":\"exposed\"}'",
+    "python -B -m scenes.studies.atlas.fit --settings '{\"gatherings\":20,\"route\":\"exposed\"}'"
   ],
   "originalPairs": {
     "Deckle.002": 5,
@@ -171,13 +172,13 @@
           "vertices": 258188,
           "selfPairs": 0,
           "minThicknessMm": 0.102747,
-          "minVerticalGapMm": 0.002563,
-          "peakFootGapMm": 2.846792,
+          "minVerticalGapMm": 0.002602,
+          "peakFootGapMm": 2.867258,
           "topFootGapMm": [
             0.03743,
-            7.497549
+            7.54372
           ],
-          "topRimMinMm": 0.102747
+          "topRimMinMm": 0.098673
         },
         "rootedFibres": 1279,
         "betweenGroups": 0,
@@ -290,13 +291,13 @@
             "vertices": 258188,
             "selfPairs": 0,
             "minThicknessMm": 0.102747,
-            "minVerticalGapMm": 0.002563,
-            "peakFootGapMm": 2.846792,
+            "minVerticalGapMm": 0.002602,
+            "peakFootGapMm": 2.867258,
             "topFootGapMm": [
               0.03743,
-              7.497549
+              7.54372
             ],
-            "topRimMinMm": 0.102747
+            "topRimMinMm": 0.098673
           },
           "rootedFibres": 1279,
           "betweenGroups": 0,
@@ -385,13 +386,109 @@
             "vertices": 258188,
             "selfPairs": 0,
             "minThicknessMm": 0.102747,
-            "minVerticalGapMm": 0.002563,
-            "peakFootGapMm": 2.846792,
+            "minVerticalGapMm": 0.002602,
+            "peakFootGapMm": 2.867258,
             "topFootGapMm": [
               0.03743,
-              7.497549
+              7.54372
             ],
-            "topRimMinMm": 0.102747
+            "topRimMinMm": 0.098673
+          },
+          "rootedFibres": 1279,
+          "betweenGroups": 0,
+          "throughPlate": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "gatherings": 20,
+        "route": "exposed"
+      },
+      "coverMatchesDefault": true,
+      "seats": {
+        "Left board": {
+          "vertices": 52,
+          "maxAbsGapMm": 2e-7
+        },
+        "Right board": {
+          "vertices": 52,
+          "maxAbsGapMm": 2e-7
+        }
+      },
+      "lining": {
+        "samples": 1232,
+        "minLiningOverLeatherMm": 0.78013
+      },
+      "hollow": {
+        "throughRays": 25,
+        "centreHeightMm": 14.36
+      },
+      "spineLining": {
+        "sampleCount": 450,
+        "closestMm": 0.026396,
+        "openEdges": 0
+      },
+      "turns": {
+        "anchors": 516,
+        "maxMm": 0.008807
+      },
+      "ribbonPairs": {},
+      "minPaperDistanceMm": 0.019949,
+      "minWalnutDistanceMm": 0.019982,
+      "maxSeamGapMm": {
+        "left": 0,
+        "right": 0,
+        "fold": 0
+      },
+      "nearCuts": {
+        "left": {
+          "edges": {
+            "count": 114,
+            "vertices": 351348,
+            "selfPairs": 0,
+            "minThicknessMm": 0.002899,
+            "minVerticalGapMm": 0.000456,
+            "peakFootGapMm": 0.190189
+          },
+          "leaves": {
+            "count": 6,
+            "vertices": 258188,
+            "selfPairs": 0,
+            "minThicknessMm": 0.120951,
+            "minVerticalGapMm": 0.013174,
+            "peakFootGapMm": 1.047834,
+            "topFootGapMm": [
+              0.002956,
+              4.297626
+            ],
+            "topRimMinMm": 0.120953
+          },
+          "rootedFibres": 1282,
+          "betweenGroups": 0,
+          "throughPlate": 0
+        },
+        "right": {
+          "edges": {
+            "count": 114,
+            "vertices": 437076,
+            "selfPairs": 0,
+            "minThicknessMm": 0.003435,
+            "minVerticalGapMm": 0.000826,
+            "peakFootGapMm": 0.695358
+          },
+          "leaves": {
+            "count": 6,
+            "vertices": 258188,
+            "selfPairs": 0,
+            "minThicknessMm": 0.102747,
+            "minVerticalGapMm": 0.002602,
+            "peakFootGapMm": 2.867258,
+            "topFootGapMm": [
+              0.03743,
+              7.54372
+            ],
+            "topRimMinMm": 0.098673
           },
           "rootedFibres": 1279,
           "betweenGroups": 0,

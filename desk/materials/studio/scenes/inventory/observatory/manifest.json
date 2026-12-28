@@ -1,0 +1,76 @@
+{
+  "version": "nocturne.observatory-inventory@1",
+  "identity": {
+    "scene": "nocturne.star-glass@1",
+    "inputs": "adb431711a3efc9284c603019e766bf778607f1fefb512c398f1d493f10c11d5",
+    "stageSHA256": "d39aafc2af90a1d45278e5bd71dc5ba9ae57c5fb8b1b1cd52b9d32c09a9b89b2",
+    "geometrySHA256": "0f7fdf1320a0dc53690460c56a6e428da6952eaacb9e8660b0e1547c6418f69a",
+    "pieces": 3645
+  },
+  "reference": "0615-off",
+  "print": {
+    "version": "nocturne.observatory@1",
+    "renderer": "5.2.6 LTS",
+    "buildHash": "7ff2de0bb2c1",
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)",
+    "width": 2304,
+    "height": 1296,
+    "threads": 6,
+    "samples": 48,
+    "guideSHA256": "6f078423042ede5491cbcb45435c1e0f77736a1d74d7df54bc35d6fed147aa63",
+    "frames": 36,
+    "vertices": 3669357,
+    "fixedSHA256": "076cc0fd0c2e1820fccb009c3c35614d31e8455c4b70ce113972ecf14507d795",
+    "rigSHA256": "1437dba0d96cff5409012f967a064852057900534d5e195b699084f8d6609628"
+  },
+  "indexSHA256": "a079ddf6a5261f747e107cb97daabe79bdbe073347fd23989511023296f44423",
+  "captureSHA256": "0117a2e6131c59e0b60f87ac70436577f15fa93be092e57b50980029faf949f3",
+  "generatorSHA256": "482ffaa6650a11cc501fd8f16cf1c2c4155b99e3b5f07d892ab31d790820da54",
+  "packed": 3651,
+  "rig": 59,
+  "objects": 3710,
+  "types": {
+    "MESH": 2858,
+    "CURVE": 788,
+    "EMPTY": 5,
+    "LIGHT": 58,
+    "CAMERA": 1
+  },
+  "lights": {
+    "AREA": 44,
+    "SUN": 10,
+    "POINT": 4
+  },
+  "families": 382,
+  "roles": {
+    "Base": 62,
+    "Restaged": 22,
+    "Shared": 13,
+    "Added": 90,
+    "Rebuilt": 68,
+    "Study": 36,
+    "Relit": 59,
+    "Effect": 30,
+    "Absent": 2
+  },
+  "picker": {
+    "width": 1152,
+    "height": 648,
+    "surfaces": 2154,
+    "cells": 746496,
+    "compared": 651,
+    "volumes": [
+      "Boiler draught",
+      "Lamplight in the air",
+      "Steam"
+    ],
+    "gridSHA256": "83b1028aa91af44b5dbb93f6336c5a2a9347defec158ad46ce061b0c05cc26f6"
+  },
+  "files": {
+    "objects.csv": "3a9620a1ec452fc601f8d0b7eaa48bfbdf6df4e5a1ca6f0df88b4fd60c1dfde4",
+    "parts.csv": "382d82bba89d6637bf44ab148258c93d8c2f3df42b5dcc30c00cbfe92a1a45b1",
+    "TABLE.md": "3f893e14e712714674f3a00f54466fb9e5e41817c7e012d206c90aa781d5471c",
+    "room.js": "a3b40c015b6a484ea6eef034ccbaf80e6496971bf511bc63d948894a4aa6ae3a"
+  }
+}

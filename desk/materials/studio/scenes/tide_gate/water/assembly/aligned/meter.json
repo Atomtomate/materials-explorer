@@ -1,0 +1,1990 @@
+{
+  "day-layout": {
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "view": "inlet",
+    "mood": "day",
+    "seed": 1827,
+    "samples": 24,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "exposure": 0,
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "sun": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "clip": [
+      544,
+      396,
+      1024,
+      576
+    ],
+    "assembly": "D:\\Constellate-render-cache\\TideGate\\joint\\hatch-3\\code\\scenes\\tide_gate",
+    "runner": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+    "water": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+    "variant": {
+      "mode": "layout",
+      "changedLayout": true,
+      "changedFinish": false,
+      "stairs": [
+        [
+          3.18,
+          0.14
+        ],
+        [
+          4.35,
+          0.35
+        ],
+        [
+          5.48,
+          0.61
+        ],
+        [
+          6.75,
+          0.93
+        ]
+      ],
+      "skew": 0.18,
+      "absorption_m_inv": [
+        0.54,
+        0.12,
+        0.079
+      ],
+      "scattering_m_inv": [
+        0.032,
+        0.105,
+        0.125
+      ]
+    },
+    "variantSource": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+    "raw": "81d579c4067a78bde1d7f1aa3e08603fd6ad75dfea5bd6ebead3b9d067019b05",
+    "bands": [
+      {
+        "row": [
+          870,
+          524.391
+        ],
+        "width": 6.69418,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            1.20763,
+            1.35679,
+            1.17411
+          ],
+          "Y": 1.31189,
+          "display": [
+            211.346,
+            215.222,
+            211.428
+          ],
+          "Y8": 214.124
+        },
+        "tile": {
+          "rgb": [
+            0.795386,
+            1.16551,
+            1.26873
+          ],
+          "Y": 1.09427,
+          "display": [
+            197.704,
+            210.527,
+            216.177
+          ],
+          "Y8": 208.209
+        },
+        "tally": {
+          "rgb": [
+            0.579403,
+            0.830515,
+            1.14162
+          ],
+          "Y": 0.79959,
+          "display": [
+            185.955,
+            199.082,
+            211.506
+          ],
+          "Y8": 197.188
+        },
+        "contrast": 0.0904436,
+        "print": 0.014007
+      },
+      {
+        "row": [
+          870,
+          493.663
+        ],
+        "width": 4.98563,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.881613,
+            1.34344,
+            1.18594
+          ],
+          "Y": 1.23388,
+          "display": [
+            200.243,
+            213.029,
+            209.276
+          ],
+          "Y8": 210.04
+        },
+        "tile": {
+          "rgb": [
+            0.477538,
+            0.972454,
+            1.23768
+          ],
+          "Y": 0.886383,
+          "display": [
+            181.313,
+            204.621,
+            215.247
+          ],
+          "Y8": 200.433
+        },
+        "tally": {
+          "rgb": [
+            0.555335,
+            0.812856,
+            1.04158
+          ],
+          "Y": 0.774621,
+          "display": [
+            184.568,
+            199.638,
+            209.831
+          ],
+          "Y8": 197.17
+        },
+        "contrast": 0.163894,
+        "print": 0.0234032
+      },
+      {
+        "row": [
+          870,
+          472.237
+        ],
+        "width": 3.94473,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.743078,
+            1.33366,
+            1.2526
+          ],
+          "Y": 1.20225,
+          "display": [
+            199.86,
+            215.955,
+            214.786
+          ],
+          "Y8": 212.449
+        },
+        "tile": {
+          "rgb": [
+            0.504867,
+            0.940553,
+            1.24608
+          ],
+          "Y": 0.869985,
+          "display": [
+            180.889,
+            203.605,
+            214.86
+          ],
+          "Y8": 199.588
+        },
+        "tally": {
+          "rgb": [
+            0.422912,
+            0.70707,
+            0.929048
+          ],
+          "Y": 0.662685,
+          "display": [
+            174.288,
+            195.115,
+            206.193
+          ],
+          "Y8": 191.487
+        },
+        "contrast": 0.160342,
+        "print": 0.031212
+      },
+      {
+        "row": [
+          870,
+          453.666
+        ],
+        "width": 3.14286,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.434503,
+            0.90809,
+            0.918935
+          ],
+          "Y": 0.808189,
+          "display": [
+            178.313,
+            203.214,
+            204.893
+          ],
+          "Y8": 198.041
+        },
+        "tile": {
+          "rgb": [
+            0.446375,
+            0.733683,
+            0.958689
+          ],
+          "Y": 0.688847,
+          "display": [
+            174.247,
+            195.058,
+            207.004
+          ],
+          "Y8": 191.496
+        },
+        "tally": {
+          "rgb": [
+            0.494307,
+            0.822463,
+            1.02943
+          ],
+          "Y": 0.76764,
+          "display": [
+            181.045,
+            200.267,
+            208.531
+          ],
+          "Y8": 196.777
+        },
+        "contrast": 0.0797187,
+        "print": 0.0168031
+      }
+    ],
+    "sourceHash": "0f57b432d6202fe7bb5fb34cf7a60d9edca7b703a4ebb85acbcf5fc7ca6f89dd",
+    "inputs": {
+      "day-layout.png": "7d48bfbe06a95902de5f317eebbf4b6a2f0d3b32843994d0fd0c2168b8767ea7",
+      "day-layout.exr": "81d579c4067a78bde1d7f1aa3e08603fd6ad75dfea5bd6ebead3b9d067019b05"
+    },
+    "alignmentSource": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+    "alignment": {
+      "T0 · Tally marks under the tide": [
+        {
+          "vertices": 384,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.005,
+            0.01
+          ],
+          "offset_m": [
+            0.218,
+            0.334
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 448,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.00500002,
+            0.01
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.13,
+            0.13
+          ]
+        },
+        {
+          "vertices": 512,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.00500001,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 128,
+          "legacyDisplacement_m": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "vertices": 576,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.005,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            8.88178e-16,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.42,
+            0.42
+          ]
+        }
+      ],
+      "T0 · Eelgrass and river stones": [
+        {
+          "vertices": 1422,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.0319112,
+            0.0934562
+          ],
+          "offset_m": [
+            0.351491,
+            0.753279
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.0331082,
+            0.211414
+          ],
+          "offset_m": [
+            0.375018,
+            0.942352
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.0328819,
+            0.26731
+          ],
+          "offset_m": [
+            0.374113,
+            0.921484
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.0325815,
+            0.259069
+          ],
+          "offset_m": [
+            0.390638,
+            0.950766
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "image": "a21d9a7c9f6bf8464ae489e7a8c27f249872fd5f34eb00cb613abfd8f68ba5b0"
+  },
+  "day-both": {
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "view": "inlet",
+    "mood": "day",
+    "seed": 1827,
+    "samples": 24,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "exposure": 0,
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "sun": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "clip": [
+      544,
+      396,
+      1024,
+      576
+    ],
+    "assembly": "D:\\Constellate-render-cache\\TideGate\\joint\\hatch-3\\code\\scenes\\tide_gate",
+    "runner": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+    "water": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+    "variant": {
+      "mode": "both",
+      "changedLayout": true,
+      "changedFinish": true,
+      "stairs": [
+        [
+          3.18,
+          0.14
+        ],
+        [
+          4.35,
+          0.35
+        ],
+        [
+          5.48,
+          0.61
+        ],
+        [
+          6.75,
+          0.93
+        ]
+      ],
+      "skew": 0.18,
+      "absorption_m_inv": [
+        0.76,
+        0.145,
+        0.081
+      ],
+      "scattering_m_inv": [
+        0.025,
+        0.064,
+        0.1
+      ]
+    },
+    "variantSource": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+    "raw": "621080da4d754d255dc56ebee4461eec2de6b1136d41d1ba8792c4af2c76a2eb",
+    "bands": [
+      {
+        "row": [
+          870,
+          524.391
+        ],
+        "width": 6.69418,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.936542,
+            1.18343,
+            1.07531
+          ],
+          "Y": 1.12313,
+          "display": [
+            205.449,
+            212.613,
+            209.568
+          ],
+          "Y8": 210.87
+        },
+        "tile": {
+          "rgb": [
+            0.353264,
+            0.637636,
+            0.809801
+          ],
+          "Y": 0.589609,
+          "display": [
+            162.103,
+            185.576,
+            200.979
+          ],
+          "Y8": 181.698
+        },
+        "tally": {
+          "rgb": [
+            0.446876,
+            0.544288,
+            0.757789
+          ],
+          "Y": 0.538993,
+          "display": [
+            167.951,
+            178.012,
+            193.185
+          ],
+          "Y8": 176.969
+        },
+        "contrast": 0.311504,
+        "print": 0.0743114
+      },
+      {
+        "row": [
+          870,
+          493.663
+        ],
+        "width": 4.98563,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.357512,
+            0.888924,
+            0.899666
+          ],
+          "Y": 0.776721,
+          "display": [
+            169.737,
+            199.93,
+            200.864
+          ],
+          "Y8": 193.578
+        },
+        "tile": {
+          "rgb": [
+            0.243755,
+            0.398732,
+            0.668304
+          ],
+          "Y": 0.385247,
+          "display": [
+            136.44,
+            165.325,
+            194.737
+          ],
+          "Y8": 161.308
+        },
+        "tally": {
+          "rgb": [
+            0.562374,
+            0.818022,
+            0.994632
+          ],
+          "Y": 0.776423,
+          "display": [
+            183.531,
+            197.469,
+            206.346
+          ],
+          "Y8": 195.147
+        },
+        "contrast": 0.336906,
+        "print": 0.0909324
+      },
+      {
+        "row": [
+          870,
+          472.237
+        ],
+        "width": 3.94473,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.417644,
+            0.923771,
+            0.920402
+          ],
+          "Y": 0.815925,
+          "display": [
+            177.593,
+            204.062,
+            204.214
+          ],
+          "Y8": 198.445
+        },
+        "tile": {
+          "rgb": [
+            0.377479,
+            0.553736,
+            0.826679
+          ],
+          "Y": 0.53597,
+          "display": [
+            152.494,
+            178.613,
+            201.128
+          ],
+          "Y8": 174.686
+        },
+        "tally": {
+          "rgb": [
+            0.370138,
+            0.596935,
+            0.770896
+          ],
+          "Y": 0.561278,
+          "display": [
+            159.453,
+            183.354,
+            197.366
+          ],
+          "Y8": 179.284
+        },
+        "contrast": 0.207083,
+        "print": 0.0636764
+      },
+      {
+        "row": [
+          870,
+          453.666
+        ],
+        "width": 3.14286,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.251766,
+            0.673009,
+            0.715386
+          ],
+          "Y": 0.586512,
+          "display": [
+            148.975,
+            189.123,
+            193.185
+          ],
+          "Y8": 180.881
+        },
+        "tile": {
+          "rgb": [
+            0.417167,
+            0.583467,
+            0.797175
+          ],
+          "Y": 0.563542,
+          "display": [
+            160.823,
+            180.119,
+            196.337
+          ],
+          "Y8": 177.188
+        },
+        "tally": {
+          "rgb": [
+            0.513476,
+            0.721878,
+            0.848902
+          ],
+          "Y": 0.686743,
+          "display": [
+            174.938,
+            190.617,
+            197.461
+          ],
+          "Y8": 187.778
+        },
+        "contrast": 0.0199736,
+        "print": 0.0103145
+      }
+    ],
+    "sourceHash": "0f57b432d6202fe7bb5fb34cf7a60d9edca7b703a4ebb85acbcf5fc7ca6f89dd",
+    "inputs": {
+      "day-both.png": "2a52018850d1422fa7252fa114fbd20472ae69e70610a72499d54a46cd1adc06",
+      "day-both.exr": "621080da4d754d255dc56ebee4461eec2de6b1136d41d1ba8792c4af2c76a2eb"
+    },
+    "alignmentSource": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+    "alignment": {
+      "T0 · Tally marks under the tide": [
+        {
+          "vertices": 384,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.005,
+            0.01
+          ],
+          "offset_m": [
+            0.218,
+            0.334
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 448,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.00500002,
+            0.01
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.13,
+            0.13
+          ]
+        },
+        {
+          "vertices": 512,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.00500001,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 128,
+          "legacyDisplacement_m": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "vertices": 576,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.005,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            8.88178e-16,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.42,
+            0.42
+          ]
+        }
+      ],
+      "T0 · Eelgrass and river stones": [
+        {
+          "vertices": 1422,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.0319112,
+            0.0934562
+          ],
+          "offset_m": [
+            0.351491,
+            0.753279
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.0331082,
+            0.211414
+          ],
+          "offset_m": [
+            0.375018,
+            0.942352
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.0328819,
+            0.26731
+          ],
+          "offset_m": [
+            0.374113,
+            0.921484
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.0325815,
+            0.259069
+          ],
+          "offset_m": [
+            0.390638,
+            0.950766
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "image": "41d9c6ac7d7fd0dd617d75b85eb1949f2630c83441864ec996eeecc72321f160"
+  },
+  "shelf-both": {
+    "camera": [
+      [
+        -0.601,
+        1.467,
+        2.369
+      ],
+      [
+        2.58,
+        4.54,
+        -0.307
+      ],
+      38
+    ],
+    "view": "shelf",
+    "mood": "day",
+    "seed": 1827,
+    "samples": 24,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "exposure": 0,
+    "lights": {
+      "Star": false,
+      "Pilot": false,
+      "Cabin": false,
+      "Buoys": false,
+      "Beam": false,
+      "Near": false,
+      "Far": false,
+      "Watch": false
+    },
+    "sun": {
+      "azimuth": 38,
+      "elevation": 37,
+      "energy": 10.4,
+      "angle": 0.59,
+      "colour": [
+        1,
+        0.916,
+        0.743
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.491689,
+        0.629333,
+        0.601815
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "clip": [
+      0,
+      0,
+      576,
+      324
+    ],
+    "assembly": "D:\\Constellate-render-cache\\TideGate\\joint\\hatch-3\\code\\scenes\\tide_gate",
+    "runner": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+    "water": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+    "variant": {
+      "mode": "both",
+      "changedLayout": true,
+      "changedFinish": true,
+      "stairs": [
+        [
+          3.18,
+          0.14
+        ],
+        [
+          4.35,
+          0.35
+        ],
+        [
+          5.48,
+          0.61
+        ],
+        [
+          6.75,
+          0.93
+        ]
+      ],
+      "skew": 0.18,
+      "absorption_m_inv": [
+        0.76,
+        0.145,
+        0.081
+      ],
+      "scattering_m_inv": [
+        0.025,
+        0.064,
+        0.1
+      ]
+    },
+    "variantSource": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+    "raw": "eb0e0d20c8315e4b0eae9eea6ffe934a11eb6e3f891a1b514361149648e60290",
+    "bands": [
+      {
+        "row": [
+          440.271,
+          155.158
+        ],
+        "width": 8.28321,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.850581,
+            1.32901,
+            1.03648
+          ],
+          "Y": 1.20617,
+          "display": [
+            203.288,
+            216.016,
+            209.004
+          ],
+          "Y8": 212.804
+        },
+        "tile": {
+          "rgb": [
+            0.392158,
+            0.401853,
+            0.265298
+          ],
+          "Y": 0.389933,
+          "display": [
+            150.584,
+            156.428,
+            142.848
+          ],
+          "Y8": 154.205
+        },
+        "tally": {
+          "rgb": [
+            0.254989,
+            0.559499,
+            0.78034
+          ],
+          "Y": 0.510705,
+          "display": [
+            138.284,
+            171.951,
+            193.037
+          ],
+          "Y8": 166.316
+        },
+        "contrast": 0.511395,
+        "print": 0.159666
+      },
+      {
+        "row": [
+          327.352,
+          118.514
+        ],
+        "width": 6.61611,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.40533,
+            1.01045,
+            0.828501
+          ],
+          "Y": 0.868666,
+          "display": [
+            178.449,
+            207.111,
+            200.235
+          ],
+          "Y8": 200.521
+        },
+        "tile": {
+          "rgb": [
+            0.331717,
+            0.423592,
+            0.339478
+          ],
+          "Y": 0.397986,
+          "display": [
+            145.918,
+            160.984,
+            157.564
+          ],
+          "Y8": 157.534
+        },
+        "tally": {
+          "rgb": [
+            0.396667,
+            0.835269,
+            0.96916
+          ],
+          "Y": 0.751689,
+          "display": [
+            166.819,
+            196.062,
+            205.737
+          ],
+          "Y8": 190.543
+        },
+        "contrast": 0.371594,
+        "print": 0.120058
+      },
+      {
+        "row": [
+          243.827,
+          92.3788
+        ],
+        "width": 5.58148,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.333459,
+            0.884471,
+            0.669841
+          ],
+          "Y": 0.75183,
+          "display": [
+            155.202,
+            191.988,
+            184.412
+          ],
+          "Y8": 183.62
+        },
+        "tile": {
+          "rgb": [
+            0.105208,
+            0.295389,
+            0.435024
+          ],
+          "Y": 0.265038,
+          "display": [
+            89.2263,
+            148.128,
+            174.597
+          ],
+          "Y8": 137.516
+        },
+        "tally": {
+          "rgb": [
+            0.390354,
+            0.983363,
+            1.00398
+          ],
+          "Y": 0.858778,
+          "display": [
+            170.63,
+            202.123,
+            207.362
+          ],
+          "Y8": 195.806
+        },
+        "contrast": 0.478717,
+        "print": 0.143564
+      },
+      {
+        "row": [
+          170.286,
+          68.7122
+        ],
+        "width": 4.7521,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.0909064,
+            0.586729,
+            0.552353
+          ],
+          "Y": 0.478836,
+          "display": [
+            114.416,
+            183.148,
+            180.609
+          ],
+          "Y8": 168.352
+        },
+        "tile": {
+          "rgb": [
+            0.0648585,
+            0.254621,
+            0.43462
+          ],
+          "Y": 0.227273,
+          "display": [
+            64.0494,
+            139.021,
+            174.807
+          ],
+          "Y8": 125.665
+        },
+        "tally": {
+          "rgb": [
+            0.242308,
+            1.04708,
+            1.10684
+          ],
+          "Y": 0.880302,
+          "display": [
+            154.601,
+            199.506,
+            208.642
+          ],
+          "Y8": 190.619
+        },
+        "contrast": 0.356265,
+        "print": 0.145185
+      }
+    ],
+    "sourceHash": "0f57b432d6202fe7bb5fb34cf7a60d9edca7b703a4ebb85acbcf5fc7ca6f89dd",
+    "inputs": {
+      "shelf-both.png": "514ef0a01a122136e269ca148bc5a3f532627ec7ff57990781f7def2afa6460d",
+      "shelf-both.exr": "eb0e0d20c8315e4b0eae9eea6ffe934a11eb6e3f891a1b514361149648e60290"
+    },
+    "alignmentSource": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+    "alignment": {
+      "T0 · Tally marks under the tide": [
+        {
+          "vertices": 384,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.005,
+            0.01
+          ],
+          "offset_m": [
+            0.218,
+            0.334
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 448,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.00500002,
+            0.01
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.13,
+            0.13
+          ]
+        },
+        {
+          "vertices": 512,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.00500001,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 128,
+          "legacyDisplacement_m": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "vertices": 576,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.005,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            8.88178e-16,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.42,
+            0.42
+          ]
+        }
+      ],
+      "T0 · Eelgrass and river stones": [
+        {
+          "vertices": 1422,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.0319112,
+            0.0934562
+          ],
+          "offset_m": [
+            0.351491,
+            0.753279
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.0331082,
+            0.211414
+          ],
+          "offset_m": [
+            0.375018,
+            0.942352
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.0328819,
+            0.26731
+          ],
+          "offset_m": [
+            0.374113,
+            0.921484
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.0325815,
+            0.259069
+          ],
+          "offset_m": [
+            0.390638,
+            0.950766
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "image": "1afe5a4f415482c4c8e762422534471ebd86d73da27ae127876a09a584de5796"
+  },
+  "dawn-both": {
+    "camera": [
+      [
+        0,
+        -3.4,
+        1.64
+      ],
+      [
+        0,
+        15,
+        1.8608
+      ],
+      32
+    ],
+    "view": "inlet",
+    "mood": "dawn",
+    "seed": 1827,
+    "samples": 24,
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "version": "5.2.6 LTS",
+    "exposure": 0,
+    "lights": {
+      "Star": true,
+      "Pilot": true,
+      "Cabin": true,
+      "Buoys": true,
+      "Beam": true,
+      "Near": true,
+      "Far": true,
+      "Watch": true
+    },
+    "sun": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "energy": 6.35,
+      "angle": 0.65,
+      "colour": [
+        1,
+        0.68,
+        0.385
+      ],
+      "source": "T0 · Sun",
+      "direction": [
+        0.378771,
+        0.914434,
+        0.142629
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "clip": [
+      544,
+      396,
+      1024,
+      576
+    ],
+    "assembly": "D:\\Constellate-render-cache\\TideGate\\joint\\hatch-3\\code\\scenes\\tide_gate",
+    "runner": "a019c9a176249fc8439883e0af065f82ee0a09bbb7a988de62714711636d3f30",
+    "water": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+    "variant": {
+      "mode": "both",
+      "changedLayout": true,
+      "changedFinish": true,
+      "stairs": [
+        [
+          3.18,
+          0.14
+        ],
+        [
+          4.35,
+          0.35
+        ],
+        [
+          5.48,
+          0.61
+        ],
+        [
+          6.75,
+          0.93
+        ]
+      ],
+      "skew": 0.18,
+      "absorption_m_inv": [
+        0.76,
+        0.145,
+        0.081
+      ],
+      "scattering_m_inv": [
+        0.025,
+        0.064,
+        0.1
+      ]
+    },
+    "variantSource": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+    "raw": "a89e74880ff8905d6531aed2db9ba410285ccb82080be03c81e1f4124f9b17d9",
+    "bands": [
+      {
+        "row": [
+          870,
+          524.391
+        ],
+        "width": 6.69418,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.846273,
+            0.541123,
+            0.373293
+          ],
+          "Y": 0.593881,
+          "display": [
+            196.988,
+            176.687,
+            163.539
+          ],
+          "Y8": 180.054
+        },
+        "tile": {
+          "rgb": [
+            0.271371,
+            0.191845,
+            0.274285
+          ],
+          "Y": 0.214705,
+          "display": [
+            138.564,
+            123.461,
+            146.033
+          ],
+          "Y8": 128.301
+        },
+        "tally": {
+          "rgb": [
+            0.441476,
+            0.278244,
+            0.259773
+          ],
+          "Y": 0.311614,
+          "display": [
+            161.292,
+            134.568,
+            132.827
+          ],
+          "Y8": 140.124
+        },
+        "contrast": 0.468938,
+        "print": 0.167833
+      },
+      {
+        "row": [
+          870,
+          493.663
+        ],
+        "width": 4.98563,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.172949,
+            0.161408,
+            0.263454
+          ],
+          "Y": 0.17123,
+          "display": [
+            110.576,
+            113.305,
+            141.63
+          ],
+          "Y8": 114.77
+        },
+        "tile": {
+          "rgb": [
+            0.271837,
+            0.184175,
+            0.280141
+          ],
+          "Y": 0.20974,
+          "display": [
+            140.564,
+            121.556,
+            146.424
+          ],
+          "Y8": 127.392
+        },
+        "tally": {
+          "rgb": [
+            0.476844,
+            0.31751,
+            0.314356
+          ],
+          "Y": 0.351157,
+          "display": [
+            171.683,
+            149.663,
+            150.72
+          ],
+          "Y8": 154.42
+        },
+        "contrast": -0.101086,
+        "print": -0.0521249
+      },
+      {
+        "row": [
+          870,
+          472.237
+        ],
+        "width": 3.94473,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.401801,
+            0.287098,
+            0.254424
+          ],
+          "Y": 0.309124,
+          "display": [
+            160.449,
+            142.123,
+            135.724
+          ],
+          "Y8": 145.557
+        },
+        "tile": {
+          "rgb": [
+            0.547197,
+            0.354178,
+            0.348745
+          ],
+          "Y": 0.394822,
+          "display": [
+            167.374,
+            145.934,
+            154.399
+          ],
+          "Y8": 151.104
+        },
+        "tally": {
+          "rgb": [
+            0.387778,
+            0.252554,
+            0.260063
+          ],
+          "Y": 0.281845,
+          "display": [
+            149.984,
+            127.502,
+            135.453
+          ],
+          "Y8": 132.856
+        },
+        "contrast": -0.121739,
+        "print": -0.0186954
+      },
+      {
+        "row": [
+          870,
+          453.666
+        ],
+        "width": 3.14286,
+        "n": 81,
+        "stone": {
+          "rgb": [
+            0.317869,
+            0.235773,
+            0.249549
+          ],
+          "Y": 0.254222,
+          "display": [
+            142.65,
+            130.753,
+            137.765
+          ],
+          "Y8": 133.789
+        },
+        "tile": {
+          "rgb": [
+            0.839528,
+            0.543155,
+            0.412087
+          ],
+          "Y": 0.596701,
+          "display": [
+            185.51,
+            160.823,
+            154.971
+          ],
+          "Y8": 165.649
+        },
+        "tally": {
+          "rgb": [
+            0.98144,
+            0.650138,
+            0.456887
+          ],
+          "Y": 0.70662,
+          "display": [
+            188.601,
+            165.21,
+            154.963
+          ],
+          "Y8": 169.443
+        },
+        "contrast": -0.40248,
+        "print": -0.106401
+      }
+    ],
+    "sourceHash": "0f57b432d6202fe7bb5fb34cf7a60d9edca7b703a4ebb85acbcf5fc7ca6f89dd",
+    "inputs": {
+      "dawn-both.png": "3d9bc224e3eb0932816076f442f3e51b11c05fffd0264d0245d77f412aa6e0db",
+      "dawn-both.exr": "a89e74880ff8905d6531aed2db9ba410285ccb82080be03c81e1f4124f9b17d9"
+    },
+    "alignmentSource": "54f9543aa9b879c2a344246144ba0e188bfc678e9b60a2f0acb04166ac8e5c20",
+    "alignment": {
+      "T0 · Tally marks under the tide": [
+        {
+          "vertices": 384,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.005,
+            0.01
+          ],
+          "offset_m": [
+            0.218,
+            0.334
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 448,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.00500002,
+            0.01
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.13,
+            0.13
+          ]
+        },
+        {
+          "vertices": 512,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.00500001,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 128,
+          "legacyDisplacement_m": [
+            0.15,
+            0.15
+          ]
+        },
+        {
+          "vertices": 576,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.005,
+            0.00999998
+          ],
+          "offset_m": [
+            0.217999,
+            0.334001
+          ],
+          "maxErrorXOffsetZ_m": [
+            8.88178e-16,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 96,
+          "legacyDisplacement_m": [
+            0.42,
+            0.42
+          ]
+        }
+      ],
+      "T0 · Eelgrass and river stones": [
+        {
+          "vertices": 1422,
+          "depth_m": 0.14,
+          "relativeZ_m": [
+            -0.0319112,
+            0.0934562
+          ],
+          "offset_m": [
+            0.351491,
+            0.753279
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            1.18256e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.35,
+          "relativeZ_m": [
+            -0.0331082,
+            0.211414
+          ],
+          "offset_m": [
+            0.375018,
+            0.942352
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.61,
+          "relativeZ_m": [
+            -0.0328819,
+            0.26731
+          ],
+          "offset_m": [
+            0.374113,
+            0.921484
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        },
+        {
+          "vertices": 1422,
+          "depth_m": 0.93,
+          "relativeZ_m": [
+            -0.0325815,
+            0.259069
+          ],
+          "offset_m": [
+            0.390638,
+            0.950766
+          ],
+          "maxErrorXOffsetZ_m": [
+            0,
+            2.32697e-7,
+            0
+          ],
+          "legacyWrongVertices": 0,
+          "legacyDisplacement_m": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "image": "90afac77b4ce920c44d1f61f22ebbe889fc5484bbc0d264c7bcf410d124dcd7a"
+  }
+}

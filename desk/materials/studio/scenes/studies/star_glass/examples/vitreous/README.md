@@ -4,6 +4,8 @@
 
 [First dial](../../../../inventory/proofs/glass-scale-early.webp) · [Earlier coat](plates/coat-dial.webp) · [Separate glass](plates/enamel-dial.webp) · [Section](plates/section.webp) · [Room](plates/room.webp)
 
+[Open the first comparison at 18×](index.html#first) · [Phone](index.html#first-phone) · [Matched pair](index.html#matched) · [Full room](index.html#observatory)
+
 The most useful test was to remove the cobalt while keeping all the surfaces in place. If the pattern remains on the silver, the outer polish can reflect the room independently of the design below it. The [comparison](index.html#lightpath) uses the **same dial** with and without absorption.
 
 ## Why the blue was flat
@@ -111,7 +113,8 @@ The optional [builder](study.py) selects `flinque`. It combines the `argent-azur
 | Evaluated fixed equator | 82 pieces and 578,222 triangles on the control. 83 pieces and 2,000,006 triangles with separate enamel. |
 | Two closed solids | The glass has 856,782 triangles. The silver has 709,632. Both have consistently wound edges. |
 | Fitted surfaces | 686,592 corresponding buried triangles, 4,608 common perimeter vertices, measured overlap 2.965–3.034 µm. The only intersecting triangle pairs are at the two shared edge seats. |
-| Optical depth | 20,844 radial rays measured 0.42638–0.69138 mm from the free face to the actual silver. Median 0.51647 mm. |
+| Glass over the field | 20,844 radial rays measured 0.42638–0.69138 mm from the free face to the actual silver. Median 0.51647 mm. |
+| [Through the bevels](index.html#trace) | 783 more stations crossing the entire width at 42.55°. The enamel thins to 0.254 mm within 5 µm of each edge. The silver behind it ranges from 0.435 to 0.796 mm. |
 | Direct two-pass transmission | At the measured extremes, (6.26%, 17.63%, 40.84%) and (1.12%, 6.00%, 23.41%) in RGB. These are path estimates before Fresnel losses. |
 | Tool flanks | 126,720 slopes checked against five-point secants. Largest angular residual 0.292°. |
 | Exterior | 36 sector seams with 1,116 checked stations. Peak radius 166.366 mm. Largest outside normal error 0.056°. |
@@ -146,6 +149,12 @@ The [11.8 mm view](plates/macro.webp) reveals a dark offset of the figure on the
 
 The [25 mm intact view](plates/intact.webp) and [bisected view](plates/section.webp) share a camera. The open part of the silver retains its pink and blue room reflections. Its cuts continue behind the glass. The edge of the glass appears narrow because the camera sees the front of the layer and its cut edge together.
 
+### Measuring the glass independently of its reflection
+
+The [interactive gauge](index.html#trace) uses the [same section](qa/profile.py) as the cutaway, taken on the intact meshes. At each station, the first intersections from outside give the glass and the top of the blank. A ray from inside locates the back of the silver. Subtracting these radii excludes the hidden numerical overlap. The slider follows these readings in 20 µm steps. The blue and silver in the drawing identify boundaries and carry no lighting data. Both axes have equal scale.
+
+Between the chamfers this trace reads 0.4264–0.6912 mm. The turned underside of the short divisions has 0.570 mm of enamel at −5.255 mm. The engraved field has 0.558 mm at +2.105 mm. At each end the last 0.18 mm is lapped. The first six readings outside the original 0.30 mm lower bound were all on those two bevels. They remain in the gauge. The [check](qa/profile.py) verifies the bevels and the face separately.
+
 ## Reproduce the study
 
 Run the following from the Studio directory with its prepared [Blender environment](../../../../../composer/RENDERER.md). The optional builder wraps the original Star glass. Switch only the call that constructs the mount in a disposable scene. The fixed press and tape still come from the room.
@@ -175,6 +184,7 @@ python -B -u -m cycles_device -m "$study.render" selected dial room whole joint
 python -B -u -m cycles_device -m "$study.render" selected macro rake patch intact section
 python -B -u -m cycles_device -m "$study.render" flinque-clear patch
 python -B -u -m cycles_device -m "$study.model"
+python -B -m "$study.qa.profile"
 python -B -u -m cycles_device -m "$study.render" barley-dish-water patch
 python -B -u -m cycles_device -m "$study.render" barley-dish-azure patch
 python -B -u -m cycles_device -m "$study.render" reading-silver rule
@@ -190,9 +200,17 @@ The section command is destructive only inside that disposable worker. It cuts a
 
 The optional [model export](model.py) writes `Star-glass-flinque.blend` in the same scratch directory. It preserves any file already at that path. The file reopens with the same geometry, floating-point sky and lighting. All five images are packed. The mesh numerals no longer depend on a font.
 
+After exporting, `qa.profile` writes `profile-data.js` beside the model. Compare it with the [viewer data](profile-data.js). A 32-sample patch rendered after reopening the file in a fresh process differed from the new build by 0.000056 of an 8-bit RGB level on average. No channel changed by more than one level.
+
 Choose **02 · Dial 18×**, **03 · Enamel** or **04 · Instrument** in the scene menu. Each has its own camera but shares the same meshes and materials with **01 · Observatory**. Render with F12. The interactive gates omit the extra 32 pixels of margin used for denoising in the study.
 
 Select the glass in the Outliner and open its material in the Shader Editor. The `Cobalt in the glass` node supplies absorption. Temporarily set its Density to zero and render again. The engraved silver remains. Restore 3.25 before judging the blue. The `equator.silver` object has separate material slots for the silver against glass and the side in air. The `Cut` attribute controls the polish of a cut. The geometry supplies its depth and angle. Removing the glass object by hand will expose an interface calculated for silver against glass. Use the section command to inspect it with the correct index for air.
+
+## Further inspection
+
+The [edge and lettering comparisons](qa/index.html) reopen the same packed room for each test. A straight polish at the lip gave a broader but more uniform streak of light. Rounding just the white fill had little effect on the reading. Giving the opening and inlay the same finer subdivision did make a measurable difference to the form of the [upright of 10](qa/index.html#one). The longest original stroke follows a chord across the curved face. It reaches 88 µm from the ideal profile, even though both solids touch. The recut trial brings the maximum below 0.2 µm on the sampled edges. Its middle shifts six pixels under a 9.9 mm inspection camera.
+
+The [extra views and checks](qa/README.md) include the less successful cuts and a comparison of the room reflection as the glass polish changes. The [combined result](qa/index.html#together) is available separately in the [precision example](qa/precision.py). These experiments run on copies. The study builder and its original packed file keep the reference construction.
 
 ## Scope and limits
 

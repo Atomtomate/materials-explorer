@@ -1,0 +1,1020 @@
+[
+  {
+    "run": "model-13",
+    "tag": "day-test",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 36,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 38,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea",
+      "bent"
+    ],
+    "sources": 95,
+    "sourceSet": "4f6e69e40f9c4c26f9206de9b0de7fd6c645f054e232c55eda80994992461e9a",
+    "receipt": "e87d3b348337f52fe6e724ffd3397d7f6e52d052335a5fbaa1b14ebb2d4b5592",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "status": "assembly only"
+  },
+  {
+    "run": "model-13",
+    "tag": "dawn",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 40,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 21,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea",
+      "bent"
+    ],
+    "sources": 95,
+    "sourceSet": "4f6e69e40f9c4c26f9206de9b0de7fd6c645f054e232c55eda80994992461e9a",
+    "receipt": "733d1ebf1b0b26a4478f5edc3d76f1c29687bf4464773e919e070e8f8090601d",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "weightedMeanAbsError": 4.912888e-8,
+    "relativeError": 4.67379e-8,
+    "peakAbsChannelError": 0.0008660926,
+    "meanY": {
+      "Natural": 1.016551,
+      "Star": 0.003192708,
+      "Pilot": 0.01517769,
+      "Cabin": 0.001367004,
+      "Buoys": 0.00533694,
+      "Beam": 0.004378605,
+      "Near": 0.001703079,
+      "Far": 0.0009126604,
+      "Watch": 0.002460029
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0.2132107
+        },
+        {
+          "pixels": 24,
+          "meanB": 0.2100734
+        },
+        {
+          "pixels": 32,
+          "meanB": 0.2184523
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0.1054957
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.09851813
+        },
+        {
+          "pixels": 34,
+          "meanB": 0.1028989
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 0
+        },
+        {
+          "pixels": 37,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-13",
+    "tag": "day",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 40,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 38,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea",
+      "bent"
+    ],
+    "sources": 95,
+    "sourceSet": "4f6e69e40f9c4c26f9206de9b0de7fd6c645f054e232c55eda80994992461e9a",
+    "receipt": "5cf34aab6cd06d155927e934be03c3652f75c852f0304831f5ee0560743d637d",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "weightedMeanAbsError": 1.743865e-10,
+    "relativeError": 4.801713e-10,
+    "peakAbsChannelError": 0.000003814697,
+    "meanY": {
+      "Natural": 0.363152,
+      "Star": 0,
+      "Pilot": 0,
+      "Cabin": 0,
+      "Buoys": 0,
+      "Beam": 0,
+      "Near": 0,
+      "Far": 0,
+      "Watch": 0
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0
+        },
+        {
+          "pixels": 24,
+          "meanB": 0
+        },
+        {
+          "pixels": 32,
+          "meanB": 0
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0
+        },
+        {
+          "pixels": 22,
+          "meanB": 0
+        },
+        {
+          "pixels": 34,
+          "meanB": 0
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 0
+        },
+        {
+          "pixels": 37,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-13",
+    "tag": "dawn-chord",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 40,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 21,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea"
+    ],
+    "sources": 94,
+    "sourceSet": "d000a23061dc21b0f65a86f2b3bafcf0d6821ac54549504b436ecb6f256eca9c",
+    "receipt": "e0b08bb63b248ca3388ca9c177cae5a33cb3943e19a7822c7a9fbd5dd220100f",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "weightedMeanAbsError": 5.387863e-8,
+    "relativeError": 5.109389e-8,
+    "peakAbsChannelError": 0.0005030025,
+    "meanY": {
+      "Natural": 1.019859,
+      "Star": 0.003193448,
+      "Pilot": 0.01519732,
+      "Cabin": 0.001371086,
+      "Buoys": 0.00533709,
+      "Beam": 0.004389227,
+      "Near": 0.001704643,
+      "Far": 0.0009146562,
+      "Watch": 0.002460088
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0.2132107
+        },
+        {
+          "pixels": 24,
+          "meanB": 0.2100734
+        },
+        {
+          "pixels": 32,
+          "meanB": 0.2184523
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0.1054957
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.09851813
+        },
+        {
+          "pixels": 34,
+          "meanB": 0.1028989
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 0
+        },
+        {
+          "pixels": 37,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-13",
+    "tag": "night",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 40,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 119,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea",
+      "bent"
+    ],
+    "sources": 95,
+    "sourceSet": "4f6e69e40f9c4c26f9206de9b0de7fd6c645f054e232c55eda80994992461e9a",
+    "receipt": "2bae5b16b2162d3ca738ce7e7be6d9b4518ef79b22a2bdd2aba8a5ad4a0750e4",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "weightedMeanAbsError": 6.157807e-9,
+    "relativeError": 8.174603e-8,
+    "peakAbsChannelError": 0.00001361654,
+    "meanY": {
+      "Natural": 0.04080142,
+      "Star": 0.003194959,
+      "Pilot": 0.01518531,
+      "Cabin": 0.001363672,
+      "Buoys": 0.005346394,
+      "Beam": 0.004373493,
+      "Near": 0.00171459,
+      "Far": 0.0008870765,
+      "Watch": 0.002460914
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0.2083045
+        },
+        {
+          "pixels": 24,
+          "meanB": 0.1863136
+        },
+        {
+          "pixels": 32,
+          "meanB": 0.1974057
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0.09621802
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.1005296
+        },
+        {
+          "pixels": 34,
+          "meanB": 0.101281
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 6.886365e-10
+        },
+        {
+          "pixels": 37,
+          "meanB": 3.908477e-10
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-13",
+    "tag": "day-chord",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 40,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 38,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea"
+    ],
+    "sources": 94,
+    "sourceSet": "d000a23061dc21b0f65a86f2b3bafcf0d6821ac54549504b436ecb6f256eca9c",
+    "receipt": "d241d05357d5b91e58905ffcf699f0b1787a67e040a6a7d47c9e0e4c68f8a002",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "weightedMeanAbsError": 2.097263e-10,
+    "relativeError": 5.561982e-10,
+    "peakAbsChannelError": 0.00001525879,
+    "meanY": {
+      "Natural": 0.3770514,
+      "Star": 0,
+      "Pilot": 0,
+      "Cabin": 0,
+      "Buoys": 0,
+      "Beam": 0,
+      "Near": 0,
+      "Far": 0,
+      "Watch": 0
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0
+        },
+        {
+          "pixels": 24,
+          "meanB": 0
+        },
+        {
+          "pixels": 32,
+          "meanB": 0
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0
+        },
+        {
+          "pixels": 22,
+          "meanB": 0
+        },
+        {
+          "pixels": 34,
+          "meanB": 0
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 0
+        },
+        {
+          "pixels": 37,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "model-13",
+    "tag": "night-chord",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      1024,
+      576
+    ],
+    "samples": 40,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 119,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame",
+      "quay",
+      "gardens",
+      "planks",
+      "dial",
+      "hill",
+      "abutment",
+      "ridge",
+      "loggia",
+      "inventory",
+      "mooring",
+      "bow",
+      "fairlead",
+      "causeway",
+      "inspection",
+      "departure",
+      "wick",
+      "bracket",
+      "aperture",
+      "petals",
+      "sockets",
+      "wetfoot",
+      "tail",
+      "end",
+      "focusing",
+      "openSea"
+    ],
+    "sources": 94,
+    "sourceSet": "d000a23061dc21b0f65a86f2b3bafcf0d6821ac54549504b436ecb6f256eca9c",
+    "receipt": "56f18141f9c1f3b65c0eb98fac7874442c843fb63d823a766ff5573910bb9e2f",
+    "fit": {
+      "air": "drift",
+      "sky": "ledge",
+      "water": "smalt",
+      "glass": "pairedglass",
+      "signal": "kite",
+      "fluids": "cartridge"
+    },
+    "fittedSources": {
+      "air/drift.py": "9e593381e78a2ecbb262f147a59f4d2dae0de7b341196250af31e5d2c6d3b06b",
+      "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+      "air/wall.py": "da70ef74c050082bce8719f3481bce5075352753131fdde2d9ff90dd8363fb71",
+      "air/wind.py": "41e009f8e7af35531e0f600ac5390b81dca1e0082985651153813b58a4563619",
+      "fluids/candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "glass/cool_return.py": "1c17d03c39b1c345a597c5523c8c5b11eef45475e20b18f1c5d9b654437be4f9",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "glass/option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+      "glass/quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+      "glass/shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+      "glass/tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+      "glass/turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+      "glass/window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+      "signal/kite.py": "aefcba5e049176c3ef2dcba9d197d12246ccc72b851ff48fbe35d838222d0a76",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "signal/prism.py": "7916c2ac4c11ed54096ef487b1cb7ea460f1bc67a8a45f71b17a002a60e07e48",
+      "sky/cumulus.py": "75378f9a665503ed33eacd3042b43b2cf44754f9fc94251534288470d113d2e5",
+      "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+      "sky/spire.py": "1da011f94ddbd7a37b1966a52841abf0e93b9d7a4d52842fad8ed4f05a5a918b",
+      "sky/tight.py": "1a4691a8780befd019137aeb5757944e9c8af8367252ffb988f7d8ef73bcfcf1",
+      "water/lantern/module.py": "1f4f54d9c7a03c1266c27e0e542f1b6aceac78b5aa9d26923a79a54c373bd3ad",
+      "water/lantern/visor.py": "2e01a86dc6a9a193f4b0554ab6b134750c6f2df98ef4f7916820da1051d81492",
+      "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779",
+      "water/optics.py": "823be8a421c213e20cb39c722cc0b498c3a05f98cf17ce159b57dd5562320d21",
+      "water/shoal.py": "8ef6160353d7e0fded6ab8fc4a56e3fc11ba5a6e5cf1ca9039139bbb95933493",
+      "water/smalt.py": "33f192a71061fc9f5efcd451c70d18f7e3ffd15fca671ccdf5908ce2e490b7b9",
+      "water/turned.py": "02b7bade03cc12815aead740682dbdae4dac700cf4f63c73ec1c9383a6410b0b"
+    },
+    "weightedMeanAbsError": 6.481008e-9,
+    "relativeError": 8.489561e-8,
+    "peakAbsChannelError": 0.00001485334,
+    "meanY": {
+      "Natural": 0.04177769,
+      "Star": 0.003195668,
+      "Pilot": 0.01520509,
+      "Cabin": 0.001366561,
+      "Buoys": 0.005346486,
+      "Beam": 0.004383383,
+      "Near": 0.001715798,
+      "Far": 0.0008885944,
+      "Watch": 0.002460953
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 12,
+          "meanB": 0.2083045
+        },
+        {
+          "pixels": 24,
+          "meanB": 0.1863136
+        },
+        {
+          "pixels": 32,
+          "meanB": 0.1974057
+        }
+      ],
+      "far": [
+        {
+          "pixels": 12,
+          "meanB": 0.09621802
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.1005296
+        },
+        {
+          "pixels": 34,
+          "meanB": 0.101281
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 10,
+          "meanB": 0
+        },
+        {
+          "pixels": 21,
+          "meanB": 6.886365e-10
+        },
+        {
+          "pixels": 37,
+          "meanB": 3.908477e-10
+        }
+      ]
+    }
+  }
+]

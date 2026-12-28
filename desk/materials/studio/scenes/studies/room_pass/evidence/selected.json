@@ -1,0 +1,44 @@
+{
+  "star-glass": {
+    "frame": "0615-off",
+    "factor": 18,
+    "width": 1584,
+    "height": 1152,
+    "sourceSHA256": "04005913edee63a82561816d953d9b560375777c3d6d10b5f02a311937301259",
+    "geometrySHA256": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "reportSHA256": "13e366d6e94a493cd5a9ef784d60f306d72331718181dc378cfc08a564728e22",
+    "pngSHA256": "dfdefeeeddc1a471f3b311bad0b64059f51567387c2f878dece717be32651ba9",
+    "webpSHA256": "57c4ca91841f28d144e3d664d21fa9b79a1168bce11b3b739386e5430e0e93a4",
+    "device": "CUDA",
+    "samples": 28,
+    "maxErrorPx": 0.0017694794102061043
+  },
+  "reading-lamp": {
+    "frame": "0615-off",
+    "factor": 18,
+    "width": 1584,
+    "height": 1188,
+    "sourceSHA256": "04005913edee63a82561816d953d9b560375777c3d6d10b5f02a311937301259",
+    "geometrySHA256": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "reportSHA256": "a15eef833ff7bf8da00b68d73265f3d10ddb0490ec0e7c8f940a0a0f8dce398c",
+    "pngSHA256": "c797e9147cd9a02d11e6fcec97eeeb09b90763a04c9f85314fc3868ccae94b6f",
+    "webpSHA256": "6cfccf138e744d156dec4994c59fa1aff5d562b44a2e2b24797b2925f8cb3dca",
+    "device": "CUDA",
+    "samples": 28,
+    "maxErrorPx": 0.002309364414383795
+  },
+  "atlas": {
+    "frame": "0615-off",
+    "factor": 18,
+    "width": 1656,
+    "height": 1152,
+    "sourceSHA256": "04005913edee63a82561816d953d9b560375777c3d6d10b5f02a311937301259",
+    "geometrySHA256": "e4bdd08624d79e919d94bc078b83f3e1d41e31eccc69b13fcc2182e4548e63b8",
+    "reportSHA256": "230a67cfbe21ad2e20c56b8ed87f275468ffb01fae2753963c394d3109dda25b",
+    "pngSHA256": "04c209071eb9090991d600f517544e99dbdb4de0e1dee1b0036ccdd5468aac9e",
+    "webpSHA256": "886def9507551d4835053c9622fd544b93145e284ee7679c0399945f49ba9ef1",
+    "device": "CUDA",
+    "samples": 28,
+    "maxErrorPx": 0.0018469683534912862
+  }
+}

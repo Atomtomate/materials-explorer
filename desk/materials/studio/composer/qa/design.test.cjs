@@ -44,7 +44,15 @@ test('published catalog, schema, component tree and 13 facets agree with the liv
     assert.equal(schema.default,base.values[k]);
     assert.deepEqual(schema.type,axis.inherits?[axis.type,'null']:axis.type);
     if(axis.options) assert.deepEqual(schema.enum,C.samples(base,k));
-    if(axis.step) assert.deepEqual([schema.minimum,schema.maximum,schema.multipleOf],[axis.min,axis.max,axis.step]);
+    if(axis.step) {
+      assert.deepEqual([schema.minimum,schema.maximum],[axis.min,axis.max]);
+      if(Number.isInteger(axis.step)) assert.equal(schema.multipleOf,axis.step);
+      else {
+        const stops=Array.from({length:Math.round((axis.max-axis.min)/axis.step)+1},
+          (_,i)=>Number((axis.min+i*axis.step).toFixed(3)));
+        assert.deepEqual(schema.enum,axis.inherits?[null,...stops]:stops);
+      }
+    }
   }
 });
 

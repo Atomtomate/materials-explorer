@@ -1,5 +1,6 @@
 'use strict';
 // From Studio run node composer/qa/room-proofs.cjs with the installed study images.
+// Add --links to check the study references and return routes without screenshots.
 const assert=require('node:assert/strict');
 const path=require('node:path');
 const sharp=require('sharp');
@@ -7,6 +8,46 @@ const {launch,file,settle}=require('../../../../../tools/browser.cjs');
 const {studies}=require('../../scenes/inventory/reviews.json');
 const home=file(path.resolve(__dirname,'../../scenes/inventory/index.html'));
 const qa=path.resolve(__dirname,'../../.work/observatory-register');
+const linksOnly=process.argv.includes('--links');
+
+async function references(p,width,{id,path:folder,experiment,comparisons}){
+  await p.goto(home+'#item='+id+'&method='+comparisons[0].id+'&time=19:45&lamp=off&lock=lamp&query=a+%26+b');
+  await settle(p);
+  const trial=p.locator('#method-experiment'),choice=p.locator('#method-choices input:checked');
+  const links=p.locator('.method-tools a:visible');
+  assert.deepEqual(await links.allTextContents(),[...(experiment?[experiment.title]:[]),'Agent guide','Investigation']);
+  assert(await links.evaluateAll(as=>as.every(a=>{
+    const r=a.getBoundingClientRect();
+    return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight&&r.top===as[0].getBoundingClientRect().top&&
+      a.contains(document.elementFromPoint(r.left+r.width/2,r.top+r.height/2));
+  })),id+' references must be unobstructed on one line at '+width);
+  if(!experiment){
+    assert(await trial.isHidden());
+    assert.equal(await trial.getAttribute('href'),null);
+    return;
+  }
+  // Change the method after opening the panel. The return must use the new state.
+  await choice.press('ArrowRight');
+  assert.equal(await choice.inputValue(),comparisons[1].id);
+  const back=p.url(),target=new URL('../studies/'+folder+'/'+experiment.path+'/index.html',home);
+  assert.equal(new URLSearchParams(new URL(back).hash.slice(1)).get('method'),comparisons[1].id);
+  await p.focus('#method-back');
+  await p.keyboard.press('Tab');
+  assert(await trial.evaluate(a=>a.matches(':focus-visible')));
+  await p.keyboard.press('Enter');
+  await p.waitForURL(u=>u.pathname===target.pathname);
+  assert.equal(new URL(p.url()).searchParams.get('register'),new URL(back).hash.slice(1));
+  for(const name of ['AGENT-GUIDE.md','INVESTIGATION.md'])
+    await p.locator('a[href="'+name+'"]:visible').first().waitFor();
+  const returns=p.locator('a[href*="inventory/index.html"]:visible');
+  assert(await returns.evaluateAll((as,url)=>as.every(a=>a.href===url),back));
+  if(width<900&&await returns.count())await returns.last().tap();
+  else await p.goBack();
+  await p.waitForURL(back);
+  await p.locator('#methods[open]').waitFor();
+  assert.equal(await choice.inputValue(),comparisons[1].id);
+  assert(await p.locator('#lamp').isDisabled());
+}
 
 async function capture(p,name){
   await settle(p);
@@ -59,8 +100,9 @@ async function check(p,width,id,method='roughness'){
   assert(await active.evaluate(img=>img.width===img.naturalWidth&&img.height===img.naturalHeight));
   await stage.evaluate(el=>el.scrollTo((el.scrollWidth-el.clientWidth)*.37,(el.scrollHeight-el.clientHeight)*.61));
   const offset=await pos();
-  if(width<900||id==='reading-lamp')assert(offset[0]>0);
-  if(id==='reading-lamp')assert(offset[1]>0);
+  const beyond=await stage.evaluate(el=>[el.scrollWidth-el.clientWidth,el.scrollHeight-el.clientHeight]);
+  if(width<900)assert(beyond[0]>0);
+  for(const [i,t] of [.37,.61].entries())assert(Math.abs(offset[i]-beyond[i]*t)<=1);
   const b=p.locator('#proof-sides button').last();
   if(width<900)await b.tap();else await b.click();
   assert.equal(await active.evaluate(img=>img.src),urls[1]);
@@ -76,7 +118,10 @@ async function check(p,width,id,method='roughness'){
   assert.deepEqual(await pos(),offset);
   if(id==='reading-lamp')await p.keyboard.press('Escape');else await p.click('#proof-close');
   await dialog.waitFor({state:'hidden'});
-  await p.waitForFunction(()=>document.activeElement.id==='proof-open');
+  // Closing a native dialog returns focus before its queued close event.
+  // Check that the event also released the images before the next hash change.
+  await p.waitForFunction(()=>document.activeElement.id==='proof-open'&&
+    document.getElementById('proof-stage').childElementCount===0);
   assert.equal(p.url(),original);
 }
 
@@ -89,14 +134,20 @@ async function check(p,width,id,method='roughness'){
       p.on('pageerror',e=>errors.push(e.message));
       p.on('request',r=>{if(!r.url().startsWith('file:'))errors.push(r.url());});
       p.setDefaultTimeout(7500);
-      for(const id of ['reading-lamp','star-glass']){
-        await check(p,width,id);
-        await check(p,width,id,'silver');
+      let comparisons=0;
+      for(const study of studies){
+        const {id,comparisons:pairs}=study;
+        assert(pairs.length>0,id+' has no comparisons');
+        await references(p,width,study);
+        if(linksOnly)continue;
+        for(const pair of pairs){
+          await check(p,width,id,pair.id);
+          comparisons++;
+        }
       }
-      await check(p,width,'reading-lamp','tint');
-      await check(p,width,'atlas','corners');
       assert.deepEqual(errors,[]);
-      console.log(width,'px · fit, 1:1, A/B, scroll, link and focus passed');
+      console.log(width,'px · study references and trial returns passed');
+      if(!linksOnly)console.log(width,'px ·',comparisons,'pairs · fit, 1:1, A/B, scroll, link and focus passed');
       await p.close();
     }
   }finally{await browser.close();}

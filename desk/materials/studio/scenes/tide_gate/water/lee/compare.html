@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>In the lee of the landing · Tide Gate</title>
+<style>
+:root {color-scheme:dark;--ink:#f1eee5;--dim:#b3c9cf;--gold:#e5b878;--sea:#95e3d3;--line:#325567;--paper:#0e2230}
+* {box-sizing:border-box}
+body {margin:0;background:#081926;color:var(--ink);font:16px/1.53 "Segoe UI",sans-serif}
+main {max-width:1072px;padding:27px 24px 40px;margin:auto}
+header,section,footer {border-top:1px solid var(--line);padding:21px 0 25px}
+header {border-color:var(--gold);padding:14px 0 18px}
+nav,.heading,footer {display:flex;align-items:baseline;gap:12px 20px;flex-wrap:wrap}
+nav,.heading {justify-content:space-between}
+nav {font:600 12px/1.4 "Segoe UI",sans-serif;color:var(--gold);text-transform:uppercase;letter-spacing:.13em}
+nav span+span {color:var(--dim);font-weight:500;letter-spacing:.08em}
+h1,h2 {font:normal clamp(37px,5.5vw,57px)/1.07 Georgia,serif;margin:14px 0 10px}
+h2 {font-size:clamp(26px,3.8vw,33px);margin:0}
+p,figure {margin:0}
+p {color:var(--dim);max-width:85ch}
+a {color:var(--sea);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:focus-visible {outline:2px solid var(--gold);outline-offset:3px}
+a:hover {color:var(--ink)}
+small,.meta {font:13px/1.47 "Segoe UI",sans-serif;color:var(--dim);font-variant-numeric:tabular-nums}
+.heading span:first-child {margin-right:9px;color:var(--gold);font:16px "Segoe UI",sans-serif;vertical-align:3px}
+.switch {display:flex;flex-flow:row wrap;gap:6px;align-items:center;margin-top:15px;position:relative}
+input {position:absolute;width:1px;height:1px;opacity:0}
+label {color:var(--dim);background:var(--paper);border:1px solid var(--line);cursor:pointer;font-size:14px;font-weight:600;line-height:20px;padding:6px 13px;border-radius:20px}
+input:checked+label {background:var(--sea);color:#082532;border-color:var(--sea);font-weight:600}
+input:focus-visible+label {outline:2px solid var(--gold);outline-offset:3px}
+label:hover {border-color:var(--sea)}
+.pair {width:100%;margin-top:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+figure {min-width:0}
+figcaption {font-size:15px;font-weight:600;color:var(--ink);padding:3px 0 9px}
+figcaption span {color:var(--gold);font-weight:400;margin-right:8px}
+img {width:auto;display:block;max-width:100%;height:auto}
+.pair>figure:not(:first-child),.reading {display:none}
+#d0:checked~.pair .d0,#d1:checked~.pair .d1,#d2:checked~.pair .d2,#d3:checked~.pair .d3,
+#s0:checked~.pair .s0,#s1:checked~.pair .s1,
+#d0:checked~.d0,#d1:checked~.d1,#d2:checked~.d2,#d3:checked~.d3 {display:block}
+.reading,.note {font-size:15px;max-width:96ch;margin-top:7px}
+.reading {min-height:3.06em}
+.note {color:var(--dim)}
+.context img {margin-top:15px}
+footer {padding-bottom:0;font-size:14px}
+@media(min-width:1040px){
+  .pair {grid-template-columns:476px 476px;justify-content:space-between}
+}
+@media(max-width:940px){
+  main {max-width:524px}
+  .pair {grid-template-columns:1fr;gap:9px}
+  .heading,nav {display:block}
+  .reading {min-height:4.59em}
+  nav span,.meta {display:block;margin-top:6px}
+}
+@media(max-width:520px){
+  main {padding:16px 14px}
+  header,section {padding:16px 0}
+  label {font-size:13px;padding:5px 10px}
+  .reading {min-height:6.12em}
+  nav {font-size:11px}
+  body {font-size:15px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<nav aria-label="Study"><span>Constellate &nbsp; / &nbsp; Tide Gate &nbsp; / &nbsp; T3</span><span>Model 13 &nbsp; · &nbsp; Daylight &nbsp; · &nbsp; Dock eye</span></nav>
+<h1>In the lee of the landing</h1>
+<p>Follow the four pale treads across the water. The two blue courses above the waterline are dry. Switch the second image in each pair to compare the same view in place.</p>
+</header>
+<section aria-labelledby="day">
+<div class="heading"><h2 id="day"><span>01</span>Over the flight</h2><small class="meta">476 × 196 px &nbsp; · &nbsp; Registered wave phase</small></div>
+<div class="switch" role="radiogroup" aria-label="Short waves at the landing">
+<input id="d0" type="radio" name="day"><label for="d0">Original</label>
+<input id="d1" type="radio" name="day" checked><label for="d1">20% taper</label>
+<input id="d2" type="radio" name="day"><label for="d2">By direction</label>
+<input id="d3" type="radio" name="day"><label for="d3">Local limit</label>
+<div class="pair">
+<figure><figcaption><span>A</span>Original quiet field</figcaption><img src="day-quiet.webp" width="476" height="196" alt="The existing quiet ripples over the submerged blue and limestone stair."></figure>
+<figure class="d0"><figcaption><span>B</span>Original quiet field</figcaption><img src="day-quiet.webp" width="476" height="196" alt="The same original for a direct visual reset."></figure>
+<figure class="d1"><figcaption><span>B</span>Wind shelter at the upper edge</figcaption><img src="day-pocket.webp" width="476" height="196" alt="Short slopes reduced by up to one fifth in the lee of the upper step."></figure>
+<figure class="d2"><figcaption><span>B</span>Waves behind the first wall</figcaption><img src="day-directional.webp" width="476" height="196" alt="Fourteen incoming wave components taper behind the stone wall."></figure>
+<figure class="d3"><figcaption><span>B</span>Five swells alone over the stair</figcaption><img src="day-bound.webp" width="476" height="196" alt="Reflections from the five broad swells cross the flight with the local short slopes removed."></figure>
+</div>
+<p class="reading d0">Both panels show the control. Try tracing the palest strip beside the zero on the gauge to its left end.</p>
+<p class="reading d1">The upper stone edge shelters a narrow strip of water. Its short slopes are reduced by up to 20%. The broad waves keep their full shape.</p>
+<p class="reading d2">Each wave has its own direction. Only those arriving across the dry wall lose amplitude, with a soft transition at each end.</p>
+<p class="reading d3">This is the limit of local suppression. Where the small ripples disappear, the larger swells still carry bright and dark reflections across the treads.</p>
+</div>
+</section>
+<section aria-labelledby="shift">
+<div class="heading"><h2 id="shift"><span>02</span>A second ripple pattern</h2><small class="meta">424 × 156 px &nbsp; · &nbsp; Short waves advanced 1.507 s</small></div>
+<div class="switch" role="radiogroup" aria-label="Short waves at the second phase">
+<input id="s0" type="radio" name="other"><label for="s0">Original</label>
+<input id="s1" type="radio" name="other" checked><label for="s1">20% taper</label>
+<div class="pair">
+<figure><figcaption><span>A</span>Original quiet field</figcaption><img src="later-quiet.webp" width="424" height="156" alt="A different phase of the short waves at the same broad swell."></figure>
+<figure class="s0"><figcaption><span>B</span>Original quiet field</figcaption><img src="later-quiet.webp" width="424" height="156" alt="The second phase, repeated for comparison."></figure>
+<figure class="s1"><figcaption><span>B</span>Wind shelter at the upper edge</figcaption><img src="later-pocket.webp" width="424" height="156" alt="Short waves reduced in the same shelter at this second phase."></figure>
+</div>
+<p class="note">Only the phases of the 21 short components advance. The five swells, surface height, sunlight and every other part of the harbour remain fixed.</p>
+</div>
+</section>
+<section aria-labelledby="wide" class="context">
+<div class="heading"><h2 id="wide"><span>03</span>From the dock</h2><small class="meta">1024 × 576 px &nbsp; · &nbsp; Original model 13</small></div>
+<img src="day-inlet.webp" width="1024" height="576" alt="Unmodified daylight harbour with the submerged stair at the lower right beside the tide staff.">
+<p class="note">The full frame gives the scale of the problem. Compare edits within a pair above. Denoising a smaller border changes a few pixels even with identical inputs.</p>
+</section>
+<footer><a href="README.md">Findings</a><a href="gaps.png">Edge gaps</a><a href="routes.png">Light paths</a><a href="plan.png">Footprints</a><a href="phase.png">Twelve phases</a><a href="METHOD.md">Method</a><a href="REPLAY.md">Build and restore</a></footer>
+</main>
+</body>
+</html>

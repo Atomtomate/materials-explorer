@@ -26,6 +26,9 @@ RUNNERS = (
     '153bc31afc274a29e0832fa6827aed409aedf13d8bb088f64960ac473e87a9c5',
 )
 DEVICE_RUNNER = '29ecd0b4e3f55f932cbb3ac8e3568d082188f0776c51bd9b9befb655de518249'
+EDITION_RUNNER = '40fa844665c0ef412d0a893b11dd046565615574063cccb7174ea9f1f2626e8c'
+BASE_WORKER = 'be6ec84f9f965e389879f107b08fcbddd2d0c9c9d40c68ce510892c7fe618fc3'
+EDITION_WORKER = '7381532717126c02586e3d076a188d8c6aaae9e6d012007a0fcef1f2362afedd'
 REPORT_FILTER = b"""    // The atlas writes its fit results here after a build. Other JSON files
     // remain inputs so that any change to an authored definition invalidates the batch.
     .filter(s=>id!=='atlas'||s!=='measurements.json')
@@ -36,10 +39,16 @@ def verify_runner(old, new):
     """Prove the exact device-launch and generated-report edits against the archive."""
     if old == new:
         return
-    assert old == RUNNERS[0] and new in (RUNNERS[1], DEVICE_RUNNER)
+    assert old == RUNNERS[0] and new in (RUNNERS[1], DEVICE_RUNNER, EDITION_RUNNER)
     raw = (render.ROOT / 'scenes/edition/runner.cjs').read_bytes().replace(b'\r\n', b'\n')
     assert quality.digest(raw) == new
-    if new == DEVICE_RUNNER:
+    if new == EDITION_RUNNER:
+        # Remove only the new dependency list. Prove the exact intermediate bytes.
+        start = raw.index(b'  // Only dependencies loaded by the selected default builds')
+        end = raw.index(b'fs.readdirSync(directory,{recursive:true})', start)
+        raw = raw[:start] + b'  const inputs=' + raw[end:]
+        assert quality.digest(raw) == DEVICE_RUNNER
+    if new in (DEVICE_RUNNER, EDITION_RUNNER):
         # Undo just the launch flags and added device calls in memory. Both
         # intermediate files have fixed, independently measured SHA-256 values.
         raw = raw.replace(b'...devices.flags(env,plan.device)', b"'-B','-u'")
@@ -48,6 +57,24 @@ def verify_runner(old, new):
         assert quality.digest(raw) == RUNNERS[1]
     assert raw.count(REPORT_FILTER) == 1
     assert quality.digest(raw.replace(REPORT_FILTER, b'')) == old
+
+
+def verify_worker(old, new):
+    """Prove the two closed builder paths and the explicit worker opt-in only."""
+    assert (old, new) == (BASE_WORKER, EDITION_WORKER)
+    raw = (render.ROOT / 'scenes/edition/render.py').read_bytes().replace(b'\r\n', b'\n')
+    assert quality.digest(raw) == new
+    raw = raw[:raw.index(b'EDITION = {')] + raw[raw.index(b'\n\n@contextmanager'):]
+    raw = raw[:raw.index(b'    # Inspection requests')] + raw[raw.index(b'    settings, invoked'):]
+    raw = raw.replace(b', *, edition=None', b'').replace(b', edition=True', b'')
+    raw = raw.replace(b'EDITION[name] if edition else ', b'')
+    assert quality.digest(raw) == old
+
+
+def verify_sources(old, new):
+    verify_runner(old['runner'], new['runner'])
+    verify_worker(old['worker'], new['worker'])
+    assert old == {**new, 'runner': old['runner'], 'worker': old['worker'], 'revisions': old['revisions']}
 
 
 def plan(early, job=None):
@@ -60,9 +87,7 @@ def plan(early, job=None):
     saved = quality.locked(job)
     encoded = json.dumps(saved['sources'], separators=(',', ':'), ensure_ascii=False).encode()
     assert hashlib.sha256(encoded).hexdigest() == saved['sourceSHA256'] == archive['sourceSHA256']
-    old, new = saved['sources'], job['sources']
-    verify_runner(old['runner'], new['runner'])
-    assert old == {**new, 'runner': old['runner'], 'revisions': old['revisions']}
+    verify_sources(saved['sources'], job['sources'])
     return saved
 
 
@@ -102,7 +127,7 @@ def main():
     dest = quality.WORK / 'patches' / job['sourceSHA256'][:12] / args.subject
     dest.mkdir(parents=True, exist_ok=True)
     print('Preparing', args.subject, job['sourceSHA256'], flush=True)
-    with replacements(job['only'], build) as defaults:
+    with replacements(job['only'], build, edition=not args.early) as defaults:
         scene, materials = build.prepare(job)
     build.lighting.build(materials, job)
     scene.render.threads = args.threads

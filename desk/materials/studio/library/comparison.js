@@ -137,9 +137,8 @@
       catch { /* An invalid design leaves the standalone gallery usable. */ }
     }
     const href = returnSpec ? I.link(returnSpec) : 'index.html';
-    $('home').setAttribute('href', href);
     $('return').setAttribute('href', href);
-    $('return-label').textContent = $('home').title = returnSpec ? 'Return to design' : 'Instrument editor';
+    $('return-label').textContent = returnSpec ? 'Return to design' : 'Instrument editor';
     const i = ids.indexOf(params.get('case'));
     mount(hostNames.has(params.get('host')) ? params.get('host') : 'control');
     scale(params.get('size') === 'actual' ? 'actual' : 'fit');

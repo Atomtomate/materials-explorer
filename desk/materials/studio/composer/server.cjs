@@ -3,16 +3,18 @@
 const http=require('node:http');
 const fs=require('node:fs');
 const path=require('node:path');
+const {isStudyViewer}=require('./public-assets.cjs');
 const C=require('./design.js');
 const setup=require('./setup.cjs').manager();
 const {release,sha}=require('./store.cjs');
 const instance=sha(release?.id||__dirname);
 const {artifact,root}=require('./store.cjs');
-const project=fs.realpathSync(path.resolve(root,'../../..'));
+const project=fs.realpathSync.native(path.resolve(root,'../../..'));
 const entrance='/desk/materials/studio/index.html';
 const editors={cabinet:entrance};
 if(fs.existsSync(path.join(root,'library/index.html')))editors.instrument='/desk/materials/studio/library/index.html';
 const types={
+  csv:'text/csv; charset=utf-8',
   hdr:'application/octet-stream',html:'text/html; charset=utf-8',js:'text/javascript; charset=utf-8',css:'text/css; charset=utf-8',
   json:'application/json; charset=utf-8',md:'text/plain; charset=utf-8',txt:'text/plain; charset=utf-8',
   py:'text/plain; charset=utf-8',svg:'image/svg+xml',ico:'image/x-icon',woff2:'font/woff2',
@@ -21,15 +23,19 @@ const types={
 function publicFile(url){
   if(!/^\/(?:desk\/|assets\/fonts\/|examples\/constellate\/|output\/nocturne\/(?:scene-trial|bench-study)\/|docs\/|(?:index\.html|home\.css)$)/.test(url)||/[\\:\u0000-\u001f]/.test(url))return null;
   if(url.endsWith('/'))url+='index.html';
-  if(url.slice(1).split('/').some(s=>!s||/^(?:\.|node_modules$|qa$)|[. ]$/i.test(s)))return null;
+  const parts=url.slice(1).split('/');
+  if(parts.some(s=>!s||/^(?:\.|node_modules$)|[. ]$/i.test(s)))return null;
+  if(parts.some(s=>/^qa$/i.test(s))&&!isStudyViewer(url.slice(1)))return null;
   // The original catalog has six public recipe links. Keep general Node sources private.
   const recipe=/^\/desk\/materials\/studio\/(?:handled|blend|inlay|brass|veneer|stock)\.cjs$/.test(url);
   const type=recipe?types.txt:types[path.extname(url).slice(1).toLowerCase()];
   if(typeof type!=='string')return null;
+  if(type===types.csv&&!/^\/desk\/materials\/studio\/scenes\/inventory\/(?:(?:(?:staged|observatory)\/)?(?:objects|parts)|revised-parts)\.csv$/.test(url))return null;
   const file=path.resolve(project,'.'+url);
   if(!file.startsWith(project+path.sep))return null;
   try{
-    if(fs.realpathSync(file)!==file||!fs.statSync(file).isFile())return null;
+    // The native realpath expands 8.3 short names and restores each name's case, so only the true spelling passes.
+    if(fs.realpathSync.native(file)!==file||!fs.statSync(file).isFile())return null;
     return {file,type};
   }catch{return null}
 }
@@ -44,7 +50,8 @@ async function handle(req,res){
   res.setHeader('Cross-Origin-Resource-Policy','same-origin');
   res.setHeader('Referrer-Policy','no-referrer');
   const {host,origin}=req.headers,port=req.socket.localPort;
-  const navigate=req.method==='GET'&&req.headers['sec-fetch-mode']==='navigate';
+  // Links from disk or another site may open a top-level document.
+  const navigate=req.method==='GET'&&req.headers['sec-fetch-mode']==='navigate'&&req.headers['sec-fetch-dest']==='document';
   if(!['127.0.0.1:'+port,'localhost:'+port].includes(host)||(!navigate&&(
     (origin&&origin!=='http://'+host)||['cross-site','same-site'].includes(req.headers['sec-fetch-site'])))){
     return error(res,403,'ORIGIN','Open Studio on its own loopback address.');
@@ -86,7 +93,7 @@ async function handle(req,res){
     }
     const {execute,issue}=require('./operations.cjs');
     try{
-      const data=C.parse(Buffer.concat(chunks).toString('utf8'));
+      const data=C.parse(Buffer.concat(chunks));
       if(typeof data?.method!=='string'||Object.keys(data).some(k=>!['method','params'].includes(k)))
         return error(res,400,'REQUEST','Expected a method and optional params.');
       const result=await execute(data.method,data.params);
@@ -109,6 +116,9 @@ async function handle(req,res){
   }else{
     const hit=publicFile(url);
     if(hit){
+      // Isolate editor windows from an opener on a different origin.
+      if(hit.type===types.html)res.setHeader('Cross-Origin-Opener-Policy','same-origin');
+      if(hit.type===types.csv)res.setHeader('Content-Disposition','attachment');
       res.writeHead(200,{'Content-Type':hit.type,'Content-Length':fs.statSync(hit.file).size});
       if(req.method==='HEAD')return res.end();
       const stream=fs.createReadStream(hit.file);

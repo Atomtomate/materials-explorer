@@ -1,0 +1,157 @@
+{
+  "digests": {
+    "prism": "ffafbb3011946247659146e910966beb9e573cc1caa2a8083f17d65c1069790d",
+    "kite": "af4b35797dec4b9c9d8e25a83c02fab573da2305bd292bfe6e141a2d71bef087"
+  },
+  "pair": {
+    "added": 497,
+    "results": {
+      "prism": {
+        "receipts": [
+          "476cd5f326d92c6e4c94ea7bdeac08293cb0e16269d9b6f0e046fd68f58e9185",
+          "8ab3844bff01d741bc4acb09536920fb6193c2398c518eb5db71afccfa18041a"
+        ],
+        "seed": 1827,
+        "samples": 36,
+        "marks": {
+          "near": {
+            "n": 32,
+            "blue": 0.1865008,
+            "star": 0.1870463
+          },
+          "far": {
+            "n": 38,
+            "blue": 0.09825495,
+            "star": 0.09829391
+          }
+        },
+        "cuts": {
+          "shared": {
+            "n": [
+              350,
+              349
+            ],
+            "split": 43.368
+          },
+          "stone": {
+            "n": [
+              335,
+              328
+            ],
+            "split": 45.6704
+          },
+          "facet": {
+            "n": [
+              14,
+              17
+            ],
+            "split": 96.9818
+          }
+        }
+      },
+      "kite": {
+        "receipts": [
+          "fe544edf65bb858ef8545a586d7263d25188698eb3714b19a287cbd866071039",
+          "7778c8e4f91bddf53e1b829f9315893b419603a2555ee8e51077013b4e0b1bd0"
+        ],
+        "seed": 1827,
+        "samples": 36,
+        "marks": {
+          "near": {
+            "n": 32,
+            "blue": 0.1877596,
+            "star": 0.1881721
+          },
+          "far": {
+            "n": 38,
+            "blue": 0.09563385,
+            "star": 0.0960088
+          }
+        },
+        "cuts": {
+          "shared": {
+            "n": [
+              350,
+              349
+            ],
+            "split": 54.776
+          },
+          "stone": {
+            "n": [
+              335,
+              328
+            ],
+            "split": 57.2012
+          },
+          "facet": {
+            "n": [
+              14,
+              17
+            ],
+            "split": 92.5112
+          }
+        }
+      }
+    }
+  },
+  "edge": {
+    "crossings": 490,
+    "shifts": [
+      {
+        "n": 354,
+        "median": 7.483315
+      },
+      {
+        "n": 361,
+        "median": 27.3313
+      }
+    ],
+    "results": {
+      "model-7c": {
+        "receipt": "f08055d786f471b70e77a5854a57c7c1a4a4b3d7be7aaa1113a12e240dab2015",
+        "samples": 36,
+        "median": 42.74342,
+        "weak": 32
+      },
+      "model-8": {
+        "receipt": "23bb9e3077bc13d7af32c01153b6cd05e3322561db012f73244cb40af95a085a",
+        "samples": 36,
+        "median": 32.4037,
+        "weak": 81
+      },
+      "model-9": {
+        "receipt": "2f7212b0d7c99f647ac261feac769b0a2dc0193c5b8c753cc66fa18a27189cd2",
+        "samples": 40,
+        "median": 31.63858,
+        "weak": 86
+      }
+    },
+    "mixed": {
+      "oldCentreNewNeighbour": {
+        "median": 32.15587,
+        "weak": 71
+      },
+      "newCentreOldNeighbour": {
+        "median": 49.65884,
+        "weak": 23
+      }
+    }
+  },
+  "power": {
+    "prism": [
+      0.04221007,
+      0.3341319,
+      0.6956688
+    ],
+    "kite": [
+      0.04221007,
+      0.3341319,
+      0.6956687
+    ],
+    "oldRadianceRatio": [
+      1.101181,
+      1.069892,
+      1.071949
+    ]
+  }
+}

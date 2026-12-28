@@ -43,6 +43,33 @@ test('CLI validates names and takes only fixed mood samples',()=>{
     ['--draft','--replay','source.json']])assert.throws(()=>E.parseArgs(input));
 });
 
+test('selected nested builds have identical revisions in isolation and in the full room',t=>{
+  t.mock.method(original,'fingerprint',()=>digest('stand-in for prepared stock'));
+  const plan=only=>E.planFor(M.create(),{only});
+  const full=plan('all'), base=path.resolve(__dirname,'../studies');
+  const get=fs.readFileSync;
+  let changed;
+  t.mock.method(fs,'readFileSync',(p,...args)=>{
+    const data=get(p,...args);
+    return p===changed?Buffer.concat([data,Buffer.from('\n# changed')]):data;
+  });
+  for(const [id,directory,example] of [['star-glass','star_glass','vitreous'],['reading-lamp','reading_lamp','fitting']]){
+    const revision=full.sources.revisions[id];
+    assert.deepEqual(plan(id).sources.revisions,{[id]:revision});
+    assert(Object.hasOwn(revision.files,'study.py'));
+    assert(Object.hasOwn(revision.files,'examples/'+example+'/study.py'));
+    for(const file of Object.keys(revision.files)){
+      changed=path.join(base,directory,file);
+      assert.notEqual(plan(id).sources.revisions[id].sha256,revision.sha256,file);
+    }
+    for(const file of ['proof.py','density.py','finish.py','check.py','render.py',
+                       'examples/'+example+'/check.py','examples/'+example+'/render.py']){
+      changed=path.join(base,directory,file);
+      assert.deepEqual(plan(id).sources.revisions[id],revision,file);
+    }
+  }
+});
+
 test('only the atlas fit report can change independently of the model inputs',t=>{
   const dir=path.resolve(__dirname,'../studies/atlas');
   const files={'study.py':'stable','measurements.json':'old fit','stock.json':'paper',

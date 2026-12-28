@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Objects · Materials Explorer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../../navigation.css">
+  <link rel="stylesheet" href="objects.css">
+  <script defer src="../../../navigation.js"></script>
+  <script defer src="../workspace.js"></script>
+</head>
+<body>
+  <main>
+    <div class="collection-head">
+      <h1>Objects</h1>
+      <nav id="mx-groups" aria-label="Object collections">
+        <a href="#all" aria-current="true">All</a>
+        <a href="#observatory">Observatory</a>
+        <a href="#editors">Editors</a>
+        <a href="#harbour">Harbour</a>
+      </nav>
+    </div>
+    <p class="mx-page-title" role="status" id="mx-count"></p>
+    <div id="mx-collection">
+      <noscript>Open the <a href="../scenes/inventory/index.html">observatory inventory</a> or the <a href="../scenes/tide_gate/inventory/index.html">harbour inventory</a> for the full list of objects.</noscript>
+    </div>
+    <section aria-labelledby="registers">
+      <h2 id="registers">Scene inventories</h2>
+      <a data-mx-to="roomObjects" data-mx-resume href="../scenes/inventory/index.html">The Star Glass</a>
+      <a data-mx-to="harbour" data-mx-resume href="../scenes/tide_gate/inventory/index.html">The Tide Gate</a>
+    </section>
+  </main>
+</body>
+</html>

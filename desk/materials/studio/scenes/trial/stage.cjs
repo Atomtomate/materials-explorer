@@ -137,8 +137,9 @@ function get(label){
   assert.equal(digest(record.sources),record.inputs);
   assert.equal(hash(read(stage)),record.stageSHA256,'Stage changed');
   // The packed objects stay available when their standalone studies advance.
-  // Never load the currently selected atlas or lamp just to reopen packed
-  // subjects. Still reject a changed clock, lighting code or room kernel.
+  // Freeze records all eight Python hashes. Room.blend already contains the
+  // geometry from almanac, binary, nook and lens. Reuse checks the other four
+  // staging and lighting files along with the common room fingerprint.
   const now=studyFiles();
   assert.equal(require('./render.cjs').fingerprint(),record.sources.material.original,'Common room sources changed');
   for(const name of ['atelier.py','pigment.py','air.py','stage.py'])

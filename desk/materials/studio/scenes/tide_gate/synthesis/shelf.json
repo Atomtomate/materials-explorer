@@ -1,0 +1,455 @@
+[
+  {
+    "run": "assembly",
+    "tag": "shelf-base",
+    "receipt": "65349b9e05854f502708a521323ec3148ae63501ad27269036d99f5c198ca537",
+    "raw": "bb5428ff815e050100269146bd0530eb958f497160af9839ea35c176989889af",
+    "size": [
+      576,
+      324
+    ],
+    "camera": [
+      [
+        -0.601,
+        1.467,
+        2.369
+      ],
+      [
+        2.58,
+        4.54,
+        -0.307
+      ],
+      38
+    ],
+    "seed": 1827,
+    "samples": 24,
+    "bands": [
+      {
+        "depth": 0.14,
+        "stone": {
+          "mean": 1.818361,
+          "unique": 139,
+          "median": 1.737816,
+          "peak": {
+            "u": 446,
+            "v": 139,
+            "Y": 4.066835
+          },
+          "topFiveShare": 0.05025347,
+          "topFiveSamples": 6
+        },
+        "tile": {
+          "mean": 1.555512,
+          "unique": 143,
+          "median": 1.467416,
+          "peak": {
+            "u": 378,
+            "v": 166,
+            "Y": 4.208537
+          },
+          "topFiveShare": 0.07071772,
+          "topFiveSamples": 8
+        },
+        "contrasts": {
+          "mean": 0.07790713,
+          "median": 0.08436189
+        }
+      },
+      {
+        "depth": 0.35,
+        "stone": {
+          "mean": 1.581573,
+          "unique": 155,
+          "median": 1.423864,
+          "peak": {
+            "u": 318,
+            "v": 145,
+            "Y": 3.788062
+          },
+          "topFiveShare": 0.07437965,
+          "topFiveSamples": 8
+        },
+        "tile": {
+          "mean": 1.104778,
+          "unique": 158,
+          "median": 0.9328021,
+          "peak": {
+            "u": 285,
+            "v": 127,
+            "Y": 3.707996
+          },
+          "topFiveShare": 0.1302114,
+          "topFiveSamples": 10
+        },
+        "contrasts": {
+          "mean": 0.177488,
+          "median": 0.2083715
+        }
+      },
+      {
+        "depth": 0.61,
+        "stone": {
+          "mean": 1.471494,
+          "unique": 162,
+          "median": 1.327641,
+          "peak": {
+            "u": 245,
+            "v": 114,
+            "Y": 3.631366
+          },
+          "topFiveShare": 0.05295191,
+          "topFiveSamples": 6
+        },
+        "tile": {
+          "mean": 1.557199,
+          "unique": 169,
+          "median": 1.468779,
+          "peak": {
+            "u": 229,
+            "v": 91,
+            "Y": 4.575888
+          },
+          "topFiveShare": 0.07525954,
+          "topFiveSamples": 8
+        },
+        "contrasts": {
+          "mean": -0.0282977,
+          "median": -0.05047105
+        }
+      },
+      {
+        "depth": 0.93,
+        "stone": {
+          "mean": 22.11288,
+          "unique": 165,
+          "median": 1.078661,
+          "peak": {
+            "u": 185,
+            "v": 103,
+            "Y": 1734.191
+          },
+          "topFiveShare": 0.9421191,
+          "topFiveSamples": 7
+        },
+        "tile": {
+          "mean": 1.013344,
+          "unique": 168,
+          "median": 0.9282498,
+          "peak": {
+            "u": 171,
+            "v": 87,
+            "Y": 2.925149
+          },
+          "topFiveShare": 0.08063293,
+          "topFiveSamples": 7
+        },
+        "contrasts": {
+          "mean": 0.9123641,
+          "median": 0.07494669
+        }
+      }
+    ]
+  },
+  {
+    "run": "assembly",
+    "tag": "shelf-both",
+    "receipt": "a67cb2cf299e7b757ebcfd0b8bc600fb0efd392b2933828d1607a849acbf66be",
+    "raw": "03877ebc5e06a5926fbd7dac4d62da3efd3324c4220aa3c1f6758b50a78c306e",
+    "size": [
+      576,
+      324
+    ],
+    "camera": [
+      [
+        -0.601,
+        1.467,
+        2.369
+      ],
+      [
+        2.58,
+        4.54,
+        -0.307
+      ],
+      38
+    ],
+    "seed": 1827,
+    "samples": 24,
+    "bands": [
+      {
+        "depth": 0.14,
+        "stone": {
+          "mean": 1.206174,
+          "unique": 162,
+          "median": 1.061254,
+          "peak": {
+            "u": 463,
+            "v": 205,
+            "Y": 2.995598
+          },
+          "topFiveShare": 0.06969333,
+          "topFiveSamples": 8
+        },
+        "tile": {
+          "mean": 0.3899327,
+          "unique": 174,
+          "median": 0.350871,
+          "peak": {
+            "u": 436,
+            "v": 159,
+            "Y": 1.819675
+          },
+          "topFiveShare": 0.08788719,
+          "topFiveSamples": 6
+        },
+        "contrasts": {
+          "mean": 0.5113951,
+          "median": 0.5030595
+        }
+      },
+      {
+        "depth": 0.35,
+        "stone": {
+          "mean": 0.8687644,
+          "unique": 183,
+          "median": 0.7466341,
+          "peak": {
+            "u": 383,
+            "v": 115,
+            "Y": 2.994382
+          },
+          "topFiveShare": 0.07649482,
+          "topFiveSamples": 7
+        },
+        "tile": {
+          "mean": 0.3978927,
+          "unique": 189,
+          "median": 0.3504694,
+          "peak": {
+            "u": 318,
+            "v": 126,
+            "Y": 1.405705
+          },
+          "topFiveShare": 0.08927201,
+          "topFiveSamples": 7
+        },
+        "contrasts": {
+          "mean": 0.3717436,
+          "median": 0.3611005
+        }
+      },
+      {
+        "depth": 0.61,
+        "stone": {
+          "mean": 0.7524448,
+          "unique": 186,
+          "median": 0.6834406,
+          "peak": {
+            "u": 265,
+            "v": 107,
+            "Y": 2.35703
+          },
+          "topFiveShare": 0.07131106,
+          "topFiveSamples": 6
+        },
+        "tile": {
+          "mean": 0.2650273,
+          "unique": 193,
+          "median": 0.2086549,
+          "peak": {
+            "u": 214,
+            "v": 110,
+            "Y": 1.081477
+          },
+          "topFiveShare": 0.09946992,
+          "topFiveSamples": 7
+        },
+        "contrasts": {
+          "mean": 0.4790476,
+          "median": 0.532214
+        }
+      },
+      {
+        "depth": 0.93,
+        "stone": {
+          "mean": 0.4788355,
+          "unique": 193,
+          "median": 0.4090504,
+          "peak": {
+            "u": 169,
+            "v": 90,
+            "Y": 2.085935
+          },
+          "topFiveShare": 0.0735641,
+          "topFiveSamples": 5
+        },
+        "tile": {
+          "mean": 0.2272516,
+          "unique": 195,
+          "median": 0.1823603,
+          "peak": {
+            "u": 161,
+            "v": 72,
+            "Y": 1.185817
+          },
+          "topFiveShare": 0.1083796,
+          "topFiveSamples": 6
+        },
+        "contrasts": {
+          "mean": 0.3563071,
+          "median": 0.383304
+        }
+      }
+    ]
+  },
+  {
+    "run": "aligned",
+    "tag": "shelf-both",
+    "receipt": "9328dd7dead6149d34b0e9301e38b042b40d37e59d59e056c90aed8698892a83",
+    "raw": "eb0e0d20c8315e4b0eae9eea6ffe934a11eb6e3f891a1b514361149648e60290",
+    "size": [
+      576,
+      324
+    ],
+    "camera": [
+      [
+        -0.601,
+        1.467,
+        2.369
+      ],
+      [
+        2.58,
+        4.54,
+        -0.307
+      ],
+      38
+    ],
+    "seed": 1827,
+    "samples": 24,
+    "bands": [
+      {
+        "depth": 0.14,
+        "stone": {
+          "mean": 1.206174,
+          "unique": 162,
+          "median": 1.061254,
+          "peak": {
+            "u": 463,
+            "v": 205,
+            "Y": 2.995598
+          },
+          "topFiveShare": 0.06969333,
+          "topFiveSamples": 8
+        },
+        "tile": {
+          "mean": 0.3899327,
+          "unique": 174,
+          "median": 0.350871,
+          "peak": {
+            "u": 436,
+            "v": 159,
+            "Y": 1.819675
+          },
+          "topFiveShare": 0.08788719,
+          "topFiveSamples": 6
+        },
+        "contrasts": {
+          "mean": 0.5113951,
+          "median": 0.5030595
+        }
+      },
+      {
+        "depth": 0.35,
+        "stone": {
+          "mean": 0.8686661,
+          "unique": 183,
+          "median": 0.7466341,
+          "peak": {
+            "u": 383,
+            "v": 115,
+            "Y": 2.994382
+          },
+          "topFiveShare": 0.07650348,
+          "topFiveSamples": 7
+        },
+        "tile": {
+          "mean": 0.3979863,
+          "unique": 189,
+          "median": 0.3504695,
+          "peak": {
+            "u": 318,
+            "v": 126,
+            "Y": 1.405705
+          },
+          "topFiveShare": 0.07978256,
+          "topFiveSamples": 6
+        },
+        "contrasts": {
+          "mean": 0.3715935,
+          "median": 0.3611004
+        }
+      },
+      {
+        "depth": 0.61,
+        "stone": {
+          "mean": 0.7518297,
+          "unique": 186,
+          "median": 0.6794534,
+          "peak": {
+            "u": 274,
+            "v": 103,
+            "Y": 2.365516
+          },
+          "topFiveShare": 0.07148434,
+          "topFiveSamples": 6
+        },
+        "tile": {
+          "mean": 0.2650382,
+          "unique": 193,
+          "median": 0.2086549,
+          "peak": {
+            "u": 214,
+            "v": 110,
+            "Y": 1.081477
+          },
+          "topFiveShare": 0.09946583,
+          "topFiveSamples": 7
+        },
+        "contrasts": {
+          "mean": 0.4787166,
+          "median": 0.5301138
+        }
+      },
+      {
+        "depth": 0.93,
+        "stone": {
+          "mean": 0.4788355,
+          "unique": 193,
+          "median": 0.4090504,
+          "peak": {
+            "u": 169,
+            "v": 90,
+            "Y": 2.085936
+          },
+          "topFiveShare": 0.07356411,
+          "topFiveSamples": 5
+        },
+        "tile": {
+          "mean": 0.2272734,
+          "unique": 195,
+          "median": 0.1823603,
+          "peak": {
+            "u": 161,
+            "v": 72,
+            "Y": 1.185817
+          },
+          "topFiveShare": 0.1083692,
+          "topFiveSamples": 6
+        },
+        "contrasts": {
+          "mean": 0.3562653,
+          "median": 0.383304
+        }
+      }
+    ]
+  }
+]

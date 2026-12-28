@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broken cloud · Tide Gate</title>
+<style>
+:root { color-scheme: dark; --ink:#f1eee5; --quiet:#aac0cf; --brass:#e9ba78; --sea:#102431 }
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:#0b1821; font:16px/1.5 system-ui,sans-serif }
+main { margin:0 auto; max-width:1100px; padding:clamp(16px,4vw,48px) }
+header,.bar,.labels,footer { display:flex; align-items:center; justify-content:space-between; gap:1rem }
+header { padding-bottom:1.5rem; border-bottom:1px solid #284253 }
+.overline { color:var(--brass); font:600 12px/1.5 system-ui; letter-spacing:.19em; text-transform:uppercase }
+h1 { margin:.3rem 0 0; font:normal clamp(31px,5vw,47px)/1.07 Georgia,serif }
+p { color:var(--quiet); margin:.5rem 0 0 }
+header p { max-width:36ch; font-size:.94rem }
+button,select { color:var(--ink); font:inherit; background:var(--sea); border:1px solid #486275;
+                border-radius:5px; padding:.48rem .7rem }
+select { min-width:0; max-width:100%; flex:1 }
+button { cursor:pointer; padding-inline:1rem }
+button:hover,button:focus-visible { background:#294355 }
+:focus-visible { outline:2px solid var(--brass); outline-offset:3px }
+.bar { margin:1.2rem 0 1rem; gap:.6rem }
+.labels { margin:.6rem 0; font-size:.94rem; font-weight:550; min-height:2em }
+.labels span:last-child { text-align:right }
+#comparison { max-width:var(--bound); margin:auto }
+#stage { width:100%; position:relative; aspect-ratio:640/252;
+         background:#09121a; overflow:hidden; --split:50%; cursor:ew-resize; touch-action:pan-y }
+img { display:block; width:100%; height:100%; position:absolute; inset:0; user-select:none; pointer-events:none }
+#left { clip-path:inset(0 calc(100% - var(--split)) 0 0) }
+#cut { position:absolute; top:0; bottom:0; left:var(--split); border-left:1px solid white;
+       box-shadow:0 0 0 1px #0e22397a; pointer-events:none }
+#range { display:block; width:100%; margin:0; padding:12px 0; accent-color:var(--brass); cursor:ew-resize }
+#scope { color:var(--brass); font-size:.83rem; letter-spacing:.04em; font-weight:bold }
+#tools { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.3rem 1rem }
+#tools label { color:#bcd3de; font-size:.9rem; cursor:pointer }
+#marks { position:absolute; inset:0; pointer-events:none }
+#marks i { position:absolute; outline:1px solid #fff; box-shadow:0 0 0 2px #142231; font-style:normal }
+#marks i::before { content:attr(data-index); color:white; background:#142231; padding:0 .25em;
+                   position:absolute; bottom:100%; right:0; font-size:12px; line-height:1.35 }
+#guide { font-size:.89rem; color:#e4c59a }
+footer { margin-top:1.5rem; padding-top:.9rem; border-top:1px solid #284253; color:var(--quiet);
+         font-size:.86rem; flex-wrap:wrap }
+a { color:inherit; text-underline-offset:.2em }
+@media(max-width:680px) { header { display:block } header p { max-width:100% } .bar { flex-wrap:wrap }
+  select { order:-1; flex-basis:100% } .labels { font-size:.84rem } }
+</style>
+<link rel="stylesheet" href="../../../../../../navigation.css">
+<script defer src="../../../../../../navigation.js"></script>
+<script defer src="../../../../workspace.js"></script>
+</head>
+<body>
+<header id="mx-context" role="group">
+  <a data-mx-link="harbourBook" href="../../index.html#study=sky">Notebook</a>
+</header>
+<main>
+<header>
+ <div><div class="overline">Tide Gate &nbsp; / &nbsp; T2</div><h1>Broken cloud</h1></div>
+ <p>Drag across the render or move the slider. Each pair shares a view, light, exposure and seed.</p>
+</header>
+<div class="bar">
+ <select id="test" aria-label="Comparison">
+  <optgroup label="Full harbour">
+   <option value="harbour-base-day-5-1827|harbour-ledge-day-5-1827">Day · the space above the gate</option>
+   <option value="harbour-base-dawn-5-1827|harbour-ledge-dawn-5-1827">Dawn · the sunlit break</option>
+   <option value="harbour-base-night-5-1827|harbour-ledge-night-5-1827">Night · moonlight over the towers</option>
+   <option value="west-base-day-5-1827|west-ledge-day-5-1827">Day · above the observatory</option>
+   <option value="harbour-base-dawn-5-1827|harbour-plug-dawn-5-1827">Dawn · fill the gap behind the gate</option>
+  </optgroup>
+  <optgroup label="Later model 5 · crest and stars">
+   <option value="watch-clear-night-5-1827|watch-ledge-night-5-1827">Night · expose the stars behind the crest</option>
+   <option value="watch-spire-night-5-1827|watch-tight-night-5-1827">Night · change only the enclosing mesh</option>
+   <option value="watch-tight-night-5-1827|watch-ledge-night-5-1827">Night · shift the shoulder</option>
+   <option value="watch-spire-night-5-1827|watch-ledge-night-5-1827">Night · overall repair</option>
+   <option value="watch-spire-dawn-5-1827|watch-ledge-dawn-5-1827">Dawn · overall repair</option>
+  </optgroup>
+  <optgroup label="One change at a time in the day view">
+   <option value="harbour-base-day-5-1827|harbour-layout-day-5-1827">1 · move the original medium</option>
+   <option value="harbour-layout-day-5-1827|harbour-crown-day-5-1827">2 · change the density falloff</option>
+   <option value="harbour-crown-day-5-1827|harbour-towers-day-5-1827">3 · lift two crests</option>
+   <option value="harbour-towers-day-5-1827|harbour-spire-day-5-1827">4 · shape the edges with cellular noise</option>
+   <option value="harbour-spire-day-5-1827|harbour-tight-day-5-1827">5 · trim only empty corners</option>
+   <option value="harbour-tight-day-5-1827|harbour-ledge-day-5-1827">6 · step back the sunward lobes</option>
+  </optgroup>
+  <optgroup label="Full harbour · actual waves at dawn">
+   <option value="ripple-clear-dawn-5-1827|ripple-base-dawn-5-1827">Add the original bank · seed 1827</option>
+   <option value="ripple-base-dawn-5-1827|ripple-ledge-dawn-5-1827">Replace the original bank · seed 1827</option>
+   <option value="ripple-clear-dawn-5-7319|ripple-base-dawn-5-7319">Add the original bank · seed 7319</option>
+   <option value="ripple-base-dawn-5-7319|ripple-ledge-dawn-5-7319">Replace the original bank · seed 7319</option>
+   <option value="ripple-base-dawn-5-1827|ripple-plug-dawn-5-1827">Fill the gap · seed 1827</option>
+   <option value="ripple-base-dawn-5-7319|ripple-plug-dawn-5-7319">Fill the gap · seed 7319</option>
+  </optgroup>
+  <optgroup label="Isolated controls">
+   <option value="depth-base-dawn-5-1827|depth-plug-dawn-5-1827">Sky · fill the gap with the sun in view</option>
+   <option value="meter-clear|meter-base">Direct sun · add the original bank</option>
+   <option value="meter-base|meter-ledge">Direct sun · replace the original bank</option>
+   <option value="meter-base|meter-plug">Direct sun · fill the gap</option>
+   <option value="depth-spire-dawn-5-7319|depth-tight-dawn-5-7319">Same density · trim empty corners</option>
+   <option value="chord-spire-day-0-1827|chord-tight-day-0-1827">Crest transmission · trim empty corners</option>
+  </optgroup>
+  <optgroup label="Volume limit · isolated sky at dawn">
+   <option value="depth-base-dawn-4-1827|depth-base-dawn-5-1827">Original · four or five · seed 1827</option>
+   <option value="depth-base-dawn-5-1827|depth-base-dawn-8-1827">Original · five or eight · seed 1827</option>
+   <option value="depth-ledge-dawn-4-1827|depth-ledge-dawn-5-1827">Two crests · four or five · seed 1827</option>
+   <option value="depth-ledge-dawn-5-1827|depth-ledge-dawn-8-1827">Two crests · five or eight · seed 1827</option>
+   <option value="depth-base-dawn-4-7319|depth-base-dawn-5-7319">Original · four or five · seed 7319</option>
+   <option value="depth-base-dawn-5-7319|depth-base-dawn-8-7319">Original · five or eight · seed 7319</option>
+   <option value="depth-ledge-dawn-4-7319|depth-ledge-dawn-5-7319">Two crests · four or five · seed 7319</option>
+   <option value="depth-ledge-dawn-5-7319|depth-ledge-dawn-8-7319">Two crests · five or eight · seed 7319</option>
+  </optgroup>
+ </select>
+ <button id="before" type="button">Left</button><button id="split" type="button">Split</button>
+ <button id="after" type="button">Right</button>
+</div>
+<p id="missing" role="status" hidden>This copy is missing an image for this comparison. Try another pair or <a href="../../index.html#study=sky">open the sky study in Notebook</a>.</p>
+<div id="comparison">
+<div class="labels" aria-live="polite"><span id="a"></span><span id="b"></span></div>
+<div id="stage">
+ <img id="right" alt=""><img id="left" alt=""><span id="cut"></span>
+ <div id="marks" aria-hidden="true" hidden></div>
+</div>
+<input type="range" min="0" max="100" step="1" value="50" id="range" aria-label="Percentage of left image">
+</div>
+<div id="tools"><div id="scope"></div><label><input id="show" type="checkbox"> Mark test areas</label></div>
+<p id="guide" hidden></p><p id="note"></p>
+<footer><span>Cycles · AgX · 0 EV · denoised prints</span>
+ <span><a href="README.md">Findings</a> &nbsp; <a href="METHOD.md">Method</a> &nbsp; <a href="measurements.json">Raw readings</a></span>
+</footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const stage=el('stage'),range=el('range'),test=el('test');
+const banks={base:'Original bank',clear:'Clear air',plug:'Original with one extra billow',
+             layout:'Raised bank',crown:'Firmer edge',towers:'Two crests',spire:'Two crests with cellular edges',
+             tight:'Two crests in tighter boundaries',ledge:'Staggered sunward lobes'};
+const views={
+ harbour:['Full harbour',640,252,36,'This border includes the gate, local mist and every other harbour component.'],
+ watch:['Model 5 only',256,152,36,'A separate freeze includes the nested eastern limb and high streaks. Check the crest above the eastern finial and the clearance at the left tip.'],
+ west:['Full harbour',448,144,32,'The same inlet camera looks past the signal toward the domes.'],
+ ripple:['Full harbour',284,124,64,'The bank alone changes. The surface, lights, mist and underwater materials stay fixed.'],
+ depth:['Sky only',224,192,96,'The frozen world includes a visible solar disc. The gate and all other harbour objects are absent.'],
+ chord:['Camera transmission',96,64,384,'The light is off. Only an unscattered camera ray sees white. This is a transmittance check.'],
+ meter:['Direct sunlight',384,192,128,'A white receiver at sea level and a raised tile replace the harbour. The world is black.']
+};
+// Local, half-open pixels. Only the crest guide includes a little context
+// above and below the one-pixel row so the outline leaves it visible.
+const zones={
+ harbour:[[480,54,504,82,'upper core'],[477,106,499,114,'underside'],[499,152,510,163,'opening']],
+ watch:[[124,34,170,45,'row 39 at the crest'],[203,56,210,61,'row 58 in the outer lobe'],
+        [18,72,43,101,'arm tip'],[163,62,181,84,'needle']],
+ west:[[120,86,152,115,'foreground control'],[281,41,307,58,'cloud beside the dome']],
+ ripple:[[97,45,174,93,'channel'],[179,87,201,107,'flat reflection centre'],[162,11,191,45,'sunlit streak']],
+ depth:[[79,110,109,142,'original core'],[144,30,168,58,'upper core'],
+        [163,128,174,139,'visible sun'],[141,115,157,132,'edge of opening'],[118,53,134,67,'lower core']],
+ chord:[[30,17,37,26,'before the face'],[40,17,50,26,'past the face'],[42,30,59,33,'seam']],
+ meter:[[177,159,183,165,'raised receiver'],[241,67,247,73,'sea level'],[33,93,39,99,'under the bank']]
+};
+function guides(panel,w,h){
+  const marks=el('marks'),guide=el('guide');
+  marks.replaceChildren();
+  guide.textContent=zones[panel].map(([x,y,r,b,description],i)=>{
+    const box=document.createElement('i');
+    box.dataset.index=i+1;
+    Object.assign(box.style,{left:100*x/w+'%',top:100*y/h+'%',width:100*(r-x)/w+'%',height:100*(b-y)/h+'%'});
+    marks.appendChild(box);
+    return (i+1)+' · '+description;
+  }).join('     /     ');
+  marks.hidden=guide.hidden=!el('show').checked;
+}
+function move(n){
+  range.value=Math.max(0,Math.min(100,n));
+  stage.style.setProperty('--split',range.value+'%');
+  el('cut').hidden=range.value==='0'||range.value==='100';
+}
+function change(){
+  function unavailable(missing){
+    el('missing').hidden=!missing;
+    for(const id of ['comparison','note'])el(id).hidden=missing;
+    el('tools').style.display=missing?'none':'';
+    el('guide').hidden=missing||!el('show').checked;
+    for(const id of ['before','split','after'])el(id).disabled=missing;
+  }
+  unavailable(false);
+  const [a,b]=test.value.split('|');
+  const [panel,,,depth,seed]=a.split('-');
+  const [group,w,h,spp,note]=views[panel];
+  const limit=depth!==b.split('-')[3];
+  function caption(t){
+    const [,bank,,v]=t.split('-');
+    return banks[bank]+(limit?' · '+v+' bounces':'');
+  }
+  for(const [side,label,t] of [['left','a',a],['right','b',b]]){
+    el(side).onerror=()=>unavailable(true);
+    el(label).textContent=el(side).alt=caption(t);
+    el(side).src='plates/'+t+'.webp';
+  }
+  stage.style.aspectRatio=w+' / '+h;
+  el('comparison').style.setProperty('--bound',(panel==='chord'?w*6:w*2)+'px');
+  el('scope').textContent=group+'   ·   '+w+' × '+h+'   ·   '+spp+' samples   ·   seed '+(seed||1827)+
+    (limit?'':'   ·   volume limit '+(depth||0));
+  el('note').textContent=note;
+  guides(panel,w,h);
+  move(50);
+}
+function drag(e){
+  const r=stage.getBoundingClientRect();
+  move(100*(e.clientX-r.left)/r.width);
+}
+stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag(e)};
+stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))drag(e)};
+el('before').onclick=()=>move(100);
+el('after').onclick=()=>move(0);
+el('split').onclick=()=>move(50);
+range.oninput=()=>move(range.value);
+function route(){
+  const key=location.hash.slice(1).replace(/%7c/ig,'|');
+  const pair=Array.from(test.options).find(opt=>opt.value===key||opt.value.split('|')[1]===key);
+  if(pair)test.value=pair.value;
+  change();
+}
+el('show').onchange=()=>{el('marks').hidden=el('guide').hidden=!el('show').checked};
+test.onchange=()=>{
+  history.replaceState(null,'','#'+test.value);
+  change();
+};
+window.onhashchange=route;
+route();
+</script>
+</body>
+</html>

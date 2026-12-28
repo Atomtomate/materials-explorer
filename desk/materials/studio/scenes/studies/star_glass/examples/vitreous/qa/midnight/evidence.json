@@ -1,0 +1,106 @@
+{
+  "frames": {
+    "flinque-dial": {
+      "sha256": "7e88985a98fca9c44b4774f91dc821cf5dcaf4deb6234145da36cecb87b6f8c9",
+      "triangles": 2000006,
+      "trial": "flinque",
+      "size": [
+        1584,
+        1152
+      ],
+      "rgb": "a86a52fa5e227404b94d7556e6a7580365636524fb71c9c2cf27e5394dcc3af8"
+    },
+    "flinque-phone": {
+      "sha256": "500b2df6165c7f2c462d4a69cbf08f78c91822cfd994b3dde8c938afca63f963",
+      "triangles": 2000006,
+      "trial": "flinque",
+      "size": [
+        390,
+        284
+      ],
+      "rgb": "b9839dccfae198baa523ee1f8f361b33541dbaefc626a9ae8a2d08099c857a89"
+    },
+    "precision-dial": {
+      "sha256": "7f8a2407932adcd19916cd80e8d5cee14dc21541e962cf8d514357a54f1bf2c5",
+      "triangles": 2301640,
+      "trial": "precision",
+      "size": [
+        1584,
+        1152
+      ],
+      "rgb": "931dd2e5f5bbeee15232e3c8fd5abf90929eca966e181c92464d16f95466dfaf"
+    },
+    "precision-phone": {
+      "sha256": "5f78228378dde3ca801fa381627a750e648b2046189872e6951420a8ca29287e",
+      "triangles": 2301640,
+      "trial": "precision",
+      "size": [
+        390,
+        284
+      ],
+      "rgb": "5f5cb08f513c17ae6a5db24eb058fa4d9c9df17cca66ec76475f8996bf6c31cf"
+    }
+  },
+  "fixed": {
+    "backend": "CUDA",
+    "device": "GPU",
+    "active": [
+      [
+        "CUDA",
+        "NVIDIA GeForce GTX 980 Ti (Display)"
+      ]
+    ],
+    "renderer": "5.2.6 LTS",
+    "rig": "5477826de36fe1491cbb1da3efe03e972e8fc27d24291fbc36c92aa5f75e5edc",
+    "clock": "00:00",
+    "lamp": "on",
+    "seed": 23,
+    "denoise": true,
+    "exposure": 1.0,
+    "look": "AgX - Medium High Contrast",
+    "transform": "AgX",
+    "transmission": 5,
+    "glossy": 3,
+    "bounces": 6,
+    "clamp": 7.0,
+    "view": "dial",
+    "samples": 64,
+    "resolution": [
+      1648,
+      1216
+    ],
+    "sensor": 1.9807692766189575,
+    "shift": [
+      -4.368932247161865,
+      -0.3870372474193573
+    ],
+    "focal": 37.67942428588867,
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        310.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1200.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "guard": 32
+  }
+}

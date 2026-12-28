@@ -1,0 +1,399 @@
+{
+  "parent": [
+    2048,
+    1152
+  ],
+  "positions": {
+    "near": [
+      0.173783964,
+      0.329881834
+    ],
+    "far": [
+      0.159187998,
+      0.329006411
+    ],
+    "blank": [
+      0.3466796875,
+      0.09114583333333333
+    ]
+  },
+  "radii": [
+    0.0019,
+    0.0026,
+    0.0032
+  ],
+  "results": [
+    {
+      "caseId": "night-old-1",
+      "host": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "worker": "099838d5d24e1827a3b902be4d15af6530c63507b6eda314ba076742c5b18d62",
+      "seed": 1827,
+      "samples": 36,
+      "off": "023405faeabee141e43bac269cd6f0930daf904b037a80e7ccc195f24dbf8cde",
+      "on": "283434efcdd1d6e620e4af13e8a31214ccac623ac720964416478cd03eda9190",
+      "probes": {
+        "near": [
+          {
+            "count": 51,
+            "changeB": 0.1961924,
+            "groupB": 0.1961479
+          },
+          {
+            "count": 88,
+            "changeB": 0.1969908,
+            "groupB": 0.1971234
+          },
+          {
+            "count": 135,
+            "changeB": 0.199186,
+            "groupB": 0.1991524
+          }
+        ],
+        "far": [
+          {
+            "count": 52,
+            "changeB": 0.09811556,
+            "groupB": 0.09868282
+          },
+          {
+            "count": 88,
+            "changeB": 0.0998245,
+            "groupB": 0.1004313
+          },
+          {
+            "count": 140,
+            "changeB": 0.09992198,
+            "groupB": 0.1001675
+          }
+        ],
+        "blank": [
+          {
+            "count": 52,
+            "changeB": 0.000003046858,
+            "groupB": 0.000003089191
+          },
+          {
+            "count": 88,
+            "changeB": 0.000003083228,
+            "groupB": 0.000003134172
+          },
+          {
+            "count": 140,
+            "changeB": 0.000002724864,
+            "groupB": 0.000002879163
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "night-prism-1",
+      "host": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "worker": "f79e0d5fa999ce31586bc1dbd9200a98262c9b7316713f0a1f1e742ec3684207",
+      "seed": 1827,
+      "samples": 36,
+      "off": "afaccad0c126332c14bcd0c4c8cc119b205501c1a40f44c75909afb37df39393",
+      "on": "eeb7c84e075317c10d772a6f7dc8cc57a407a0eeecd842ee9b99e2bc6a2a1dc9",
+      "probes": {
+        "near": [
+          {
+            "count": 51,
+            "changeB": 0.1859951,
+            "groupB": 0.1860966
+          },
+          {
+            "count": 88,
+            "changeB": 0.1867299,
+            "groupB": 0.1867082
+          },
+          {
+            "count": 135,
+            "changeB": 0.188603,
+            "groupB": 0.1885644
+          }
+        ],
+        "far": [
+          {
+            "count": 52,
+            "changeB": 0.09808526,
+            "groupB": 0.097852
+          },
+          {
+            "count": 88,
+            "changeB": 0.0953828,
+            "groupB": 0.09545669
+          },
+          {
+            "count": 140,
+            "changeB": 0.09584261,
+            "groupB": 0.09571719
+          }
+        ],
+        "blank": [
+          {
+            "count": 52,
+            "changeB": 0.000003100158,
+            "groupB": 0.000003227588
+          },
+          {
+            "count": 88,
+            "changeB": 0.00000318216,
+            "groupB": 0.000003294233
+          },
+          {
+            "count": 140,
+            "changeB": 0.000003067271,
+            "groupB": 0.000003263704
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "dawn-old-1",
+      "host": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "worker": "099838d5d24e1827a3b902be4d15af6530c63507b6eda314ba076742c5b18d62",
+      "seed": 1827,
+      "samples": 36,
+      "off": "d5e588ea21c68536019f41e84d4c8c23298a3c4b28708638f556bf0ca2285cdb",
+      "on": "d27959f2e1c8db2a94999dde257865b8b265f71a0f28890dfc3250bd85c8a47b",
+      "probes": {
+        "near": [
+          {
+            "count": 51,
+            "changeB": 0.1963343,
+            "groupB": 0.1964958
+          },
+          {
+            "count": 88,
+            "changeB": 0.1996308,
+            "groupB": 0.1997836
+          },
+          {
+            "count": 135,
+            "changeB": 0.1999426,
+            "groupB": 0.2003681
+          }
+        ],
+        "far": [
+          {
+            "count": 52,
+            "changeB": 0.1009377,
+            "groupB": 0.1011613
+          },
+          {
+            "count": 88,
+            "changeB": 0.1030622,
+            "groupB": 0.1030599
+          },
+          {
+            "count": 140,
+            "changeB": 0.1033589,
+            "groupB": 0.1034666
+          }
+        ],
+        "blank": [
+          {
+            "count": 52,
+            "changeB": 0.000002167832,
+            "groupB": 0.000002339653
+          },
+          {
+            "count": 88,
+            "changeB": 0.000002482059,
+            "groupB": 0.000002579267
+          },
+          {
+            "count": 140,
+            "changeB": 0.000002554804,
+            "groupB": 0.000002625071
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "dawn-prism-1",
+      "host": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "worker": "f79e0d5fa999ce31586bc1dbd9200a98262c9b7316713f0a1f1e742ec3684207",
+      "seed": 1827,
+      "samples": 36,
+      "off": "bfaaebc8d454a9e23f4e8e5e77dcb233ee384dd5ec80bdbca854b8b5ba9b0f97",
+      "on": "5a00f3fe1b8e58250f3be4bd934018bd12ba0e46be0dc62ca1bc07b11aac9469",
+      "probes": {
+        "near": [
+          {
+            "count": 51,
+            "changeB": 0.1859085,
+            "groupB": 0.1860843
+          },
+          {
+            "count": 88,
+            "changeB": 0.1871359,
+            "groupB": 0.1873642
+          },
+          {
+            "count": 135,
+            "changeB": 0.1895939,
+            "groupB": 0.1901482
+          }
+        ],
+        "far": [
+          {
+            "count": 52,
+            "changeB": 0.09495065,
+            "groupB": 0.0951309
+          },
+          {
+            "count": 88,
+            "changeB": 0.0949772,
+            "groupB": 0.09487846
+          },
+          {
+            "count": 140,
+            "changeB": 0.095084,
+            "groupB": 0.09520401
+          }
+        ],
+        "blank": [
+          {
+            "count": 52,
+            "changeB": 0.000003011181,
+            "groupB": 0.000002994613
+          },
+          {
+            "count": 88,
+            "changeB": 0.000002852387,
+            "groupB": 0.000002829225
+          },
+          {
+            "count": 140,
+            "changeB": 0.000003007001,
+            "groupB": 0.000003002311
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "night-old-2",
+      "host": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "worker": "099838d5d24e1827a3b902be4d15af6530c63507b6eda314ba076742c5b18d62",
+      "seed": 7643,
+      "samples": 36,
+      "off": "6ea4465802b69f5761a7ca703c1a0ca5584def44cb464e8d3cc0b008be7ec85c",
+      "on": "8c7f8d0bb6b66c5c472b1a36c84042d5c58c40817507869e84538dfcd6f1a798",
+      "probes": {
+        "near": [
+          {
+            "count": 51,
+            "changeB": 0.2009902,
+            "groupB": 0.2011077
+          },
+          {
+            "count": 88,
+            "changeB": 0.2037852,
+            "groupB": 0.204006
+          },
+          {
+            "count": 135,
+            "changeB": 0.2001126,
+            "groupB": 0.200313
+          }
+        ],
+        "far": [
+          {
+            "count": 52,
+            "changeB": 0.09857094,
+            "groupB": 0.09837205
+          },
+          {
+            "count": 88,
+            "changeB": 0.09786029,
+            "groupB": 0.09778948
+          },
+          {
+            "count": 140,
+            "changeB": 0.09969802,
+            "groupB": 0.09983488
+          }
+        ],
+        "blank": [
+          {
+            "count": 52,
+            "changeB": 0.000002990548,
+            "groupB": 0.000002961503
+          },
+          {
+            "count": 88,
+            "changeB": 0.000002828554,
+            "groupB": 0.000002707909
+          },
+          {
+            "count": 140,
+            "changeB": 0.00000307254,
+            "groupB": 0.00000298646
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "night-prism-2",
+      "host": "a09a596030f273be3aaea8d94743fe01ca082abef9f4ffff5ccd7b8133b57576",
+      "worker": "f79e0d5fa999ce31586bc1dbd9200a98262c9b7316713f0a1f1e742ec3684207",
+      "seed": 7643,
+      "samples": 36,
+      "off": "1d5f48d824d2d27d287845d06015ed0764229d32ae9258e1182133289617994d",
+      "on": "7d261d959e051eab18d7236ef801e23e182bfc34f5ca791487045eac9f47fca1",
+      "probes": {
+        "near": [
+          {
+            "count": 51,
+            "changeB": 0.1889395,
+            "groupB": 0.1888997
+          },
+          {
+            "count": 88,
+            "changeB": 0.1937592,
+            "groupB": 0.1938489
+          },
+          {
+            "count": 135,
+            "changeB": 0.1890462,
+            "groupB": 0.1892812
+          }
+        ],
+        "far": [
+          {
+            "count": 52,
+            "changeB": 0.09528042,
+            "groupB": 0.09489806
+          },
+          {
+            "count": 88,
+            "changeB": 0.0950103,
+            "groupB": 0.09494628
+          },
+          {
+            "count": 140,
+            "changeB": 0.09331164,
+            "groupB": 0.09350652
+          }
+        ],
+        "blank": [
+          {
+            "count": 52,
+            "changeB": 0.000002709002,
+            "groupB": 0.000002698738
+          },
+          {
+            "count": 88,
+            "changeB": 0.00000295352,
+            "groupB": 0.000002861366
+          },
+          {
+            "count": 140,
+            "changeB": 0.000003311065,
+            "groupB": 0.000003246008
+          }
+        ]
+      }
+    }
+  ]
+}

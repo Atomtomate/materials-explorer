@@ -1,6 +1,6 @@
 # The open atlas
 
-[Open the offline comparison](index.html) · [Object table](../../inventory/index.html) · [First light](spread.webp) · [Night watch](lamp.webp) · [Full ribbon](whole.webp) · [Foot of the book](sewn.webp) · [Original camera](room.webp)
+[Open the offline comparison](index.html) · [Object table](../../inventory/index.html) · [First light](spread.webp) · [Night watch](lamp.webp) · [Full ribbon](whole.webp) · [Foot of the book](sewn.webp) · [Original camera](room.webp) · [Edges](index.html?view=edges) · [42× fibre check](index.html?view=ends)
 
 This is the stand-alone replacement for **04 · Atlas** in the Star Glass observatory. Nothing here registers a new object, changes another component or replaces a room frame. Open `index.html` directly from disk. Select a comparison, drag the divider or use the arrow keys, and open either image at full size. The lower editor saves the exact eight fields for a local build. Its address retains custom values and the selected comparison and detail. Try the [shoulder](index.html?view=shoulder) and [fibres](index.html?view=fibres). The comparisons use native proofs of saved designs. A new combination needs a render.
 
@@ -68,7 +68,9 @@ The northern projection uses a 60 mm radius from the pole to +30°. The two A/B 
 16. **The ends of the gilt lines.** The covering had no holes, yet [N](squared.webp) still showed a rectangular dark patch. The normals at the groove endpoints differed by 26.566° at the left shoulder. The [first repair](trial-return.webp) looked smoother but its flat landings folded over. The [accepted return](joint.webp) keeps those landings in order, eases out the pressed groove and stretches the grain as the leather thins. The [new orientation check](check_joint.py) covers 1,791 flat triangles and all eight ends of the two rules. The maximum measured angle between normals at those eight points is below 0.1°.
 17. **The smallest torn ends.** The [first thin edge](cut-before.webp) and [N edge](splinters.webp) still had conspicuous bright spikes at high magnification. Shortening just the longer bundles, tapering their tips and varying the break left a few fine clusters on [the P edge](fibre.webp). The roots stayed fixed.
 18. **Settle the stack.** At the [registered 18× gate](corner-p.webp) the lifted tips in P all ended together. I rounded and staggered the right corners, then lowered the supporting leaves. The first low position gave 22 crossings. Redistributing air under the lowest sheet resolved them. [Q](corner-q.webp) showed the two openings, but its outer rule narrowed sharply and the second overlap almost vanished at desk distance. [R](corner-r.webp) limits the change in longitudinal sampling to the outer 10 mm. The final corner rises about 3.15 mm above Q. Compare all three in the [room trial](index.html#turn) and see [the detailed test](INVESTIGATION.md#which-leaves-should-touch-at-18).
-19. **Instrument comparison.** The [wrist instrument](../../../../../../output/nocturne/Wrist-instrument.webp) carries its hand and stops across a large change in scale. In the atlas the linked stars, coil and cobalt marker play that role. The [station lens](../../../../../../output/nocturne/Station-lens.webp) rewards a close look at knurling, fastener slots and seated glass. Here the corresponding details are the thread changes in the headband, narrow pressed rolls, small stamped stars at the foot and keyed margins around the chart. The low room view foreshortens the type much more strongly than the instrument views. Use the higher view to read positions.
+19. **The lower block.** In [R](evidence/edge-r-18-0615-off.webp) two groups of sheets projected like broad shelves. [S](evidence/edge-s-18-0615-off.webp) over-smoothed the stack. [T](evidence/edge-t-18-0615-off.webp) reduced the offset shared across a whole gathering before blending adjacent cuts. The median shift from one lower corner to the next fell from 0.499 to 0.218 mm while each leaf kept a distinct outline.
+20. **Short paper fibres.** At [42× in first light](evidence/edge-t-cut-0615-off.webp) the T fringe showed several white teeth. The selected [U cut](evidence/edge-u-cut-0615-off.webp) narrows and bends those ends back into the paper. The sheet geometry remains identical to T. See the [failure and correction](INVESTIGATION.md#what-survives-a-closer-look-at-a-fibre) and [full 19-image record](evidence/edge-measures.json).
+21. **Instrument comparison.** The [wrist instrument](../../../../../../output/nocturne/Wrist-instrument.webp) carries its hand and stops across a large change in scale. In the atlas the linked stars, coil and cobalt marker play that role. The [station lens](../../../../../../output/nocturne/Station-lens.webp) rewards a close look at knurling, fastener slots and seated glass. Here the corresponding details are the thread changes in the headband, narrow pressed rolls, small stamped stars at the foot and keyed margins around the chart. The low room view foreshortens the type much more strongly than the instrument views. Use the higher view to read positions.
 
 ## What makes the sheet look like paper
 
@@ -77,6 +79,8 @@ The [Folger Shakespeare Library](https://www.folger.edu/blogs/collation/the-myst
 The four channels of the generated non-colour map control the stock, ageing, relief and scattering weight. The last channel is data. It does not make the sheet transparent. A separate packed sRGB impression multiplies the stock on the same UV grid. I used [thin-wall shading](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) with small scattering weight in the bare sheet, a rough diffuse response and restrained grazing sheen. These are artistic choices informed by [measurements of paper appearance](https://graphics.ucsd.edu/~henrik/papers/paper_appearance.pdf). They are not measurements of a historical volume. The distinction between wire lines and the neighbouring areas of denser pulp follows [Yale’s paper examination guide, figure 7](https://stitah.yale.edu/sites/default/files/tyne-examination_and_imaging-works-on-paper-2014-text-1.pdf#page=4). The model uses [Cycles Thin Wall](https://developer.blender.org/docs/release_notes/5.2/rendering/#thin-wall). Local scattering falls towards zero in dense ink. The air above a sheet and the amount that passes through it are separate effects.
 
 For the layers, I consulted [Wolf and colleagues at ETH Zürich](https://igl.ethz.ch/projects/book-simulation/) and [Sergius Leichenko’s antique volume](https://80.lv/articles/how-to-model-texture-antique-leather-bound-book). Their work informed the split between packed pages and lifted sheets, the fan of flatter lower leaves and the small changes in trim and stock between sections. Here every page has geometry. Only the two exposed sheets carry ink. There is no interactive page simulation or claim of exact inextensibility.
+
+I checked the upper rim against [seventeenth-century sheet measurements](https://www.nature.com/articles/s40494-021-00507-2). Most blank-edge measurements in that collection lie between 0.1 and 0.2 mm. At the exposed right tip the U cut measures 0.104 mm vertically and about 0.101 mm normal to the surface. Some neighbouring samples are thinner. This compares a modelled edge with historical papers. It cannot determine the physical stock of the fictional volume.
 
 The silk is procedural, with UVs following the full path and a constant repeat across each width. Its two alternating thread directions, crown highlights and mirrored turns of the selvage draw on [Sadeghi and colleagues’ measured cloth model](https://sadeghi.com/A-Practical-Microcylinder-Appearance-Model-for-Cloth-Rendering/). The shader is a procedural approximation. The folded head represents a glued turn with a woven tack. No adhesive layer is simulated.
 
@@ -100,12 +104,12 @@ For a second camera using the unmodified room axes, the corresponding targets fo
 
 ## Measured evidence
 
-The [saved fit measurements](measurements.json) cover the default, twenty gatherings and the wider exposed marker. The following numbers describe the default unless stated otherwise.
+The [saved fit measurements](measurements.json) cover the U default, twenty gatherings, the wider exposed marker and both changes together. The [R results](evidence/fit-r.json) remain available for comparison. The following numbers describe the default unless stated otherwise.
 
 - The arch spans 36 mm. From the centre of the inner lining to the underside of the raised back there is 14.36 mm of clear height. Twenty-five longitudinal rays through the hollow pass end to end. The [cover audit](check_joint.py) joins the five evaluated leather pieces at identical coordinates in a temporary copy. Its 928 boundary edges pair exactly with no split seams or detected intersections. Foil, thread, adhesive and paper are outside this five-piece test. A second check across both shoulders found a minimum of 0.78013 mm from the leather to the visible surface of the lining at 1,232 positions.
 - The default envelope including the marker extends from (−184, −136.9863, −151.1169) to (184, 46.027, 203.9847) mm. The volume without the marker, guard and foil relief measures 368 × 46.027 × 302.2338 mm. The open marker reaches Z = 204.8933 mm. The gold impression rises 0.1 mm above the front of the board.
 - The original ribbon intersected `Sheet.001` 11 times, `Gathering.023` twice, `Deckle.002` five times and `Rules.001` 14 times, counted by evaluated polygon pair. The revised 37,882-vertex ribbon has zero open edges, zero self-intersections and zero overlaps against the binding, both sheets and the desk. Of its first 940 vertices, 450 are within 0.1 mm of the underside of the spine lining. Minimum sampled distances are 0.027731 mm to that lining, 0.019946 mm to the paper and 0.019983 mm to the walnut. These tiny offsets keep contact shadows without coplanar faces. On the tucked route, the nearest measured gap from the marker to the guard is 0.0531 mm. Its 515 raised thread turns and loose ends all have roots within 0.009 mm of the strip. Only the marker itself continues down over the edge of the desk.
-- The two printed leaves have 1,282 and 1,279 exposed fibre bundles respectively. The tests verify that each one meets its cut, clears the printed surface and misses the underlying sheets. The tests check each packet against itself, its neighbour and the exposed plate. The uppermost rim shares 634 vertices per side with the sheet. All 175 positions across the near edge are measured independently, retaining the actual closed and lifted sections. Along the foot, the sampled gap under the top sheet varies from 0.003 to 4.298 mm on the left and from 0.037 to 7.498 mm on the right. The rim of the top leaf is counted as part of the sheet, separate from the opposing paper surfaces underneath it.
+- The two printed leaves have 1,282 and 1,279 exposed fibre bundles respectively. The tests verify that each one meets its cut, clears the printed surface and misses the underlying sheets. The tests check each packet against itself, its neighbour and the exposed plate. The uppermost rim shares 634 vertices per side with the sheet. All 175 positions across the near edge are measured independently, retaining the actual closed and lifted sections. Along the foot, the sampled gap under the top sheet varies from 0.003 to 4.298 mm on the left and from 0.037 to 7.544 mm on the right. The rim of the top leaf is counted as part of the sheet, separate from the opposing paper surfaces underneath it.
 - All 52 lowest vertices per board ray-hit the walnut within 0.0000002 mm. No rigid book part extends below the walnut plane. Conservative separation from the loupe, cup and lamp is at least 15.1397, 25.5114 and 57.4755 mm respectively, using evaluated bounding intervals in book coordinates. The host's pre-existing **Rubbed wax** decoration protrudes above its wood and intersects the flat underside in 94 left and 90 right polygon pairs. It is measured separately and left untouched.
 - The two printed leaves meet exactly at all 144 fold vertices. Across the two leaves, the bent print rows span 180.52–186.40 mm of paper. All 199,056 UV corners agree with the independently accumulated arclength parameter within 0.000000417 in normalized units. The visible base colour and shallow impression read the same packed image through these UVs.
 - All 256 settings combinations resolve. The tests reject 14 bad inputs, compare eight independent image outputs across repetitions and rebuild the eight one-control edits plus the default replay. Geometry, connectivity, per-face slots, paper tints and UVs change only for section spacing, tooling or the route of the marker. The tests compare host shader inputs and links before and after the build.
@@ -114,19 +118,21 @@ The [saved fit measurements](measurements.json) cover the default, twenty gather
 
 I used Studio’s `catalog` task search, then checked specific Concepts by ID. The relevant records were `textures`, `shadows`, `hierarchy`, `noise`, `height`, `wear`, `contact`, `occlusion` and `roughness`. The [initial image](first-pass.webp), [first binding](early-binding.webp), [original spread](original.webp) and the earlier 960 px pilot are historical context only. Source sizes, samples or designs differ. In particular, the preliminary 55 / 113 figure came from different render profiles and is superseded by this matched check.
 
-**Star shapes and stroke width · `hierarchy`.** The [control](control.webp) and [final](room.webp) use the identical fixed camera, 06:15 lamp off, seed 23, +1 EV, Cycles CUDA, 12 samples, AgX Medium High Contrast, optical bloom and 832 × 335 px output. Both use the final R binding. Only the left principal star shapes and their links change. Both use the same copper lantern, rubrication, other markings, paper and mesh. [readings.py](readings.py) projects all twelve stars, downsamples the whole crop using Lanczos and compares the darkest local sample against the 85th percentile of the surrounding patch. The untouched right-hand test patch differed by 0.694 eight-bit levels on average after rendering and WebP encoding.
+**Star shapes and stroke width · `hierarchy`.** The [control](control.webp) and [final](room.webp) use the identical fixed camera, 06:15 lamp off, seed 23, +1 EV, Cycles CUDA, 12 samples, AgX Medium High Contrast, optical bloom and 832 × 335 px output. Both use the U binding. Only the left principal star shapes and their links change. Both use the same copper lantern, rubrication, other markings, paper and mesh. [readings.py](readings.py) projects all twelve stars, downsamples the whole crop using Lanczos and compares the darkest local sample against the 85th percentile of the surrounding patch. The untouched right-hand test patch differed by 0.687 eight-bit levels on average after rendering and WebP encoding.
 
 | Crop width | Earlier weight, median | Final weight, median | Final weight, minimum | Positions with more separation |
 | --- | ---: | ---: | ---: | ---: |
-| 560 px | 101.6 | 131.5 | 92.6 | 12 / 12 |
-| 360 px | 85.9 | 114.2 | 82.1 | 12 / 12 |
-| 240 px | 64.9 | 89.2 | 54.4 | 12 / 12 |
+| 560 px | 100.0 | 130.6 | 91.4 | 12 / 12 |
+| 360 px | 85.9 | 113.9 | 82.2 | 12 / 12 |
+| 240 px | 64.4 | 88.9 | 54.7 | 12 / 12 |
 
 These are local differences in display brightness on a 0–255 scale. At 240 px the stronger links form a small angular figure, the spiral is a dark curved mark and the ribbon remains distinct. I cannot resolve all twelve points individually, the lantern engraving, headings or coordinates there. The larger room crops show more of the points, but the high-angle view is still needed for reading. The offline page shows actual CSS widths. Browser scaling can differ from the scripted reductions.
 
-**Reading under two lights.** At [06:15](spread.webp) the linked stars and blue lettering stand out against pale paper. The high-angle view resolves the lantern hatching, the A and B coordinates and the notes beside the dome. In the [22:30 view](lamp.webp) the right-hand plate stays bright and the left title is darker. I could read both sets of notes in the native 1,504 px renders. In the title windows, the difference between the second and ninetieth percentiles measured 169.6 and 154.8 by day, 136.6 and 160.0 by night. The right-hand notes window measured 170.2 and 146.6. These are descriptive display levels, with the windows defined by [readings.py](readings.py). They do not measure text comprehension.
+**Reading under two lights.** At [06:15](spread.webp) the linked stars and blue lettering stand out against pale paper. The high-angle view resolves the lantern hatching, the A and B coordinates and the notes beside the dome. In the [22:30 view](lamp.webp) the right-hand plate stays bright and the left title is darker. I could read both sets of notes in the native 1,504 px renders. In the title windows, the difference between the second and ninetieth percentiles measured 169.8 and 155.4 by day, 136.7 and 160.0 by night. The right-hand notes window measured 170.0 and 146.6. These are descriptive display levels, with the windows defined by [readings.py](readings.py). They do not measure text comprehension.
 
-**Tessellation · `height`, `shadows`.** The [sparse](coarse.webp) and [fine](lift.webp) corner studies use the same unprinted matte finish, 16 samples, 06:15 window light, 816 px gate, 128 mm span and seed 23. All 240 leaves stay in both. The sparse grid retains the dense seam at the marker. It skips three of every four intermediate samples on the upper free edge and uses a coarser inner grid on the 114 compressed pages. Tints and cut offsets are seeded on the same lattice. Both omit the separate fibre and selvage ends. Both use the R corner. The nominal grid pitches of 4 and 1 mm get closer near the terminal radius. The whole book went from 1,091,768 to 2,995,172 triangles in this pair. The denser cut reduces projected RMS error on the lifted rim from 0.7107 to 0.0799 px and peak error from 2.1754 to 0.3008 px. Mean absolute change within 2.5 px of that curve is 13.94 display levels. The denser edge turns more gently at the small hollow to the left of the tip. Both tests clearly show the tapered shadows. The visible separation came from the individual sheets. The final R default with the short ends counts 3,078,120 triangles. The [earlier grid trial](INVESTIGATION.md#does-additional-geometry-help) used a different corner.
+**Tessellation · `height`, `shadows`.** The [sparse](coarse.webp) and [fine](lift.webp) corner studies use the same unprinted matte finish, 16 samples, 06:15 window light, 816 px gate, 128 mm span and seed 23. All 240 leaves stay in both. The sparse grid retains the dense seam at the marker. It skips three of every four intermediate samples on the upper free edge and uses a coarser inner grid on the 114 compressed pages. Tints and cut offsets are seeded on the same lattice. Both omit the separate fibre and selvage ends. Both use the U corner. The nominal grid pitches of 4 and 1 mm get closer near the terminal radius. The whole book went from 1,091,768 to 2,995,172 triangles in this pair. The denser cut reduces projected RMS error on the lifted rim from 0.7107 to 0.0799 px and peak error from 2.1754 to 0.3008 px. Mean absolute change within 2.5 px of that curve is 14.29 display levels. The denser edge turns more gently at the small hollow to the left of the tip. Both tests clearly show the tapered shadows. The visible separation came from the individual sheets. The U default with the short ends counts 3,078,120 triangles. The [earlier grid trial](INVESTIGATION.md#does-additional-geometry-help) used a different corner.
+
+**Contact and fibres · `contact`, `shadows`, `textures`.** See [R through U](INVESTIGATION.md#how-should-neighbouring-sheet-edges-meet) in both lights. The plate grid, ink and evaluated triangle counts remain fixed. Reducing the whole-section offset before blending the cuts gave a less regular lower profile. At the final tip, the cut projects to about 2.07 px at 18× and 0.12 px at the desk. In the closer T/U pair only the shape and tone of the short fibres change. In a 4,500-pixel strip below the lip, bright outliers above the local shadow fell from 55 to one. See the [measurement definition](INVESTIGATION.md#what-survives-a-closer-look-at-a-fibre), [original R/T records](evidence/edge-trials.json) and [19-image manifest](evidence/edge-measures.json). The selected U construction is in [leaves.py](leaves.py) and [fringe.py](fringe.py).
 
 **Sheet response · `textures`, `wear`, `roughness`.** On the N binding, the [prior stock](previous.webp) and [revised stock](stock.webp) keep the printed image, registration, geometry, camera and light fixed. The new response halves the broad colour clouds, reduces the dark margin, adds a broken 7 × 17 mm surface ripple and uses the mould pattern to modulate light scattering. [Opaque control](opaque.webp) sets only the exposed sheet’s Thin Wall subsurface weight to zero. This last pair isolates a single change. All three use a 151 mm gate, 864 px and 16 samples.
 
@@ -164,13 +170,15 @@ $env:BLENDER_USER_RESOURCES = Join-Path $env:TEMP 'user'
 & $python -B -m scenes.studies.atlas.fit
 & $python -B -m scenes.studies.atlas.fit --settings '{"gatherings":20}'
 & $python -B -m scenes.studies.atlas.fit --settings '{"route":"exposed"}'
+& $python -B -m scenes.studies.atlas.fit --settings '{"gatherings":20,"route":"exposed"}'
 & $python -B -m scenes.studies.atlas.readings
+node --test scenes/studies/atlas/catalog-check.cjs scenes/studies/atlas/evidence-check.cjs
 node scenes/studies/atlas/browser.cjs
 ~~~
 
 [render.py](render.py) writes PNG and WebP to `.work/study-atlas/`. Supply a saved file with `--file path/to/atlas.json` or pass a partial object with `--settings`. The study proofs use seed 23, the room’s AgX look, +1 EV and its optical bloom. A fresh process builds the full room and exchanges only its in-memory Atlas collection. The `--desk` detail views isolate the original writing table, optics, cup, lamp and room rig, omitting distant furnishings. They can differ in bounced light. Controlled pairs use matched cameras and render conditions. Historical checkpoints illustrate earlier ideas.
 
-The current R room, fine-line control, exposed marker, uncropped book, daylight and lamp spreads, Transit, right tip and geometry pair use queued CUDA with 192 px tiles and three host threads. R alters only the right-hand cut and lift. The left lip, binding views, endband, leather and fibre studies retain their P CPU trials, which show the unchanged regions. The three paper comparisons retain the N cover and cut. Repeating those commands now includes the newer corner, stretched leather and shorter exposed fibre ends. The variation controls remain the same. See [process and export checks](INVESTIGATION.md#what-was-checked-in-the-saved-study).
+The current U room, fine-line control, exposed marker, uncropped book, daylight and lamp spreads, Transit, right tip and geometry pair use queued CUDA with 192 px tiles and three host threads. The [ten refreshed views](evidence/u-views.json) record their settings, render arguments and image hashes. The [evidence check](evidence-check.cjs) verifies those files and both earlier sets of comparisons, including camera and exposure equality within each R–U group. U retains R’s lifted printed face. It adjusts the near right stack, rim and fibre ends. The left lip, binding views, endband, leather and fibre studies retain their P CPU trials, which show the unchanged regions. The three paper comparisons retain the N cover and cut. Repeating those commands now includes the newer corner, stretched leather and shorter exposed fibre ends. The variation controls remain the same. See [process and export checks](INVESTIGATION.md#what-was-checked-in-the-saved-study).
 
 Use the [shared device selector](../../../cycles_device.py). The launcher chooses an available backend and queues GPU work. Keep the same backend throughout a pair. The following PowerShell also reproduces the small tiles used on the 6 GB display card. It writes one temporary helper to the study’s scratch folder.
 
@@ -212,6 +220,83 @@ Use the [shared device selector](../../../cycles_device.py). The launcher choose
 & $python -B -m cycles_device -m scenes.studies.atlas.render indigo --desk --view binding --settings '{"paper":"oat","cover":"indigo","ribbon":"plain"}' --width 1024 --samples 16 --threads 3
 ~~~
 
+### Revisit the cut in a later room
+
+The [edge record](evidence/edge-measures.json) holds the two desk gates, two 18× gates and the one tighter 42× gate at 06:15. Use the existing web viewer for the archived comparison. To test a future edit against the same composition, use the steps below with the current room and [inspection camera](../../edition/inspection/render.py). A later room can change the reflections and light. Compare the printed room identifiers and render a fresh baseline with the same surrounding objects before attributing a difference to the paper.
+
+<details>
+<summary>Prepare or render a current-edition crop without writing to the shared inspection folder</summary>
+
+Save this example as `.work/study-atlas/replay-edge.py` in the same Studio environment as above. The 1× desk view uses a render border. The two closer gates narrow the film on the original camera and discard a compositor margin after the render. The 18× gate discards 32 px per side. The 42× gate discards 1,018 px on the left and right and 32 px above and below to respect Blender’s minimum sensor width. There is no resampling.
+
+~~~python
+"""Run from Studio, one current-edition exposure at a time."""
+from pathlib import Path
+from types import SimpleNamespace
+import json
+import sys
+import bpy
+import cycles_device
+from scenes.edition.inspection import render as r
+from scenes.trial import build
+
+frame, scale = sys.argv[1:3]
+factor = int(scale)
+assert factor in (1, 18, 42) and frame in ('0615-off', '0000-on')
+args = SimpleNamespace(threads=3, samples=12 if factor==1 else 28,
+                       subject='atlas', frame=frame, factor=18)
+job, _, _ = r.inputs(args)
+data = Path('scenes/studies/atlas/evidence/edge-measures.json')
+archive = json.loads(data.read_text(encoding='utf-8'))
+ref = next(row for row in archive['images'] if row['variant']=='u'
+           and row['frame']==frame and row['view']['factor']==factor)
+print('Room in use',job['sourceSHA256'],'Archived room',ref['sharedJobSourceSHA256'])
+with r.replacements(job['only'], build):
+    sc, mat = build.prepare(job)
+sc.render.threads = args.threads
+sc.cycles.use_auto_tile = True
+sc.cycles.tile_size = ref['tile']
+build.lighting.build(mat, job)
+bpy.context.view_layer.update()
+rect = ref['view']['rect']
+if factor==1:
+    x,y,w,h = rect
+    reg = sc.render
+    reg.use_border = reg.use_crop_to_border = True
+    reg.border_min_x,reg.border_max_x = (x+.1)/1664,(x+w+.1)/1664
+    reg.border_min_y,reg.border_max_y = (936-y-h+.1)/936,(936-y+.1)/936
+    fit = {'paddingLTRB':[0,0,0,0]}
+else:
+    fit = r.register(sc, ref['view'])
+    assert fit['maxErrorPx'] < .004
+bpy.context.view_layer.update()
+assert sc.cycles.seed==ref['seed'] and sc.cycles.samples==ref['samples']
+assert sc.view_settings.exposure==ref['exposure']
+print('Gate',rect,'width',ref['width'],'height',ref['height'],'padding',fit['paddingLTRB'])
+if '--check' not in sys.argv:
+    out = Path('.work/study-atlas') / ('replay-'+frame+'-'+scale)
+    raw = out.with_suffix('.raw.png')
+    sc.render.filepath = str(raw.resolve())
+    print('Device',cycles_device.configure(sc))
+    assert 'FINISHED' in bpy.ops.render.render(write_still=True)
+    report = dict(width=ref['width'],height=ref['height'],registration=fit)
+    r.save_pixels(raw,out.with_suffix('.png'),report)
+    print(out.with_suffix('.png'),report['pngSHA256'])
+~~~
+
+Check the 42× camera first, then render the desired views one at a time. Use the same backend throughout the set. Files named `replay-<frame>-<factor>.png` under `.work/study-atlas` are the unpadded results. Repeating a command replaces the local replay of that view. Preserve any baseline separately.
+
+~~~powershell
+& $python -B -u -m cycles_device .work/study-atlas/replay-edge.py 0615-off 42 --check
+& $python -B -u -m cycles_device .work/study-atlas/replay-edge.py 0615-off 42
+& $python -B -u -m cycles_device .work/study-atlas/replay-edge.py 0615-off 18
+& $python -B -u -m cycles_device .work/study-atlas/replay-edge.py 0000-on 18
+& $python -B -u -m cycles_device .work/study-atlas/replay-edge.py 0615-off 1
+& $python -B -u -m cycles_device .work/study-atlas/replay-edge.py 0000-on 1
+~~~
+
+</details>
+
 ### Scope
 
-The model represents one stationary opening. Some paper creases and dark seams remain pronounced in the raking view along the endband. The P, Q and R comparison shows how clearance was redistributed at the right corner alone. The leaves are individually shaped but cannot be turned. The cloth is a fitted static strip, with a designed free span and twist. The binding is not a flex or tension simulation. Board seating, neighbouring solids and ribbon clearance are checked explicitly. Intentional construction joins such as thread around cord and foil sunk into the cover are not a full mechanical interference audit. Only the two chosen light conditions are studied here. The fixed camera crops the free tail, so the complete marker has its own view. The shared register, renderer, other props and the 36-frame sequence remain outside this folder.
+The model represents one stationary opening. Some paper creases and dark seams remain pronounced in the raking view along the endband. The P, Q and R comparison shows how clearance was redistributed at the right corner alone. The following R, S, T and U trials check the lower overlaps and the exposed rim. The smallest strands cannot be distinguished at the desk. The leaves are individually shaped but cannot be turned. The cloth is a fitted static strip, with a designed free span and twist. The binding is not a flex or tension simulation. Board seating, neighbouring solids and ribbon clearance are checked explicitly. Intentional construction joins such as thread around cord and foil sunk into the cover are not a full mechanical interference audit. The higher spread uses 06:15 and 22:30. The separate assembled edge trials use 06:15 with the lamp off and midnight with it on. The fixed camera crops the free tail, so the complete marker has its own view. The shared register, renderer, other props and the 36-frame sequence remain outside this folder.

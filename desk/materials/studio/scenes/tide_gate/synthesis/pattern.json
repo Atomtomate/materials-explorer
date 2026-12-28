@@ -1,0 +1,167 @@
+{
+  "run": "tidal-2",
+  "mood": "day",
+  "camera": [
+    [
+      -0.601,
+      1.467,
+      2.369
+    ],
+    [
+      2.58,
+      4.54,
+      -0.307
+    ],
+    38
+  ],
+  "size": [
+    1152,
+    648
+  ],
+  "samples": 80,
+  "tags": [
+    "day-ripple",
+    "day-focus",
+    "day-repeat-ripple",
+    "day-repeat"
+  ],
+  "seeds": [
+    1827,
+    1827,
+    948,
+    948
+  ],
+  "receipts": [
+    "5617e6c1c19e265398ef474ed4640aa855f8523389db82a2da216412aae516c3",
+    "d6752cda4fde57a648a3126d9bcb0039ec9234bd2ed6abe2cd9f7591ffba1d0f",
+    "fbda19b02038185af3629b5e473e8e8193d017cf57da53f1cf6feebf410b1c9f",
+    "3866e16f7f276e3550bf05f6b2d53a3a663bd848ff267dbb2c6f61ad4c487180"
+  ],
+  "bands": [
+    {
+      "name": "Flight 1",
+      "depth": 0.14,
+      "count": 46523,
+      "pixels": {
+        "medianAbs": [
+          0.1482073,
+          0.1483665
+        ],
+        "medianDisagreement": 0.009072542,
+        "correlation": 0.9981326,
+        "changedBoth": 46523,
+        "sameDirection": 45575
+      },
+      "display": {
+        "medianAbs": [
+          4.352997,
+          4.352997
+        ],
+        "medianDisagreement": 0.71521,
+        "correlation": 0.9871284,
+        "changedBoth": 44404,
+        "sameDirection": 43314
+      }
+    },
+    {
+      "name": "Flight 2",
+      "depth": 0.35,
+      "count": 34490,
+      "pixels": {
+        "medianAbs": [
+          0.1477928,
+          0.1487604
+        ],
+        "medianDisagreement": 0.01132038,
+        "correlation": 0.9964118,
+        "changedBoth": 34490,
+        "sameDirection": 31413
+      },
+      "display": {
+        "medianAbs": [
+          8.778198,
+          8.850403
+        ],
+        "medianDisagreement": 1.497391,
+        "correlation": 0.9715051,
+        "changedBoth": 33608,
+        "sameDirection": 31014
+      }
+    },
+    {
+      "name": "Flight 3",
+      "depth": 0.61,
+      "count": 15417,
+      "pixels": {
+        "medianAbs": [
+          0.1289544,
+          0.1290719
+        ],
+        "medianDisagreement": 0.01468205,
+        "correlation": 0.9889472,
+        "changedBoth": 15417,
+        "sameDirection": 14556
+      },
+      "display": {
+        "medianAbs": [
+          7.922607,
+          7.850403
+        ],
+        "medianDisagreement": 1.927811,
+        "correlation": 0.9575261,
+        "changedBoth": 15106,
+        "sameDirection": 13901
+      }
+    },
+    {
+      "name": "Flight 4",
+      "depth": 0.93,
+      "count": 18879,
+      "pixels": {
+        "medianAbs": [
+          0.06576753,
+          0.06622511
+        ],
+        "medianDisagreement": 0.0111855,
+        "correlation": 0.9812867,
+        "changedBoth": 18879,
+        "sameDirection": 17620
+      },
+      "display": {
+        "medianAbs": [
+          5.068207,
+          5.280792
+        ],
+        "medianDisagreement": 1.923813,
+        "correlation": 0.9313528,
+        "changedBoth": 18195,
+        "sameDirection": 16183
+      }
+    },
+    {
+      "name": "Open water",
+      "depth": null,
+      "count": 13041,
+      "pixels": {
+        "medianAbs": [
+          0,
+          0
+        ],
+        "medianDisagreement": 2.980232e-8,
+        "correlation": 0.0005777146,
+        "changedBoth": 2517,
+        "sameDirection": 1254
+      },
+      "display": {
+        "medianAbs": [
+          0,
+          0
+        ],
+        "medianDisagreement": 0,
+        "correlation": -0.0009959909,
+        "changedBoth": 90,
+        "sameDirection": 46
+      }
+    }
+  ]
+}

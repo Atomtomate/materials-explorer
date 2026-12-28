@@ -1,0 +1,331 @@
+{
+  "edition": "U",
+  "builder": {
+    "leaves.py": "728aa01c43335abbdacdc39bd193e80c335a720a0e3bce8ff4c7d6d9971f55da",
+    "fringe.py": "886ed44b0a3e28c10d2cb9440a69efde3305422cb5b1e745ad9ac669d2bce178"
+  },
+  "sourceSHA256LF": {
+    "leaves.py": "9cd3e120f43efe569f1cb2946c9b811a0168af637d28cceb9e74cc203e559092",
+    "fringe.py": "e8cc0038d0ec7fa0a5edb50e91676b293ecc6fd68783c51d06c8a6635b0dd92d"
+  },
+  "engine": "Blender 5.2.6 LTS, Cycles",
+  "backend": "CUDA",
+  "tile": 192,
+  "seed": 23,
+  "look": "AgX Medium High Contrast",
+  "exposure": 1,
+  "compression": {
+    "quality": 93,
+    "method": 6,
+    "libwebp": "1.3.2"
+  },
+  "captures": {
+    "tips.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--desk",
+        "--view",
+        "tips",
+        "--width",
+        "1656",
+        "--samples",
+        "16",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        1656,
+        1081
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "1dbd0dff175ac752961ed6d80f8e9ef4fdb7dded28dd54162c68b596da8cc79b",
+      "sha256": "c2af1f8855b547f385465e17952d0d58f86c4cfa375e5d2c50ecff321bb64d2b"
+    },
+    "room.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--view",
+        "room",
+        "--width",
+        "832",
+        "--samples",
+        "12",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        832,
+        335
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "e8b20dcb62601881a889cdbc23d48c59aea04979bdb7833cfb6448bf1a1cfafd",
+      "sha256": "9b76408a6c55b571b6793baa000cb89a65a25711a802c2e479653367274034db"
+    },
+    "control.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--view",
+        "room",
+        "--control",
+        "--width",
+        "832",
+        "--samples",
+        "12",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        832,
+        335
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "7ac569cae94f3d19da2ecbded24053226c2712e8f689b088c207a5bfd310198b",
+      "sha256": "8af5b12d4af078a176431e8c9206d892eebbec15ed4a071715f71e4e1534cf82"
+    },
+    "exposed.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--view",
+        "room",
+        "--settings",
+        "{\"route\":\"exposed\"}",
+        "--width",
+        "832",
+        "--samples",
+        "12",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        832,
+        335
+      ],
+      "triangles": 3041480,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "exposed",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "10e1c672dde45014df865c81e1d02a85d11536d72fd688f2c7f473886e1e1807",
+      "sha256": "fe6a63431f05aa4c50dc04ff0c7afaff2c60f64676e739d4e145d4e54d6dbe98"
+    },
+    "lift.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--desk",
+        "--view",
+        "lift",
+        "--matte",
+        "--width",
+        "816",
+        "--samples",
+        "16",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        816,
+        481
+      ],
+      "triangles": 2995172,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "7e5cd67fcd097d80651264a9da5beef0724cb5d48b009aac498a8627a13aa31e",
+      "sha256": "bb5190145e6ce934b8e7aebead53ba4dce66c55aa4fb0d6a1642752068bf4ef0"
+    },
+    "coarse.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--desk",
+        "--view",
+        "lift",
+        "--matte",
+        "--coarse",
+        "--width",
+        "816",
+        "--samples",
+        "16",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        816,
+        481
+      ],
+      "triangles": 1091768,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "f55f43ed588ade5127d1075a50452f594d2866f24af639da3edc690d341d46ef",
+      "sha256": "de670417123f809106bb3c228bee9f8c4896f69e6c2379c4ba132de2d5c72eff"
+    },
+    "whole.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--view",
+        "whole",
+        "--width",
+        "1200",
+        "--samples",
+        "14",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        1200,
+        960
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "fec3add0efba7b1e12020207e8696d025de9cbb5b08e69f0e5c6b28e5ab7147a",
+      "sha256": "a6a0c6dc1db43bef11421b12c077840c52fd9514ed13df5db32fe0e9e4dfbfaa"
+    },
+    "spread.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--width",
+        "1504",
+        "--samples",
+        "14",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        1504,
+        1123
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "547a5623d7a24d4b3856b6001ed89c21033d0a025e9b46ba8c3626b8e682aaaa",
+      "sha256": "2100f9ef712b292d696bd55e4a7586520aef585d9497958c9ad3bbb7a9c72cc8"
+    },
+    "lamp.webp": {
+      "frame": "2230-on",
+      "arguments": [
+        "--time",
+        "22:30",
+        "--width",
+        "1504",
+        "--samples",
+        "14",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        1504,
+        1123
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "meridian",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "f8254781fd36118350d38ad17d86dac862049acf428d9e204bdf9b317f6b35a2",
+      "sha256": "909dd929bbf655b8a6301d390f3dbbd249818a97bc38fd86c8dee5f2d8ed8005"
+    },
+    "transit.webp": {
+      "frame": "0615-off",
+      "arguments": [
+        "--settings",
+        "{\"plate\":\"transit\"}",
+        "--width",
+        "1504",
+        "--samples",
+        "14",
+        "--threads",
+        "3"
+      ],
+      "size": [
+        1504,
+        1123
+      ],
+      "triangles": 3078120,
+      "settings": {
+        "cover": "oxblood",
+        "detail": "engraved",
+        "gatherings": 12,
+        "paper": "ivory",
+        "plate": "transit",
+        "ribbon": "corded",
+        "route": "tucked",
+        "tooling": "gilt"
+      },
+      "sourcePngSHA256": "ce85a03ca8c47986103484e8b4d15f01fef70531e61c0de0187c22f03a6b2e30",
+      "sha256": "903bd18e501def5ab0424df3837e5ddc0486b6c0449057e007b81c96bdafbb3f"
+    }
+  }
+}

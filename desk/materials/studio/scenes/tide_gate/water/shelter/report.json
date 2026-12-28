@@ -1,0 +1,44 @@
+{
+  "id": "water-shelter",
+  "ready": true,
+  "status": "verified",
+  "title": "Can an off-camera shelter reveal the steps?",
+  "control": "The held 1024 px model-9 daylight harbour with the turned stair, indigo returns and open sky.",
+  "field": "Two real opaque meshes form a royal-blue 48 m survey airship above the upper-right camera edge. Use only as a reversible experiment.",
+  "held": "Same dock eye, light and exposure, complete harbour, quiet spectrum, chord focus at sub 4, water phase, geometry, normals, chemistry, mist, 40 samples and seed 1827 on CUDA GTX 980 Ti. All local emitters are off.",
+  "result": "Keep the original. Six of ten fixed sections separate all four courses in both displayed crops. The airship improves local contrast but lowers mean blue over the projected flight by 2.11 display codes. A 60 by 3 pixel patch of mist under the gate loses 16.64 luma codes and 29.3% of linear luminance.",
+  "limits": "One model-9 daylight camera and wave phase. The measured result uses tight borders of the full assembly. The two dawn openings are checked geometrically. Fresnel weight describes interception, not transported brightness. The search covers a finite family of props.",
+  "next": "Keep this prop disabled. If the framing changes, first repeat the angular and mist clearance checks for that eye, then repeat the physical crop only if a candidate reaches the weak faces.",
+  "plates": [
+    {
+      "label": "Held daylight",
+      "file": "open.webp"
+    },
+    {
+      "label": "Opaque airship",
+      "file": "ship.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Physically Based Rendering, specular reflection and transmission",
+      "url": "https://pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission",
+      "use": "Mirror direction, Snell refraction and dielectric Fresnel weighting."
+    },
+    {
+      "title": "Blender manual, render passes",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/passes.html",
+      "use": "Glossy and transmission contributions, direct and indirect passes."
+    },
+    {
+      "title": "Cycles 5.2 data passes",
+      "url": "https://raw.githubusercontent.com/blender/blender/v5.2.0/intern/cycles/kernel/film/data_passes.h",
+      "use": "Position sample zero and pixel averaged Normal pass."
+    },
+    {
+      "title": "Cycles 5.2 bump calculation",
+      "url": "https://raw.githubusercontent.com/blender/blender/v5.2.0/intern/cycles/kernel/svm/displace.h",
+      "use": "Finite difference approximation checked against the rendered normals."
+    }
+  ]
+}

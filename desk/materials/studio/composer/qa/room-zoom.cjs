@@ -67,7 +67,7 @@ async function mock(context){
         '<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'"><rect width="100%" height="100%" fill="#142335"/></svg>'});
     }
     if(src.startsWith('frames/'))return route.fulfill({path:path.join(scenes,'frames/0615-off.webp')});
-    assert(/^\/(?:desk\/(?:materials\/studio\/scenes\/|fonts\.css)|assets\/fonts\/)/.test(pathname),pathname);
+    assert(/^\/(?:desk\/(?:materials\/studio\/(?:scenes\/|workspace\.js$)|fonts\.css|navigation\.(?:css|js)$)|assets\/fonts\/)/.test(pathname),pathname);
     return route.fulfill({path:path.join(root,pathname)});
   });
   console.log('Offline fixture. Revised images use dimensioned SVGs. Earlier views use the archived WebPs.');

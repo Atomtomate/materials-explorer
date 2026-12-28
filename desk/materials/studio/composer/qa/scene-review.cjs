@@ -1,5 +1,5 @@
 'use strict';
-// node composer/qa/scene-review.cjs [--pack]
+// node composer/qa/scene-review.cjs --check (read only) or --pack (publish)
 // The scene runner is completely independent of this optional image review.
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
@@ -14,7 +14,6 @@ const {I,R}=require('../station.cjs');
 const out=path.resolve(root,'../../../output/nocturne');
 const dir=path.join(out,'scene-trial');
 const read=f=>fs.readFileSync(path.join(dir,f));
-const save=(f,bytes)=>write(path.join(dir,f),bytes);
 const json=data=>JSON.stringify(data,null,2)+'\n';
 const settings=['window','platform'];
 const images={
@@ -28,6 +27,47 @@ const fonts=[
 const assets=['index.html','review.css','review.js','README.md','BRIEF.md','prompts.md','native.json','fidelity.json',
   'inputs.json','evidence.js',...fonts.map(([file])=>'fonts/'+file)];
 const link=master=>'../../../desk/materials/studio/library/'+I.link(master.scene.spec);
+
+// The two complete records at 115b46b pin the CPU render, its runner, all
+// four trial files and the six original reports. Only the device-selection
+// migration below may differ when checking those exact records offline.
+const cpu={
+  native:'facd029bb7204eef54ebc955b8bb8911d7f7ab4c2064aef0a9ea8af26d329743',
+  inputs:'6b116f0007e84022c03b9cfce024710ec4dad52d230a553227de173abd1ca25b'
+};
+const migration={
+  render:'04202ff8ed66f3e505559fca97f41892d98894f62ff67082d656335bb41dac1f',
+  runner:'940e5cd0ae5ce9a0fd9a0c3eded0c574a3748cbec5b2e19b996265be88a38484'
+};
+function sources(){
+  const files=['render.py','window.py','railway.py','portable.py'];
+  return {
+    trial:Object.fromEntries(files.map(name=>[name,sha(fs.readFileSync(path.join(root,'library/trial',name)))])),
+    runner:sha(fs.readFileSync(path.join(root,'composer/scene-trial.cjs')))
+  };
+}
+function verifySources(nativeBytes,inputBytes,live){
+  const {records,reports}=JSON.parse(nativeBytes);
+  const saved=inputBytes&&JSON.parse(inputBytes);
+  const historical=sha(nativeBytes)===cpu.native;
+  if(historical){
+    assert(saved,'The frozen CPU trial is read-only. Use --check.');
+    assert.equal(sha(inputBytes),cpu.inputs,'Frozen CPU inputs changed');
+    const {'render.py':original,...fixed}=records;
+    const {'render.py':render,...current}=live.trial;
+    assert.deepEqual(current,fixed,'A supporting trial source changed');
+    if(render!==original||live.runner!==saved.runner)
+      assert.deepEqual({render,runner:live.runner},migration,'Unrecognized change to the CPU trial sources');
+  }else{
+    assert.deepEqual(records,live.trial,'Native reports require the current trial sources');
+    if(saved)assert.equal(saved.runner,live.runner,'Scene runner changed');
+    const backend=reports['native-window'].backend;
+    assert(require('../cycles.cjs').labels.includes(backend),'Expected a recorded Cycles backend');
+    for(const [id,report] of Object.entries(reports))assert.equal(report.backend,backend,id+' changed backend');
+  }
+  if(saved)assert.deepEqual(saved.trial,records,'Trial records disagree');
+  return {records,reports,historical,saved};
+}
 
 function checkScenePaths(bytes,name){
   // Blender UI state and bytes beyond a field's first NUL can retain old paths.
@@ -47,7 +87,10 @@ async function pack(data) {
   const add=(name,bytes)=>zip.file(name,bytes,{date:new Date('2026-12-26T00:00:00Z'),createFolders:false});
   for (const file of assets.sort()) {
     // Drop workspace links from the portable archive. Every other byte is shared.
-    const bytes=file==='evidence.js'?Buffer.from('window.studyEvidence='+JSON.stringify(data)+';\n'):read(file);
+    let bytes=file==='evidence.js'?Buffer.from('window.studyEvidence='+JSON.stringify(data)+';\n'):read(file);
+    if(file==='index.html')bytes=Buffer.from(require('../../standalone.cjs')(bytes.toString('utf8'),controls=>
+      '<header><div class="shell mast"><a class="brand" href="#compare">Materials Explorer</a>'+
+      controls+'</div></header>'));
     hashes[file]=sha(bytes);
     add(file,bytes);
   }
@@ -62,13 +105,15 @@ async function pack(data) {
 
 async function main(){
   const args=process.argv.slice(2);
-  assert(args.length===0||args.length===1&&args[0]==='--pack','Use node composer/qa/scene-review.cjs [--pack]');
+  assert(args.length===0||args.length===1&&['--check','--pack'].includes(args[0]),
+    'Use node composer/qa/scene-review.cjs [--check | --pack]');
+  const check=args.includes('--check'),live=sources();
+  const nativeBytes=read('native.json'),inputBytes=check?read('inputs.json'):null;
+  const {records,reports:native,historical,saved}=verifySources(nativeBytes,inputBytes,live);
+  assert(nativeBytes.equals(Buffer.from(json({records,reports:native}))),'Unexpected native.json bytes');
   const source=await require('../handoff.cjs').handoff();
   const handoff=await JSZip.loadAsync(source,{checkCRC32:true});
   for(const name of Object.keys(handoff.files))assert(read(name).equals(await handoff.file(name).async('nodebuffer')),name);
-  const {records,reports:native}=JSON.parse(read('native.json'));
-  for(const name of ['render.py','window.py','railway.py','portable.py'])
-    assert.equal(sha(fs.readFileSync(path.join(root,'library/trial',name))),records[name],name);
   const editorLinks={},masters={},resolved={};
   for(const k of settings){
     const master=masters[k]=design(read(k+'.json'));
@@ -122,14 +167,27 @@ async function main(){
     assert(fidelity[k].registration.rmsPx<1);
   }
   const renderer=R.build();
-  const inputs={handoff:sha(source),rendererInputs:renderer.files,trial:records,
-    runner:sha(fs.readFileSync(path.join(root,'composer/scene-trial.cjs'))),aiImages:images,
-    prompts:sha(read('prompts.md')),identitySamples:Object.fromEntries(settings.map(k=>[k,control[k].panelRGB.total]))};
+  const inputs={handoff:sha(source),rendererInputs:renderer.files,trial:records};
+  const comparison={aiImages:images,prompts:sha(read('prompts.md')),
+    identitySamples:Object.fromEntries(settings.map(k=>[k,control[k].panelRGB.total]))};
+  if(check){
+    // The runner was verified against its own source generation above.
+    const {runner,...rest}=saved;
+    assert.deepEqual(rest,{...inputs,...comparison},'Scene trial inputs changed');
+    assert(inputBytes.equals(Buffer.from(json(saved))),'Unexpected inputs.json bytes');
+  }
+  function save(name,bytes){
+    if(check)assert(read(name).equals(Buffer.from(bytes)),name+' does not match the reviewed bytes');
+    else write(path.join(dir,name),bytes);
+  }
   for(const [name,file] of fonts)save('fonts/'+name,fs.readFileSync(path.resolve(root,'../../../assets',file)));
-  save('inputs.json',json(inputs));
+  if(!check)save('inputs.json',json({...inputs,runner:live.runner,...comparison}));
   save('fidelity.json',json(fidelity));
   save('evidence.js','window.studyEvidence='+JSON.stringify({fidelity,native,resolved,editorLinks})+';\n');
+  if(check)console.log(historical?'Read-only review of the frozen CPU trial at 115b46b.':
+    'Read-only review of the current trial on '+native['native-window'].backend+'.');
   console.log('Two masters, two variants, six native renders, two unmodified AI edits and image controls verified. Packed scenes checked:',assets.filter(f=>f.endsWith('.blend')).length);
   if(args.includes('--pack'))await pack({fidelity,native,resolved});
 }
-main().catch(e=>{console.error(e);process.exitCode=1;});
+if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1;});
+module.exports={sources,verifySources};

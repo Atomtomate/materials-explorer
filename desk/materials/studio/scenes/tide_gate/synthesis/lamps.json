@@ -1,0 +1,469 @@
+{
+  "lamp": {
+    "sources": {
+      "solid": "d7438619593a442d2ed82cc0d0c1fc8d2423d8af6d545c5e8d184820a11e4938",
+      "slits": "067f3f65c90e002a58c68c96f911d4fb4208d2978cbca8159f45537d21b35ee7",
+      "side": "4a6898f341e8cc6563ca60f79dbc28d97c5b7a9ffd25650f8d013f54a13f546b"
+    },
+    "mask": "473b3489471f75ca16a6cd03db24e3203c04c913b3bb7ed2784135f3a1e7d7fa",
+    "observations": {
+      "bloom": {
+        "pilot": {
+          "mean": [
+            0.008308644,
+            0.008171957,
+            0.04165308
+          ],
+          "median": [
+            0,
+            0,
+            0.0001149445
+          ],
+          "shareBrightest": 0.7944712,
+          "down": {
+            "n": 2622,
+            "change": -0.0001366871,
+            "median": 0,
+            "increased": 525,
+            "topN": 263,
+            "sharePositive": 0.9978196,
+            "negative": -7.57822
+          },
+          "side": {
+            "n": 2622,
+            "change": 0.03348112,
+            "median": 0.00001025665,
+            "increased": 1404,
+            "topN": 263,
+            "sharePositive": 0.8446774,
+            "negative": -3.776678
+          }
+        },
+        "pixels": {
+          "mean": [
+            0.1200253,
+            0.1198665,
+            0.1533485
+          ],
+          "median": [
+            0.1167356,
+            0.1173595,
+            0.127849
+          ],
+          "shareBrightest": 0.3188704,
+          "down": {
+            "n": 2622,
+            "change": -0.0001588207,
+            "median": 3.837049e-7,
+            "increased": 1537,
+            "topN": 263,
+            "sharePositive": 0.9831275,
+            "negative": -7.855283
+          },
+          "side": {
+            "n": 2622,
+            "change": 0.03348198,
+            "median": 0.00004042964,
+            "increased": 1573,
+            "topN": 263,
+            "sharePositive": 0.8434925,
+            "negative": -3.917286
+          }
+        },
+        "display": {
+          "mean": [
+            86.86099,
+            87.25498,
+            97.54194
+          ],
+          "median": [
+            91.8979,
+            91.8945,
+            100.0756
+          ],
+          "shareBrightest": 0.1615423,
+          "down": {
+            "n": 2622,
+            "change": 0.3939982,
+            "median": 0,
+            "increased": 1010,
+            "topN": 263,
+            "sharePositive": 0.8330114,
+            "negative": -1841.119
+          },
+          "side": {
+            "n": 2622,
+            "change": 10.28696,
+            "median": 5.058998,
+            "increased": 2464,
+            "topN": 263,
+            "sharePositive": 0.3840183,
+            "negative": -290.5051
+          }
+        }
+      },
+      "rope": {
+        "pilot": {
+          "mean": [
+            0.0006978548,
+            0.00804769,
+            0.008167104
+          ],
+          "median": [
+            0,
+            0.0006045946,
+            0.0005699192
+          ],
+          "shareBrightest": 0.7331217,
+          "down": {
+            "n": 13938,
+            "change": 0.007349835,
+            "median": 0.0001022442,
+            "increased": 7868,
+            "topN": 1394,
+            "sharePositive": 0.759037,
+            "negative": -2.284958
+          },
+          "side": {
+            "n": 13938,
+            "change": 0.0001194139,
+            "median": 0,
+            "increased": 5122,
+            "topN": 1394,
+            "sharePositive": 0.8355053,
+            "negative": -12.32342
+          }
+        },
+        "pixels": {
+          "mean": [
+            0.05587371,
+            0.06322274,
+            0.06334114
+          ],
+          "median": [
+            0.05677054,
+            0.06369794,
+            0.06375875
+          ],
+          "shareBrightest": 0.2038442,
+          "down": {
+            "n": 13938,
+            "change": 0.007349031,
+            "median": 0.0001132009,
+            "increased": 11580,
+            "topN": 1394,
+            "sharePositive": 0.7583403,
+            "negative": -2.395732
+          },
+          "side": {
+            "n": 13938,
+            "change": 0.0001184042,
+            "median": 0,
+            "increased": 5841,
+            "topN": 1394,
+            "sharePositive": 0.8335152,
+            "negative": -12.38888
+          }
+        },
+        "display": {
+          "mean": [
+            51.78336,
+            55.94909,
+            56.02585
+          ],
+          "median": [
+            55.2234,
+            60.3678,
+            60.3724
+          ],
+          "shareBrightest": 0.1613284,
+          "down": {
+            "n": 13938,
+            "change": 4.165727,
+            "median": 0.2126007,
+            "increased": 7700,
+            "topN": 1394,
+            "sharePositive": 0.6555853,
+            "negative": -721.1748
+          },
+          "side": {
+            "n": 13938,
+            "change": 0.07676696,
+            "median": 0,
+            "increased": 3643,
+            "topN": 1394,
+            "sharePositive": 0.8075608,
+            "negative": -2847.081
+          }
+        }
+      },
+      "leaves": {
+        "pilot": {
+          "mean": [
+            0.0004813595,
+            0.004026156,
+            0.006715362
+          ],
+          "median": [
+            0,
+            0,
+            0
+          ],
+          "shareBrightest": 0.9185238,
+          "down": {
+            "n": 15962,
+            "change": 0.003544796,
+            "median": 0,
+            "increased": 3645,
+            "topN": 1597,
+            "sharePositive": 0.9750847,
+            "negative": -2.709544
+          },
+          "side": {
+            "n": 15962,
+            "change": 0.002689206,
+            "median": 0,
+            "increased": 5295,
+            "topN": 1597,
+            "sharePositive": 0.9647631,
+            "negative": -15.87291
+          }
+        },
+        "pixels": {
+          "mean": [
+            0.01905967,
+            0.02260639,
+            0.02529724
+          ],
+          "median": [
+            0.01424211,
+            0.01522533,
+            0.01561829
+          ],
+          "shareBrightest": 0.3769611,
+          "down": {
+            "n": 15962,
+            "change": 0.003546719,
+            "median": 1.238659e-7,
+            "increased": 12604,
+            "topN": 1597,
+            "sharePositive": 0.9681029,
+            "negative": -3.119754
+          },
+          "side": {
+            "n": 15962,
+            "change": 0.002690856,
+            "median": 0,
+            "increased": 6827,
+            "topN": 1597,
+            "sharePositive": 0.9603886,
+            "negative": -16.14181
+          }
+        },
+        "display": {
+          "mean": [
+            18.39159,
+            21.33044,
+            23.17494
+          ],
+          "median": [
+            15.7388,
+            18.1744,
+            19.954
+          ],
+          "shareBrightest": 0.2573887,
+          "down": {
+            "n": 15962,
+            "change": 2.938846,
+            "median": 0.7151999,
+            "increased": 9691,
+            "topN": 1597,
+            "sharePositive": 0.5568503,
+            "negative": -1593.791
+          },
+          "side": {
+            "n": 15962,
+            "change": 1.844505,
+            "median": 0.9277997,
+            "increased": 11030,
+            "topN": 1597,
+            "sharePositive": 0.470073,
+            "negative": -2723.313
+          }
+        }
+      },
+      "deck": {
+        "pilot": {
+          "mean": [
+            0.0001230529,
+            0.0001424197,
+            0.0004757371
+          ],
+          "median": [
+            0,
+            0,
+            0
+          ],
+          "shareBrightest": 0.9976552,
+          "down": {
+            "n": 15201,
+            "change": 0.00001936677,
+            "median": 0,
+            "increased": 2202,
+            "topN": 1521,
+            "sharePositive": 0.9993265,
+            "negative": -0.7762055
+          },
+          "side": {
+            "n": 15201,
+            "change": 0.0003333175,
+            "median": 0,
+            "increased": 2612,
+            "topN": 1521,
+            "sharePositive": 0.9992477,
+            "negative": -0.8412873
+          }
+        },
+        "pixels": {
+          "mean": [
+            0.01982395,
+            0.01983813,
+            0.02017166
+          ],
+          "median": [
+            0.0182002,
+            0.01822452,
+            0.01823856
+          ],
+          "shareBrightest": 0.2403227,
+          "down": {
+            "n": 15201,
+            "change": 0.00001417921,
+            "median": 4.377216e-8,
+            "increased": 8063,
+            "topN": 1521,
+            "sharePositive": 0.9401331,
+            "negative": -1.958009
+          },
+          "side": {
+            "n": 15201,
+            "change": 0.0003335323,
+            "median": -1.862645e-9,
+            "increased": 6270,
+            "topN": 1521,
+            "sharePositive": 0.9862493,
+            "negative": -1.460518
+          }
+        },
+        "display": {
+          "mean": [
+            21.78813,
+            21.80364,
+            22.22711
+          ],
+          "median": [
+            22.377,
+            22.377,
+            22.6606
+          ],
+          "shareBrightest": 0.1732709,
+          "down": {
+            "n": 15201,
+            "change": 0.01550606,
+            "median": 0,
+            "increased": 3193,
+            "topN": 1521,
+            "sharePositive": 0.8425963,
+            "negative": -1420.528
+          },
+          "side": {
+            "n": 15201,
+            "change": 0.4234746,
+            "median": 0,
+            "increased": 4618,
+            "topN": 1521,
+            "sharePositive": 0.7806571,
+            "negative": -783.4122
+          }
+        }
+      }
+    }
+  },
+  "cabin": {
+    "night-windows": {
+      "receipt": "4951d4707d2ebdcd602d1766bca5f445caf009c6ef1d0dbc59b5ae7fd8e508b4",
+      "tests": {
+        "0.1": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        },
+        "0.2": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        },
+        "0.4": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        },
+        "0.8": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        }
+      }
+    },
+    "night-ports": {
+      "receipt": "c6622566450b13ee375ed7008a34bbc969c8cc43362dbed1cb75e6bedc5e2980",
+      "tests": {
+        "0.1": {
+          "n": 1078,
+          "passed": 282,
+          "longest": 14
+        },
+        "0.2": {
+          "n": 1078,
+          "passed": 266,
+          "longest": 13
+        },
+        "0.4": {
+          "n": 1078,
+          "passed": 237,
+          "longest": 13
+        },
+        "0.8": {
+          "n": 1078,
+          "passed": 196,
+          "longest": 12
+        }
+      }
+    },
+    "night-boarding": {
+      "receipt": "4b7ca1b8e91845c2cb2add0c28e8c82ee4028568738d137bbb1e42f23a5073c0",
+      "tests": {
+        "0.1": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        },
+        "0.2": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        },
+        "0.4": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        },
+        "0.8": {
+          "n": 1078,
+          "passed": 0,
+          "longest": 0
+        }
+      }
+    }
+  }
+}

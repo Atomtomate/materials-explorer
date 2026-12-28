@@ -1,0 +1,228 @@
+[
+  {
+    "seed": 1827,
+    "rows": {
+      "open": {
+        "receipt": "74a2cda496445d0c32ebc9b0f7bea693d7ae40428f97e768c982e4e6631f90c3",
+        "raw": {
+          "white": 0.7023742,
+          "blue": 0.08658116,
+          "blocks": 0.8001845
+        },
+        "reduced": {
+          "white": 0.7381158,
+          "blue": 0.06848744
+        },
+        "display": 0.4498929
+      },
+      "original": {
+        "receipt": "57d50ee632ca26751f316c99f2bd8621164d3696be1845dae2c8583ff56f68e6",
+        "raw": {
+          "white": 0.8089638,
+          "blue": 0.3185573,
+          "blocks": 0.4435438
+        },
+        "reduced": {
+          "white": 0.8376705,
+          "blue": 0.3068196
+        },
+        "display": 0.12099,
+        "transmission": {
+          "white": {
+            "T": 0.8006917,
+            "range": [
+              0.7985098,
+              0.8031064
+            ],
+            "clear": 0.7023742,
+            "attenuated": 0.5624022,
+            "measured": 0.8089638,
+            "remainder": 0.2465617
+          },
+          "blue": {
+            "T": 0.7874113,
+            "range": [
+              0.7855385,
+              0.7892839
+            ],
+            "clear": 0.08658116,
+            "attenuated": 0.06817951,
+            "measured": 0.3185573,
+            "remainder": 0.2503778
+          },
+          "clear": 0.780517,
+          "attenuated": 0.7837568,
+          "measured": 0.4349422
+        }
+      },
+      "wall": {
+        "receipt": "e9a95c71b9c36ab560221af854eb3fa59075d9bb908497540ded50853b509e42",
+        "raw": {
+          "white": 0.8830614,
+          "blue": 0.3196786,
+          "blocks": 0.4562344
+        },
+        "reduced": {
+          "white": 0.897334,
+          "blue": 0.3200202
+        },
+        "display": 0.1336275,
+        "transmission": {
+          "white": {
+            "T": 0.8243256,
+            "range": [
+              0.812334,
+              0.8366281
+            ],
+            "clear": 0.7023742,
+            "attenuated": 0.5791237,
+            "measured": 0.8830614,
+            "remainder": 0.3039378
+          },
+          "blue": {
+            "T": 0.7972344,
+            "range": [
+              0.7881166,
+              0.8068668
+            ],
+            "clear": 0.08658116,
+            "attenuated": 0.06921176,
+            "measured": 0.3196786,
+            "remainder": 0.2504669
+          },
+          "clear": 0.780517,
+          "attenuated": 0.786494,
+          "measured": 0.4684161
+        }
+      }
+    },
+    "raw": {
+      "before": 0.4349422,
+      "after": 0.4684161,
+      "change": 0.03347391,
+      "white": 0.03487185,
+      "blue": -0.001397942
+    },
+    "reduced": {
+      "before": 0.4638317,
+      "after": 0.4742366,
+      "change": 0.01040483,
+      "white": 0.02683111,
+      "blue": -0.01642628
+    },
+    "display": 0.01263756
+  },
+  {
+    "seed": 3929,
+    "rows": {
+      "open": {
+        "receipt": "7f07ca6841fc2e28e33a06d852dd410e761d27e23f1a236b23b481313eb98054",
+        "raw": {
+          "white": 0.7179737,
+          "blue": 0.08602091,
+          "blocks": 0.8093863
+        },
+        "reduced": {
+          "white": 0.7494862,
+          "blue": 0.06853793
+        },
+        "display": 0.4508449
+      },
+      "original": {
+        "receipt": "1c31a7257afc682036b0a95c0f2972a33681621af51a0a35792d60a937bcf91c",
+        "raw": {
+          "white": 0.7752337,
+          "blue": 0.307479,
+          "blocks": 0.4290256
+        },
+        "reduced": {
+          "white": 0.80167,
+          "blue": 0.2865143
+        },
+        "display": 0.1154937,
+        "transmission": {
+          "white": {
+            "T": 0.8006917,
+            "range": [
+              0.7985098,
+              0.8031064
+            ],
+            "clear": 0.7179737,
+            "attenuated": 0.574856,
+            "measured": 0.7752337,
+            "remainder": 0.2003777
+          },
+          "blue": {
+            "T": 0.7874113,
+            "range": [
+              0.7855385,
+              0.7892839
+            ],
+            "clear": 0.08602091,
+            "attenuated": 0.06773818,
+            "measured": 0.307479,
+            "remainder": 0.2397408
+          },
+          "clear": 0.7860162,
+          "attenuated": 0.7891727,
+          "measured": 0.4320211
+        }
+      },
+      "wall": {
+        "receipt": "0176e055184b6a55cf49040027de2f6f32657881e49d24246fae89b11168213d",
+        "raw": {
+          "white": 0.885993,
+          "blue": 0.3235295,
+          "blocks": 0.4458366
+        },
+        "reduced": {
+          "white": 0.9021886,
+          "blue": 0.3129234
+        },
+        "display": 0.1342653,
+        "transmission": {
+          "white": {
+            "T": 0.8243256,
+            "range": [
+              0.812334,
+              0.8366281
+            ],
+            "clear": 0.7179737,
+            "attenuated": 0.5917835,
+            "measured": 0.885993,
+            "remainder": 0.2942095
+          },
+          "blue": {
+            "T": 0.7972344,
+            "range": [
+              0.7881166,
+              0.8068668
+            ],
+            "clear": 0.08602091,
+            "attenuated": 0.06876294,
+            "measured": 0.3235295,
+            "remainder": 0.2547666
+          },
+          "clear": 0.7860162,
+          "attenuated": 0.7917998,
+          "measured": 0.4650293
+        }
+      }
+    },
+    "raw": {
+      "before": 0.4320211,
+      "after": 0.4650293,
+      "change": 0.03300824,
+      "white": 0.05331893,
+      "blue": -0.02031069
+    },
+    "reduced": {
+      "before": 0.4734085,
+      "after": 0.4849472,
+      "change": 0.01153862,
+      "white": 0.0454895,
+      "blue": -0.03395087
+    },
+    "display": 0.0187716
+  }
+]

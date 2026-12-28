@@ -1,0 +1,55 @@
+{
+  "id": "sky",
+  "ready": true,
+  "status": "verified",
+  "title": "Two crests above the Tide Gate",
+  "control": "The original 23-billow bank in the seven-component hatch-3 harbour. The dry slot, channel, planetary sky and mechanism are present.",
+  "field": "Use tight.build(scene, 'field', treatment='ledge') once. The same 42 billows share a trimmed mesh and one HG scattering shader in day, dawn and night. No new lights.",
+  "held": "The 640 × 252 harbour pairs hold the 1024 px inlet camera, time of day, lamp switches, 36 samples, seed 1827, five volume bounces, exposure, geometry outside the bank and CUDA device. Separate dawn depth pairs hold density, g = 0.56 and 96 samples within seeds 1827 and 7319.",
+  "result": "The high rim reaches 2.26 times the shaded underside in day. The crop costs 49.2 s against 37.8 s for the original. Five to eight bounces adds 0.6% in the crest and 3.2% in the fold. A cloud over the break removes 84.5% of direct light on the water-level meter. The proposed bank clears the entire dry slot cone at 22.5°. The wave streak loses 86–87% of glossy light when that opening is filled.",
+  "limits": "The aperture in the original cloud bank clears the central rays while the gate blocks them. The 25° bench is separate. In the later nested arm 27,581 of 84,569 directions clear both water paths, against none at the original gate. A level mirror samples different points from a fixed receiver. The real ripple mean varies across seeds. At night the median printed metal-edge difference falls from 33.4 to 18.8 out of 255 in hatch-3.",
+  "next": "Test erosion of the broad pale underside against the same geometry in the later harbour. Check repeatable interior detail after denoising and the loss of integrated extinction.",
+  "plates": [
+    {
+      "label": "Day · original",
+      "file": "plates/harbour-base-day-5-1827.webp"
+    },
+    {
+      "label": "Day · ledge",
+      "file": "plates/harbour-ledge-day-5-1827.webp"
+    },
+    {
+      "label": "Dawn · original",
+      "file": "plates/harbour-base-dawn-5-1827.webp"
+    },
+    {
+      "label": "Dawn · ledge",
+      "file": "plates/harbour-ledge-dawn-5-1827.webp"
+    },
+    {
+      "label": "Night · original",
+      "file": "plates/harbour-base-night-5-1827.webp"
+    },
+    {
+      "label": "Night · ledge",
+      "file": "plates/harbour-ledge-night-5-1827.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Schneider, Nubis, pp. 56–57",
+      "url": "https://www.advances.realtimerendering.com/s2017/Nubis%20-%20Authoring%20Realtime%20Volumetric%20Cloudscapes%20with%20the%20Decima%20Engine%20-%20Final%20.pdf#page=56",
+      "use": "Visual comparison of cellular separation and continuous cloud fields. Motivated a matched erosion trial."
+    },
+    {
+      "title": "Burley et al., Hyperion, §4.5, figures 11 and 12",
+      "url": "https://media.disneyanimation.com/uploads/production/publication_asset/177/asset/a.pdf#page=12",
+      "use": "Look separately at the cost and shadow fill of higher scattering orders."
+    },
+    {
+      "title": "Physically Based Rendering, Phase Functions",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Phase_Functions",
+      "use": "Track the direction convention and hold the forward mean cosine fixed."
+    }
+  ]
+}

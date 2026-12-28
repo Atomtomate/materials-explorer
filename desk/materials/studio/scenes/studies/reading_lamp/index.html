@@ -9,6 +9,9 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../../../../fonts.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
   <script defer src="examples.js"></script>
   <script defer src="viewer.js"></script>
   <script defer src="../../inventory/study-return.js" data-item="reading-lamp"></script>
@@ -26,16 +29,8 @@
   <symbol id="tune" viewBox="0 0 24 24"><path d="M4 7h3m5 0h8M4 17h8m5 0h3"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol>
   <symbol id="save" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M7 10l5 5 5-5M12 15V3"/></symbol>
 </defs></svg>
-<header>
-  <div class="page row">
-    <div class="brand row">
-      <a href="../../../../../../index.html"><svg aria-hidden="true"><use href="#rose"/></svg>Materials Explorer</a>
-      <a class="room" href="../../index.html">The Star Glass</a>
-      <a href="form.html" class="lamp-route">Form and finish</a>
-      <a href="finish.html" class="lamp-route" title="Compare the blue star band and brass at 18× from the room camera">Star band · 18×</a>
-    </div>
-    <a class="return" href="../../inventory/index.html"><svg aria-hidden="true"><use href="#back"/></svg>Inventory</a>
-  </div>
+<header id="mx-context" role="group">
+  <a data-mx-link="roomObjects" class="return" href="../../inventory/index.html">Room objects</a>
 </header>
 <main class="page">
   <noscript>Enable JavaScript for the comparisons and settings editor.</noscript>

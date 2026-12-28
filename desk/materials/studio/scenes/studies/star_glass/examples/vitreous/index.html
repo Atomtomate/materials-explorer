@@ -8,23 +8,19 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../../../../../../../fonts.css">
   <link rel="stylesheet" href="study.css">
+  <link rel="stylesheet" href="profile.css">
+  <link rel="stylesheet" href="../../../../../../../navigation.css">
+  <script defer src="../../../../../../../navigation.js"></script>
+  <script defer src="../../../../../workspace.js"></script>
+  <script defer src="../../../../inventory/study-return.js" data-item="star-glass"></script>
   <script defer src="study.js"></script>
+  <script defer src="profile-data.js"></script>
+  <script defer src="profile.js"></script>
 </head>
 <body>
-  <header>
-    <div class="page row">
-      <a class="brand" href="../../index.html#finish">
-        <svg viewBox="0 0 42 42" width="32" height="32" aria-hidden="true"><circle cx="21" cy="21" r="15"/><circle cx="21" cy="21" r="2"/><path d="M21 1 24 18 41 21 24 24 21 41 18 24 1 21 18 18Z M9 9 15 15 M27 27 33 33 M9 33 15 27 M27 15 33 9"/></svg>
-        Star glass
-      </a>
-      <nav aria-label="On this page">
-        <a href="#section">Section</a>
-        <a href="#lightpath">Glass</a>
-        <a href="#trials">Trials</a>
-        <a href="#room">Room</a>
-      </nav>
-    </div>
-  </header>
+  <header id="mx-context" role="group">
+  <nav class="mx-extra" aria-label="On this page"><a href="#section">Section</a><a href="#lightpath">Glass</a><a href="#trials">Trials</a><a href="#room">Room</a></nav>
+</header>
   <main class="page">
     <div class="lead">
       <div>
@@ -80,14 +76,58 @@
           </div>
           <dl>
             <dt>01 &nbsp; Ivory fill</dt><dd>Recessed figures sit in the outer face. The pointer clears the black zero by 0.25 mm.</dd>
-            <dt>02 &nbsp; Cobalt enamel</dt><dd>Light passes through about 0.43–0.69 mm of glass to reach the silver. It crosses the colour again on the way out.</dd>
+            <dt>02 &nbsp; Cobalt enamel</dt><dd>Across the face, 0.43–0.69 mm of glass covers the silver. Light crosses the colour again on the way out.</dd>
             <dt>03 &nbsp; Machined silver</dt><dd>Eleven rows of alternating cuts sit behind the numbers. A shallow hollow carries a broader reflection under the short marks.</dd>
           </dl>
           <div class="detail-links">
             <a class="link" href="plates/macro.webp" target="_blank" rel="noopener">Inspect 40 ↗</a>
             <a class="link" href="plates/rake.webp" target="_blank" rel="noopener">Glare test ↗</a>
+            <a class="link" href="qa/index.html">Compare the lip and lettering →</a>
+            <a class="link" href="qa/index.html#together">Finer polish and recut numbers →</a>
+            <a class="link" href="qa/joint/index.html">What holds the 40? →</a>
           </div>
         </div>
+      </div>
+      <div class="trace" id="trace" hidden>
+        <div class="row heading">
+          <h3>A slice through 42.55°</h3>
+          <div class="modes" role="group" aria-label="Move the gauge to a feature">
+            <button data-station="-5.25">Hollow</button>
+            <button data-station="2.1">Numbers</button>
+            <button data-station="peak">Thickest</button>
+            <button data-station="6.20">Lip</button>
+            <button data-station="7.645">Edge</button>
+          </div>
+        </div>
+        <p>Drag across the section or pick a feature. The cut runs between two graduations. Both axes use the same scale.</p>
+        <div class="depths row">
+          <span><i class="swatch blue"></i>Glass <output id="glass-mm"></output></span>
+          <span><i class="swatch silver"></i>Silver <output id="metal-mm"></output></span>
+          <span>Position <output id="z-mm"></output></span>
+        </div>
+        <div class="measured">
+          <svg id="profile" role="img" aria-labelledby="slice-title">
+            <title id="slice-title">Measured section with the engraved silver beneath the blue layer</title>
+            <defs>
+              <linearGradient id="glass-fill" x2="0" y2="1">
+                <stop offset="0" stop-color="#4f9cec"/><stop offset="1" stop-color="#15417d"/>
+              </linearGradient>
+              <linearGradient id="metal-fill" x2="0" y2="1">
+                <stop offset="0" stop-color="#eee5d9"/><stop offset="1" stop-color="#a7b3c9"/>
+              </linearGradient>
+            </defs>
+            <path id="silver-path" fill="url(#metal-fill)"/>
+            <path id="glass-path" fill="url(#glass-fill)"/>
+            <path id="polished-edge" fill="none" stroke="#9cd5ff" vector-effect="non-scaling-stroke"/>
+            <g id="cursor">
+              <line class="axis-line" y1="0" vector-effect="non-scaling-stroke"/>
+              <path class="caliper" fill="none" vector-effect="non-scaling-stroke"/>
+            </g>
+          </svg>
+          <input type="range" min="0" max="782" step="1" value="505" aria-label="Measure the section at another position">
+        </div>
+        <div class="row ends"><span>Graduations</span><span>Engraved field</span><span>Upper lip</span></div>
+        <p class="footnote">The gauge samples the model every 0.02 mm. Position runs along the spindle, measured from the globe’s centre plane. The bevels taper to about 0.25 mm at each edge.</p>
       </div>
     </section>
     <section class="section" id="lightpath" aria-label="Absorption test">

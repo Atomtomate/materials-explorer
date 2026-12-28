@@ -1,0 +1,210 @@
+[
+  {
+    "run": "fitting",
+    "tag": "dawn",
+    "mood": "dawn",
+    "view": "inlet",
+    "size": [
+      800,
+      450
+    ],
+    "samples": 16,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 25,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade"
+    ],
+    "sources": 13,
+    "sourceSet": "e6e426e48b38ec7dd2fea28b8347cccab8090b71b37e514814597f04a63d0c8e",
+    "receipt": "359c73715431741bae326e121f2fdbc7764506268d0fff034435b661a03dc630",
+    "weightedMeanAbsError": 1.53836e-8,
+    "relativeError": 9.541978e-9,
+    "peakAbsChannelError": 0.000191384,
+    "meanY": {
+      "Natural": 1.603107,
+      "Star": 0.003789629,
+      "Pilot": 0.00173882,
+      "Cabin": 0.003501567,
+      "Buoys": 0,
+      "Beam": 0,
+      "Near": 0,
+      "Far": 0
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 7,
+          "meanB": 0.1882883
+        },
+        {
+          "pixels": 14,
+          "meanB": 0.2063626
+        },
+        {
+          "pixels": 22,
+          "meanB": 0.1966734
+        }
+      ],
+      "far": [
+        {
+          "pixels": 7,
+          "meanB": 0.1011207
+        },
+        {
+          "pixels": 14,
+          "meanB": 0.0996226
+        },
+        {
+          "pixels": 20,
+          "meanB": 0.09970207
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 6,
+          "meanB": 0
+        },
+        {
+          "pixels": 14,
+          "meanB": 0
+        },
+        {
+          "pixels": 20,
+          "meanB": 0
+        }
+      ]
+    }
+  },
+  {
+    "run": "fitting",
+    "tag": "day",
+    "mood": "day",
+    "view": "inlet",
+    "size": [
+      576,
+      324
+    ],
+    "samples": 8,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 38,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port"
+    ],
+    "sources": 15,
+    "sourceSet": "37ddfabfc774281e574ad81c4a1301c1c68784c1ad6b4d194175f713aade5e3e",
+    "receipt": "fb91470f97c303a52668a9f4f6d6b18153c184c20a7cbee506c1b31bca40b601",
+    "status": "assembly only"
+  },
+  {
+    "run": "fitting",
+    "tag": "night",
+    "mood": "night",
+    "view": "inlet",
+    "size": [
+      832,
+      468
+    ],
+    "samples": 24,
+    "seed": 1827,
+    "version": "5.2.6 LTS",
+    "device": "CUDA",
+    "azimuth": 46,
+    "parts": [
+      "air",
+      "sky",
+      "water",
+      "glass",
+      "signal",
+      "fluids",
+      "dust",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "frame"
+    ],
+    "sources": 16,
+    "sourceSet": "e17bd7fad4489b0298bad93b8912777e6a64a426046b62a7634293ed5572315a",
+    "receipt": "39b055fc485ab7d1a9fa55311ad376f41cd4b837054e6059c7299e9c1a5fcafc",
+    "weightedMeanAbsError": 3.706726e-9,
+    "relativeError": 7.424251e-8,
+    "peakAbsChannelError": 0.000009075811,
+    "meanY": {
+      "Natural": 0.02128427,
+      "Star": 0.004015753,
+      "Pilot": 0.001739951,
+      "Cabin": 0.003506038,
+      "Buoys": 0.01358927,
+      "Beam": 0.003913557,
+      "Near": 0.001326272,
+      "Far": 0.0005518993
+    },
+    "starBlue": {
+      "near": [
+        {
+          "pixels": 9,
+          "meanB": 0.1928537
+        },
+        {
+          "pixels": 15,
+          "meanB": 0.2018045
+        },
+        {
+          "pixels": 21,
+          "meanB": 0.1995919
+        }
+      ],
+      "far": [
+        {
+          "pixels": 8,
+          "meanB": 0.09736025
+        },
+        {
+          "pixels": 16,
+          "meanB": 0.1013072
+        },
+        {
+          "pixels": 23,
+          "meanB": 0.1003539
+        }
+      ],
+      "upperSky": [
+        {
+          "pixels": 9,
+          "meanB": 0
+        },
+        {
+          "pixels": 16,
+          "meanB": 4.335534e-9
+        },
+        {
+          "pixels": 21,
+          "meanB": 3.303264e-9
+        }
+      ]
+    }
+  }
+]

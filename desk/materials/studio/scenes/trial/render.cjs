@@ -36,7 +36,7 @@ function fingerprint(){
 function call(job){
   const python=process.env.NOCTURNE_PYTHON||(process.platform==='win32'?'python':'python3');
   const work=path.join(root,'.work');
-  const env={...process.env,PYTHONDONTWRITEBYTECODE:'1',PYTHONIOENCODING:'utf-8',
+  const env={...process.env,PYTHONDONTWRITEBYTECODE:'1',PYTHONIOENCODING:'utf-8',PYTHONHASHSEED:'0',
     PYTHONPATH:[root,path.join(work,'blender'),process.env.PYTHONPATH].filter(Boolean).join(path.delimiter),
     TEMP:base,TMP:base,BLENDER_USER_RESOURCES:path.join(work,'user')};
   if(!job.check)cycles.environment(env,job.backend);

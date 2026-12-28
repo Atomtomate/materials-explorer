@@ -1,0 +1,860 @@
+{
+  "night-front-light": {
+    "tag": "night-front-sleeve",
+    "host": "hatch-3/code",
+    "hostSources": {
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137"
+    },
+    "source": {
+      "host.py": "526177f6babcaf7ced370311901edbdbb2067a04a5693cc7a7767757d9c5bf62",
+      "candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "density.py": "7a8cdc501c531903c6e54a8f8818692260a525fcae0aed476672f325e10bd47d",
+      "depth_host.py": "fa761c7607e78b32564d61d1d010f7a0c336edbc80335ced6fd481b8d620dbbd",
+      "depth.py": "5fa88e99687b2aae4e4a7686e30170e3436f6808ada5bc1764ce850a8cea4fde"
+    },
+    "omitted": [
+      "air",
+      "sky",
+      "water",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "gardens"
+    ],
+    "workLamp": true,
+    "model": {
+      "name": "Arc cartridge",
+      "active": true,
+      "redAreaRadiance": {
+        "Oil": {
+          "old": 0.022025223,
+          "new": 0.02085489,
+          "gain": 1.1709977
+        },
+        "Aqua": {
+          "old": 0.011525724,
+          "new": 0.010913293,
+          "gain": 1.0302045
+        }
+      },
+      "scale": 0.001782764,
+      "oldTotal": 0.033550946,
+      "newTotal": 0.033550946,
+      "sleeve": {
+        "name": "Slotted sleeve",
+        "slots": 6,
+        "transmittance": 0.44999999,
+        "openFoot_mm": 9,
+        "roll_mm": 1.32
+      },
+      "readback": 0.033550946,
+      "emitters": [
+        "Fluids · Rule",
+        "Fluids · Pilot button",
+        "Fluids · Warning backing",
+        "Fluids · Oil arc",
+        "Fluids · Aqua arc"
+      ]
+    },
+    "version": "5.2.6 LTS",
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "samples": 24,
+    "seed": 1827,
+    "sky": {
+      "azimuth": 119,
+      "elevation": 29,
+      "energy": 1.75,
+      "angle": 1.56,
+      "colour": [
+        0.217,
+        0.376,
+        1
+      ],
+      "source": "T0 · Moon",
+      "direction": [
+        0.76495963,
+        -0.42402405,
+        0.48480961
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "mood": "night",
+    "view": "front",
+    "roi": {
+      "7": [
+        [
+          280.8196,
+          368.9424
+        ],
+        [
+          280.8375,
+          362.7142
+        ],
+        [
+          280.8553,
+          356.4864
+        ]
+      ],
+      "9": [
+        [
+          280.9089,
+          337.804
+        ],
+        [
+          280.9267,
+          331.5767
+        ],
+        [
+          280.9444,
+          325.35
+        ]
+      ],
+      "10": [
+        [
+          280.9534,
+          322.2366
+        ],
+        [
+          280.9713,
+          316.0099
+        ],
+        [
+          280.9891,
+          309.7837
+        ]
+      ],
+      "13": [
+        [
+          281.0872,
+          275.5421
+        ],
+        [
+          281.1051,
+          269.3172
+        ],
+        [
+          281.123,
+          263.0925
+        ]
+      ],
+      "15": [
+        [
+          281.1765,
+          244.4191
+        ],
+        [
+          281.1942,
+          238.1952
+        ],
+        [
+          281.2121,
+          231.9712
+        ]
+      ],
+      "16": [
+        [
+          281.2211,
+          228.8594
+        ],
+        [
+          281.2389,
+          222.636
+        ],
+        [
+          281.2566,
+          216.4126
+        ]
+      ],
+      "Oil": {
+        "centre": [
+          351.6714,
+          247.2318
+        ],
+        "near": [
+          351.6616,
+          250.8626
+        ],
+        "axis": [
+          351.7129,
+          231.7566
+        ],
+        "halfWidth": 48.112528
+      },
+      "Aqua": {
+        "centre": [
+          214.137,
+          348.1419
+        ],
+        "near": [
+          214.1276,
+          351.2271
+        ],
+        "axis": [
+          214.1846,
+          332.5384
+        ],
+        "halfWidth": 31.548827
+      },
+      "exterior": [
+        100.424,
+        217.052
+      ]
+    },
+    "origin": [
+      1191,
+      686
+    ],
+    "size": [
+      480,
+      608
+    ],
+    "eye": [
+      0,
+      -3.4000001,
+      1.64
+    ],
+    "lens": 32,
+    "rotation": [
+      1.5827959,
+      0,
+      0
+    ],
+    "gate": [
+      5120,
+      2880
+    ],
+    "wallIncludingQueue": 665.562,
+    "raw": "efa8c0518dd17c7ef372437ed817f135c4dae4dcd7f1d2f76a2d5d164addbc7a",
+    "png": "a948b35f71ae7dd95acdf95fbdba6d88ca072715aa81f1bd163c12afb63917d5",
+    "depth": {
+      "Oil": {
+        "headMedian": 52.078864,
+        "headSpread": 34.394865,
+        "bodyMedian": 44.881162,
+        "bodySpread": 18.364638,
+        "heelRange": 37.495513,
+        "heelPeakOverBody": 17.166278
+      },
+      "Aqua": {
+        "headMedian": 57.268081,
+        "headSpread": 27.563228,
+        "bodyMedian": 49.174181,
+        "bodySpread": 18.341789,
+        "heelRange": 39.781829,
+        "heelPeakOverBody": 15.095616
+      },
+      "pocket": {
+        "x": 372,
+        "y": 372,
+        "innerMean": 49.370033,
+        "innerSpread": 18.690797
+      }
+    },
+    "meter": {
+      "Oil": {
+        "dryY": 0.26154367,
+        "wetY": 0.17127883,
+        "rawContrast": 0.20854934,
+        "dE": 52.127756,
+        "dL": 12.039114,
+        "chromaPlane": 50.718465,
+        "colourFraction": 0.98611111,
+        "strongestEdge_mm": -2.5,
+        "edgeDelta": 58.004127,
+        "distinct": true
+      },
+      "Aqua": {
+        "dryY": 0.3267067,
+        "wetY": 0.1861342,
+        "rawContrast": 0.27410549,
+        "dE": 40.079762,
+        "dL": 13.262654,
+        "chromaPlane": 37.82181,
+        "colourFraction": 1,
+        "strongestEdge_mm": 2,
+        "edgeDelta": 40.445569,
+        "distinct": true
+      },
+      "exteriorY": 0.0060052485,
+      "detail": {
+        "passed": 6,
+        "C": 0.99586621,
+        "dL": 62.768202,
+        "ticks": {
+          "7": {
+            "C": 0.99546895,
+            "dL": 62.518041,
+            "distinct": true
+          },
+          "9": {
+            "C": 0.99538861,
+            "dL": 62.367359,
+            "distinct": true
+          },
+          "10": {
+            "C": 0.99619088,
+            "dL": 62.848528,
+            "distinct": true
+          },
+          "13": {
+            "C": 0.9965486,
+            "dL": 62.89989,
+            "distinct": true
+          },
+          "15": {
+            "C": 0.99706898,
+            "dL": 63.407908,
+            "distinct": true
+          },
+          "16": {
+            "C": 0.99453122,
+            "dL": 62.567485,
+            "distinct": true
+          }
+        }
+      },
+      "gate1600": {
+        "passed": 6,
+        "C": 0.63418251,
+        "dL": 32.959446,
+        "ticks": {
+          "7": {
+            "C": 0.40090086,
+            "dL": 19.547167,
+            "distinct": true
+          },
+          "9": {
+            "C": 0.68150599,
+            "dL": 33.773811,
+            "distinct": true
+          },
+          "10": {
+            "C": 0.97494241,
+            "dL": 59.7884,
+            "distinct": true
+          },
+          "13": {
+            "C": 0.61069039,
+            "dL": 29.93538,
+            "distinct": true
+          },
+          "15": {
+            "C": 0.54747449,
+            "dL": 25.878103,
+            "distinct": true
+          },
+          "16": {
+            "C": 0.58958094,
+            "dL": 28.833814,
+            "distinct": true
+          }
+        }
+      },
+      "gate1024": {
+        "passed": 6,
+        "C": 0.44627924,
+        "dL": 21.577009,
+        "ticks": {
+          "7": {
+            "C": 0.40367672,
+            "dL": 19.157141,
+            "distinct": true
+          },
+          "9": {
+            "C": 0.53956171,
+            "dL": 26.246468,
+            "distinct": true
+          },
+          "10": {
+            "C": 0.71353919,
+            "dL": 35.456978,
+            "distinct": true
+          },
+          "13": {
+            "C": 0.27638211,
+            "dL": 13.69037,
+            "distinct": true
+          },
+          "15": {
+            "C": 0.31609831,
+            "dL": 14.381501,
+            "distinct": true
+          },
+          "16": {
+            "C": 0.42841737,
+            "dL": 20.529598,
+            "distinct": true
+          }
+        }
+      }
+    },
+    "plate": "9f91fe4bbf77a7de107870c09500ecbefc6e8e003eca03e86111eee1328d3b4c",
+    "arcDepth": {
+      "Oil": {
+        "headMedian": 71.69387,
+        "headSpread": 19.687545,
+        "bodyMedian": 62.083159,
+        "bodySpread": 10.560467,
+        "heelRange": 40.371636,
+        "heelPeakOverBody": 1.2197865
+      },
+      "Aqua": {
+        "headMedian": 74.619415,
+        "headSpread": 14.11713,
+        "bodyMedian": 67.408204,
+        "bodySpread": 5.7945357,
+        "heelRange": 35.179772,
+        "heelPeakOverBody": 1.125127
+      },
+      "pocket": {
+        "x": 372,
+        "y": 372,
+        "innerMean": 64.911097,
+        "innerSpread": 13.706281
+      }
+    },
+    "arcReference": "night-front-arc"
+  },
+  "night-left-light": {
+    "tag": "night-left-sleeve",
+    "host": "hatch-3/code",
+    "hostSources": {
+      "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+      "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+      "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+      "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+      "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+      "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+      "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+      "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+      "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+      "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137"
+    },
+    "source": {
+      "host.py": "526177f6babcaf7ced370311901edbdbb2067a04a5693cc7a7767757d9c5bf62",
+      "candidate.py": "81e763eb085dd29afe721810a00dc6cdfda3c1a6ea097dedd7bc8e1fcf72b3b0",
+      "density.py": "7a8cdc501c531903c6e54a8f8818692260a525fcae0aed476672f325e10bd47d",
+      "depth_host.py": "fa761c7607e78b32564d61d1d010f7a0c336edbc80335ced6fd481b8d620dbbd",
+      "depth.py": "5fa88e99687b2aae4e4a7686e30170e3436f6808ada5bc1764ce850a8cea4fde"
+    },
+    "omitted": [
+      "air",
+      "sky",
+      "water",
+      "city",
+      "ferry",
+      "cascade",
+      "port",
+      "gardens"
+    ],
+    "workLamp": true,
+    "model": {
+      "name": "Arc cartridge",
+      "active": true,
+      "redAreaRadiance": {
+        "Oil": {
+          "old": 0.022025223,
+          "new": 0.02085489,
+          "gain": 1.1709977
+        },
+        "Aqua": {
+          "old": 0.011525724,
+          "new": 0.010913293,
+          "gain": 1.0302045
+        }
+      },
+      "scale": 0.001782764,
+      "oldTotal": 0.033550946,
+      "newTotal": 0.033550946,
+      "sleeve": {
+        "name": "Slotted sleeve",
+        "slots": 6,
+        "transmittance": 0.44999999,
+        "openFoot_mm": 9,
+        "roll_mm": 1.32
+      },
+      "readback": 0.033550946,
+      "emitters": [
+        "Fluids · Rule",
+        "Fluids · Pilot button",
+        "Fluids · Warning backing",
+        "Fluids · Oil arc",
+        "Fluids · Aqua arc"
+      ]
+    },
+    "version": "5.2.6 LTS",
+    "device": {
+      "backend": "CUDA",
+      "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+    },
+    "samples": 24,
+    "seed": 1827,
+    "sky": {
+      "azimuth": 119,
+      "elevation": 29,
+      "energy": 1.75,
+      "angle": 1.56,
+      "colour": [
+        0.217,
+        0.376,
+        1
+      ],
+      "source": "T0 · Moon",
+      "direction": [
+        0.76495963,
+        -0.42402405,
+        0.48480961
+      ],
+      "environment": "Analytic world, RGB"
+    },
+    "mood": "night",
+    "view": "left",
+    "roi": {
+      "7": [
+        [
+          285.1117,
+          365.7681
+        ],
+        [
+          285.1169,
+          359.7891
+        ],
+        [
+          285.1218,
+          353.809
+        ]
+      ],
+      "9": [
+        [
+          285.1367,
+          335.8606
+        ],
+        [
+          285.1419,
+          329.875
+        ],
+        [
+          285.1468,
+          323.8883
+        ]
+      ],
+      "10": [
+        [
+          285.1492,
+          320.8943
+        ],
+        [
+          285.1544,
+          314.9054
+        ],
+        [
+          285.1593,
+          308.9154
+        ]
+      ],
+      "13": [
+        [
+          285.1871,
+          275.9456
+        ],
+        [
+          285.192,
+          269.9468
+        ],
+        [
+          285.1971,
+          263.9468
+        ]
+      ],
+      "15": [
+        [
+          285.2121,
+          245.9381
+        ],
+        [
+          285.2173,
+          239.9327
+        ],
+        [
+          285.2222,
+          233.9258
+        ]
+      ],
+      "16": [
+        [
+          285.2246,
+          230.922
+        ],
+        [
+          285.2298,
+          224.9132
+        ],
+        [
+          285.2347,
+          218.903
+        ]
+      ],
+      "Oil": {
+        "centre": [
+          340.3848,
+          247.7562
+        ],
+        "near": [
+          340.3784,
+          251.222
+        ],
+        "axis": [
+          340.4126,
+          232.8639
+        ],
+        "halfWidth": 47.7474
+      },
+      "Aqua": {
+        "centre": [
+          226.8301,
+          347.0225
+        ],
+        "near": [
+          226.8309,
+          350.0097
+        ],
+        "axis": [
+          226.8265,
+          331.985
+        ],
+        "halfWidth": 31.706218
+      },
+      "exterior": [
+        96.805,
+        222.3228
+      ]
+    },
+    "origin": [
+      2320,
+      1136
+    ],
+    "size": [
+      480,
+      608
+    ],
+    "eye": [
+      -1.393229,
+      -3.4056075,
+      1.64
+    ],
+    "lens": 32,
+    "rotation": [
+      1.486559,
+      -8.643771e-9,
+      -0.22197971
+    ],
+    "gate": [
+      5120,
+      2880
+    ],
+    "wallIncludingQueue": 406.915,
+    "raw": "f6e9fcbbd0a059d08d3b14b8bf0cc7ef40471d54281e69ea746665ec8b24d8c2",
+    "png": "63b82f10a032492e37671d2e38a67179f61ff352ef9fc9ed7e7758a5dd2948fc",
+    "depth": {
+      "Oil": {
+        "headMedian": 43.879536,
+        "headSpread": 60.5251,
+        "bodyMedian": 29.165379,
+        "bodySpread": 26.411452,
+        "heelRange": 34.897458,
+        "heelPeakOverBody": 19.428039
+      },
+      "Aqua": {
+        "headMedian": 50.086869,
+        "headSpread": 58.021522,
+        "bodyMedian": 41.619926,
+        "bodySpread": 19.719601,
+        "heelRange": 35.175503,
+        "heelPeakOverBody": 11.286999
+      },
+      "pocket": {
+        "x": 361,
+        "y": 367,
+        "innerMean": 34.703406,
+        "innerSpread": 45.063962
+      }
+    },
+    "meter": {
+      "Oil": {
+        "dryY": 0.18771705,
+        "wetY": 0.089358435,
+        "rawContrast": 0.35498851,
+        "dE": 44.012698,
+        "dL": 17.013903,
+        "chromaPlane": 40.591189,
+        "colourFraction": 0.98611111,
+        "strongestEdge_mm": -2.5,
+        "edgeDelta": 45.358847,
+        "distinct": true
+      },
+      "Aqua": {
+        "dryY": 0.24711037,
+        "wetY": 0.11496473,
+        "rawContrast": 0.36496747,
+        "dE": 38.785527,
+        "dL": 16.579766,
+        "chromaPlane": 35.063207,
+        "colourFraction": 1,
+        "strongestEdge_mm": 2,
+        "edgeDelta": 37.064467,
+        "distinct": true
+      },
+      "exteriorY": 0.0064856392,
+      "detail": {
+        "passed": 6,
+        "C": 0.99433612,
+        "dL": 63.048816,
+        "ticks": {
+          "7": {
+            "C": 0.99256463,
+            "dL": 62.23796,
+            "distinct": true
+          },
+          "9": {
+            "C": 0.99544907,
+            "dL": 63.099966,
+            "distinct": true
+          },
+          "10": {
+            "C": 0.99581247,
+            "dL": 62.964094,
+            "distinct": true
+          },
+          "13": {
+            "C": 0.99380341,
+            "dL": 62.812877,
+            "distinct": true
+          },
+          "15": {
+            "C": 0.99606891,
+            "dL": 64.538988,
+            "distinct": true
+          },
+          "16": {
+            "C": 0.99231824,
+            "dL": 62.63901,
+            "distinct": true
+          }
+        }
+      },
+      "gate1600": {
+        "passed": 6,
+        "C": 0.65725045,
+        "dL": 33.371756,
+        "ticks": {
+          "7": {
+            "C": 0.73169633,
+            "dL": 36.694455,
+            "distinct": true
+          },
+          "9": {
+            "C": 0.43320238,
+            "dL": 21.126978,
+            "distinct": true
+          },
+          "10": {
+            "C": 0.87735835,
+            "dL": 47.580844,
+            "distinct": true
+          },
+          "13": {
+            "C": 0.73890311,
+            "dL": 37.326448,
+            "distinct": true
+          },
+          "15": {
+            "C": 0.51284551,
+            "dL": 25.334041,
+            "distinct": true
+          },
+          "16": {
+            "C": 0.649497,
+            "dL": 32.167771,
+            "distinct": true
+          }
+        }
+      },
+      "gate1024": {
+        "passed": 0,
+        "C": 0.19319936,
+        "dL": 9.5593822,
+        "ticks": {
+          "7": {
+            "C": 0.1035175,
+            "dL": 5.1985462,
+            "distinct": false
+          },
+          "9": {
+            "C": 0.18620866,
+            "dL": 9.4447124,
+            "distinct": false
+          },
+          "10": {
+            "C": 0.21332301,
+            "dL": 10.693731,
+            "distinct": false
+          },
+          "13": {
+            "C": 0.21142889,
+            "dL": 10.388863,
+            "distinct": false
+          },
+          "15": {
+            "C": 0.23388261,
+            "dL": 11.355187,
+            "distinct": false
+          },
+          "16": {
+            "C": 0.21083549,
+            "dL": 10.275254,
+            "distinct": false
+          }
+        }
+      }
+    },
+    "plate": "e2b0f2ebdb190c991a886f2f7f03745a087d0d0b4dfe9abfaafc45b797116d63",
+    "arcDepth": {
+      "Oil": {
+        "headMedian": 66.844734,
+        "headSpread": 73.53982,
+        "bodyMedian": 48.709446,
+        "bodySpread": 17.889908,
+        "heelRange": 30.308056,
+        "heelPeakOverBody": 0.31809626
+      },
+      "Aqua": {
+        "headMedian": 69.746683,
+        "headSpread": 61.684561,
+        "bodyMedian": 56.197494,
+        "bodySpread": 16.425561,
+        "heelRange": 40.742656,
+        "heelPeakOverBody": 0.36837364
+      },
+      "pocket": {
+        "x": 361,
+        "y": 367,
+        "innerMean": 48.498582,
+        "innerSpread": 55.36282
+      }
+    },
+    "arcReference": "night-left-arc"
+  }
+}

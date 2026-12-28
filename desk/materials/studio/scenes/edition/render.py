@@ -16,13 +16,22 @@ TARGETS = {
     "reading-lamp": ("reading", "lamp"),
     "atlas": ("reading", "atlas"),
 }
+EDITION = {
+    "star-glass": "scenes.studies.star_glass.examples.vitreous.study",
+    "reading-lamp": "scenes.studies.reading_lamp.examples.fitting.study",
+    "atlas": "scenes.studies.atlas.study",
+}
 
 
 @contextmanager
-def replacements(only, trial, load=import_module):
+def replacements(only, trial, load=import_module, *, edition=None):
     """Call each selected module's default exactly once during trial.prepare."""
     if only != [name for name in TARGETS if name in only]:
         raise ValueError("Invalid or repeated study names")
+    # Inspection requests the whole edition. Shared subsets (e.g. Atelier)
+    # retain the first studies. The edition worker opts in for every subset.
+    if edition is None:
+        edition = only == list(TARGETS)
     settings, invoked = {}, []
     with ExitStack() as stack:
         def replacement(name, module):
@@ -35,7 +44,7 @@ def replacements(only, trial, load=import_module):
 
         for name in only:
             owner, function = TARGETS[name]
-            module = load("scenes.studies." + name.replace("-", "_") + ".study")
+            module = load(EDITION[name] if edition else "scenes.studies." + name.replace("-", "_") + ".study")
             # Copy the defaults now, before any builder can mutate its input.
             config = module.DEFAULTS
             if (not isinstance(config, dict) or not config or
@@ -61,7 +70,7 @@ def run(job):
         import PIL
         libraries["Pillow"] = PIL.__version__
     # Keep bpy and all substitutions in this single disposable process.
-    with replacements(job["only"], build) as defaults:
+    with replacements(job["only"], build, edition=True) as defaults:
         scene, materials = build.prepare(job)
     scene.render.threads = job["threads"]
     if not job["check"]:

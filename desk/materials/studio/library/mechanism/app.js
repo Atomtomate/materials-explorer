@@ -20,25 +20,42 @@
     $('error').hidden=!e;
   }
   function load(){
+    let incoming;
+    shown=drag=null;
+    canvas.classList.remove('dragging');
+    delete canvas.dataset.ready;
     try{
-      initial=location.hash?I.fromHash(location.hash):I.create();
-      error(null);
+      incoming=location.hash?I.fromHash(location.hash):I.create();
     }catch(e){
+      initial=spec=null;
+      stopSweep();
       error(new Error('The design link is invalid. '+e.message+' Open the instrument editor to choose a design.'));
       document.querySelector('.workbench').hidden=true;
       $('export').disabled=true;
+      $('saved').textContent='';
+      $('compare').href='../comparison.html';
       all('.back').forEach(el=>el.href='../index.html');
       return;
     }
+    // Keep the entry design through reload without adding it to shared URLs.
+    initial=incoming;
+    const saved=history.state;
+    if(saved?.mechanismHash===location.hash){
+      try{initial=I.canonical(saved.initial)}
+      catch{/* A stale history record must not invalidate a good link. */}
+    }
     document.querySelector('.workbench').hidden=false;
-    reset();
+    reset(incoming);
   }
-  function reset(){
+  function reset(next=initial){
+    if(!next)return;
     stopSweep();
-    spec=initial;
+    error(null);
+    spec=next;
     explode=0;
     chosen=null;
     wantClip=true;
+    $('number').value=spec.values[reading];
     $('explode').value=0;
     $('distance').textContent='0%';
     selectView('angle');
@@ -79,7 +96,8 @@
   function sync(){
     if(currentLevel()!==5&&view==='gears')selectView('angle');
     const link=I.link(spec);
-    if(location.hash!==link.slice(link.indexOf('#')))history.replaceState(null,'',link.slice(link.indexOf('#')));
+    const mechanismHash=link.slice(link.indexOf('#'));
+    if(location.hash!==mechanismHash)history.replaceState({mechanismHash,initial},'',mechanismHash);
     for(const a of all('.back'))a.href='../'+link;
     $('compare').href='../comparison.html#'+new URLSearchParams({
       host:spec.values['scene.host'],case:I.matrixId(spec),returnSpec:JSON.stringify(spec)
@@ -93,7 +111,7 @@
     request();
   }
   function change(key,n){
-    if(locked(key)||!Number.isFinite(n))return;
+    if(!spec||locked(key)||!Number.isFinite(n))return;
     stopSweep();
     try{
       if(spec.values[key]!==n){
@@ -108,7 +126,7 @@
   function updateReading(s){
     const value=s.values[reading],m=s.mechanism,angle=m.pointerClockwiseDeg;
     $('reading').value=value;
-    $('number').value=value;
+    if(document.activeElement!==$('number'))$('number').value=value;
     canvas.setAttribute('aria-valuenow',value);
     const description=angle===0?'Upright':Number(Math.abs(angle).toFixed(1))+'° '+(angle>0?'right':'left');
     $('angle').textContent=description+' of centre';
@@ -284,6 +302,7 @@
     e.preventDefault();
   });
   function save(){
+    if(!spec)return;
     stopSweep();
     try{
       const animated=$('animation').checked&&!locked(reading);
@@ -315,8 +334,17 @@
   for(const el of all('[data-reading]'))el.onclick=()=>read(Number(el.dataset.reading));
   for(const el of all('[data-explode]'))el.onclick=()=>separate(el.dataset.explode);
   $('reading').oninput=e=>read(e.target.valueAsNumber);
-  $('number').onfocus=()=>{stopSweep();$('number').select()};
-  $('number').onchange=e=>Number.isFinite(e.target.valueAsNumber)?read(e.target.valueAsNumber):request();
+  $('number').onfocus=e=>{stopSweep();e.target.value=spec.values[reading];e.target.select()};
+  $('number').onchange=e=>{
+    const field=e.target;
+    if(!spec)return;
+    if(!field.validity.valid||!Number.isInteger(field.valueAsNumber)){
+      field.value=spec.values[reading];
+      error(new Error('Enter '+field.min+' to '+field.max+' in steps of '+field.step+'.'));
+      return;
+    }
+    change(reading,field.valueAsNumber);
+  };
   $('number').onkeydown=e=>{if(e.key==='Enter'||e.key==='Escape'){if(e.key==='Escape')e.target.value=spec.values[reading];e.target.blur()}};
   $('explode').oninput=e=>separate(e.target.value);
   $('fit').onclick=()=>{zoom=1;if(view==='gears')selectView('angle');request()};
@@ -324,7 +352,7 @@
   $('larger').onclick=()=>zoomBy(1.22);
   $('clear').onclick=()=>{chosen=null;request()};
   $('sweep').onclick=runSweep;
-  $('reset').onclick=reset;
+  $('reset').onclick=()=>reset();
   $('animation').onchange=e=>{wantClip=e.target.checked;$('saved').textContent=''};
   $('export').onclick=save;
   canvas.addEventListener('webglcontextlost',e=>{

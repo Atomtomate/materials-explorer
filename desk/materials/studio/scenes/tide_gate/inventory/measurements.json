@@ -1,0 +1,527 @@
+{
+  "mood": "dawn",
+  "version": "5.2.6 LTS",
+  "originalObjects": 230,
+  "originalFaces": 684770,
+  "addedFaces": 69675,
+  "carriers": {
+    "pivots": {
+      "object": "T0 · Polar mounts",
+      "originalFaces": 16318,
+      "faces": 20958,
+      "vertices": 23446
+    },
+    "meridians": {
+      "object": "T0 · Meridians",
+      "originalFaces": 14268,
+      "faces": 16436,
+      "vertices": 17294
+    },
+    "valve": {
+      "object": "T0 · Hydraulic lines",
+      "originalFaces": 5598,
+      "faces": 18232,
+      "vertices": 20322
+    },
+    "staff": {
+      "object": "T0 · Tide staff",
+      "originalFaces": 1586,
+      "faces": 14905,
+      "vertices": 17002
+    },
+    "buoys": {
+      "object": "T0 · Mooring lights",
+      "originalFaces": 5154,
+      "faces": 21064,
+      "vertices": 22366
+    },
+    "stand": {
+      "object": "T0 · Enamel stand",
+      "originalFaces": 11176,
+      "faces": 14204,
+      "vertices": 15862
+    },
+    "cleat": {
+      "object": "T0 · Fenders",
+      "originalFaces": 864,
+      "faces": 12016,
+      "vertices": 13454
+    },
+    "reader": {
+      "object": "T0 · Oil reader",
+      "originalFaces": 4302,
+      "faces": 11126,
+      "vertices": 11786
+    }
+  },
+  "beforeAndAfter": {
+    "sun": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "open": 31,
+      "blockers": {
+        "clear": 31
+      }
+    },
+    "targets": {
+      "Near": {
+        "u": 0.74243,
+        "v": 0.408273,
+        "blocker": null,
+        "closest_m": 130.5839
+      },
+      "Far": {
+        "u": 0.807842,
+        "v": 0.440067,
+        "blocker": null,
+        "closest_m": 208.4082
+      },
+      "Beam": {
+        "u": 0.699443,
+        "v": 0.372688,
+        "blocker": null,
+        "closest_m": 67.3458
+      },
+      "Buoy1": {
+        "u": 0.916491,
+        "v": 0.564993,
+        "blocker": null,
+        "closest_m": 17.0831
+      },
+      "Buoy2": {
+        "u": 0.860106,
+        "v": 0.539274,
+        "blocker": null,
+        "closest_m": 38.2577
+      },
+      "Buoy3": {
+        "u": 0.830425,
+        "v": 0.531081,
+        "blocker": null,
+        "closest_m": 63.6417
+      },
+      "Hatch": {
+        "u": 0.222686,
+        "v": 0.876715,
+        "blocker": null,
+        "closest_m": 2.8829
+      },
+      "Pilot": {
+        "u": 0.255912,
+        "v": 0.649781,
+        "blocker": null,
+        "closest_m": 2.9942
+      },
+      "Star": {
+        "u": 0.223842,
+        "v": 0.326077,
+        "blocker": null,
+        "closest_m": 2.9033
+      },
+      "Staff": {
+        "u": 0.755392,
+        "v": 0.533956,
+        "blocker": null,
+        "closest_m": 7.6018
+      }
+    }
+  },
+  "observed": {
+    "overlaps": {
+      "Polar mounts": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Meridians": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Hydraulic lines": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Enamel stand": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Oil reader": {
+        "glass": 0,
+        "dew": 0
+      }
+    },
+    "staffSeatMm": -350.0,
+    "staffGapMm": 3e-05,
+    "valve": {
+      "original": {
+        "boreMm": -1.0,
+        "slotMm": -1.8
+      },
+      "study": {
+        "boreMm": 26.0,
+        "slotMm": 3.85
+      }
+    },
+    "buoyOptics": {
+      "T0 · Buoy mantle": {
+        "faces": 384,
+        "sha256": "ff445d127eeb26e57c646ab061ce92c4426e3f74bd4603ff343f813cfab2bb09"
+      },
+      "T0 · Flint lantern": {
+        "faces": 768,
+        "sha256": "dc53bd6776b0b6baaf708713fd46c53148db128b2f35d031f02f5ee873e14c2a"
+      }
+    },
+    "chart": {
+      "original": {
+        "studs": [
+          [
+            -242.0,
+            1300.0,
+            1.899,
+            18.363
+          ],
+          [
+            -172.0,
+            1328.0,
+            1.671,
+            6.729
+          ],
+          [
+            -159.0,
+            1350.0,
+            4.571,
+            10.414
+          ],
+          [
+            -143.0,
+            1396.0,
+            -1.884,
+            12.884
+          ],
+          [
+            -110.0,
+            1413.0,
+            0.56,
+            7.691
+          ],
+          [
+            -108.0,
+            1414.0,
+            0.591,
+            7.702
+          ],
+          [
+            -88.0,
+            1370.0,
+            -0.249,
+            8.649
+          ],
+          [
+            -82.0,
+            1439.0,
+            0.883,
+            7.315
+          ],
+          [
+            -67.0,
+            1405.0,
+            3.623,
+            9.23
+          ],
+          [
+            -37.0,
+            1463.0,
+            -1.33,
+            9.118
+          ]
+        ],
+        "otherElements": [
+          [
+            -7.501,
+            18.362
+          ],
+          [
+            -5.254,
+            14.267
+          ],
+          [
+            -0.237,
+            30.485
+          ],
+          [
+            2.351,
+            5.8
+          ],
+          [
+            2.367,
+            7.595
+          ],
+          [
+            2.537,
+            7.281
+          ],
+          [
+            2.55,
+            7.283
+          ],
+          [
+            2.583,
+            5.55
+          ],
+          [
+            3.03,
+            11.72
+          ],
+          [
+            3.135,
+            7.734
+          ],
+          [
+            3.135,
+            8.705
+          ],
+          [
+            3.135,
+            8.836
+          ],
+          [
+            6.2,
+            10.0
+          ]
+        ],
+        "wires": {
+          "sections": 0
+        },
+        "looseStuds": 7,
+        "embeddedStuds": 0,
+        "looseRelief": 10
+      },
+      "study": {
+        "studs": [
+          [
+            -243.4,
+            1301.4,
+            -0.403,
+            9.479
+          ],
+          [
+            -172.0,
+            1328.0,
+            -2.0,
+            3.7
+          ],
+          [
+            -159.2,
+            1350.4,
+            -3.172,
+            4.549
+          ],
+          [
+            -143.4,
+            1396.5,
+            -3.284,
+            6.075
+          ],
+          [
+            -110.9,
+            1414.3,
+            -0.315,
+            6.872
+          ],
+          [
+            -88.0,
+            1370.0,
+            -0.2,
+            4.7
+          ],
+          [
+            -82.8,
+            1440.0,
+            -0.532,
+            5.765
+          ],
+          [
+            -67.1,
+            1405.1,
+            -2.279,
+            3.965
+          ],
+          [
+            -37.1,
+            1463.4,
+            -2.337,
+            4.218
+          ]
+        ],
+        "otherElements": [
+          [
+            -2.864,
+            5.994
+          ],
+          [
+            -2.443,
+            5.008
+          ],
+          [
+            -2.443,
+            8.263
+          ],
+          [
+            -2.0,
+            4.1
+          ],
+          [
+            -1.787,
+            3.731
+          ],
+          [
+            -1.363,
+            2.738
+          ]
+        ],
+        "wires": {
+          "sections": 196,
+          "leastExposedMm": 1.802,
+          "leastEmbeddedMm": 0.882,
+          "loose": 0,
+          "buried": 0
+        },
+        "looseStuds": 0,
+        "embeddedStuds": 0,
+        "looseRelief": 0
+      }
+    },
+    "cleat": {
+      "circleRadiusMm": 64.0,
+      "heightMm": 874.0,
+      "stations": 128,
+      "radiusMm": 26,
+      "originalMarginMm": -22.872,
+      "studyMarginMm": 8.0,
+      "gasketCompressionMm": [
+        0.707,
+        0.595,
+        0.707,
+        0.595
+      ],
+      "ropeCrossings": 0
+    },
+    "workLamp": {
+      "opal": {
+        "faces": 1152,
+        "sha256": "28d0478e3a716572e2774fcaa7a269de136108e54ac8b3a78a1ac44cc4e34138"
+      },
+      "circuit": "Pilot",
+      "strength": 13.7,
+      "original": {
+        "directions": {
+          "camera": {
+            "visible": 3418,
+            "samples": 4355,
+            "percent": 78.48
+          },
+          "valve": {
+            "visible": 3820,
+            "samples": 4501,
+            "percent": 84.87
+          },
+          "gauge": {
+            "visible": 3537,
+            "samples": 4414,
+            "percent": 80.13
+          }
+        },
+        "surfaceCrossings": 288
+      },
+      "study": {
+        "directions": {
+          "camera": {
+            "visible": 3448,
+            "samples": 4355,
+            "percent": 79.17
+          },
+          "valve": {
+            "visible": 3789,
+            "samples": 4501,
+            "percent": 84.18
+          },
+          "gauge": {
+            "visible": 3548,
+            "samples": 4414,
+            "percent": 80.38
+          }
+        },
+        "surfaceCrossings": 0,
+        "seatRangeMm": [
+          0.0999,
+          0.1
+        ]
+      }
+    }
+  },
+  "source": {
+    "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+    "bench/paths.py": "996cbcc10ceeb14b903b8c11614466c6ff0cf49ad5010fe870332d30dbf8cf29",
+    "cascade.py": "c92c57bc6bd1f4c8c71b1ebef7fcb5e1e1e887a4037b0c1e3a8a296966719024",
+    "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+    "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+    "expose.py": "a2381fe242fbbe6056625de9dd15b22e6454cea6e6a79ca537974ef5b991d970",
+    "ferry.py": "3aa2f716841b876dd3eac1884e0ec943e679283d02fc05ee15465022e26d80b6",
+    "fitting.py": "d460b674149c0087dd39ac7c46016593c47d4d4b25eb56297ede3b5786397c9d",
+    "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "gardens.py": "525686c464002ddff91a84409ad29d8cfd6fe8277f40b07c290b18ca0267b092",
+    "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+    "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+    "inventory/contacts.py": "39ab1cc28551733264330f758c5340862717d216cf44467dfd95e3735bb49db0",
+    "inventory/lamp_test.py": "8b66b86093c1c16541d1ff66146904b56167b5e14537e29099f568d1d03922cd",
+    "inventory/landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+    "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+    "inventory/module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+    "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+    "inventory/reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+    "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+    "inventory/survey.py": "c306b4920de807369a11ce29081705feb08a33a0759ff660088b44d7fbebe981",
+    "inventory/valve.py": "8c3433a4bf2f6de718a12eec91fa0c94a75c5ccff11fd6d2a2b2cd99a3be0298",
+    "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+    "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+    "port.py": "610a39ee9f679729af4811b049a0325b44d81bfefdbf0ad58a638ffb792d866d",
+    "quay.py": "0086af29a3928698ea9d0559e4c65883314220a4ad76cfe8a381be9d1ca1a576",
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+    "vault.py": "1fe11ab36f301b474c9fe44c7e59ce98c633dda0e1f11399f9d1f490cb42d9a4",
+    "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+  },
+  "study": {
+    "armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+    "buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+    "check.py": "5cada53fb7d653cdd877438886f7ec9dbad9cc872bfbef43fac41ca4505aa08b",
+    "contacts.py": "39ab1cc28551733264330f758c5340862717d216cf44467dfd95e3735bb49db0",
+    "joint_register.py": "4d77221daf618f91a2d344aa969598930d4408ce2b7df02931361639d0924d72",
+    "lamp_test.py": "8b66b86093c1c16541d1ff66146904b56167b5e14537e29099f568d1d03922cd",
+    "landing.py": "306fe519e647d19f8fa2d14add74e0a0e1f9ae6d0e5f72e8b23216a498167e53",
+    "metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+    "model.py": "2d361081c8f6e1c990dce73503307ac64ad555290289e218252e7e8df32c092b",
+    "module.py": "57eb19ac3b63948effb94297d7d4decf0362141bd01e2e51193ed01e6da624aa",
+    "pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+    "proof.py": "3cce27a1e69cd62340231168d73781fcd9c2ba963561347a3d7f838c905e5949",
+    "reader.py": "8eccd0ac3fde0e8d3bfff7312470dd15275b75f7d1d80d7c4f20b95691174592",
+    "register.py": "e5bf3f6c449d37ba5f6f1078ced0935703cf230e7551739cfb0ed393467a1f82",
+    "sections.py": "0470aca9742e02a2195b910be3be57027e6d9c0633a946b249346e198be08b40",
+    "staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+    "survey.py": "c306b4920de807369a11ce29081705feb08a33a0759ff660088b44d7fbebe981",
+    "trial.py": "604f1ccd3668e1d603df42f90141f8dcc1a0d00ab4bf13b747f3c3bee23cb961",
+    "valve.py": "8c3433a4bf2f6de718a12eec91fa0c94a75c5ccff11fd6d2a2b2cd99a3be0298"
+  },
+  "copy": {
+    "verified": true,
+    "mood": "dawn",
+    "objects": 230,
+    "carriers": 8,
+    "externalImages": 0,
+    "linkedLibraries": 0,
+    "savedBytes": 23725072,
+    "sha256": "9ba8b581219ac8d19a540018f5c046d52aca11bdce4d076c8bb05072d4012990"
+  }
+}

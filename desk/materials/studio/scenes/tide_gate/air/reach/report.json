@@ -1,0 +1,89 @@
+{
+  "id": "air",
+  "ready": true,
+  "status": "testing",
+  "title": "A clear ferry lane through low wall wisps",
+  "control": "The frozen hatch-3 field has seven passive banks. Open removes T1. Wind B is the equal-quantity control for the two curls in wall D.",
+  "field": "Use air.drift.build(scene, 'field') once in the empty T1 slot at each hour. F keeps D's shortened left crest and redistributes only the outer side of the right roll. Its control restores D. See TRANSFER.md for the two lit D/F pairs and SHORE.md for daylight.",
+  "held": "Frozen joint/hatch-3/code with the 32 mm camera, hull, three striped buoys, gate, lighthouses and water. Same air across moods. Day leaves all eight local circuits off. At dawn and night the lamp pairs change only Beam. The B–D pair holds total extinction in each moved bank and all metered stripe-centre transmissions.",
+  "result": "D increases hull contrast from 0.820 to 0.897 by day, 0.658 to 0.932 at dawn and 0.853 to 0.930 at night. The left daylight streak shortens from 128 to 32 px. Switching on the real gate spot and mantle increases scene-linear Y on 57 water pixels by 0.0169 at dawn and 0.0161 at night. On 60 pixels per far band across two seeds, original to D contrast goes 0.434 to 0.467 by day, 0.101 to 0.270 at dawn and 0.553 to 0.291 at night. D recovers 0.608 with Beam off. F settles the daylight tail and costs 0.052 stops of night contrast on the amber marker’s right flank. The blue shaft holds at 0.15724 Y from Beam.",
+  "limits": "At 22.5° the near strand sees just 12 of 997 solar samples. The separate model-5 fit has a different arch. The night rock edge loses Wind B’s extra contrast. The one-row far-stripe estimate is sensitive to filtering and sampling.",
+  "next": "Complete the two-seed far-marker and angular controls. Recheck the chosen fitted arch, low strand, dry chamber and water receiver together. See TRANSFER.md for the sensitivity to lower solar bearings.",
+  "plates": [
+    {
+      "label": "Day · without T1",
+      "file": "plates/day-open-inlet-off-1827.webp"
+    },
+    {
+      "label": "Day · original",
+      "file": "plates/day-original-inlet-off-1827.webp"
+    },
+    {
+      "label": "Day · Wind B",
+      "file": "plates/day-wind-inlet-off-1827.webp"
+    },
+    {
+      "label": "Day · wall D",
+      "file": "plates/day-wall-inlet-off-1827.webp"
+    },
+    {
+      "label": "Dawn · without T1",
+      "file": "plates/dawn-open-inlet-on-1827.webp"
+    },
+    {
+      "label": "Dawn · original",
+      "file": "plates/dawn-original-inlet-on-1827.webp"
+    },
+    {
+      "label": "Dawn · wall D, gate lamp off",
+      "file": "plates/dawn-wall-inlet-off-1827.webp"
+    },
+    {
+      "label": "Dawn · wall D, gate lamp on",
+      "file": "plates/dawn-wall-inlet-on-1827.webp"
+    },
+    {
+      "label": "Night · without T1",
+      "file": "plates/night-open-inlet-on-1827.webp"
+    },
+    {
+      "label": "Night · original",
+      "file": "plates/night-original-inlet-on-1827.webp"
+    },
+    {
+      "label": "Night · wall D, gate lamp off",
+      "file": "plates/night-wall-inlet-off-1827.webp"
+    },
+    {
+      "label": "Night · wall D, gate lamp on",
+      "file": "plates/night-wall-inlet-on-1827.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WMO · Evaporation fog",
+      "url": "https://cloudatlas.wmo.int/en/evaporation-fog.html",
+      "use": "Sea smoke can form over warmer water beneath cold air. The field is sculpted."
+    },
+    {
+      "title": "Margaret Webster · Smoke on the Water",
+      "url": "https://cloudappreciationsociety.org/january-2018/",
+      "use": "Wind-broken low ribbons and bright rims as a visual reference."
+    },
+    {
+      "title": "Physically Based Rendering · Phase Functions",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Phase_Functions",
+      "use": "The angular weight and convention for incident and outgoing directions."
+    },
+    {
+      "title": "Narasimhan and Nayar · Vision and the Atmosphere",
+      "url": "https://cave.cs.columbia.edu/old/publications/pdfs/Narasimhan_IJCV02.pdf#page=10",
+      "use": "Distinguishing attenuation from light scattered into the view."
+    },
+    {
+      "title": "Physically Based Rendering · Image Reconstruction",
+      "url": "https://www.pbr-book.org/4ed/Sampling_and_Reconstruction/Image_Reconstruction",
+      "use": "Small painted features can change with reconstruction and pixel footprint."
+    }
+  ]
+}

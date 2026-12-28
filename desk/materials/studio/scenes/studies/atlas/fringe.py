@@ -62,9 +62,22 @@ def _ends(rim, side, front, rng):
     edge_height = cut(along, y)
     low = edge_height - (.119 if front else .077)
     high = edge_height - .034
+    if side>0:
+        local = np.clip((anchor-(111 if front else 99))/(47 if front else 34),0,1)
+        low += (.045 if front else .010)*local
     depth = draw(.15, .95)
     up = high + depth*(low-high)
     up += (1-.42*torn)*(draw(-.021, .034)*t + np.where(curl, draw(.035, .12), draw(-.038, .054))*t**2)
+    if side>0:
+        # Only the very short broken ends facing the reader should interrupt
+        # the highlight. Leave the shank well inside the physical cut.
+        fleece = local*(.30+.70*np.cos(.81*anchor+.45*kind)**2)*(.68+.32*fleck)
+        up -= fleece*t**2*.078
+        out += fleece*t*.031
+        # The last strands bend into the plane of the cut. Limit how far
+        # a released tip can descend, without cropping it to a level line.
+        drop = np.maximum(0.,edge_height-up-.106)
+        up += local * (drop-.032*np.tanh(drop/.032))
     if front:
         centers = np.stack((along*side, up, out), axis=-1)
     else:
@@ -82,9 +95,16 @@ def _ends(rim, side, front, rng):
     widths = radius*np.array([.92, 1., .74, .18])
     widths += bundle * np.array([0., .005, .004, .0005])
     widths *= 1 - torn*np.array([0., .27, .49, .69])
+    if side>0:
+        # Thin the exposed blades. A thick, bright blade narrows into a
+        # conspicuous triangle even if its centre line is short.
+        widths += fleece*np.array([0., .005, .003, .0003])
+        widths *= 1-local*(.43+.44*fleck)*np.array([0., .24, .52, .78])
     xyz = centers[:, :, None, :] + widths[..., None, None]*section
     tint = draw(.678, .898) + np.array([0., .02, .056, .087])
     tint -= torn*np.array([0., .11, .195, .265])
+    if side>0:
+        tint -= fleece*np.array([0., .085, .17, .245])
     return xyz.reshape(-1, 3), np.repeat(tint.ravel(), 4)
 
 

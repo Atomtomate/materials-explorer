@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The signal locker · Tide Gate</title>
+<style>
+  :root { color-scheme: dark; background: #10181f; color: #e7e5df; font: 16px/1.5 system-ui,sans-serif }
+  * { box-sizing: border-box }
+  body { margin:0 }
+  main { max-width: 760px; margin: auto; padding: 32px 20px 48px }
+  .observation { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap }
+  small,figcaption { font-size: .82rem; color: #b6c8cf }
+  h1,h2 { font: 400 2.45rem/1.1 Georgia,serif; margin: 12px 0 }
+  h2 { font-size: 1.65rem; margin-top: 1.5em }
+  .kicker { font-size: .74rem; font-weight: 650; color: #e4ba78; letter-spacing: .18em }
+  p { color: #c6d1d6; margin: 0 0 1.1em }
+  figure,fieldset { margin: 0; padding: 0; border: 0; min-width: 0 }
+  legend { color: #c6d1d6; padding: 0 0 10px; font-size: .92em }
+  label { display: inline-block; cursor: pointer; margin: 0 12px 10px 0; padding: 4px 0; font-size: .89rem; border-bottom: 2px solid transparent }
+  input { position: absolute; width: 1px; opacity: 0 }
+  input:checked + label { border-color: #e6b778; color: #ffd094 }
+  input:focus-visible + label { outline: 2px solid #fff; outline-offset: 3px }
+  .plate { display: none; width: 100%; height: auto }
+  #a:checked ~ .a,#b:checked ~ .b,#c:checked ~ .c,#d:checked ~ .d,#e:checked ~ .e { display:block }
+  section { display:grid; grid-template-columns: repeat(2, minmax(0,340px)); gap: 18px 12px; justify-content: space-between }
+  .loupe { width:100%; aspect-ratio: 170/105; overflow: hidden; position: relative; background: #000 }
+  .loupe img { position: absolute; left: -282.352941%; top: -138.095238%; width: 423.529412%; image-rendering: pixelated }
+  figcaption { margin-top: 5px }
+  b { color:#efce9f; font-weight:550 }
+  a { color: #a4d5e4 }
+  footer { margin-top: 32px; border-top: 1px solid #354450; padding-top: 14px; font-size: .9rem }
+  @media(max-width:540px) { section { grid-template-columns: minmax(0,340px); justify-content:center } }
+</style>
+  <link rel="stylesheet" href="../../../../../navigation.css">
+  <script defer src="../../../../../navigation.js"></script>
+  <script defer src="../../../workspace.js"></script>
+  <script defer src="../../inventory/study-return.js" data-item="hoist"></script>
+</head>
+<body>
+<header id="mx-context" role="group">
+  <a data-mx-link="harbour" href="../inventory/index.html#item=hoist">Harbour objects</a>
+  <nav class="mx-extra" aria-label="Related studies"><a href="../index.html#study=dust">Dust experiment</a></nav>
+</header>
+<main>
+<div class="observation"><div class="kicker">TIDE GATE &nbsp; / &nbsp; T7</div><small>DAWN &nbsp; 80 mm &nbsp; · &nbsp; AgX &nbsp; 0 EV</small></div>
+<h1>The signal locker</h1>
+<p>Follow the lower shaft from the gap above the brake to the lit turns of cotton. Close the shutter and watch the same flecks lose the sun.</p>
+<fieldset>
+<legend>Choose a plate</legend>
+<input id="a" type="radio" name="frame" checked><label for="a">Open</label>
+<input id="b" type="radio" name="frame"><label for="b">Shut</label>
+<input id="c" type="radio" name="frame"><label for="c">No lint</label>
+<input id="d" type="radio" name="frame"><label for="d">Clear</label>
+<input id="e" type="radio" name="frame"><label for="e">Second seed</label>
+<img class="plate a" src="plates/field.webp" width="720" height="405" alt="A shaft and separate flecks above the brake">
+<img class="plate b" src="plates/closed.webp" width="720" height="405" alt="The same mechanism under cool sky with the shutter closed">
+<img class="plate c" src="plates/air.webp" width="720" height="405" alt="Unresolved dust without the individual lint pieces">
+<img class="plate d" src="plates/control.webp" width="720" height="405" alt="Sun reaches the reel through clear air">
+<img class="plate e" src="plates/repeat.webp" width="720" height="405" alt="Same open shutter and fixed particles with a new sampling seed">
+</fieldset>
+<h2>Above the brake</h2>
+<p>Look left of the knurled screw, near pixel <b>545, 235</b> in the original frame. These views all show the same 170 × 105 pixels. The sampling seed changes the noise while the lint stays in place.</p>
+<section aria-label="Matched crops">
+<figure><div class="loupe"><img src="plates/field.webp" alt=""></div><figcaption><b>01 &nbsp; Open</b> &nbsp;·&nbsp; seed 173</figcaption></figure>
+<figure><div class="loupe"><img src="plates/repeat.webp" alt=""></div><figcaption><b>02 &nbsp; Open</b> &nbsp;·&nbsp; seed 881</figcaption></figure>
+<figure><div class="loupe"><img src="plates/air.webp" alt=""></div><figcaption><b>03 &nbsp; Open</b> &nbsp;·&nbsp; no loose lint</figcaption></figure>
+<figure><div class="loupe"><img src="plates/closed.webp" alt=""></div><figcaption><b>04 &nbsp; Shut</b> &nbsp;·&nbsp; same lint</figcaption></figure>
+</section>
+<footer><a href="phone.png">Phone strip</a> &nbsp;·&nbsp; <a href="plates/detail.webp">Fibre and resolution tests</a> &nbsp;·&nbsp; <a href="plates/drum.webp">Oak support</a> &nbsp;·&nbsp; <a href="witnesses.csv">Fleck measurements</a> &nbsp;·&nbsp; <a href="meter.json">Render ledger</a></footer>
+</main>
+</body>
+</html>

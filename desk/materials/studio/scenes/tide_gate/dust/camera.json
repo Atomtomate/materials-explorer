@@ -1,0 +1,78 @@
+{
+  "close": {
+    "localUVZ": {
+      "eye": [
+        0.075,
+        -1.052,
+        1.116
+      ],
+      "aim": [
+        0.005,
+        -0.269,
+        1.008
+      ],
+      "lens": 80
+    },
+    "location": [
+      -0.5958717284018624,
+      -1.232229337252267,
+      1.116
+    ],
+    "lookAt": [
+      -0.8953148134591964,
+      -0.5053711400697998,
+      1.008
+    ],
+    "lensMM": 80,
+    "sensorWidthMM": 36,
+    "sensorFit": "HORIZONTAL",
+    "roll": 0,
+    "shift": [
+      0,
+      0
+    ],
+    "up": "Z",
+    "projection": "PERSP",
+    "depthOfField": false
+  },
+  "overview": {
+    "localUVZ": {
+      "eye": [
+        0.44,
+        -1.96,
+        1.378
+      ],
+      "aim": [
+        0,
+        -0.094,
+        1.006
+      ],
+      "lens": 58
+    },
+    "location": [
+      0.022387424752583485,
+      -1.99080999844839,
+      1.378
+    ],
+    "lookAt": [
+      -0.9520757440521931,
+      -0.3397565369750937,
+      1.006
+    ],
+    "lensMM": 58,
+    "sensorWidthMM": 36,
+    "sensorFit": "HORIZONTAL",
+    "roll": 0,
+    "shift": [
+      0,
+      0
+    ],
+    "up": "Z",
+    "projection": "PERSP",
+    "depthOfField": false
+  },
+  "pixels": [
+    720,
+    405
+  ]
+}

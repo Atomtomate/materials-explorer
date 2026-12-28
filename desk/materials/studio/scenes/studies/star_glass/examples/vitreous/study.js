@@ -93,6 +93,7 @@ const wipe=document.querySelector('#wipe');
 const slider=wipe.querySelector('input');
 slider.oninput=()=>{
   wipe.style.setProperty('--edge',slider.value+'%');
+  wipe.querySelector('.hairline').hidden=slider.value==='0'||slider.value==='100';
   slider.setAttribute('aria-valuetext',slider.value+'% clear glass');
 };
 
@@ -110,3 +111,23 @@ for(const button of roomControl) button.onclick=()=>{
   document.querySelector('#room-info').textContent=whole?'2× · 40 samples':'1× · 28 samples';
   for(const other of roomControl) other.setAttribute('aria-pressed',other===button);
 };
+
+function openComparison(){
+  const initial={
+    '#first':['early','fit'],
+    '#first-phone':['early','phone'],
+    '#phone':['coat','phone'],
+    '#matched':['coat','fit']
+  }[location.hash];
+  if(initial){
+    baseline=initial[0];
+    show(initial[1]);
+    window.scrollTo(0,0);
+  }
+  if(location.hash==='#observatory'){
+    document.querySelector('[data-room="room"]').click();
+    document.getElementById('room').scrollIntoView();
+  }
+}
+window.addEventListener('hashchange',openComparison);
+openComparison();

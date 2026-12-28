@@ -3,12 +3,22 @@
   const M=window.Observatory;
   const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
   const entries=M.entries;
-  const crop={room:[1,0,0], glass:[1.85,.238,.272], window:[2.17,.816,.24], atlas:[1.83,.775,.742]};
+  const crop={room:[1,0,0], glass:[1.85,.238,.272], press:[2.04,.216,.735],
+    library:[2.18,.56,.399], window:[2.17,.816,.24], atlas:[1.83,.775,.742]};
   const savedPresets=['06:15','12:00','18:30','19:15','20:15','00:00'];
-  const artist=window.StarGlassAtelier;
-  const live=artist?'atelier':'frames';
+  const dataBySet={
+    frames:window.StarGlassSamples,atelier:window.StarGlassAtelier,
+    observatory:window.StarGlassObservatory,'no-occlusion':window.StarGlassUnshaded,
+    unpainted:window.StarGlassUnpainted
+  };
+  const live='observatory';
+  const matches={frames:'First model',atelier:'Previous room','no-occlusion':'AO off',shelter:'AO map',unpainted:'Blender'};
+  const follows=key=>Object.hasOwn(matches,key);
   const plates=['06:15','19:45','00:00'];
-  const source=(id,set=live)=>window.StarGlassFrames?.[set]?.[id]??set+'/'+id+'.webp';
+  const source=(id,set=live)=>{
+    if(set==='shelter'){set='no-occlusion';id='shelter';}
+    return window.StarGlassFrames?.[set]?.[id]??set+'/'+id+'.webp';
+  };
   let match='';
   const left=()=>match||live;
   const time=$('#time'), select=$('#choose'), reference=$('#ref-choose');
@@ -37,10 +47,12 @@
     pictures.label='Concept paintings';
     plates.forEach(t=>pictures.append(new Option('Painting · '+t,'paintings/'+t)));
     reference.append(pictures);
-    if(artist){
-      $('#first-model').hidden=false;
-      reference.add(new Option('First model · follow current light','frames'));
-    }
+    const versions=document.createElement('optgroup');
+    versions.label='Same time and lamp';
+    versions.append(new Option('Previous room','atelier'),new Option('First model','frames'),
+      new Option('Blender render · before brushwork','unpainted'),
+      new Option('Without ambient occlusion','no-occlusion'),new Option('Occlusion map · fixed geometry','shelter'));
+    reference.append(versions);
     const frames=document.createElement('optgroup');
     frames.label='Hours in this room';
     reference.append(frames);
@@ -94,12 +106,18 @@
     }
     const fragment=hash.toString().replaceAll('%3A',':').replaceAll('%2C',',');
     history.replaceState(null,'','#'+fragment);
+    const topics={press:'sun',library:'library',glass:'glass',atlas:'lamp',window:'air'};
+    const chapter=['no-occlusion','shelter'].includes(match)?'joins':topics[view]||'sun';
+    for(const link of $$('[data-notebook]')){
+      link.href='lighting/index.html#'+new URLSearchParams({page:chapter,mood:fragment});
+    }
     // Let the object register change the live hour without losing the crop,
     // reference, divider or authored locks when the designer comes back.
-    const item={glass:'star-glass',window:'vault-ribs',atlas:'atlas',room:'star-glass'}[view];
+    const item={glass:'star-glass',press:'cobalt-press',library:'bookcase',window:'vault-ribs',atlas:'atlas',room:'star-glass'}[view];
     const target=new URLSearchParams({item,mood:fragment});
     for(const key of ['time','lamp','lock'])if(hash.has(key))target.set(key,hash.get(key));
     for(const link of $$('[data-register]'))link.href='inventory/index.html#'+target;
+    for(const link of $$('[data-mx-to="lighting"]'))link.href='lighting/index.html#'+new URLSearchParams({mood:fragment});
   }
   function restore(){
     pause();
@@ -114,9 +132,9 @@
         throw Error('Invalid comparison.');
       design=M.parse(data);
       pin=ref?M.create(ref.mood.time,ref.mood.lamp):null;
-      match=pin?params.get('match')||'':'';
-      if(match==='paintings'&&plates.includes(pin.mood.time))pin=M.create(pin.mood.time);
-      else if(match==='frames'&&artist)pin=M.create(design.mood.time,design.mood.lamp);
+      match=params.get('match')||'';
+      if(match==='paintings'&&pin&&plates.includes(pin.mood.time))pin=M.create(pin.mood.time);
+      else if(follows(match))pin=M.create(design.mood.time,design.mood.lamp);
       else match='';
       cut=amount;
       view=focus;
@@ -175,6 +193,7 @@
     stage.style.setProperty('--zoom',zoom);
     stage.style.setProperty('--pan-x',pan(cx));
     stage.style.setProperty('--pan-y',pan(cy));
+    $('#detail').value=view;
     for(const b of $$('[data-view]')) toggle(b,b.dataset.view===view);
   }
 
@@ -187,7 +206,11 @@
     img.dataset.frame=o.frame;
     img.dataset.set=set;
     if(set==='paintings')img.alt='Concept painting of the observatory at '+o.spec.mood.time+'.';
-    else if(set==='frames'&&artist)img.alt='First model. '+img.alt;
+    else if(set==='shelter'){
+      img.dataset.frame='shelter';
+      img.alt='Occlusion map. Darker areas receive less ambient light.';
+    }
+    else if(follows(set))img.alt=matches[set]+'. '+img.alt;
     img.src=source(o.frame,set);
     await img.decode();
     return img;
@@ -212,7 +235,7 @@
         still.target='_blank';
         still.rel='noopener';
         $('#still-title').textContent='Open full image';
-        $('#still-note').textContent='Save from the new tab · 1664 × 936 WebP';
+        $('#still-note').textContent='Save from the new tab · '+a.naturalWidth+' × '+a.naturalHeight+' WebP';
       }else still.download='star-glass-'+current.frame+'.webp';
       if(playing){
         clearTimeout(timer);
@@ -271,12 +294,22 @@
   }
   function draw(){
     const current=M.resolve(design);
-    if(match==='frames')pin=M.create(design.mood.time,design.mood.lamp);
+    if(follows(match))pin=M.create(design.mood.time,design.mood.lamp);
     if(!pin)match='';
     toggle($('#art'),match==='paintings');
     for(const button of $$('[data-plate]'))toggle(button,match==='paintings'&&pin?.mood.time===button.dataset.plate);
-    toggle($('#first-model'),match==='frames');
-    if(artist)$('#first-model img').src=source(current.frame,'frames');
+    $('#model-hour').textContent=title(design);
+    for(const button of $$('[data-match]')){
+      const set=button.dataset.match;
+      toggle(button,set===match);
+      if(set==='frames'||set==='atelier'||set==='unpainted'){
+        const image=button.querySelector('img');
+        if(image.dataset.frame!==current.frame){
+          image.dataset.frame=current.frame;
+          image.src=source(current.frame,set);
+        }
+      }
+    }
     $('#swap').hidden=!!match;
     $('#art').title=match==='paintings'?'Close the painting':'Compare with a painting in similar light';
     $('#art').setAttribute('aria-label',$('#art').title);
@@ -288,7 +321,7 @@
       reference.value=match==='paintings'?'paintings/'+pin.mood.time:
         match||M.format(M.create(pin.mood.time,effective(pin)));
       $('#ref-time').textContent=match==='paintings'?'Art · '+pin.mood.time:
-        match==='frames'?'First model':title(pin);
+        follows(match)?matches[match]:title(pin);
       $('#live-time').textContent=title(design);
       setCut(cut);
     }
@@ -300,7 +333,10 @@
     pause();
     const art=M.create(t);
     if(align){
-      try{design=M.patch(design,{'mood.time':t,'mood.lamp':'auto'});}
+      const edits={'mood.time':t};
+      if(!design.locks.includes('mood.lamp'))edits['mood.lamp']='auto';
+      // The model still prevents a locked Auto lamp from switching at dusk or dawn.
+      try{design=M.patch(design,edits);}
       catch{message('The painting is pinned. Your locked lighting stays in place.');}
     }
     match='paintings';pin=art;cut=50;
@@ -311,10 +347,10 @@
     $('#compare').focus({preventScroll:true});
     $('#study').scrollIntoView({block:'start'});
   }
-  function firstModel(){
+  function studyVersion(key){
     pause();
     pin=M.create(design.mood.time,design.mood.lamp);
-    match='frames';cut=50;
+    match=key;cut=key==='shelter'?68:50;
     draw();
   }
   function compare(){
@@ -334,7 +370,7 @@
     const choices={
       lamp:['00:00','off','00:00','on','atlas'],
       window:['06:15','off','20:15','off','window'],
-      glass:artist?['18:30','off','19:15','off','glass']:['06:15','off','12:00','off','glass']
+      glass:['18:30','off','19:15','off','glass']
     };
     pause();
     const [a,la,b,lb,focus]=choices[key];
@@ -344,7 +380,7 @@
       match='';
       pin=M.create(a,la);
       // Keep the divider clear of the sunset glint and the pair of stars.
-      cut=focus==='glass'&&artist?33:50;
+      cut=focus==='glass'?33:50;
       view=focus;
       draw();
       $('#compare').focus({preventScroll:true});
@@ -354,40 +390,48 @@
 
   function inspectLight(){
     pause();
-    const data=artist||window.StarGlassSamples;
+    const data=dataBySet[live];
     // The painting is an art reference. Its objects do not occupy identical
     // pixel patches. Keep the light meter on measured renders.
-    const picture=match==='paintings';
+    const picture=match==='paintings'||match==='shelter';
     const preview=picture?null:pin;
-    const referenceData=match==='frames'?window.StarGlassSamples:data;
+    const referenceSet=preview?left():live;
+    const referenceData=dataBySet[referenceSet];
     const other=preview||M.create(design.mood.time,effective(design)==='on'?'off':'on');
     const [a,b]=[other,design].map(M.resolve);
     if(!referenceData?.values[a.frame]||!data?.values[b.frame]){
       message('The light readings for this pair are unavailable.');
       return;
     }
-    $('#reading-note').textContent=picture?
-      'The painting has different silhouettes. Both readings here come from the rendered room at the current hour, with opposite lamp settings.':
-      match==='frames'?'A is the first model. B is the new room at the same hour. Some objects occupy different parts of these patches.':pin?
+    const help={
+      paintings:'The painting has different silhouettes. Both readings here come from the rendered room at the current hour, with opposite lamp settings.',
+      shelter:'The map shows how much of the surrounding room is visible from each point. Both readings here use the current room with opposite lamp settings.',
+      unpainted:'A is the Blender render. B adds the painted finish to that same exposure. Both keep the same ambient occlusion.',
+      'no-occlusion':'A omits the ambient occlusion pass. B includes it. Both use the same exposure, including the same shadows and reflections.',
+      frames:'A is the first model. B is the new room at the same hour. Some objects occupy different parts of these patches.',
+      atelier:'A is the previous room. B is the new room at the same hour. Some objects occupy different parts of these patches.'
+    };
+    $('#reading-note').textContent=help[match]||(pin?
       'Five fixed patches from the two views. A is the reference and B is the current view.':
-      'Same hour, opposite lamp settings. B is your current view.';
-    $('#reading-a').textContent=match==='frames'?'A · First model':'A · '+title(other);
+      'Same hour, opposite lamp settings. B is your current view.');
+    $('#reading-a').textContent='A · '+(preview&&match?matches[match]:title(other));
     $('#reading-b').textContent='B · '+title(design);
     const body=$('#readings tbody');
     body.replaceChildren();
-    for(const [i,patch] of data.patches.entries()){
+    for(const [i,currentPatch] of data.patches.entries()){
       const tr=body.insertRow(), label=document.createElement('th');
       label.scope='row';
-      label.textContent=patch.name;
+      label.textContent=currentPatch.name;
       tr.append(label);
       for(const [which,{frame}] of [a,b].entries()){
         const measurements=which?data:referenceData;
+        const patch=measurements.patches[i];
         // Show the exact pixels behind each value, at the same scale on both sides.
         const cell=tr.insertCell(), tile=document.createElement('span'), swatch=document.createElement('span');
         swatch.className='sample';
-        swatch.style.backgroundImage='url("'+source(frame,!which&&match==='frames'?'frames':live)+'")';
-        swatch.style.backgroundSize=100*data.width/patch.w+'% auto';
-        swatch.style.backgroundPosition=100*patch.x/(data.width-patch.w)+'% '+100*patch.y/(data.height-patch.h)+'%';
+        swatch.style.backgroundImage='url("'+source(frame,which?live:referenceSet)+'")';
+        swatch.style.backgroundSize=100*measurements.width/patch.w+'% auto';
+        swatch.style.backgroundPosition=100*patch.x/(measurements.width-patch.w)+'% '+100*patch.y/(measurements.height-patch.h)+'%';
         tile.append(swatch,document.createTextNode(measurements.values[frame][i].toFixed(1)));
         cell.append(tile);
       }
@@ -448,7 +492,13 @@
   }
   function bind(){
     for(const el of $$('[data-hour]')) el.onclick=()=>setTime(el.dataset.hour);
-    for(const el of $$('[data-view]')) el.onclick=()=>{view=el.dataset.view; setCrop(); remember();};
+    function focusDetail(which){view=which;setCrop();remember();}
+    const detail=$('#detail');
+    for(const el of $$('[data-view]')){
+      detail.add(new Option(el.textContent,el.dataset.view));
+      el.onclick=()=>focusDetail(el.dataset.view);
+    }
+    detail.onchange=()=>focusDetail(detail.value);
     for(const el of $$('[data-study]')) el.onclick=()=>lesson(el.dataset.study);
     for(const el of $$('[data-lamp]')) el.onclick=()=>{pause(); change({'mood.lamp':el.dataset.lamp});};
     for(const el of $$('[data-lock]')) el.onclick=()=>{
@@ -471,14 +521,15 @@
       studyOriginal(t<'05:15'||t>='21:00'?'00:00':t<'17:45'?'06:15':'19:45');
     };
     for(const button of $$('[data-plate]'))button.onclick=()=>studyOriginal(button.dataset.plate,true);
-    $('#first-model').onclick=()=>{
-      if(match==='frames')compare();else firstModel();
+    for(const button of $$('[data-match]'))button.onclick=()=>{
+      const key=button.dataset.match;
+      if(match===key)compare();else studyVersion(key);
       backToImage();
     };
     reference.onchange=()=>{
       pause();
       const key=reference.value;
-      if(key==='frames')return firstModel();
+      if(follows(key))return studyVersion(key);
       if(key.startsWith('paintings/'))return studyOriginal(key.slice(10));
       match='';pin=M.read(key);draw();
     };

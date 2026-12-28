@@ -6,7 +6,7 @@
 
 **Owner** Codex · observatory review
 
-**Updated** 2026-12-27
+**Updated** 2026-12-28
 
 **Blocked by** None
 
@@ -35,17 +35,23 @@ All three paths produce identical resolved settings and diffs per host. Switchin
 
 ## Evidence
 
-### S11 · Object register and design review · 2026-12-27
+### S11 · Object register and design review · 2026-12-28
 
 In progress with Codex · observatory review. The [review plan](OBSERVATORY.md) assigns three independent investigations. It records the initial defects, the clock and gauge standard, and the evidence required before changing a detail score. S9 owns the unchanged room and original Mood controls.
 
 The [current table](../scenes/inventory/README.md) accounts for 202 entries in nine groups and 1,863 original Blender objects. User visual feedback and independent reviews are separate from detail and importance. The [review history](../scenes/inventory/README.md#review-history) links the intermediate designs and the five checks for each subject. [Agent queries](../scenes/inventory/AGENTS-API.md) return the same stable method IDs. Review the [combined build](../scenes/edition/RENDERER.md) before approving any increase in detail.
+
+The [room review](OBSERVATORY.md#room-review--28-december-2026) retains the atlas as a control. Compare the [star pair](../scenes/inventory/index.html#item=star-glass&method=figures) in the desk view before checking [a shift in viewpoint](../scenes/inventory/index.html#item=star-glass&method=depth). The [matched brass test](../scenes/inventory/index.html#item=reading-lamp&method=dome) traces the repeated reflections to the shallow ribs. Inspect [the new shoulder](../scenes/inventory/index.html#item=reading-lamp&method=brass) with the lamp off and check the [brightness across the bulb and the ink on both pages](../scenes/edition/qa/MEASUREMENTS.md#can-you-still-read-the-printing) when it is on. Keep the final combined check open until both changes work together.
+
+The [painted Observatory](../scenes/inventory/observatory/TABLE.md) and [Atelier](../scenes/inventory/staged/TABLE.md) have separate cameras, object lists and provisional detail ratings. Follow **Objects** from Mood to inspect the room on screen.
 
 ### S9 · The Star Glass · 2026-12-27
 
 Completed by Codex · Star Glass. No blocker. The [first room](../scenes/frames/index.json), its original 36 Mood images and its measured light rig are preserved. [Scenes → Mood](../scenes/index.html) links to the [object register](../scenes/inventory/index.html) and Studio commands. The register takes the current time, lamp and locks plus the comparison in the `mood` fragment parameter. [Build and verification](../scenes/README.md) · [I13](INTEGRATION.md#checkpoints).
 
 The first model lit the chair and shelves too evenly and lost the character of the illustrations. [Compare the dawn painting](../scenes/index.html#time=06:15&ref=06:15,auto&match=paintings) with the second room. It adds 36 [new views](../scenes/atelier/index.json), including a [lamp-only comparison](../scenes/index.html#time=00:00&ref=00:00,off&view=atlas). The initial 36 images remain the control for S11. Both interpretations use the same saved Mood settings. The viewer also includes dawn, afterglow and midnight concept art for visual comparison.
+
+The next round looks at the material and light of the whole room. [Lighting notebook](../scenes/lighting/index.html) · [Recipe for a new comparison](../scenes/chamber/README.md) · [Measurements and rejected studies](../scenes/chamber/INVESTIGATION.md) · [Priorities for later experiments](../scenes/chamber/LIGHTING-RESEARCH.md). The study uses separate files from S11. The original model and its measured lighting still anchor that review.
 
 ### S10 · Reusable placement · 2026-12-27
 

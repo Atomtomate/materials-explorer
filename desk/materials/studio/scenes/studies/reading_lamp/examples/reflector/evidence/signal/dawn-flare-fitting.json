@@ -1,0 +1,40 @@
+{
+  "key": "dawn-flare-fitting",
+  "box": {
+    "left": 123,
+    "top": 423,
+    "width": 966,
+    "height": 417
+  },
+  "source": "12e87739c1964ba53c7c11e01a47826dc4842804b53d2a634fa9a3f6dc03fd3c",
+  "seed": 23,
+  "samples": 56,
+  "clips": {
+    "Noisy": {
+      "linear": "9b61e18f424cd8ebb9775d104ea51f2995be30bb75d6fc5998bf3ffca05b41f1",
+      "rgb": "0765d170ee95df64ce13569be589f01f1469417800cf9f1965dc2ff7187bb665",
+      "webp": "d4b41ce131b0fe38b488fbac477a5798a10c3aad0dedc4ca084f28e58c4cc078",
+      "webpMAE": 0.92292,
+      "structure": 7.0827
+    },
+    "Clean": {
+      "linear": "11a7221df2293ec2d037f9e314d57159c42af69cf549a8ed731639eb9033e999",
+      "rgb": "b17bf621059696c15fb92ae537e1e7a2847c476c0472d36bd7c8892e3fc810c3",
+      "webp": "5cdada21a23353ec6d20526cb170027a1cdedd741510fad1f7e2ca7b5fd0d848",
+      "webpMAE": 0.70338,
+      "structure": 0.95326
+    },
+    "Glow": {
+      "linear": "a3d5af8cda16c37cac935293ec26aab4d856eed0e8f0199cf2bd3336778c84c9",
+      "rgb": "9fd6af1c7f1cfabeb47dda26e4423f1699fe4c4d7bdef8a361fa78d3b46f609d",
+      "webp": "cc77f92a43daeefbbf5788168adbcfee9f5f7246c635a390cb984a938d12377c",
+      "webpMAE": 0.69443,
+      "structure": 0.92318
+    }
+  },
+  "metrics": {
+    "denoising": 5.77774,
+    "bloom": 1.38425,
+    "control": 0.27136
+  }
+}

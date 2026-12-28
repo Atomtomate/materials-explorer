@@ -3,17 +3,19 @@
 (function(root,factory){
   if(typeof module==='object'&&module.exports)module.exports=factory;
   else root.StarGlassAtelierLayer=factory;
-})(globalThis,function(room,register){
+})(globalThis,function(room,register,edition){
   'use strict';
-  if(room?.version!=='nocturne.atelier-inventory@1')return null;
+  if(edition===undefined)edition='atelier';
+  const title=edition==='atelier'?'Atelier':edition==='observatory'?'Observatory':null;
+  if(!title||room?.version!=='nocturne.'+edition+'-inventory@1')return null;
   const rows=room.rows.map(row=>{
     const anchor=register.get(row.id)?.study;
     // Keep long component lists in Inspect parts. A Study tag records the
     // origin of a build, never a visual assessment of this room.
     const count=row.objects+(row.objects===1?' native part':' native parts');
     let reason=row.evidence;
-    if(row.status==='Study'&&!row.sharedWith.length)reason=count+' from the design packed with Atelier.';
-    else if(row.evidence.length>125&&row.objects)reason=count+' in Atelier.';
+    if(row.status==='Study'&&!row.sharedWith.length)reason=count+' from the design packed with '+title+'.';
+    else if(row.evidence.length>125&&row.objects)reason=count+' in '+title+'.';
     return {...row,anchor,primary:anchor===row.id,quantity:row.objects,reason};
   });
   const byId=new Map(rows.map(r=>[r.id,r]));
@@ -46,7 +48,7 @@
     })].join('\r\n')+'\r\n';
   }
   return {
-    ...room,rows,groups,marker,csv,revised:false,
+    ...room,rows,groups,marker,csv,revised:false,edition,title,folder:edition==='atelier'?'staged':'observatory',
     get:id=>byId.get(id),node:name=>byName.get(name),
     owning:name=>byId.get(byName.get(name)?.owner),
     parts:row=>row.parts,shared:row=>shared.get(row.id)||null,

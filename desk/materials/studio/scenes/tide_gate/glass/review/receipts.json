@@ -1,0 +1,2393 @@
+{
+  "version": "5.2.6 LTS",
+  "harbourDevice": {
+    "backend": "CUDA",
+    "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+  },
+  "analysis": {
+    "optics.py": "6cf3b8af42d504100f2975b0b419a8f70d83b8890fe12e43963a0d72d0664a1e",
+    "probes/archive.py": "9baea4ca7c5a177e73833da558ce2c5f7e384bb4af521aa84ffb7c1ecb990818",
+    "probes/beam.py": "ffc592c4593da0560f559a99d3fa4aa4fd70d91986c1cd9954f32280f05d63b4",
+    "probes/contact.py": "497076eec5b34aad4d5e123ba4a737f0d9eaf9831eadd7e5786c8776272f8d23",
+    "probes/measure.py": "23b6b1ce6f9cfe8d48ffd640b5c4cb726b9b35162af76149ecb035dbe68b7a47",
+    "probes/rays.py": "746ee61a72754b7b88cb4a8e4cc2f3f2429e277729465af2f8ba46ff33304fae",
+    "probes/read.cjs": "01fb84f9587c0c4603f417bcb2f890969d5a7ffda59439fd7945dbb1495c55fa",
+    "probes/sockets.py": "bc8dbd7e18068319bfa1aa605ca9edb7352396dd581f6cf4a3e9473b9cffa343",
+    "probes/spectrum.py": "1e2e0149d8476563123695cc4b27ad2a5820ffa94b5116ef3fcd8d39de88ab24"
+  },
+  "hatch3": {
+    "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+    "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+    "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+    "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+    "expose.py": "66c21da05e1afc6fd57f7bb3914d376e8df2322c6db0b1e735a39bc96d1695b8",
+    "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+    "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "gardens.py": "7f5c7f04140d43ed501a23b3e0ed189f895b756ba01e7159e837fd270fbe6e32",
+    "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+    "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+    "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+    "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+    "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+    "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+  },
+  "source": {
+    "module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "study.py": "bee747726db12329f5c249a5b79570cc0c5a3dbf0c136692ef5eb6e61b3a680b",
+    "shoulder.py": "ba1104245c04b63f58548ebd37f1780c1eb868498b44a7e3893ea9391ec787da",
+    "probes/run.py": "69cc5998d5e180e001634eafa875e465a542c3df3b4c6f011f4cb41863f4a0e4",
+    "probes/finish.py": "baa28991bbb8ffa50345f070e7127129d445f622cc4b943ff2b8594ba6336fd3",
+    "window.py": "88fc635025a452fafa34282ddb04edafc145ecedbad8fe120a65a3fccc0dc25a",
+    "probes/ribbon.py": "f71aab925bd21a4eddb9bf42a587cbe9987e263e076e61b7218c82fbd96e2d43",
+    "inlay.py": "60abd4d18ce73e0f96c49d4139e1f8acd339fca049bba338509764bd1d039841",
+    "probes/open.py": "95d609d210ae0834f60221f79fe0e83995b8dff157b9fbe19b20d1f78bbc7cac",
+    "probes/pick.py": "aa06ae7fb9d34f6809a6140ccacd8fb37c5730d58f17ac3734b7bfcb941bd03c",
+    "option.py": "9eae4b61a6c1ecb4a1fcd4f0ddb3eaa5e1428df0ca069e9f0007a5f8cd00d5f3",
+    "probes/trim.py": "16ee0376184f09dc66b90fa227b50dc4f99f204bba383f058a59ff91de3d048c",
+    "turn.py": "e686286151e0bc48065789760fea96bf42729334d473449a639607e6734c0ba4",
+    "probes/quiet.py": "f2f250d70feaa580c02c5e7a56b3711eacd4f30d38c1c4085e9fc9958cf9ef96",
+    "quiet.py": "294fb7bfe53acb3455e87eee5d0808c1d05584344dd7330ea97e1f4738019654",
+    "tint.py": "4d38a6780af3d2c7a87f90a2d3c15dd69dd7a333e19d8f4edab54234194668f5",
+    "probes/grades.py": "a9560b0fadbf9b7d220b71cefa0573cf31829db4b18f3bbdf36b79bf4e03fa63"
+  },
+  "views": {
+    "angle544": {
+      "host": "chart",
+      "width": 544,
+      "camera": {
+        "angle": 35,
+        "eye": [
+          1.62953496,
+          -2.268224,
+          1.63999999
+        ],
+        "sensor": 10.6199999,
+        "shift": [
+          -0.951273203,
+          0.336998284
+        ],
+        "centre": [
+          0.515144,
+          0.5053649
+        ],
+        "beads": [
+          [
+            0.7085401,
+            0.8127593
+          ],
+          [
+            0.7348277,
+            0.7795442
+          ],
+          [
+            0.7634869,
+            0.7530872
+          ],
+          [
+            0.7838506,
+            0.7118089
+          ],
+          [
+            0.7228679,
+            0.7609746
+          ],
+          [
+            0.7213302,
+            0.7304647
+          ],
+          [
+            0.7333485,
+            0.682711
+          ],
+          [
+            0.6624801,
+            0.7428044
+          ],
+          [
+            0.6535743,
+            0.7700853
+          ],
+          [
+            0.6287407,
+            0.8322208
+          ],
+          [
+            0.7208827,
+            0.6451579
+          ],
+          [
+            0.2230279,
+            0.7196018
+          ],
+          [
+            0.2034925,
+            0.7336902
+          ],
+          [
+            0.211168,
+            0.7548024
+          ],
+          [
+            0.2978028,
+            0.7941215
+          ]
+        ]
+      },
+      "paths": [
+        14,
+        6,
+        12,
+        2
+      ],
+      "clamp": [
+        0.0,
+        0.0
+      ],
+      "exposure": 0.0,
+      "groups": []
+    },
+    "day288": {
+      "host": "hatch-3",
+      "width": 288,
+      "camera": [
+        [
+          0,
+          -3.4,
+          1.64
+        ],
+        [
+          0,
+          15,
+          1.8608
+        ],
+        32.0
+      ],
+      "paths": [
+        17,
+        6,
+        14,
+        5
+      ],
+      "clamp": [
+        0.0,
+        36.0
+      ],
+      "exposure": 0.0,
+      "groups": [
+        "Star",
+        "Pilot",
+        "Cabin",
+        "Buoys",
+        "Beam",
+        "Near",
+        "Far",
+        "Watch"
+      ],
+      "full": [
+        1024,
+        576
+      ],
+      "offset": [
+        84,
+        40
+      ],
+      "lights": {
+        "Star": false,
+        "Pilot": false,
+        "Cabin": false,
+        "Buoys": false,
+        "Beam": false,
+        "Near": false,
+        "Far": false,
+        "Watch": false
+      },
+      "natural": {
+        "azimuth": 38.0,
+        "elevation": 37.0,
+        "energy": 10.4,
+        "angle": 0.59,
+        "colour": [
+          1.0,
+          0.916,
+          0.743
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.491689116,
+          0.629333377,
+          0.601815045
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "jewel": {
+        "state": "field",
+        "mood": "day",
+        "active": false,
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "radius": 0.135,
+        "collection": "Signal · Tide rose",
+        "rearStrength": 0,
+        "emitter": "opal mesh",
+        "objects": 5
+      },
+      "objects": 230,
+      "faces": 684770
+    },
+    "dawn288": {
+      "host": "hatch-3",
+      "width": 288,
+      "camera": [
+        [
+          0,
+          -3.4,
+          1.64
+        ],
+        [
+          0,
+          15,
+          1.8608
+        ],
+        32.0
+      ],
+      "paths": [
+        17,
+        6,
+        14,
+        5
+      ],
+      "clamp": [
+        0.0,
+        36.0
+      ],
+      "exposure": 0.0,
+      "groups": [
+        "Star"
+      ],
+      "full": [
+        1024,
+        576
+      ],
+      "offset": [
+        84,
+        40
+      ],
+      "lights": {
+        "Star": true,
+        "Pilot": true,
+        "Cabin": true,
+        "Buoys": true,
+        "Beam": true,
+        "Near": true,
+        "Far": true,
+        "Watch": true
+      },
+      "natural": {
+        "azimuth": 22.5,
+        "elevation": 8.2,
+        "energy": 6.35,
+        "angle": 0.65,
+        "colour": [
+          1.0,
+          0.68,
+          0.385
+        ],
+        "source": "T0 · Sun",
+        "direction": [
+          0.378770977,
+          0.914434016,
+          0.142628938
+        ],
+        "environment": "Analytic world, RGB"
+      },
+      "jewel": {
+        "state": "field",
+        "mood": "dawn",
+        "active": true,
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "radius": 0.135,
+        "collection": "Signal · Tide rose",
+        "rearStrength": 10.0,
+        "emitter": "opal mesh",
+        "objects": 5
+      },
+      "objects": 230,
+      "faces": 684770
+    },
+    "front544": {
+      "host": "chart",
+      "width": 544,
+      "camera": {
+        "angle": 0,
+        "eye": [
+          0.0,
+          -3.4000001,
+          1.63999999
+        ],
+        "sensor": 10.6199999,
+        "shift": [
+          -0.951273084,
+          0.336997867
+        ],
+        "centre": [
+          0.515144,
+          0.5053649
+        ],
+        "beads": [
+          [
+            0.7469575,
+            0.8154403
+          ],
+          [
+            0.7876504,
+            0.7844224
+          ],
+          [
+            0.8074493,
+            0.7597965
+          ],
+          [
+            0.8408657,
+            0.7218459
+          ],
+          [
+            0.7974375,
+            0.7670255
+          ],
+          [
+            0.819356,
+            0.7387508
+          ],
+          [
+            0.8434355,
+            0.6946357
+          ],
+          [
+            0.7894521,
+            0.7496271
+          ],
+          [
+            0.7674546,
+            0.7750512
+          ],
+          [
+            0.7040766,
+            0.8337019
+          ],
+          [
+            0.852869,
+            0.6598325
+          ],
+          [
+            0.1672288,
+            0.7094381
+          ],
+          [
+            0.1952955,
+            0.7251991
+          ],
+          [
+            0.2202573,
+            0.7481599
+          ],
+          [
+            0.2427061,
+            0.7900337
+          ]
+        ]
+      },
+      "paths": [
+        14,
+        6,
+        12,
+        2
+      ],
+      "clamp": [
+        0.0,
+        0.0
+      ],
+      "exposure": 0.0,
+      "groups": []
+    },
+    "unit544": {
+      "host": "chart",
+      "width": 544,
+      "camera": {
+        "angle": 0,
+        "eye": [
+          0.0,
+          -3.4000001,
+          1.63999999
+        ],
+        "sensor": 10.6199999,
+        "shift": [
+          -0.951273084,
+          0.336997867
+        ],
+        "centre": [
+          0.515144,
+          0.5053649
+        ],
+        "beads": [
+          [
+            0.7469575,
+            0.8154403
+          ],
+          [
+            0.7876504,
+            0.7844224
+          ],
+          [
+            0.8074493,
+            0.7597965
+          ],
+          [
+            0.8408657,
+            0.7218459
+          ],
+          [
+            0.7974375,
+            0.7670255
+          ],
+          [
+            0.819356,
+            0.7387508
+          ],
+          [
+            0.8434355,
+            0.6946357
+          ],
+          [
+            0.7894521,
+            0.7496271
+          ],
+          [
+            0.7674546,
+            0.7750512
+          ],
+          [
+            0.7040766,
+            0.8337019
+          ],
+          [
+            0.852869,
+            0.6598325
+          ],
+          [
+            0.1672288,
+            0.7094381
+          ],
+          [
+            0.1952955,
+            0.7251991
+          ],
+          [
+            0.2202573,
+            0.7481599
+          ],
+          [
+            0.2427061,
+            0.7900337
+          ]
+        ]
+      },
+      "paths": [
+        14,
+        6,
+        12,
+        2
+      ],
+      "clamp": [
+        0.0,
+        0.0
+      ],
+      "exposure": 0.0,
+      "groups": []
+    }
+  },
+  "runs": {
+    "shift/angle.plus5": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "4c792bcb37dd9fa44e0a219ba7cc5c55137d1f00ab509577a9f03a0a78648364",
+      "files": {
+        "angle.plus5.png": "bec4ea64c7c766cd25386d2aa35873938091742fad45eb7a326f7aee092d1333",
+        "angle.plus5.exr": "c1e80109ff566895a99f7384cbdbfc679e9c94b8f4ef1ae754a251593a52f303"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "shift/angle.plus10": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 60,
+        "suppressedVertices": 6,
+        "coatedCapDeg": 50
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "b17fdc80a5bac619bc73f1b37bc9e8cef6dbeb47827cfd643abecac6e8e316e1",
+      "files": {
+        "angle.plus10.png": "30bb15bd95e72ab855e891ec2d3d555e9b9303864cbe78f3e2e2847df1ffb0bc",
+        "angle.plus10.exr": "c8362ddc72478faad49048d012c1a2d45c8a5be7b94f0c8977b25644c434edc3"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "shift/angle.smooth": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 0,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 0,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "544974c255346f630c683b407fc3f714192a3931107502cb19b735755a128483",
+      "files": {
+        "angle.smooth.png": "ca1719eea0ed5b48183016aed95b3bff613eafb8044188b8d49f96761b8f3082",
+        "angle.smooth.exr": "66a65730d0395c987e45ef6b4bac57346c12b9762b27638b9789486685b7a6d0"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "shift/day.original": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "67b04205ab46adf4c023a6371aaf256cd7fc339584253355be2008e5ed941b7d",
+      "files": {
+        "day.original.png": "4cb39a76af6ebfb06af24afa2e83ef6dcf7d7abfb33d6ac1c04e2040490d8f13",
+        "day.original.exr": "a1460d178a8d0f8446e58e37a11b1a035c56f9c110b85558e939e79c66fdb5db",
+        "day.original-Star.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Pilot.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Cabin.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Buoys.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Beam.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Near.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Far.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4",
+        "day.original-Watch.exr": "bb35d98c76853425bfe01d5d7bc10599a5b98f268c0e641956584dc8c95efda4"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "shift/day.plus5": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "98fcf9dbd504a61d6ee0f9691a6d3baeb140bd0ed6e3109939ed3d3ac8fa13ac",
+      "files": {
+        "day.plus5.png": "5e0ab527d88ff5b049f878e2254c5789344586ff2088964731d07d41a67c1cf3",
+        "day.plus5.exr": "8881c3f727208e093f739a4a184dce859fdc0dd15cc7a26770b26fe49bd2581f",
+        "day.plus5-Star.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Pilot.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Cabin.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Buoys.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Beam.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Near.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Far.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3",
+        "day.plus5-Watch.exr": "a90e80cd3f00c4fde3b467e035ba8527e87f61be19447476d4e60db2bbc05cd3"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "shift/day.plus10": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 60,
+        "suppressedVertices": 6,
+        "coatedCapDeg": 50
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "1d80deb34e68470153e75d4f66cf4f34226a82013a0d8a0d71b1e193cf440e52",
+      "files": {
+        "day.plus10.png": "56b2f5f8b338e9126b816ac39855f340eebfebecd7b66031a17cf460c4dcad69",
+        "day.plus10.exr": "355327838bee8976538feaabc1fa438afe4385795b8c4132605324ea2b511af6",
+        "day.plus10-Star.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Pilot.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Cabin.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Buoys.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Beam.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Near.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Far.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0",
+        "day.plus10-Watch.exr": "57b91e99686102f4bc5c70dc0b0f372d00f31ced1b3619aebc699fd89bd161d0"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "light/day.finish-both": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "922e15924c08f994f11dbb17ff83f52a939cd610a83d3828601cda58e33c345e",
+      "files": {
+        "day.finish-both.png": "f9ea46b9336547b3699038a85aa214c1df3f9f425d8db021a478e3f08c647c57",
+        "day.finish-both.exr": "c5ff74250d77c59c9b3838f190e6121fc7f0f875d2a6340a0eb28a75220bf87c",
+        "day.finish-both-Star.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Pilot.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Cabin.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Buoys.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Beam.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Near.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Far.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd",
+        "day.finish-both-Watch.exr": "0b10af6acfe600ac0b1c11ef92149f5ba03b26e883307cafd5839ff46b90f1bd"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/finish.py",
+        "window.py"
+      ]
+    },
+    "light/day.finish-ar": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "d7eb032c7f9184a8d8901062a1423cb5e50e10e44b753310cc9933040794c518",
+      "files": {
+        "day.finish-ar.png": "5d7be973bd42cb978268c1bda052abe8279c8bae2154d290616546be06f6de66",
+        "day.finish-ar.exr": "10825df7b4650e80e57123afa6214d8803e00977735064f967cc7a0ae33adbda",
+        "day.finish-ar-Star.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Pilot.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Cabin.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Buoys.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Beam.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Near.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Far.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010",
+        "day.finish-ar-Watch.exr": "8955e3d1ea89412d554256e1bbfc3a35c5b43160f31b075f5c173d888d8ad010"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/finish.py",
+        "window.py"
+      ]
+    },
+    "light/day.finish-satin": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.24
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "67d607f6e32c5c49785dcc15db5844d8cc499e69043bc1acec6063ecca72bde5",
+      "files": {
+        "day.finish-satin.png": "19304d44976d9969d1c2c85b162154fcec6e33eecffbe30de8b978b482a9a682",
+        "day.finish-satin.exr": "177dd83c0b49726622ff0205962ab1604684c3fe59149b9664590acbf45e5416",
+        "day.finish-satin-Star.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Pilot.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Cabin.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Buoys.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Beam.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Near.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Far.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417",
+        "day.finish-satin-Watch.exr": "b404c39e6fa41eedf1accb7b3b8d80adaedf34516a32efc5ac2087bd9bec3417"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/finish.py",
+        "window.py"
+      ]
+    },
+    "light/day.finish-cut": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.24,
+        "bevelPairs": 8,
+        "bevels": 16,
+        "bevelRoughness": 0.12
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "d2fe8c22d3014202fc17558eeb36b29f5746559dbaea33d0c7f0b87be6fe29ff",
+      "files": {
+        "day.finish-cut.png": "c921bd720e8a83f7a24f663f43c89b64b284f5897b972e29366dbdb78c338087",
+        "day.finish-cut.exr": "47e6a3649e922108275663c29812ca6340d5aa6a592c7dbf0e7d28654a39dbc3",
+        "day.finish-cut-Star.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Pilot.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Cabin.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Buoys.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Beam.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Near.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Far.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d",
+        "day.finish-cut-Watch.exr": "59af58ec2fde5fff0dd0f96e198957f8fadc5efe2132c69ddd06fe83ae01a47d"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/finish.py",
+        "window.py"
+      ]
+    },
+    "light/day.ribbon-satin": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.24,
+        "bevelPairs": 8,
+        "bevels": 16,
+        "bevelRoughness": 0.12,
+        "inlayFaces": 72,
+        "inlayIOR": 2.4,
+        "inlayNm": 57.2916667
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "1c16e483ce694d4c21812e9edfbee0a22854378bca15501d4f6c3cc785bf816e",
+      "files": {
+        "day.ribbon-satin.png": "84dbf295e7b38acbdcc98bf9d7d41d236e23b7dfd89300e240dd3b9364c84298",
+        "day.ribbon-satin.exr": "ae04eb71890048a7a489925e98cdf2d5541f09f510944f3ba162a963393c4db7",
+        "day.ribbon-satin-Star.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646",
+        "day.ribbon-satin-Pilot.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646",
+        "day.ribbon-satin-Cabin.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646",
+        "day.ribbon-satin-Buoys.exr": "9a09043ec5ed398ff96820251122824acdc62e74e7357fa4c8d89697cd145f74",
+        "day.ribbon-satin-Beam.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646",
+        "day.ribbon-satin-Near.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646",
+        "day.ribbon-satin-Far.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646",
+        "day.ribbon-satin-Watch.exr": "7eb9dd01fbbcf99a924c0f52a01a9e6bb5b88e8c74ddbd501f31f082b375a646"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/ribbon.py",
+        "window.py",
+        "inlay.py"
+      ]
+    },
+    "light/dawn.original": {
+      "view": "dawn288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "84569951ca032b9a2f15d4fcd14fb1b721a088a60f3a69f108d062aeacf49750",
+      "files": {
+        "dawn.original.png": "93567f3b95eaf27643995ec5daa117120f864c5f8bf6279f03180fc6c71c9bf5",
+        "dawn.original.exr": "77a74f972d4285f5044a3ca80fbc3c2c28e17a74ef331550df62c7b13d52c529",
+        "dawn.original-Star.exr": "8d8e27f53e18c0f76310ad875a1703e23efae3a97508df1c80dd830404f78b90"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "light/dawn.finish-cut": {
+      "view": "dawn288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.24,
+        "bevelPairs": 8,
+        "bevels": 16,
+        "bevelRoughness": 0.12
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "afdb714b5dbacbae5b890bf445610a38c29db203bb7e3823dedbff611d941820",
+      "files": {
+        "dawn.finish-cut.png": "8bc0d377638159957705dc1f822c71f93cc9dbd92c3b7ae483e5d4e21c45fe96",
+        "dawn.finish-cut.exr": "23c6e191309b626d8d21d54a8500af9eb6cb613233f7cc4abaf8cc0d3b0a33a3",
+        "dawn.finish-cut-Star.exr": "4b747f84229126e7f2635f2fac5698b76fcd6db58524df212f27e59f7c464912"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/finish.py",
+        "window.py"
+      ]
+    },
+    "light/day.open-air": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "omittedForReference": true
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "3fb02897ed2f7198c007ee049ad4efa7b665c06da369769726a81591d9b490b4",
+      "files": {
+        "day.open-air.png": "be2185b0b05e08123b6fbe1e284da01f072c6ece7c01b85a7487106df3e2a3ea",
+        "day.open-air.exr": "718d2f8dbb3a24be2b751ddf5bd49f7e8d4957ebc8a1a2938a769a390fa316ad",
+        "day.open-air-Star.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Pilot.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Cabin.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Buoys.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Beam.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Near.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Far.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c",
+        "day.open-air-Watch.exr": "d3f11b364f0a4d1fae4d6579f9e46337eccb77c561ba624e2c9e4dcf6befce3c"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/open.py"
+      ]
+    },
+    "bench/dawn.pick-ar": {
+      "view": "dawn288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "57266720cd51e472a7ca90960f3366ddc57152fb0568c29c2be2c1df7f6d9ad7",
+      "files": {
+        "dawn.pick-ar.png": "e5e5d1d9de62e40652fee45d6f97ae291bebb4b9ddc37b5d3f1c89ef256edda6",
+        "dawn.pick-ar.exr": "7805d5e4d7c9bfa8c9d2284a15545322cb49560a56b15737fb3262ed6d646bd8",
+        "dawn.pick-ar-Star.exr": "e78a0212d7feaabe7e485a646f2b1f602eed925a3ec85bb0626cfce101ac8642"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/pick.py",
+        "option.py",
+        "window.py"
+      ]
+    },
+    "bench/dawn.trim-clear": {
+      "view": "dawn288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0,
+        "bevels": 8,
+        "bevelRoughness": 0.12
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "ffb3e5498f915d6e32aa5394a4b512a706e9bf1d4e843103cb160584b8955232",
+      "files": {
+        "dawn.trim-clear.png": "2abf33246269476ef6a2decf9efab9a4a9ce3786087a329dc4afe3a0b3967daf",
+        "dawn.trim-clear.exr": "a058b6654c6cc4eed87da48052bc2fb81daf51c096ccddc24cdb9915ffd6e67e",
+        "dawn.trim-clear-Star.exr": "a4f35522add626db1661751b3bee6e0c77bfb13e054e3d20823ea3982066a8e6"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/trim.py",
+        "window.py",
+        "turn.py",
+        "option.py"
+      ]
+    },
+    "bench/angle.original": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 99.6376812,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "d6b6875a2b74b87bc65bf47befaa18258071ee7f45ac9a7de0daec595e505bbb",
+      "files": {
+        "angle.original.png": "153c39b47281751908999b6e02e340c2593c1260c9579c4a62599045b6984c6d",
+        "angle.original.exr": "99895b1ee19f65430651d9e234758be0be082b414152476aee86014ba0da3d42"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py"
+      ]
+    },
+    "bench/angle.pick-ar": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "0da3887fff78619369ae7eb9b37dc6e3e20d6a7e114b347ea701fed8a65950e4",
+      "files": {
+        "angle.pick-ar.png": "38bccb48c628bddf96dd267f0c76e0dadc2c3a09471da214b81ef55430114d72",
+        "angle.pick-ar.exr": "e25961ad04dd18984b5f78d07bd12ba76b878b03de11d8df02349f8417c5be14"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/pick.py",
+        "option.py",
+        "window.py"
+      ]
+    },
+    "bench/angle.trim-clear": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.0,
+        "bevels": 8,
+        "bevelRoughness": 0.12
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "e066e39f630998ca929cd88f68d57abeb3943117b32ec2c9e8d67ee86ff620a9",
+      "files": {
+        "angle.trim-clear.png": "a1a2b2e88b2a1f5304fd4b1f7abf1ca4c902839a9f82c3f63f81e230bd17fa2f",
+        "angle.trim-clear.exr": "b758139a91c16f8436fb194bd9b6ae93d4fe8a7a7689a70d3c3da463a738a003"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/trim.py",
+        "window.py",
+        "turn.py",
+        "option.py"
+      ]
+    },
+    "bench/angle.finish-cut": {
+      "view": "angle544",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.24,
+        "bevelPairs": 8,
+        "bevels": 16,
+        "bevelRoughness": 0.12
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "cedb11e9be5e8e9441e112407aac5011e17b0b9a5d7fa21a6148059fc8dcc8c6",
+      "files": {
+        "angle.finish-cut.png": "5d31fe7344466fe259396313bece166d72de5320b53aab5de5c1690f92162b48",
+        "angle.finish-cut.exr": "3b03d7fb6cac62f80955a9e4bfeef7fee6f85028b6d068cd53de884002505ae6"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/finish.py",
+        "window.py"
+      ]
+    },
+    "gentle/day.quiet-soft": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.115,
+        "rearFadeDeg": [
+          8,
+          73
+        ]
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "8a62da877936d7603e86b070c522b08d102ed64fa1e5ba136d16aaf78790306b",
+      "files": {
+        "day.quiet-soft.png": "43474df142af76b67e03ac18dfc7aadada0404be3d6799bb8938390d8f30d563",
+        "day.quiet-soft.exr": "c84aaef6f27c65f88ac1ad39e9e41c1f3ae02a74eca4328cfbef60adda089945",
+        "day.quiet-soft-Star.exr": "fbf7844eefe010f3e3ca2b44303b180727f4ac8054ca5485cdb6155870d04063",
+        "day.quiet-soft-Pilot.exr": "366ef9c307fc2310211a5ca8f8aec2f1c9cf1216e867a03c04fe688cf945fa90",
+        "day.quiet-soft-Cabin.exr": "fbf7844eefe010f3e3ca2b44303b180727f4ac8054ca5485cdb6155870d04063",
+        "day.quiet-soft-Buoys.exr": "366ef9c307fc2310211a5ca8f8aec2f1c9cf1216e867a03c04fe688cf945fa90",
+        "day.quiet-soft-Beam.exr": "fbf7844eefe010f3e3ca2b44303b180727f4ac8054ca5485cdb6155870d04063",
+        "day.quiet-soft-Near.exr": "366ef9c307fc2310211a5ca8f8aec2f1c9cf1216e867a03c04fe688cf945fa90",
+        "day.quiet-soft-Far.exr": "fbf7844eefe010f3e3ca2b44303b180727f4ac8054ca5485cdb6155870d04063",
+        "day.quiet-soft-Watch.exr": "fbf7844eefe010f3e3ca2b44303b180727f4ac8054ca5485cdb6155870d04063"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/quiet.py",
+        "quiet.py",
+        "tint.py",
+        "window.py"
+      ]
+    },
+    "gentle/day.quiet-blue": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.115,
+        "rearFadeDeg": [
+          8,
+          73
+        ],
+        "rearSurfaceRGB": [
+          0.68,
+          0.78,
+          0.9
+        ],
+        "rearVolume": false
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "fa951bb55ca1b262c53e8bf29ed65747157d74492ab047cd31971d1dd9806680",
+      "files": {
+        "day.quiet-blue.png": "8ee012b68f2a686300759347b3101755167966297d7a4234f79da0c54a6515a5",
+        "day.quiet-blue.exr": "c54186f89d216afc907b096e39da1b6aae9b513ceb48c3cb14ce60ded82bf1c2",
+        "day.quiet-blue-Star.exr": "2987fdd0b5d8cdb01dbb00a3cd6294e079de63527ce0ffc4e977d05498c30a81",
+        "day.quiet-blue-Pilot.exr": "2987fdd0b5d8cdb01dbb00a3cd6294e079de63527ce0ffc4e977d05498c30a81",
+        "day.quiet-blue-Cabin.exr": "2987fdd0b5d8cdb01dbb00a3cd6294e079de63527ce0ffc4e977d05498c30a81",
+        "day.quiet-blue-Buoys.exr": "7cdec64f789b5f2e7b73266ee7135be06b10ae2a2e3897bea3bfc061e29a2035",
+        "day.quiet-blue-Beam.exr": "7cdec64f789b5f2e7b73266ee7135be06b10ae2a2e3897bea3bfc061e29a2035",
+        "day.quiet-blue-Near.exr": "2987fdd0b5d8cdb01dbb00a3cd6294e079de63527ce0ffc4e977d05498c30a81",
+        "day.quiet-blue-Far.exr": "2987fdd0b5d8cdb01dbb00a3cd6294e079de63527ce0ffc4e977d05498c30a81",
+        "day.quiet-blue-Watch.exr": "2987fdd0b5d8cdb01dbb00a3cd6294e079de63527ce0ffc4e977d05498c30a81"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/quiet.py",
+        "quiet.py",
+        "tint.py",
+        "window.py"
+      ]
+    },
+    "gentle/day.quiet-fine": {
+      "view": "day288",
+      "device": {
+        "backend": "CUDA",
+        "device": "NVIDIA GeForce GTX 980 Ti (Display)"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "day",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.52,
+        "film_nm": 111.788618,
+        "film_ior": 1.23,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 50,
+        "innerCapDeg": 50,
+        "rearRoughness": 0.08,
+        "rearFadeDeg": [
+          8,
+          73
+        ],
+        "rearSurfaceRGB": [
+          0.68,
+          0.78,
+          0.9
+        ],
+        "rearVolume": false
+      },
+      "samples": 36,
+      "seed": 1827,
+      "receipt": "1d8e2fb7291b6e2e635ac211c1dacc13bb48ff0094b4568e626261a290a5fd66",
+      "files": {
+        "day.quiet-fine.png": "0226744c221ef9aa302c48729dc908a6af4b790f7451ecce9bd38aae13ca2b19",
+        "day.quiet-fine.exr": "764285e62f830de26bde86db4574c04c2b0e775c98f750bcc1c7b2ebda6597ab",
+        "day.quiet-fine-Star.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Pilot.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Cabin.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Buoys.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Beam.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Near.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Far.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460",
+        "day.quiet-fine-Watch.exr": "d5487922f404782777fb59e277a77294fb18757bb4a420b23bebf66b7c800460"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/quiet.py",
+        "quiet.py",
+        "tint.py",
+        "window.py"
+      ]
+    },
+    "grades/front.grades-b0": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.51872,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0,
+          0,
+          0
+        ],
+        "grade": "N-BK7",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "afaef5fd44a81ca405820b08aa01c6ad043be7f7af3c921a28284908c7463caf",
+      "files": {
+        "front.grades-b0.png": "c9f6405dc787debd6846b0a8315ca98d6fee28cf4c50b3b6fbab1c0ca4b6f003",
+        "front.grades-b0.exr": "494512db1f4294f3dfbd075339e5a2892d5046cb860a691a8688568f705776fd"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "grades/front.grades-b": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.51872,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.240722893,
+          0.160320856,
+          0.280984597
+        ],
+        "grade": "N-BK7",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "feb85eb7e149526563f2fab47b5598587db90c77a8f8c100b546664c505866a7",
+      "files": {
+        "front.grades-b.png": "2e29f861a52aa2c4383c760322eac9909d28511f0cf82ee7344ab0d929834dbb",
+        "front.grades-b.exr": "4e8a98ae3aad8fa06962d5ced8fcffdcae1b935103b20c88f6e7bab3c7df7f0e"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "grades/front.grades-f0": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.79192,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0,
+          0,
+          0
+        ],
+        "grade": "N-SF11",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "8731570468f195fc01ea124d9820352e94e039be87cf4b4603c8ff84a9ece50b",
+      "files": {
+        "front.grades-f0.png": "9731935209e1fc7deb095ef33edf8c8ace26be1fa47f46c23af1210ba6433016",
+        "front.grades-f0.exr": "c7989c97228ec4f1a5748869b65effbfffd5fae8caf26e85f18e97a5f93c1f74"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "grades/front.grades-f": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.79192,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.767312777,
+          0.889824358,
+          3.33526436
+        ],
+        "grade": "N-SF11",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "46b01abf2db2edf2671e822f5d8f8f855d501a38b2c6e0b473a8e982ff45887c",
+      "files": {
+        "front.grades-f.png": "9e0c117ed7caee3391afde5efc6d120f932f4717ef586bbaff80c6ec1ca97779",
+        "front.grades-f.exr": "6f06670316ffd6de92e5d237d268dc5d890c53db678f4b7b7798bab84d32bce7"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "grades/front.grades-l": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.79192,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.321286868,
+          0.280984597,
+          0.971707703
+        ],
+        "grade": "N-LAF21",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 173,
+      "receipt": "9574f4f6ea9c3460c0a67ea9ca7673e626bb70288af9d666e288ba64aa644d0e",
+      "files": {
+        "front.grades-l.png": "910eb6fc6309a9ae02feacd5fa076e5f2ba64f6a842994b53ce57c0488c8a127",
+        "front.grades-l.exr": "3328a5675489a02eaf7fa9298ce6c3f8e4d281ba38e6921a907f9877e7b088e3"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "meter4/front.grades-meterb": {
+      "view": "unit544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.240722893,
+          0.160320856,
+          0.280984597
+        ],
+        "grade": "N-BK7",
+        "unityMeter": true
+      },
+      "samples": 4,
+      "seed": 173,
+      "receipt": "0fd74fb584ca492e3cbc692b874c7e95ddef56501231c77db0ff180fa59fca54",
+      "files": {
+        "front.grades-meterb.png": "d869cf0a236dab407c3664e4e4fd5d8ab94c13586af3fc4f3a875246adf679da",
+        "front.grades-meterb.exr": "54dfb55da7ad5791963cdee777cac40be8d6f5d583a0c39de04cae82186e08e8"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "meter4/front.grades-meterf": {
+      "view": "unit544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.767312777,
+          0.889824358,
+          3.33526436
+        ],
+        "grade": "N-SF11",
+        "unityMeter": true
+      },
+      "samples": 4,
+      "seed": 173,
+      "receipt": "2a622d1db89acba991d5e8a2e0260e6f73d46ba6bc429259d503dc8b36479296",
+      "files": {
+        "front.grades-meterf.png": "e3a9607f94a8e01bfe914092d5ac57edf52bdfd3479fbc092e6f331d78dc2f54",
+        "front.grades-meterf.exr": "1ad9a8dd773808e01881945e2d0c303a5e752b62d206c1810b3e62f320834a0e"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "meter4/front.grades-meterl": {
+      "view": "unit544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.321286868,
+          0.280984597,
+          0.971707703
+        ],
+        "grade": "N-LAF21",
+        "unityMeter": true
+      },
+      "samples": 4,
+      "seed": 173,
+      "receipt": "432ae3908a7f0d3e4628d63b56f8309662070f1287f08f2783d0a3679f4a6837",
+      "files": {
+        "front.grades-meterl.png": "a0909530889c292f53fcc954dd9383155d31b40cd106d5d963aa1c54d1192c8d",
+        "front.grades-meterl.exr": "c0ccfaacd2c77140f26a9ae1d6831d9b1cd9a5d0c1c879316b75bbd4d09fb710"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "meter4/front.grades-splitf": {
+      "view": "unit544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 2,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.767312777,
+          0.889824358,
+          3.33526436
+        ],
+        "grade": "N-SF11",
+        "unityMeter": true
+      },
+      "samples": 4,
+      "seed": 173,
+      "receipt": "5b4e15361f9515850413c0102d0ca0d3ca21df113bb60f435dc922b10ba1a5b9",
+      "files": {
+        "front.grades-splitf.png": "2ea14431c8fe7489325773938b74ecb467117f1e51b80c672458ed4337992d0b",
+        "front.grades-splitf.exr": "755b9b0e4cc3f6dafd0b603637bd038bdd969df149e76fd65c1620216a2f2891"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "grades2/front.grades-b0": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.51872,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0,
+          0,
+          0
+        ],
+        "grade": "N-BK7",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 317,
+      "receipt": "235c6fefd830b4facf203ec2afae0bc560c862dc6ffed57c00fa5c11148d7b1c",
+      "files": {
+        "front.grades-b0.png": "61ad0a4717ec6c8132dd12ef9120d1e77439602317b60b0ab5d29e1ff29909c5",
+        "front.grades-b0.exr": "76d157d0d15cfba649c436c64d77afe8a1bf6eab27a732d767435c51c50aba00"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    },
+    "grades2/front.grades-b": {
+      "view": "front544",
+      "device": {
+        "backend": "CPU",
+        "device": "CPU"
+      },
+      "shell": {
+        "state": "field",
+        "mood": "dawn",
+        "centre": [
+          -0.98,
+          -0.25,
+          2.025
+        ],
+        "outer_m": 0.398,
+        "inner_m": 0.382,
+        "ior": 1.51872,
+        "film_nm": 0,
+        "film_ior": 1.38,
+        "cuts": 24,
+        "drops": 15,
+        "shell_faces": 21501,
+        "emitters": 0,
+        "startPolarDeg": 55,
+        "suppressedVertices": 0,
+        "coatedCapDeg": 0,
+        "boundaryShaders": 1,
+        "wetFaces": 360,
+        "sharpFacets": 576,
+        "maxCornerNormalChange": 0.0,
+        "minLightBounces": 4,
+        "minTransparentBounces": 6,
+        "sigma": [
+          0.240722893,
+          0.160320856,
+          0.280984597
+        ],
+        "grade": "N-BK7",
+        "unityMeter": false
+      },
+      "samples": 32,
+      "seed": 317,
+      "receipt": "ecc0179395c4acb669cbd06552775df07896f74b8c081d7ffd745579aae573d8",
+      "files": {
+        "front.grades-b.png": "d1497b65292491d3cd26ff332db98d6a48f56d62ff92f574de7038e8298456ab",
+        "front.grades-b.exr": "4c8d9d648df15d16ad46b6e6833fa77deabd7c157f05f899847c1e17791ef09f"
+      },
+      "inputs": [
+        "module.py",
+        "study.py",
+        "shoulder.py",
+        "probes/run.py",
+        "probes/grades.py"
+      ]
+    }
+  },
+  "prints": {
+    "shift/angle.plus5": {
+      "file": "plates/shift-angle.plus5.webp",
+      "sha256": "e9e02c76c13755245c77c26ed45ef3a1175a2e053b89961ada3bbf58d11ca8bf"
+    },
+    "shift/angle.plus10": {
+      "file": "plates/shift-angle.plus10.webp",
+      "sha256": "fb1072f973c655e156b33925fcba3d02dae1c01d34727931e968cd522aff7403"
+    },
+    "shift/angle.smooth": {
+      "file": "plates/shift-angle.smooth.webp",
+      "sha256": "8965a001dba6e7dad331ebb071400356fe8eb692e0eff004e52fc64f1731d4f7"
+    },
+    "shift/day.original": {
+      "file": "plates/shift-day.original.webp",
+      "sha256": "238c0b15e5c7c8c6f6066f3c3982dab3d4cc729719400f52632386cb1ab0b9fb"
+    },
+    "shift/day.plus5": {
+      "file": "plates/shift-day.plus5.webp",
+      "sha256": "f70700c59cd59bbfa9760dab041b3cf2060455f6848b263d55934684fc759591"
+    },
+    "shift/day.plus10": {
+      "file": "plates/shift-day.plus10.webp",
+      "sha256": "c925d47c285df2e6a7659db30ae3cba35f90deb3df0f6ba72af9edc86400d885"
+    },
+    "light/day.finish-both": {
+      "file": "plates/light-day.finish-both.webp",
+      "sha256": "7d09bfad93de2b41f20b6ef0ed3a91bacd69d45e5c9c83bb369fd4b9c9b6c769"
+    },
+    "light/day.finish-ar": {
+      "file": "plates/light-day.finish-ar.webp",
+      "sha256": "7e4304ae695067bba7bdafe3b833af3942e27da549f06569fabd826eca9678a7"
+    },
+    "light/day.finish-satin": {
+      "file": "plates/light-day.finish-satin.webp",
+      "sha256": "e2947727740b9a5a9539d4ff71b3e1a1be09758618955a35dbb3f5619575cca2"
+    },
+    "light/day.finish-cut": {
+      "file": "plates/light-day.finish-cut.webp",
+      "sha256": "9a13a619fb02bf6dd05edc6655cfba7cbb55db85f0989f2e5f826be8cbb31cab"
+    },
+    "light/day.ribbon-satin": {
+      "file": "plates/light-day.ribbon-satin.webp",
+      "sha256": "edb717f10332525eef749ccb1beb73483df22d2d1cab778da46881f6376c5d91"
+    },
+    "light/dawn.original": {
+      "file": "plates/light-dawn.original.webp",
+      "sha256": "f5b9500f6905b364979db90edcbedfe39618aa9cc7a921c78d01dda9659f0aad"
+    },
+    "light/dawn.finish-cut": {
+      "file": "plates/light-dawn.finish-cut.webp",
+      "sha256": "5c7f3e1bc3ebd12a3fe2e5b171bf81ef4c981c0fdea78bf933cc745fa1eddd04"
+    },
+    "light/day.open-air": {
+      "file": "plates/light-day.open-air.webp",
+      "sha256": "47ee22a18bf060934b176b0a01a183b54c38f264e49604e94744df224dbc329f"
+    },
+    "bench/dawn.pick-ar": {
+      "file": "plates/bench-dawn.pick-ar.webp",
+      "sha256": "7528a90f9adb181899f85dbdd345478e63ce8e46c1c1e16c1e29f9995f775546"
+    },
+    "bench/dawn.trim-clear": {
+      "file": "plates/bench-dawn.trim-clear.webp",
+      "sha256": "7358dd488d629deaf94e207433ca432a1445d80c22d919c39eef9a10c75f3b70"
+    },
+    "bench/angle.original": {
+      "file": "plates/bench-angle.original.webp",
+      "sha256": "46fd5a21b9236156b674888946f05e31cd497c6f441d5b22dabba5ea0190ad42"
+    },
+    "bench/angle.pick-ar": {
+      "file": "plates/bench-angle.pick-ar.webp",
+      "sha256": "a93655af75809ef710d75a4f778eb42807a2db5693e06661c70ea888252a635b"
+    },
+    "bench/angle.trim-clear": {
+      "file": "plates/bench-angle.trim-clear.webp",
+      "sha256": "279a6de1a438096e51e77efe19b72c112e4f419d1a25bc37163de68711f81b5b"
+    },
+    "bench/angle.finish-cut": {
+      "file": "plates/bench-angle.finish-cut.webp",
+      "sha256": "a6843e41ace4711e75a91d01b5b1b41eed00e60d75e45d9fe7058c7d9bf2f54c"
+    },
+    "gentle/day.quiet-soft": {
+      "file": "plates/gentle-day.quiet-soft.webp",
+      "sha256": "7491e065fdb7edd761e40c656e58098b3cb1f58dd93a3c3f3c94c995ffd482d9"
+    },
+    "gentle/day.quiet-blue": {
+      "file": "plates/gentle-day.quiet-blue.webp",
+      "sha256": "c1b73da442cd33f8fa30e30b0f7e905f68fb0e47468057ca0b43013fc595f25f"
+    },
+    "gentle/day.quiet-fine": {
+      "file": "plates/gentle-day.quiet-fine.webp",
+      "sha256": "ba654ac67515ae11ce8eef42915cc18b386e2e7e625433cb188510bf27424a54"
+    },
+    "grades/front.grades-b0": {
+      "file": "plates/grades-front.grades-b0.webp",
+      "sha256": "b9aa9c492ab4e0c1fdb1174872f0279e872473947e2f99719b9d7aeb6a0bad3a"
+    },
+    "grades/front.grades-b": {
+      "file": "plates/grades-front.grades-b.webp",
+      "sha256": "500a5c1fabaff4186a32761b98cfc34e90d32d1df644388c4ff431d8641b3717"
+    },
+    "grades/front.grades-f0": {
+      "file": "plates/grades-front.grades-f0.webp",
+      "sha256": "061451e9afa07bb30cc791274d788abc9fb5be96cd943418d6135b52fe5ae507"
+    },
+    "grades/front.grades-f": {
+      "file": "plates/grades-front.grades-f.webp",
+      "sha256": "8902a9e4ee4b6273b92567470bc6ace600e36a2dfe743708e0c55c1700a2812a"
+    },
+    "grades/front.grades-l": {
+      "file": "plates/grades-front.grades-l.webp",
+      "sha256": "5aa522b10806c2aff885d852211d70151d6400f95c46208df6a6ed0d17f273ea"
+    },
+    "meter4/front.grades-meterf": {
+      "file": "plates/meter4-front.grades-meterf.webp",
+      "sha256": "e51e0a873348da55c30260438e24ac732d320284de516d669d16600e9df763cc"
+    },
+    "meter4/front.grades-splitf": {
+      "file": "plates/meter4-front.grades-splitf.webp",
+      "sha256": "c74233370573026615d9bc73d9766367636a250b5cb8dc7a2ba7f230bfb6a868"
+    }
+  }
+}

@@ -12,13 +12,15 @@ async function run(args){
   if(!label||label==='help'||label==='--help'){
     console.log(`Run from desk/materials/studio with a frozen study and a saved design.
   node scenes/trial/stage.cjs freeze NAME
-  node scenes/trial/atelier.cjs NAME DESIGN.json [--device AUTO] [--draft] [--masters]
-  node scenes/trial/prints.cjs bake NAME [--device AUTO] [--masters]
-  node scenes/trial/prints.cjs pack NAME [--masters]
+  node scenes/trial/atelier.cjs NAME DESIGN.json [--device AUTO] [--threads 1..8] [--draft] [--masters]
+  node scenes/trial/prints.cjs bake NAME [--device AUTO] [--threads 1..8] [--masters]
+  node scenes/trial/prints.cjs pack NAME [--threads 1..8] [--masters]
   node scenes/trial/prints.cjs check
 
 Devices: AUTO (default), GPU, CPU, CUDA, OPTIX, HIP, METAL, ONEAPI.
-Resuming a matched series keeps its original backend.`);
+Resuming a matched series keeps its original backend.
+Use the same thread count for proofs and baking within a profile.
+Repeat the bake's --threads value when resuming or packing. The default is 6.`);
     return;
   }
   if(!input)throw Error('Choose a room design or - for stdin');

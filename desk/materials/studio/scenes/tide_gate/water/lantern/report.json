@@ -1,0 +1,69 @@
+{
+  "id": "water-lantern",
+  "ready": true,
+  "status": "verified",
+  "title": "A submerged inspection lamp for the landing",
+  "control": "The real brass lamp and three steel louvres remain on the fourth landing with the opal off. All existing harbour lights follow the frozen mood.",
+  "field": "A 47 × 12 mm milk-glass face on the existing Buoys circuit illuminates the lower treads through a flared metal hood. Call water.lantern.visor.build after the registered stair with budget 68 at night or 8.5 at dawn. The source stays dark by day.",
+  "held": "Frozen model-10, 1024 × 576 inlet, X 504–1023 and Y 400–575. Fixed geometry within each pair, optics, quiet spectrum, chord focus at sub 4, phase, atmosphere, harbour lights, AgX exposure 0, 40 samples, seed 1827 and CUDA GTX 980 Ti.",
+  "result": "The deepest central tread rises from 40 to 72 display codes at night. Its dark face rises from 19 to 21. No night pixels clip. The peak 12 × 8 dawn increase falls from 58.9 codes at full output to 10.7 at one eighth. The day inspection has zero active Buoys channels.",
+  "limits": "One dock eye, phase and seed. The blinded review preferred this grille for restraint and traced two courses plus part of a third. The top tread lacks direct illumination. At low dawn power two pixels enter and one leaves saturation inside the existing glint.",
+  "next": "Keep the indigo layout. Trial the louvred lamp on the western fourth landing at the measured settings in the complete harbour. Repeat the bearing and staff check after any change to the waves or dock eye.",
+  "plates": [
+    {
+      "label": "Night, grille dark",
+      "file": "night-dark.webp"
+    },
+    {
+      "label": "Night, grille powered",
+      "file": "night-lit.webp"
+    },
+    {
+      "label": "Dawn, grille dark",
+      "file": "dawn-dark.webp"
+    },
+    {
+      "label": "Dawn, one eighth",
+      "file": "dawn-low.webp"
+    },
+    {
+      "label": "Dawn, full setting",
+      "file": "dawn-lit.webp"
+    },
+    {
+      "label": "First trial, open hood dark",
+      "file": "broad-night-dark.webp"
+    },
+    {
+      "label": "First trial, open hood powered",
+      "file": "broad-night-lit.webp"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jaffe, Underwater Optical Imaging",
+      "url": "https://tos.org/oceanography/article/underwater-optical-imaging-the-design-of-optimal-systems",
+      "use": "Illumination and viewing paths through scattered light."
+    },
+    {
+      "title": "Physically Based Rendering, area lights",
+      "url": "https://pbr-book.org/4ed/Light_Sources/Area_Lights",
+      "use": "Finite source, cosine weighting and the projected aperture."
+    },
+    {
+      "title": "Physically Based Rendering, transmittance",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Transmittance",
+      "use": "Beam attenuation on both underwater legs."
+    },
+    {
+      "title": "Physically Based Rendering, phase functions",
+      "url": "https://pbr-book.org/4ed/Volume_Scattering/Phase_Functions",
+      "use": "Henyey–Greenstein scattering in the numerical screen."
+    },
+    {
+      "title": "Blender manual, render passes",
+      "url": "https://docs.blender.org/manual/en/latest/render/layers/passes.html",
+      "use": "Existing Buoys light group and separation of the undenoised signal."
+    }
+  ]
+}

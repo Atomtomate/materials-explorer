@@ -60,6 +60,42 @@ test('one change of intent reverses the recommendation across different subjects
   }
 });
 
+test('named exclusions own their shared words without cancelling a different request', () => {
+  for (const [task,omit,want] of [
+    ['Show motion without motion blur','blur'],
+    ['Show waves without the ocean wave spectrum','ocean'],
+    ['Show clouds without volumetric clouds','clouds'],
+    ['Show rays of light without god rays','rays','lighting'],
+    ['Soft shadows, no contact shadows','contact','shadows'],
+    ['Soften the cast shadows, no contact shadows','contact','shadows'],
+    ['Specular reflection, no planar reflection','planar','specular'],
+    ['Planar reflection, no screen-space reflections','ssr','planar'],
+    ['Show spray without motion blur or god rays','blur','particles'],
+    ['Show motion without motion blur, but keep the glare down','blur','specular']
+  ]) {
+    for (const result of [query({task}),query({q:task})]) {
+      assert(!ids(result).includes(omit),task);
+      assert(!result.related?.some(c=>c.id===omit),task);
+      if (want) assert(ids(result).includes(want),task);
+    }
+  }
+});
+
+test('inferred searches count every match and can show more than the default shortlist', () => {
+  const q = 'glare, plastic, floating pull, steam, storm clouds, rolling terrain';
+  const all = ids(query({task:q,limit:10}));
+  assert.equal(all.length,6);
+  for (const limit of [undefined,1,4,5,10]) {
+    const result = query(limit ? {q,limit} : {q});
+    assert.equal(result.suggested,true);
+    assert.equal(result.count,all.length);
+    assert.deepEqual(ids(result),all.slice(0,limit??4));
+    for (const check of result.checks||[]) assert(check.methods.every(id=>ids(result).includes(id)));
+  }
+  assert.equal(query({task:q}).count,4);
+  assert.equal(query({q,group:'surface',limit:1}).count,query({q,group:'surface'}).items.length);
+});
+
 test('new combinations transfer to other light sources and transparent covers', () => {
   for (const source of ['lamp','torch','spotlight','bulb']) {
     for (const surface of ['workbench','staircase','drawing','dial']) {

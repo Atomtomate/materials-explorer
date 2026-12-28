@@ -1,0 +1,32 @@
+{
+  "camera": "hatch",
+  "crop": [
+    520,
+    232,
+    1320,
+    640
+  ],
+  "gate": [
+    1440,
+    810
+  ],
+  "look": "AgX - Medium High Contrast",
+  "ev": 1.75,
+  "dither": 0,
+  "display": "Raw Combined, linear RGB area average before AgX",
+  "recipe": "85a2f86cd753bb964626ce72ad45fb1d5f14b55483fca2f4a3ab5ea478cab199",
+  "files": {
+    "A-1440.webp": "4772ed3e9291a9e7bc471f26683bb84920c2bc5d2768d620edbee17fc3ec202b",
+    "A-720.webp": "395ffcdfd2df02a3576b9a89c9751ecbc24e9afdffed905bcc67e042013a64e8",
+    "A-360.webp": "a914782e17a62921f033d19f94e9e15e59925f689d81732f012475361989eb03",
+    "B-1440.webp": "1941590b58454eef001b5f806ec68d28bc3a1ec000629ce0656caf9445dc7f6f",
+    "B-720.webp": "aad31b0e9afbcde93bceee0036ddcb95999f2c2b351885847aebaf27a34fc25c",
+    "B-360.webp": "080351963dbb9629b7272df0cdcd9114f9bd8093011f43d5d53aa6b4a1958436",
+    "C-1440.webp": "fae9b66da276729dd27a7922b69a00cc2105a42e85d6cce869449d2fd8acbac7",
+    "C-720.webp": "42ac84dd92b6579d132f980059994a56faed45ae68cbbaf2b3bed15dc56eb99b",
+    "C-360.webp": "9a9f89e5634ab24c9caf9974cce60328181c72a0c5432ae681983bc3c5aa9d6e",
+    "D-1440.webp": "4d84f1d419aa03a351a5f5b4c913660c45ac0c0726a2bfbc8286c6ed93d91560",
+    "D-720.webp": "dfc20d8288e4fad6b309d263f2ef99ae79b043c0d87fcd49bb970511a9b707d5",
+    "D-360.webp": "ca2f3318773d42b63a23e9a62dec7923fcd2d2775adeb2d9b53890b6cadbc13b"
+  }
+}

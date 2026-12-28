@@ -14,8 +14,10 @@ const inventory=path.resolve(__dirname,'../../scenes/inventory');
 const fixture=process.argv.includes('--edition-fixture');
 const partial=fixture||process.argv.includes('--first-light');
 const available=fixture||!!R.reviews.edition;
-const staged=!fixture&&require('../../scenes/inventory/staged/room.js');
-const moodRoom=staged?'atelier':'original',moodFolder=staged?'atelier':'frames';
+const firstPrint=!fixture&&require('../../scenes/inventory/staged/room.js');
+const currentPrint=!fixture&&existsSync(path.join(inventory,'observatory/room.js'))&&require('../../scenes/inventory/observatory/room.js');
+const staged=currentPrint||firstPrint;
+const moodRoom=currentPrint?'observatory':firstPrint?'atelier':'original',moodFolder=staged?moodRoom:'frames';
 const url=fixture?'http://room-qa.invalid/desk/materials/studio/scenes/inventory/index.html':file(path.join(inventory,'index.html'));
 const bind=require('../../scenes/inventory/map.js');
 const original=bind(R,P);
@@ -61,6 +63,9 @@ async function installFixture(context){
     zoom:require('../../scenes/edition/inspection/targets.json')};
   await context.route('http://room-qa.invalid/**',async route=>{
     const {pathname}=new URL(route.request().url());
+    if(pathname.endsWith('/inventory/observatory/room.js')){
+      return route.fulfill({contentType:'text/javascript',body:'globalThis.StarGlassObservatoryRoom=null;'});
+    }
     if(pathname.endsWith('/inventory/staged/room.js')){
       return route.fulfill({contentType:'text/javascript',body:'globalThis.StarGlassAtelierRoom=null;'});
     }
@@ -77,7 +82,7 @@ async function installFixture(context){
         body:'globalThis.StarGlassData='+JSON.stringify({...data,reviews})+';'});
     }
     const name=pathname.replace(/\/(?:edition\/)?frames\/\d{4}-(?:on|off)\.webp$/, '/frames/0615-off.webp');
-    assert(/^\/(?:desk\/(?:materials\/studio\/scenes\/|fonts\.css)|assets\/fonts\/)/.test(name),name);
+    assert(/^\/(?:desk\/(?:materials\/studio\/(?:scenes\/|workspace\.js$)|fonts\.css|navigation\.(?:css|js)$)|assets\/fonts\/)/.test(name),name);
     return route.fulfill({path:path.join(root,name)});
   });
   console.log('Offline interaction fixture. Room layers reuse first light. Fixed comparisons use local study images.');
@@ -194,8 +199,10 @@ async function checkMethods(p,s){
 async function checkReferences(p,study){
   const links=await p.locator('.method-tools a[href]').evaluateAll(list=>list.map(a=>a.getAttribute('href')));
   const paths=study?['AGENT-GUIDE','INVESTIGATION'].map(name=>'../studies/'+study.path+'/'+name+'.md'):[];
+  if(study?.experiment)paths.unshift('../studies/'+study.path+'/'+study.experiment.path+'/index.html?register='+
+    encodeURIComponent(new URL(p.url()).hash.slice(1)));
   assert.deepEqual(links,paths);
-  for(const href of paths)assert(existsSync(path.resolve(inventory,href)),href);
+  for(const href of paths)assert(existsSync(path.resolve(inventory,href.split('?')[0])),href);
   if(study)assert.equal(await p.textContent('#method-return'),'Back to '+await p.textContent('#item-name'));
 }
 async function checkMethodLinks(p){
@@ -216,7 +223,7 @@ async function checkMethodLinks(p){
     const state=hash(p);
     state.delete('method');
     // Pin the original camera on copied links even before Revised ships.
-    // Otherwise removing the last part from a Mood link would reopen Atelier.
+    // Otherwise removing the last part from a Mood link would reopen the painted room.
     const expected=Object.fromEntries(args);
     if(staged&&!available)expected.edition='original';
     assert.deepEqual(Object.fromEntries(state),expected);
@@ -227,7 +234,11 @@ async function checkMethodLinks(p){
     unchanged();
     assert(await panel.evaluate(el=>{
       const {top}=el.getBoundingClientRect();
-      return top>=-1&&top<100&&el.querySelector('input:checked')===document.activeElement;
+      const bar=document.getElementById('mx-header')?.getBoundingClientRect().bottom??0;
+      const radio=el.querySelector('input:checked');
+      const selection=radio.closest('label').getBoundingClientRect();
+      return top>=bar-1&&top<bar+32&&radio===document.activeElement&&
+        selection.top>=bar&&selection.bottom<=innerHeight;
     }),'Comparison was not in view with its radio focused');
   };
   try{
@@ -479,6 +490,7 @@ async function checkIdentity(p){
   if(!available||!changed)return;
   await p.setViewportSize({width:1440,height:1000});
   await p.goto(url+(fixture?'?check-return':'')+'#item=vernier&edition=original&query='+encodeURIComponent(changed.name));
+  if(fixture)assert(await p.locator('#filter option[value=revise]').evaluate(o=>o.hidden&&o.disabled));
   const entry=p.locator('#results tr[data-id=vernier]').first();
   assert.equal(await entry.locator('button').textContent(),row.name);
   assert.equal(await p.textContent('#role'),row.role);
@@ -601,10 +613,35 @@ async function moodReturn(p){
 async function moodRoundTrip(p){
   const mood=new URL('../index.html',url).href;
   await p.goto(mood);
+  assert.equal(await p.locator('script[src="observatory/samples.js"]').count(),1);
   const atelier=await p.locator('script[src="atelier/samples.js"]').count()>0;
   assert.equal(await p.isVisible('#first-model'),atelier);
+  const context=p.locator('#mx-context');
+  const objects=context.getByRole('link',{name:'Scene objects',exact:true});
   for(const width of [320,360,390,1440]){
     await p.setViewportSize({width,height:844});
+    await settle(p); // The context row adapts to its measured width and loaded fonts.
+    const collapsed=width===320&&!await objects.isVisible();
+    const toggle=context.getByRole('button',{name:/Scenes pages$/});
+    if(collapsed){
+      assert(await toggle.isVisible());
+      await toggle.press('Enter');
+      assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    }
+    assert(await objects.evaluate((a,collapsed)=>{
+      const bar=document.getElementById('mx-header').getBoundingClientRect();
+      const row=a.closest('#mx-context').getBoundingClientRect();
+      const rect=a.getBoundingClientRect();
+      const hit=document.elementFromPoint(rect.left+rect.width/2,rect.top+rect.height/2);
+      return a.matches('a.objects-link[data-register][href]')&&a.innerText==='Scene objects'&&a.tabIndex>=0&&
+        bar.bottom>0&&Math.abs(row.top-bar.bottom)<=1&&rect.top>=bar.bottom&&(collapsed||rect.bottom<=row.bottom)&&
+        rect.width>0&&rect.height>0&&rect.left>=0&&rect.right<=innerWidth&&rect.bottom<=innerHeight&&a.contains(hit);
+    },collapsed),'Room objects must be reachable below the Mood header at '+width+' px');
+    if(collapsed){
+      await objects.press('Escape');
+      assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+      assert(await toggle.evaluate(el=>el===document.activeElement));
+    }
     assert(await p.locator('.times').evaluate(el=>{
       const marks=[...el.querySelectorAll('span')].map(e=>e.getBoundingClientRect()).filter(r=>r.width);
       return marks.length>=3&&marks.every((r,i)=>!i||r.left-marks[i-1].right>=3);
@@ -616,13 +653,11 @@ async function moodRoundTrip(p){
   for(const match of atelier?['paintings','frames']:['paintings']){
     const art=match==='paintings',view=art?'atlas':'window',item=art?'atlas':'vault-ribs';
     await p.setViewportSize(art?{width:390,height:844}:{width:1440,height:900});
-    assert(await p.locator('.objects-link').evaluate(a=>{
-      const rect=a.getBoundingClientRect();
-      return rect.width>0&&rect.left>=0&&rect.right<=innerWidth&&rect.bottom<=80&&a.innerText==='Objects';
-    }),'Objects must be reachable in the Mood header');
+    await settle(p);
     const lock=art?'time,lamp':'lamp',cut=art?'40':'60';
     await p.click('[data-lock=time]'); // Unlock for the second trip to test following a new hour.
-    await p.click('[data-view='+view+']');
+    if(await p.isVisible('#detail'))await p.selectOption('#detail',view);
+    else await p.click('[data-view='+view+']');
     await p.click(art?'#art':'#first-model');
     if(art)await p.selectOption('#ref-choose','paintings/19:45');
     await p.press('#split',art?'PageDown':'PageUp');
@@ -639,24 +674,28 @@ async function moodRoundTrip(p){
       assert.equal(await p.getAttribute('[data-lock=time]','aria-pressed'),String(art));
       assert.equal(await p.getAttribute('[data-lock=lamp]','aria-pressed'),'true');
       assert.equal(await p.getAttribute('[data-view][aria-pressed=true]','data-view'),view);
+      assert.equal(await p.inputValue('#detail'),view);
       assert.equal(await p.inputValue('#ref-choose'),art?'paintings/19:45':'frames');
       assert.equal(await p.getAttribute(art?'[data-plate="19:45"]':'#first-model','aria-pressed'),'true');
       assert.equal(await p.inputValue('#split'),cut);
       const box=await p.locator('#stage').boundingBox(),line=await p.locator('#split-line').boundingBox();
       assert(Math.abs(line.x+line.width/2-box.x-box.width*Number(cut)/100)<1,'Mood divider misplaced');
-      for(const [id,set,spec] of [['current',atelier?'atelier':'frames',live],['reference',match,pin]]){
+      // Mood opens the matching map. An explicit edition can still address an older room.
+      for(const [id,set,spec] of [['current','observatory',live],['reference',match,pin]]){
         const img=p.locator('#'+id+' img'),frame=M.resolve(spec).frame;
         assert(await img.isVisible());
         assert.deepEqual(await img.evaluate(e=>[e.dataset.set,e.dataset.frame,e.currentSrc]),
           [set,frame,new URL(set+'/'+frame+'.webp',mood).href]);
+        if(id==='current')assert.deepEqual(await img.evaluate(e=>[e.naturalWidth,e.naturalHeight]),[2304,1296]);
       }
     }
 
     await checkMood('12:00');
     const incoming=Object.fromEntries(hash(p));
-    await p.click('.objects-link');
+    await objects.click();
     await p.waitForURL(/\/inventory\/index\.html/);
     await loaded(p,'#scene','/'+moodFolder+'/1200-on.webp');
+    assert.deepEqual(await p.locator('#scene').evaluate(e=>[e.naturalWidth,e.naturalHeight]),currentPrint?[2304,1296]:[1664,936]);
     assert.deepEqual(Object.fromEntries(new URLSearchParams(hash(p).get('mood'))),incoming);
     assert.equal(hash(p).get('item'),item);
     assert.equal(await p.textContent('#item-name'),(staged?staged.rows.find(r=>r.id===item):R.get(item)).name);
@@ -673,7 +712,7 @@ async function moodRoundTrip(p){
     await p.waitForURL(/\/scenes\/index\.html/);
     await checkMood(art?'12:00':'21:00');
   }
-  console.log('Checked Mood → Objects → Mood with a pinned painting, both locks, view and divider.'+
+  console.log('Checked Observatory → Room objects ('+moodFolder+') → Observatory with a pinned painting, both locks, view and divider.'+
     (atelier?' Checked First model following a changed hour.':' Atelier is unpublished.'));
 }
 async function checkHistory(p){
@@ -695,7 +734,7 @@ async function checkHistory(p){
         const dialog=p.locator('#detail'),log=dialog.locator('#review-history'),summary=log.locator('summary');
         assert.equal(await dialog.locator('#dialog-title').textContent(),row.name);
         assert(await dialog.locator('#latest-assessment').isVisible());
-        assert.equal(await dialog.locator('#latest-assessment').textContent(),(row.status==='Accepted'?row:root).reason);
+        assert.equal(await dialog.locator('#latest-assessment').textContent(),(row.status!=='Original'?row:root).reason);
         assert.equal(await summary.textContent(),'Review history · '+s.history.length+' entries');
         assert(!await log.evaluate(e=>e.open));
         assert(await log.locator('li').first().isHidden());
@@ -729,6 +768,99 @@ async function checkHistory(p){
   }finally{context.off('request',track);}
   console.log('Checked collapsed review history, study and component parts, and one explicitly opened proof.');
 }
+async function checkReviseFilter(p){
+  const rows=R.rows.filter(r=>r.status==='Revise');
+  await p.goto(url+'?check-filter#item=star-glass&edition=original');
+  const option=p.locator('#filter option[value=revise]');
+  assert.equal(await option.textContent(),'Needs revision');
+  if(!rows.length){
+    assert(await option.evaluate(o=>o.hidden&&o.disabled));
+    return;
+  }
+  assert(await option.evaluate(o=>!o.hidden&&!o.disabled));
+  await p.selectOption('#filter','revise');
+  assert.equal(hash(p).get('filter'),'revise');
+  await p.reload();
+  assert.equal(await p.inputValue('#filter'),'revise');
+  const ids=await p.locator('#results tr').evaluateAll(trs=>trs.map(tr=>tr.dataset.id));
+  assert.deepEqual(ids.sort(),rows.map(row=>row.id).sort());
+  assert(await p.isDisabled('#next'));
+  const unmet=rows.filter(row=>row.verified<row.target).length;
+  assert((await p.textContent('#filtered')).includes(unmet+' below the detail target'));
+  if(unmet!==rows.length)assert((await p.textContent('#filtered')).includes((rows.length-unmet)+' at target'));
+  await p.click('#scores');
+  assert((await p.textContent('#body')).includes(R.study('star-glass').criterion));
+  await p.keyboard.press('Escape');
+  // Construction levels use the same scale on the card and in the table.
+  // A visual revision may be needed even when construction meets its target.
+  const score=n=>n==null?'—':n+'/5';
+  const hasDrafts=R.rows.some(row=>row.draftDetail!=null);
+  for(const row of rows){
+    const entry=p.locator('#results tr[data-id="'+row.id+'"]');
+    const expected=[row.importance,row.detail,row.verified,...(hasDrafts?[row.draftDetail]:[]),row.target];
+    assert.deepEqual(await entry.locator('td[data-label]').allTextContents(),expected.map(score),row.id);
+    await entry.locator('button').click();
+    const levels=await p.locator('#metrics .metric').evaluateAll(items=>items.map(el=>[
+      el.firstElementChild.textContent,el.querySelector('b').textContent.replaceAll(' ',''),
+      el.querySelectorAll('.level i.on').length]));
+    assert.deepEqual(levels,[['Verified',row.verified],...(row.draftDetail!=null?[['Draft',row.draftDetail]]:[]),
+      ['Target',row.target]].map(([label,n])=>[label,score(n),n]),row.id);
+    assert.match(await p.textContent('#metrics .detail-gap'),row.verified<row.target?/below target/:/meets the target/);
+    assert.equal(await p.textContent('#verdict p'),row.reason);
+    assert.equal(await p.textContent('#verdict .tag'),row.status);
+    if(row.reviewVisual)assert.match(await p.textContent('#visual-score'),/Draft visual rating/);
+  }
+  if(hasDrafts){
+    // Narrow layouts use cards in place of the sortable column headings.
+    await p.setViewportSize({width:1280,height:900});
+    await p.click('[data-sort=draftDetail]');
+    await p.reload();
+    assert.equal(hash(p).get('sort'),'draftDetail');
+    const drafts=await p.locator('#results [data-label=Draft]').allTextContents();
+    assert.deepEqual(drafts,rows.map(r=>r.draftDetail).sort((a,b)=>b-a).map(score));
+  }
+  await p.selectOption('#filter','gap');
+  const below=R.rows.filter(r=>r.verified<r.target);
+  assert((await p.textContent('#filtered')).startsWith(below.length+' '));
+  const seen=[];
+  do{
+    seen.push(...await p.locator('#results tr').evaluateAll(trs=>trs.map(tr=>tr.dataset.id)));
+    if(await p.isDisabled('#next'))break;
+    await p.click('#next');
+  }while(seen.length<=R.rows.length);
+  assert.deepEqual(seen.sort(),below.map(r=>r.id).sort());
+  await p.selectOption('#filter','revise');
+  for(const row of rows.filter(r=>!r.primary)){
+    await p.click('#results tr[data-id="'+row.id+'"] button');
+    await p.getByRole('button',{name:'Inspect parts',exact:true}).click();
+    assert.equal(await p.textContent('#latest-assessment'),row.reason,row.id);
+    await p.keyboard.press('Escape');
+  }
+  if(staged){ // Printed rooms have their own preliminary scores.
+    await p.click('[data-edition='+moodRoom+']');
+    await loaded(p,'#scene','/'+moodFolder+'/0615-off.webp');
+    assert(await option.evaluate(o=>o.hidden&&o.disabled));
+    assert(await p.isHidden('[data-sort=draftDetail]'));
+    assert(await p.isHidden('#visual-score'));
+    assert.equal(await p.inputValue('#filter'),'');
+    assert(!hash(p).has('filter'));
+    await p.click('[data-edition=original]');
+    await loaded(p,'#scene','/frames/0615-off.webp');
+    assert(await option.evaluate(o=>!o.hidden&&!o.disabled));
+  }
+  if(fixture){
+    await p.goto(url+'?check-return#item=star-glass&edition=original&sort=draftDetail');
+    assert(await p.isHidden('[data-sort=draftDetail]'));
+    assert.equal(hash(p).get('sort'),'verified');
+    assert.equal(await p.textContent('#verdict .tag'),'Accepted');
+    assert.equal(await p.locator('#metrics .level.draft').count(),0);
+    const study=R.study('star-glass');
+    assert.equal(await p.locator('#metrics .level.detail i.on').count(),study.score||R.get(study.id).detail);
+    if(study.reviewVisual)assert.match(await p.textContent('#visual-score'),/Revised visual rating/);
+  }
+  console.log('Checked Needs revision against '+rows.length+' entries, including each flagged component assessment.'+
+    (staged?' Switching to the painted room cleared and hid the filter.':''));
+}
 async function snapshot(p,width){
   await p.setViewportSize({width,height:width<600?884:1080});
   await p.goto(url);
@@ -761,12 +893,18 @@ async function run(){
     c.on('request',r=>{if(/\/(AGENT-GUIDE|INVESTIGATION)\.md$/.test(r.url()))errors.push('Unrequested study document '+r.url());});
     c.on('requestfailed',r=>{if(r.failure().errorText!=='net::ERR_ABORTED')errors.push(r.url().slice(0,130));});
     await checkHistory(p);
+    await checkReviseFilter(p);
     await checkMethodLinks(p);
     await studyReturns(p);
     await checkIdentity(p);
     for(const width of [1440,390,320,360,600,720,768,820,920,942,1024,1180,1280,1536,1920])
       await snapshot(p,width);
     await p.setViewportSize({width:1440,height:1080});
+    // A repeat of the default Star glass URL does not fire hashchange.
+    // Follow a real change of item from a scrolled table.
+    await p.goto(url+'#item=reading-lamp&edition=original');
+    await p.waitForFunction(()=>location.hash.startsWith('#item=reading-lamp'));
+    await p.locator('#scores').scrollIntoViewIfNeeded();
     await p.goto(url+'#item=star-glass&edition=original');
     await settle(p);
     assert.equal(await p.locator('#item-name').textContent(),R.get('star-glass').name);
@@ -775,6 +913,8 @@ async function run(){
     await p.click('#pins');
     assert(await p.isHidden('#markers'));
     const rect=await p.locator('#scene').boundingBox();
+    assert(rect.y>=(await p.locator('#mx-header').boundingBox()).height&&rect.y+rect.height<=1080,
+      'Opening an object link from the scrolled table must bring the whole room back into view');
     for(const [x,y,name] of [[350,260,'Star glass · cut flint'],[1430,390,'Shade'],[1158,720,'Sheet'],[1300,220,'Outer sky'],[1435,613,'Porcelain']]){
       assert.equal(P.pick(x/1664,y/936),name);
       await p.mouse.click(rect.x+x*rect.width/1664,rect.y+y*rect.height/936);
@@ -835,6 +975,13 @@ async function run(){
       assert.equal(await p.isVisible('#visual-score'),!!(s.userVisual||s.reviewVisual));
       if(s.userVisual)assert.match(await p.textContent('#visual-score'),/≈3\/10/);
       if(s.reviewVisual)assert((await p.textContent('#visual-score')).includes(s.reviewVisual.score+'/10'));
+      const selectedProof=p.locator('#visual-score a');
+      assert.equal(await selectedProof.count(),s.reviewVisual?.proof?1:0);
+      if(s.reviewVisual?.proof){
+        assert.equal(await selectedProof.getAttribute('href'),s.reviewVisual.proof);
+        assert.equal(await selectedProof.getAttribute('rel'),'noopener');
+        assert.equal(await selectedProof.getAttribute('target'),'_blank');
+      }
       if(!await p.locator('#methods').evaluate(o=>o.open))await p.locator('#methods summary').click();
       await checkReferences(p,s);
       const links=await p.locator('#method-list a').evaluateAll(as=>as.map(a=>[a.textContent,a.hash]));
@@ -854,13 +1001,11 @@ async function run(){
         }
       }
       await p.click('#methods summary');
-      const visible=await p.isVisible('#study-link');
-      assert.equal(visible,s.status==='Accepted');
-      if(visible){
-        const href=new URL(await p.getAttribute('#study-link','href'),url);
-        assert(href.pathname.endsWith('/studies/'+s.path+'/index.html'));
-        assert.equal(href.searchParams.get('register'),new URL(p.url()).hash.slice(1));
-      }
+      assert(await p.isVisible('#study-link'),s.id+' must be reachable during review');
+      const href=new URL(await p.getAttribute('#study-link','href'),url);
+      assert(href.pathname.endsWith('/studies/'+s.path+'/index.html'));
+      assert.equal(href.searchParams.get('register'),new URL(p.url()).hash.slice(1));
+      assert.doesNotMatch(await p.textContent('#study-link'),/verified|accepted/i);
     }
     await p.goto(url+'#item=atlas-bookmark');
     assert(!await p.isVisible('#visual-score'));
@@ -937,7 +1082,7 @@ async function run(){
     assert.deepEqual(errors,[]);
     console.log('Verified 15 widths, native size, surface selection, part mapping, deep links, filters, CSV exports, pagination and Mood return on '+(partial?'first light.':'all 36 room frames.'));
     console.log(available?'Compared both maps, drag and keyboard, split reload, native-size picks, study crops and edition-specific CSV.':
-      staged?'Revised edition is unpublished. Checked the original room and Atelier navigation.':
+      staged?'Revised edition is unpublished. Checked the original room and painted room navigation.':
       'Revised edition is unpublished. Checked the original room only.');
   }finally{await browser.close();}
 }

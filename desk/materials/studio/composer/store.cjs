@@ -31,13 +31,25 @@ const digest=value=>sha(JSON.stringify(value));
 const nonce=()=>crypto.randomBytes(16).toString('hex');
 const address=name=>path.join(dir,name);
 const fail=(code,message,key='')=>{throw new C.InputError(code,key,message)};
-function write(file,data){
+const pause=new Int32Array(new SharedArrayBuffer(4));
+function write(file,data,replace=fs.renameSync){
   fs.mkdirSync(path.dirname(file),{recursive:true});
   const tmp=file+'.'+nonce()+'.tmp';
   try{
     fs.writeFileSync(tmp,data,{flag:'wx'});
-    fs.renameSync(tmp,file);
-  }finally{fs.rmSync(tmp,{force:true})}
+    // On Windows a concurrent reader can briefly block replacement. Keep
+    // the previous complete file visible and retry only the atomic rename.
+    for(let attempt=1;;attempt++){
+      try{return replace(tmp,file)}
+      catch(e){
+        if(process.platform!=='win32'||attempt>=40||!['EPERM','EBUSY','EACCES'].includes(e.code))throw e;
+        Atomics.wait(pause,0,0,10);
+      }
+    }
+  }catch(error){
+    try{fs.rmSync(tmp,{force:true})}catch{/* Preserve the write error. */}
+    throw error;
+  }
 }
 function json(file){
   try{return JSON.parse(fs.readFileSync(file,'utf8'))}

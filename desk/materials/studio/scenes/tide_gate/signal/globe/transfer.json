@@ -1,0 +1,1634 @@
+{
+  "old": {
+    "data": {
+      "nm": 365,
+      "proxy": "N-BK7",
+      "n": 1.53627,
+      "internal25": 0.971,
+      "internal10": 0.988,
+      "alphaPerM": 1.1771524276324867,
+      "internal16": 0.9813418208821563,
+      "from10": 0.9808692310591801,
+      "thicknessNm": 99.6376811594203,
+      "nFilm": 1.4313877811131956,
+      "kFilm": 0.000946993746091307,
+      "cases": {
+        "bare": {
+          "Rfront": 0.044707052204607724,
+          "Tfront": 0.9552929477953922,
+          "Afilm": 1.1102230246251565e-16,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.8955574488800856,
+          "conditional16": [
+            0.8923076192748335,
+            0.8988006583545215
+          ]
+        },
+        "design": {
+          "Rfront": 0.028719457424311343,
+          "Tfront": 0.9712805425756887,
+          "Afilm": 0,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.9105453221060037,
+          "conditional16": [
+            0.9072411039920186,
+            0.9138428092959662
+          ]
+        },
+        "fitLossless": {
+          "Rfront": 0.03510502400192712,
+          "Tfront": 0.9648949759980735,
+          "Afilm": 0,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.9045590518973724,
+          "conditional16": [
+            0.901276556966164,
+            0.907834860156205
+          ]
+        },
+        "fit": {
+          "Rfront": 0.034956324709282,
+          "Tfront": 0.961862315407512,
+          "Afilm": 0.003181359883206003,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.9017160268461877,
+          "conditional16": [
+            0.8984438487818552,
+            0.9049815392543256
+          ]
+        }
+      },
+      "angle": [
+        {
+          "deg": 0,
+          "mm": 16.000000000000014,
+          "forward": {
+            "bare": 0.8955574488800855,
+            "design": 0.9105453221060036,
+            "fitLossless": 0.9045590518973723,
+            "fit": 0.9017160268461876
+          }
+        },
+        {
+          "deg": 15,
+          "mm": 16.24195686835822,
+          "forward": {
+            "bare": 0.8951460571473289,
+            "design": 0.9114498227948543,
+            "fitLossless": 0.905055565739,
+            "fit": 0.9021602781167195
+          }
+        },
+        {
+          "deg": 20,
+          "mm": 16.429853357775247,
+          "forward": {
+            "bare": 0.8945877489220797,
+            "design": 0.9119057157181673,
+            "fitLossless": 0.9052010377128964,
+            "fit": 0.9022654568605083
+          }
+        },
+        {
+          "deg": 30,
+          "mm": 16.963483496605924,
+          "forward": {
+            "bare": 0.891563748000052,
+            "design": 0.9117336682126383,
+            "fitLossless": 0.9041653825026693,
+            "fit": 0.9011183213062989
+          }
+        },
+        {
+          "deg": 45,
+          "mm": 18.125182322117627,
+          "forward": {
+            "bare": 0.8727845027341135,
+            "design": 0.8991646299960435,
+            "fitLossless": 0.8896407180158429,
+            "fit": 0.8863891110739603
+          }
+        },
+        {
+          "deg": 60,
+          "mm": 19.564038039152965,
+          "forward": {
+            "bare": 0.7861463363179287,
+            "design": 0.8194283868504911,
+            "fitLossless": 0.807122830685447,
+            "fit": 0.8038757299593965
+          }
+        }
+      ],
+      "GG400mm3": {
+        "490": 0.9686,
+        "550": 0.9861,
+        "360Upper": 0.00001,
+        "370Upper": 0.00001
+      }
+    },
+    "blade": {
+      "v": -0.52,
+      "u": [
+        -0.25,
+        0.25
+      ],
+      "z": [
+        -0.27,
+        0
+      ]
+    },
+    "normal": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          0,
+          1,
+          0
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3211.601132571662,
+            "blade": 3211.601132571662,
+            "raised": 3211.601132571662
+          },
+          "topRight": {
+            "open": 3211.601136820666,
+            "blade": 3211.601136820666,
+            "raised": 3211.601136820666
+          },
+          "baseLeft": {
+            "open": 3283.6065877993037,
+            "blade": 0,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 3283.606596482587,
+            "blade": 0,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 14419.753086419752,
+        "incidentHits": {
+          "top": 1428,
+          "base": 1460
+        },
+        "bladeStops": {
+          "base": 1460
+        },
+        "wall": {
+          "filmed": 2888
+        },
+        "otherFirstHits": {
+          "Signal · Tidal divisions": 283,
+          "Signal · Witness": 1245,
+          "Glass · Hollow crown": 15372,
+          "Signal · Tensioners": 314,
+          "Signal · Polar wires": 4,
+          "T0 · Meridians": 630
+        },
+        "incidenceDeg": [
+          0.2272819425665676,
+          18.748526549487153
+        ],
+        "pathMm": [
+          15.99655741297322,
+          16.38140798529546
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6314.5910035947845,
+            "baseAreaMM2": 6456.062300814412,
+            "forwardPerHit": 0.8954492015730134,
+            "vsBareJewel": 0.8856360596379667,
+            "bladeTopAreaMM2": 6314.5910035947845,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "design": {
+            "topAreaMM2": 6423.202269392339,
+            "baseAreaMM2": 6567.213184281891,
+            "forwardPerHit": 0.910858424296756,
+            "vsBareJewel": 0.9008764141674764,
+            "bladeTopAreaMM2": 6423.202269392339,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0,
+            "alignedTop": 0.9999999999999983,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 6380.079812699306,
+            "baseAreaMM2": 6523.091605940377,
+            "forwardPerHit": 0.9047410707321801,
+            "vsBareJewel": 0.8948261000940192,
+            "bladeTopAreaMM2": 6380.079812699306,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "fit": {
+            "topAreaMM2": 6359.91532203867,
+            "baseAreaMM2": 6502.471048330324,
+            "forwardPerHit": 0.9018813157893774,
+            "vsBareJewel": 0.8919976849314116,
+            "bladeTopAreaMM2": 6359.91532203867,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          0,
+          1,
+          0
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3199.2245607031205,
+            "blade": 3199.2245607031205,
+            "raised": 3199.2245607031205
+          },
+          "topRight": {
+            "open": 3198.099338817788,
+            "blade": 3198.099338817788,
+            "raised": 3198.099338817788
+          },
+          "baseLeft": {
+            "open": 3271.2299412324423,
+            "blade": 0,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 3271.229944756699,
+            "blade": 0,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 14380.246913580246,
+        "incidentHits": {
+          "top": 5689,
+          "base": 5818
+        },
+        "bladeStops": {
+          "base": 5818
+        },
+        "wall": {
+          "filmed": 11507
+        },
+        "otherFirstHits": {
+          "Signal · Tidal divisions": 1157,
+          "Signal · Witness": 4984,
+          "Glass · Hollow crown": 61532,
+          "Signal · Tensioners": 1212,
+          "Signal · Polar wires": 8,
+          "T0 · Meridians": 2544
+        },
+        "incidenceDeg": [
+          0.11364091540157657,
+          19.17018840290611
+        ],
+        "pathMm": [
+          15.996517813434519,
+          16.383421591819346
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6289.173617252402,
+            "baseAreaMM2": 6431.750099743953,
+            "forwardPerHit": 0.8954504397989961,
+            "vsBareJewel": 0.8846109384243689,
+            "bladeTopAreaMM2": 6289.173617252402,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "design": {
+            "topAreaMM2": 6397.323899520911,
+            "baseAreaMM2": 6542.459885989116,
+            "forwardPerHit": 0.9108564235911292,
+            "vsBareJewel": 0.8998304315129741,
+            "bladeTopAreaMM2": 6397.323899520911,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0,
+            "alignedTop": 0.9999999999999996,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 6354.382379947447,
+            "baseAreaMM2": 6498.511425262677,
+            "forwardPerHit": 0.9047400697158426,
+            "vsBareJewel": 0.8937881166054431,
+            "bladeTopAreaMM2": 6354.382379947447,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "fit": {
+            "topAreaMM2": 6334.300023890953,
+            "baseAreaMM2": 6477.969437506725,
+            "forwardPerHit": 0.9018804435328165,
+            "vsBareJewel": 0.890963106433046,
+            "bladeTopAreaMM2": 6334.300023890953,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          }
+        }
+      }
+    ],
+    "tilt": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          0,
+          0.9945219159126282,
+          -0.10452846437692642
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 54.65420178913079,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3310.591987690661,
+            "blade": 3310.591987690661,
+            "raised": 3009.2284821934863
+          },
+          "topRight": {
+            "open": 3310.5919913572534,
+            "blade": 3310.5919913572534,
+            "raised": 3009.2284861508283
+          },
+          "baseLeft": {
+            "open": 2995.7379608088186,
+            "blade": 2383.8012642785984,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 2995.7379560215873,
+            "blade": 2383.8012591356537,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 14587.654320987653,
+        "incidentHits": {
+          "top": 1472,
+          "base": 1332
+        },
+        "bladeStops": {
+          "base": 272
+        },
+        "wall": {
+          "filmed": 2804
+        },
+        "otherFirstHits": {
+          "Signal · Witness": 1269,
+          "Signal · Tidal divisions": 300,
+          "Glass · Hollow crown": 15421,
+          "Signal · Tensioners": 310,
+          "Signal · Polar wires": 8,
+          "T0 · Meridians": 624
+        },
+        "incidenceDeg": [
+          0.21466359297690538,
+          19.080992653713203
+        ],
+        "pathMm": [
+          15.996144047089416,
+          16.45532447842728
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6509.114588375095,
+            "baseAreaMM2": 5890.049186502364,
+            "forwardPerHit": 0.8954460286778481,
+            "vsBareJewel": 0.849976528237199,
+            "bladeTopAreaMM2": 6509.114588375095,
+            "bladeBaseAreaMM2": 4687.446099345085,
+            "fractionTop": 1,
+            "fractionBase": 0.7958246104441428
+          },
+          "design": {
+            "topAreaMM2": 6621.183979047912,
+            "baseAreaMM2": 5991.475916830424,
+            "forwardPerHit": 0.9108643469740951,
+            "vsBareJewel": 0.8646119258345845,
+            "bladeTopAreaMM2": 6621.183979047912,
+            "bladeBaseAreaMM2": 4767.602523414261,
+            "fractionTop": 1,
+            "fractionBase": 0.7957308999643599,
+            "alignedTop": 0.9089699043840396,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 6576.698511175872,
+            "baseAreaMM2": 5951.216057331942,
+            "forwardPerHit": 0.9047441869196977,
+            "vsBareJewel": 0.8588025389718458,
+            "bladeTopAreaMM2": 6576.698511175872,
+            "bladeBaseAreaMM2": 4735.737167532056,
+            "fractionTop": 1,
+            "fractionBase": 0.7957595761789884
+          },
+          "fit": {
+            "topAreaMM2": 6555.9082556022995,
+            "baseAreaMM2": 5932.402514763115,
+            "forwardPerHit": 0.9018840695431514,
+            "vsBareJewel": 0.8560876543666204,
+            "bladeTopAreaMM2": 6555.9082556022995,
+            "bladeBaseAreaMM2": 4720.787610276853,
+            "fractionTop": 1,
+            "fractionBase": 0.7957632002428882
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          0,
+          0.9945219159126282,
+          -0.10452846437692642
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 54.65420178913079,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3295.9751733283274,
+            "blade": 3295.9751733283274,
+            "raised": 2996.851857698771
+          },
+          "topRight": {
+            "open": 3295.9751815476034,
+            "blade": 3295.9751815476034,
+            "raised": 2996.85186514918
+          },
+          "baseLeft": {
+            "open": 3003.600821584982,
+            "blade": 2422.0306894282876,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 3003.600825961905,
+            "blade": 2422.030691276973,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 14607.407407407407,
+        "incidentHits": {
+          "top": 5862,
+          "base": 5342
+        },
+        "bladeStops": {
+          "base": 1034
+        },
+        "wall": {
+          "filmed": 11204
+        },
+        "otherFirstHits": {
+          "Signal · Witness": 5069,
+          "Signal · Tidal divisions": 1234,
+          "Glass · Hollow crown": 61633,
+          "Signal · Tensioners": 1246,
+          "Signal · Polar wires": 10,
+          "T0 · Meridians": 2548
+        },
+        "incidenceDeg": [
+          0.10056700201341158,
+          19.336114594134553
+        ],
+        "pathMm": [
+          15.99605351380105,
+          16.453093297194467
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6480.369329010788,
+            "baseAreaMM2": 5905.538682540469,
+            "forwardPerHit": 0.8954467591357121,
+            "vsBareJewel": 0.8479196661051825,
+            "bladeTopAreaMM2": 6480.369329010788,
+            "bladeBaseAreaMM2": 4762.629580175191,
+            "fractionTop": 1,
+            "fractionBase": 0.8064682726159679
+          },
+          "design": {
+            "topAreaMM2": 6591.9503548759185,
+            "baseAreaMM2": 6007.201647546884,
+            "forwardPerHit": 0.9108633632597707,
+            "vsBareJewel": 0.8625180123362466,
+            "bladeTopAreaMM2": 6591.9503548759185,
+            "bladeBaseAreaMM2": 4844.061380705256,
+            "fractionTop": 1,
+            "fractionBase": 0.8063756911978124,
+            "alignedTop": 0.9092458832634476,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 6547.659332911986,
+            "baseAreaMM2": 5966.845340816949,
+            "forwardPerHit": 0.9047437331060726,
+            "vsBareJewel": 0.8567231901386442,
+            "bladeTopAreaMM2": 6547.659332911986,
+            "bladeBaseAreaMM2": 4811.68805699364,
+            "fractionTop": 1,
+            "fractionBase": 0.8064040178951327
+          },
+          "fit": {
+            "topAreaMM2": 6526.960620766828,
+            "baseAreaMM2": 5947.983564778961,
+            "forwardPerHit": 0.9018836835319609,
+            "vsBareJewel": 0.8540149417082564,
+            "bladeTopAreaMM2": 6526.960620766828,
+            "bladeBaseAreaMM2": 4796.499145075733,
+            "fractionTop": 1,
+            "fractionBase": 0.8064075989513904
+          }
+        }
+      }
+    ],
+    "dawn": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          -0.6333197951316833,
+          -0.7606332898139954,
+          -0.14262893795967102
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 14019.753086419752,
+        "incidentHits": {
+          "top": 1242,
+          "base": 1051
+        },
+        "bladeStops": {},
+        "wall": {
+          "rearHits": 1854,
+          "bare": 2293
+        },
+        "otherFirstHits": {
+          "Glass · Hollow crown": 15616,
+          "T0 · Meridians": 2585,
+          "Signal · Tensioners": 234,
+          "Signal · Polar wires": 8
+        },
+        "incidenceDeg": [
+          0.21420734624797205,
+          19.08330859959995
+        ],
+        "pathMm": [
+          15.994655805916201,
+          16.37821463876959
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 5492.061270061179,
+            "baseAreaMM2": 4647.5033860141875,
+            "forwardPerHit": 0.8954478163346105,
+            "vsBareJewel": 0.7232341820553934
+          },
+          "design": {
+            "topAreaMM2": 5492.061270061179,
+            "baseAreaMM2": 4647.5033860141875,
+            "forwardPerHit": 0.8954478163346105,
+            "vsBareJewel": 0.7232341820553934
+          },
+          "fitLossless": {
+            "topAreaMM2": 5492.061270061179,
+            "baseAreaMM2": 4647.5033860141875,
+            "forwardPerHit": 0.8954478163346105,
+            "vsBareJewel": 0.7232341820553934
+          },
+          "fit": {
+            "topAreaMM2": 5492.061270061179,
+            "baseAreaMM2": 4647.5033860141875,
+            "forwardPerHit": 0.8954478163346105,
+            "vsBareJewel": 0.7232341820553934
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          -0.6333197951316833,
+          -0.7606332898139954,
+          -0.14262893795967102
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 13995.061728395061,
+        "incidentHits": {
+          "top": 4961,
+          "base": 4265
+        },
+        "bladeStops": {},
+        "wall": {
+          "bare": 9226,
+          "rearHits": 7433
+        },
+        "otherFirstHits": {
+          "Glass · Hollow crown": 62478,
+          "T0 · Meridians": 10287,
+          "Signal · Tensioners": 937,
+          "Signal · Polar wires": 16
+        },
+        "incidenceDeg": [
+          0.10207574256163766,
+          19.50350277418666
+        ],
+        "pathMm": [
+          15.994658663252128,
+          16.381535824101487
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 5484.314188812685,
+            "baseAreaMM2": 4714.93740680172,
+            "forwardPerHit": 0.8954469751189754,
+            "vsBareJewel": 0.7287750346195895
+          },
+          "design": {
+            "topAreaMM2": 5484.314188812685,
+            "baseAreaMM2": 4714.93740680172,
+            "forwardPerHit": 0.8954469751189754,
+            "vsBareJewel": 0.7287750346195895
+          },
+          "fitLossless": {
+            "topAreaMM2": 5484.314188812685,
+            "baseAreaMM2": 4714.93740680172,
+            "forwardPerHit": 0.8954469751189754,
+            "vsBareJewel": 0.7287750346195895
+          },
+          "fit": {
+            "topAreaMM2": 5484.314188812685,
+            "baseAreaMM2": 4714.93740680172,
+            "forwardPerHit": 0.8954469751189754,
+            "vsBareJewel": 0.7287750346195895
+          }
+        }
+      }
+    ],
+    "day": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          -0.6564465761184692,
+          -0.45485883951187134,
+          -0.6018150448799133
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 12325.925925925925,
+        "incidentHits": {
+          "top": 1490,
+          "base": 915
+        },
+        "bladeStops": {},
+        "wall": {
+          "bare": 2405,
+          "rearHits": 1302
+        },
+        "otherFirstHits": {
+          "T0 · Meridians": 1624,
+          "Glass · Hollow crown": 16271,
+          "Signal · Tensioners": 316,
+          "Signal · Polar wires": 53,
+          "Signal · Tidal divisions": 34,
+          "Signal · Witness": 33
+        },
+        "incidenceDeg": [
+          0.21917383029965926,
+          15.71877924986756
+        ],
+        "pathMm": [
+          15.993702877235911,
+          16.269605017020556
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6588.903008804067,
+            "baseAreaMM2": 4046.1933388555067,
+            "forwardPerHit": 0.8954706903954527,
+            "vsBareJewel": 0.8628233214747851
+          },
+          "design": {
+            "topAreaMM2": 6588.903008804067,
+            "baseAreaMM2": 4046.1933388555067,
+            "forwardPerHit": 0.8954706903954527,
+            "vsBareJewel": 0.8628233214747851
+          },
+          "fitLossless": {
+            "topAreaMM2": 6588.903008804067,
+            "baseAreaMM2": 4046.1933388555067,
+            "forwardPerHit": 0.8954706903954527,
+            "vsBareJewel": 0.8628233214747851
+          },
+          "fit": {
+            "topAreaMM2": 6588.903008804067,
+            "baseAreaMM2": 4046.1933388555067,
+            "forwardPerHit": 0.8954706903954527,
+            "vsBareJewel": 0.8628233214747851
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          -0.6564465761184692,
+          -0.45485883951187134,
+          -0.6018150448799133
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 12318.518518518518,
+        "incidentHits": {
+          "top": 5961,
+          "base": 3649
+        },
+        "bladeStops": {},
+        "wall": {
+          "bare": 9610,
+          "rearHits": 5193
+        },
+        "otherFirstHits": {
+          "T0 · Meridians": 6507,
+          "Glass · Hollow crown": 65158,
+          "Signal · Tensioners": 1293,
+          "Signal · Polar wires": 104,
+          "Signal · Tidal divisions": 141,
+          "Signal · Witness": 131
+        },
+        "incidenceDeg": [
+          0.10467832346762979,
+          15.804958154984972
+        ],
+        "pathMm": [
+          15.993500888640447,
+          16.271505220342846
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6590.01007759695,
+            "baseAreaMM2": 4034.034027404066,
+            "forwardPerHit": 0.8954709391311992,
+            "vsBareJewel": 0.8624449513981585
+          },
+          "design": {
+            "topAreaMM2": 6590.01007759695,
+            "baseAreaMM2": 4034.034027404066,
+            "forwardPerHit": 0.8954709391311992,
+            "vsBareJewel": 0.8624449513981585
+          },
+          "fitLossless": {
+            "topAreaMM2": 6590.01007759695,
+            "baseAreaMM2": 4034.034027404066,
+            "forwardPerHit": 0.8954709391311992,
+            "vsBareJewel": 0.8624449513981585
+          },
+          "fit": {
+            "topAreaMM2": 6590.01007759695,
+            "baseAreaMM2": 4034.034027404066,
+            "forwardPerHit": 0.8954709391311992,
+            "vsBareJewel": 0.8624449513981585
+          }
+        }
+      }
+    ]
+  },
+  "prism": {
+    "data": {
+      "nm": 365,
+      "proxy": "N-BK7",
+      "n": 1.53627,
+      "internal25": 0.971,
+      "internal10": 0.988,
+      "alphaPerM": 1.1771524276324867,
+      "internal16": 0.9813418208821563,
+      "from10": 0.9808692310591801,
+      "thicknessNm": 99.6376811594203,
+      "nFilm": 1.4313877811131956,
+      "kFilm": 0.000946993746091307,
+      "cases": {
+        "bare": {
+          "Rfront": 0.044707052204607724,
+          "Tfront": 0.9552929477953922,
+          "Afilm": 1.1102230246251565e-16,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.8955574488800856,
+          "conditional16": [
+            0.8923076192748335,
+            0.8988006583545215
+          ]
+        },
+        "design": {
+          "Rfront": 0.028719457424311343,
+          "Tfront": 0.9712805425756887,
+          "Afilm": 0,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.9105453221060037,
+          "conditional16": [
+            0.9072411039920186,
+            0.9138428092959662
+          ]
+        },
+        "fitLossless": {
+          "Rfront": 0.03510502400192712,
+          "Tfront": 0.9648949759980735,
+          "Afilm": 0,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.9045590518973724,
+          "conditional16": [
+            0.901276556966164,
+            0.907834860156205
+          ]
+        },
+        "fit": {
+          "Rfront": 0.034956324709282,
+          "Tfront": 0.961862315407512,
+          "Afilm": 0.003181359883206003,
+          "Tinner": 0.9552929477953923,
+          "forward16": 0.9017160268461877,
+          "conditional16": [
+            0.8984438487818552,
+            0.9049815392543256
+          ]
+        }
+      },
+      "angle": [
+        {
+          "deg": 0,
+          "mm": 16.000000000000014,
+          "forward": {
+            "bare": 0.8955574488800855,
+            "design": 0.9105453221060036,
+            "fitLossless": 0.9045590518973723,
+            "fit": 0.9017160268461876
+          }
+        },
+        {
+          "deg": 15,
+          "mm": 16.24195686835822,
+          "forward": {
+            "bare": 0.8951460571473289,
+            "design": 0.9114498227948543,
+            "fitLossless": 0.905055565739,
+            "fit": 0.9021602781167195
+          }
+        },
+        {
+          "deg": 20,
+          "mm": 16.429853357775247,
+          "forward": {
+            "bare": 0.8945877489220797,
+            "design": 0.9119057157181673,
+            "fitLossless": 0.9052010377128964,
+            "fit": 0.9022654568605083
+          }
+        },
+        {
+          "deg": 30,
+          "mm": 16.963483496605924,
+          "forward": {
+            "bare": 0.891563748000052,
+            "design": 0.9117336682126383,
+            "fitLossless": 0.9041653825026693,
+            "fit": 0.9011183213062989
+          }
+        },
+        {
+          "deg": 45,
+          "mm": 18.125182322117627,
+          "forward": {
+            "bare": 0.8727845027341135,
+            "design": 0.8991646299960435,
+            "fitLossless": 0.8896407180158429,
+            "fit": 0.8863891110739603
+          }
+        },
+        {
+          "deg": 60,
+          "mm": 19.564038039152965,
+          "forward": {
+            "bare": 0.7861463363179287,
+            "design": 0.8194283868504911,
+            "fitLossless": 0.807122830685447,
+            "fit": 0.8038757299593965
+          }
+        }
+      ],
+      "GG400mm3": {
+        "490": 0.9686,
+        "550": 0.9861,
+        "360Upper": 0.00001,
+        "370Upper": 0.00001
+      }
+    },
+    "blade": {
+      "v": -0.52,
+      "u": [
+        -0.25,
+        0.25
+      ],
+      "z": [
+        -0.27,
+        0
+      ]
+    },
+    "normal": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          0,
+          1,
+          0
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 4003.3856353295128,
+            "blade": 4003.3856353295128,
+            "raised": 4003.3856353295128
+          },
+          "topRight": {
+            "open": 4003.385628849029,
+            "blade": 4003.385628849029,
+            "raised": 4003.385628849029
+          },
+          "baseLeft": {
+            "open": 4093.392547840289,
+            "blade": 0,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 4093.3925621237368,
+            "blade": 0,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 17975.30864197531,
+        "incidentHits": {
+          "top": 1780,
+          "base": 1820
+        },
+        "bladeStops": {
+          "base": 1820
+        },
+        "wall": {
+          "filmed": 3600
+        },
+        "otherFirstHits": {
+          "Signal · Tidal divisions": 283,
+          "Signal · Witness": 1245,
+          "Glass · Hollow crown": 14660,
+          "Signal · Tensioners": 314,
+          "Signal · Polar wires": 4,
+          "T0 · Meridians": 630
+        },
+        "incidenceDeg": [
+          0.2272819425665676,
+          18.748526549487153
+        ],
+        "pathMm": [
+          15.99655741297322,
+          16.38140798529546
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 7871.033790350077,
+            "baseAreaMM2": 8047.872904851871,
+            "forwardPerHit": 0.8954385016051095,
+            "vsBareJewel": 0.8855985180709874,
+            "bladeTopAreaMM2": 7871.033790350077,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "design": {
+            "topAreaMM2": 8006.771264178547,
+            "baseAreaMM2": 8186.785109964022,
+            "forwardPerHit": 0.9108875460455196,
+            "vsBareJewel": 0.9008777927922721,
+            "bladeTopAreaMM2": 8006.771264178547,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0,
+            "alignedTop": 0.9999999999999993,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 7952.909236820235,
+            "baseAreaMM2": 8131.674115697404,
+            "forwardPerHit": 0.9047578135791173,
+            "vsBareJewel": 0.8948154200233028,
+            "bladeTopAreaMM2": 7952.909236820235,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "fit": {
+            "topAreaMM2": 7927.760183247494,
+            "baseAreaMM2": 8105.95496996973,
+            "forwardPerHit": 0.9018964773684689,
+            "vsBareJewel": 0.8919855270677165,
+            "bladeTopAreaMM2": 7927.760183247494,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          0,
+          1,
+          0
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3997.7592158858833,
+            "blade": 3997.7592158858833,
+            "raised": 3997.7592158858833
+          },
+          "topRight": {
+            "open": 3997.7597476001433,
+            "blade": 3997.7597476001433,
+            "raised": 3997.7597476001433
+          },
+          "baseLeft": {
+            "open": 4094.516916671915,
+            "blade": 0,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 4093.3911664505945,
+            "blade": 0,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 17995.06172839506,
+        "incidentHits": {
+          "top": 7110,
+          "base": 7281
+        },
+        "bladeStops": {
+          "base": 7281
+        },
+        "wall": {
+          "filmed": 14391
+        },
+        "otherFirstHits": {
+          "Signal · Tidal divisions": 1157,
+          "Signal · Witness": 4984,
+          "Glass · Hollow crown": 58662,
+          "Signal · Tensioners": 1198,
+          "Signal · Polar wires": 8,
+          "T0 · Meridians": 2544
+        },
+        "incidenceDeg": [
+          0.11364091540157657,
+          19.339116740880158
+        ],
+        "pathMm": [
+          15.996517813434519,
+          16.383421591819346
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 7859.98079889056,
+            "baseAreaMM2": 8048.977606359096,
+            "forwardPerHit": 0.8954385593949151,
+            "vsBareJewel": 0.8840735667022656,
+            "bladeTopAreaMM2": 7859.98079889056,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "design": {
+            "topAreaMM2": 7995.518963486024,
+            "baseAreaMM2": 8187.908083122469,
+            "forwardPerHit": 0.9108870757940991,
+            "vsBareJewel": 0.8993260090390286,
+            "bladeTopAreaMM2": 7995.518963486024,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0,
+            "alignedTop": 1.0000000000000004,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 7941.735285305665,
+            "baseAreaMM2": 8132.789782415168,
+            "forwardPerHit": 0.9047575085021107,
+            "vsBareJewel": 0.8932742388072087,
+            "bladeTopAreaMM2": 7941.735285305665,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          },
+          "fit": {
+            "topAreaMM2": 7916.621897807016,
+            "baseAreaMM2": 8107.067136666312,
+            "forwardPerHit": 0.9018961933099435,
+            "vsBareJewel": 0.8904492397038555,
+            "bladeTopAreaMM2": 7916.621897807016,
+            "bladeBaseAreaMM2": 0,
+            "fractionTop": 1,
+            "fractionBase": 0
+          }
+        }
+      }
+    ],
+    "tilt": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          0,
+          0.9945219159126282,
+          -0.10452846437692642
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 54.65420178913079,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3958.4348592099527,
+            "blade": 3958.4348592099527,
+            "raised": 3607.589289880129
+          },
+          "topRight": {
+            "open": 3931.431657047303,
+            "blade": 3931.431657047303,
+            "raised": 3580.5860863510593
+          },
+          "baseLeft": {
+            "open": 3756.0444868033774,
+            "blade": 2892.1357248915783,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 3747.0467155623746,
+            "blade": 2883.137951739364,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 17940.74074074074,
+        "incidentHits": {
+          "top": 1754,
+          "base": 1668
+        },
+        "bladeStops": {
+          "base": 384
+        },
+        "wall": {
+          "filmed": 3422
+        },
+        "otherFirstHits": {
+          "Signal · Witness": 1269,
+          "Signal · Tidal divisions": 300,
+          "Glass · Hollow crown": 14803,
+          "Signal · Tensioners": 310,
+          "Signal · Polar wires": 8,
+          "T0 · Meridians": 624
+        },
+        "incidenceDeg": [
+          0.21466359297690538,
+          19.081986704089715
+        ],
+        "pathMm": [
+          15.996144047089416,
+          16.45532447842728
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 7756.019126777582,
+            "baseAreaMM2": 7375.728090737037,
+            "forwardPerHit": 0.8954350705864146,
+            "vsBareJewel": 0.8434293453197662,
+            "bladeTopAreaMM2": 7756.019126777582,
+            "bladeBaseAreaMM2": 5677.9333072699,
+            "fractionTop": 1,
+            "fractionBase": 0.7698132628290151
+          },
+          "design": {
+            "topAreaMM2": 7889.866516257273,
+            "baseAreaMM2": 7503.091202365764,
+            "forwardPerHit": 0.9108924424375118,
+            "vsBareJewel": 0.8579889727556194,
+            "bladeTopAreaMM2": 7889.866516257273,
+            "bladeBaseAreaMM2": 5775.2736766309445,
+            "fractionTop": 1,
+            "fractionBase": 0.7697192424916773,
+            "alignedTop": 0.9110642570973498,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 7836.762929977551,
+            "baseAreaMM2": 7452.566581232476,
+            "forwardPerHit": 0.9047601478725981,
+            "vsBareJewel": 0.8522128340269834,
+            "bladeTopAreaMM2": 7836.762929977551,
+            "bladeBaseAreaMM2": 5736.598278355733,
+            "fractionTop": 1,
+            "fractionBase": 0.7697480077268947
+          },
+          "fit": {
+            "topAreaMM2": 7811.977524469528,
+            "baseAreaMM2": 7428.993334049915,
+            "forwardPerHit": 0.9018984800848006,
+            "vsBareJewel": 0.8495173682494322,
+            "bladeTopAreaMM2": 7811.977524469528,
+            "bladeBaseAreaMM2": 5718.479835618065,
+            "fractionTop": 1,
+            "fractionBase": 0.7697516444668334
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          0,
+          0.9945219159126282,
+          -0.10452846437692642
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 54.65420178913079,
+        "quadrantMM2": {
+          "topLeft": {
+            "open": 3943.8120787634384,
+            "blade": 3943.8120787634384,
+            "raised": 3598.5855837300733
+          },
+          "topRight": {
+            "open": 3911.184052469169,
+            "blade": 3911.184052469169,
+            "raised": 3565.95755685996
+          },
+          "baseLeft": {
+            "open": 3757.163680692641,
+            "blade": 2931.4929107451235,
+            "raised": 0
+          },
+          "baseRight": {
+            "open": 3748.1647091913233,
+            "blade": 2928.1189676696713,
+            "raised": 0
+          }
+        },
+        "bareJewelAreaMM2": 17960.49382716049,
+        "incidentHits": {
+          "top": 6985,
+          "base": 6674
+        },
+        "bladeStops": {
+          "base": 1463
+        },
+        "wall": {
+          "filmed": 13659
+        },
+        "otherFirstHits": {
+          "Signal · Witness": 5069,
+          "Signal · Tidal divisions": 1234,
+          "Glass · Hollow crown": 59184,
+          "Signal · Tensioners": 1240,
+          "Signal · Polar wires": 10,
+          "T0 · Meridians": 2548
+        },
+        "incidenceDeg": [
+          0.10056700201341158,
+          19.506718416175058
+        ],
+        "pathMm": [
+          15.99605351380105,
+          16.453093297194467
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 7721.752926847818,
+            "baseAreaMM2": 7377.948966702838,
+            "forwardPerHit": 0.8954358689344778,
+            "vsBareJewel": 0.8407175236304668,
+            "bladeTopAreaMM2": 7721.752926847818,
+            "bladeBaseAreaMM2": 5760.850917830559,
+            "fractionTop": 1,
+            "fractionBase": 0.7808201091969669
+          },
+          "design": {
+            "topAreaMM2": 7854.996131232578,
+            "baseAreaMM2": 7505.328389883983,
+            "forwardPerHit": 0.9108911971670265,
+            "vsBareJewel": 0.8552284067984888,
+            "bladeTopAreaMM2": 7854.996131232578,
+            "bladeBaseAreaMM2": 5859.61187841481,
+            "fractionTop": 1,
+            "fractionBase": 0.780726914802643,
+            "alignedTop": 0.9121001488597549,
+            "alignedBase": 0
+          },
+          "fitLossless": {
+            "topAreaMM2": 7802.131158165136,
+            "baseAreaMM2": 7454.7953534852295,
+            "forwardPerHit": 0.9047595339656488,
+            "vsBareJewel": 0.849471437615947,
+            "bladeTopAreaMM2": 7802.131158165136,
+            "bladeBaseAreaMM2": 5820.371918051476,
+            "fractionTop": 1,
+            "fractionBase": 0.7807554254766182
+          },
+          "fit": {
+            "topAreaMM2": 7777.455773109256,
+            "baseAreaMM2": 7431.215908206315,
+            "forwardPerHit": 0.901897947277664,
+            "vsBareJewel": 0.8467847169277986,
+            "bladeTopAreaMM2": 7777.455773109256,
+            "bladeBaseAreaMM2": 5801.988928396686,
+            "fractionTop": 1,
+            "fractionBase": 0.7807590305631588
+          }
+        }
+      }
+    ],
+    "dawn": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          -0.6333197951316833,
+          -0.7606332898139954,
+          -0.14262893795967102
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 15397.53086419753,
+        "incidentHits": {
+          "top": 1369,
+          "base": 1142
+        },
+        "bladeStops": {},
+        "wall": {
+          "rearHits": 1854,
+          "bare": 2511
+        },
+        "otherFirstHits": {
+          "Glass · Hollow crown": 15400,
+          "T0 · Meridians": 2585,
+          "Signal · Tensioners": 232,
+          "Signal · Polar wires": 8
+        },
+        "incidenceDeg": [
+          0.21420734624797205,
+          19.08330859959995
+        ],
+        "pathMm": [
+          15.994655805916201,
+          16.37821463876959
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6053.632165645939,
+            "baseAreaMM2": 5049.892975755315,
+            "forwardPerHit": 0.8954455759194561,
+            "vsBareJewel": 0.7211237463546357
+          },
+          "design": {
+            "topAreaMM2": 6053.632165645939,
+            "baseAreaMM2": 5049.892975755315,
+            "forwardPerHit": 0.8954455759194561,
+            "vsBareJewel": 0.7211237463546357
+          },
+          "fitLossless": {
+            "topAreaMM2": 6053.632165645939,
+            "baseAreaMM2": 5049.892975755315,
+            "forwardPerHit": 0.8954455759194561,
+            "vsBareJewel": 0.7211237463546357
+          },
+          "fit": {
+            "topAreaMM2": 6053.632165645939,
+            "baseAreaMM2": 5049.892975755315,
+            "forwardPerHit": 0.8954455759194561,
+            "vsBareJewel": 0.7211237463546357
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          -0.6333197951316833,
+          -0.7606332898139954,
+          -0.14262893795967102
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 15397.53086419753,
+        "incidentHits": {
+          "top": 5465,
+          "base": 4657
+        },
+        "bladeStops": {},
+        "wall": {
+          "bare": 10122,
+          "rearHits": 7433
+        },
+        "otherFirstHits": {
+          "Glass · Hollow crown": 61584,
+          "T0 · Meridians": 10287,
+          "Signal · Tensioners": 935,
+          "Signal · Polar wires": 16
+        },
+        "incidenceDeg": [
+          0.10207574256163766,
+          19.50350277418666
+        ],
+        "pathMm": [
+          15.994658663252128,
+          16.381535824101487
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 6041.461862742761,
+            "baseAreaMM2": 5148.2824354452105,
+            "forwardPerHit": 0.8954448608508454,
+            "vsBareJewel": 0.7267232906937345
+          },
+          "design": {
+            "topAreaMM2": 6041.461862742761,
+            "baseAreaMM2": 5148.2824354452105,
+            "forwardPerHit": 0.8954448608508454,
+            "vsBareJewel": 0.7267232906937345
+          },
+          "fitLossless": {
+            "topAreaMM2": 6041.461862742761,
+            "baseAreaMM2": 5148.2824354452105,
+            "forwardPerHit": 0.8954448608508454,
+            "vsBareJewel": 0.7267232906937345
+          },
+          "fit": {
+            "topAreaMM2": 6041.461862742761,
+            "baseAreaMM2": 5148.2824354452105,
+            "forwardPerHit": 0.8954448608508454,
+            "vsBareJewel": 0.7267232906937345
+          }
+        }
+      }
+    ],
+    "day": [
+      {
+        "pitchMm": 2.2222222222222223,
+        "bundle": 144,
+        "localTravel": [
+          -0.6564465761184692,
+          -0.45485883951187134,
+          -0.6018150448799133
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 13170.37037037037,
+        "incidentHits": {
+          "top": 1634,
+          "base": 937
+        },
+        "bladeStops": {},
+        "wall": {
+          "bare": 2571,
+          "rearHits": 1302
+        },
+        "otherFirstHits": {
+          "T0 · Meridians": 1624,
+          "Glass · Hollow crown": 16106,
+          "Signal · Tensioners": 315,
+          "Signal · Polar wires": 53,
+          "Signal · Tidal divisions": 34,
+          "Signal · Witness": 33
+        },
+        "incidenceDeg": [
+          0.21917383029965926,
+          15.71877924986756
+        ],
+        "pathMm": [
+          15.993702877235911,
+          16.269605017020556
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 7225.668506821261,
+            "baseAreaMM2": 4143.474891853731,
+            "forwardPerHit": 0.8954692875269101,
+            "vsBareJewel": 0.8632364222840967
+          },
+          "design": {
+            "topAreaMM2": 7225.668506821261,
+            "baseAreaMM2": 4143.474891853731,
+            "forwardPerHit": 0.8954692875269101,
+            "vsBareJewel": 0.8632364222840967
+          },
+          "fitLossless": {
+            "topAreaMM2": 7225.668506821261,
+            "baseAreaMM2": 4143.474891853731,
+            "forwardPerHit": 0.8954692875269101,
+            "vsBareJewel": 0.8632364222840967
+          },
+          "fit": {
+            "topAreaMM2": 7225.668506821261,
+            "baseAreaMM2": 4143.474891853731,
+            "forwardPerHit": 0.8954692875269101,
+            "vsBareJewel": 0.8632364222840967
+          }
+        }
+      },
+      {
+        "pitchMm": 1.1111111111111112,
+        "bundle": 288,
+        "localTravel": [
+          -0.6564465761184692,
+          -0.45485883951187134,
+          -0.6018150448799133
+        ],
+        "mmExtent": 320,
+        "edgeCorrectionMm": 0,
+        "quadrantMM2": {},
+        "bareJewelAreaMM2": 13204.938271604937,
+        "incidentHits": {
+          "top": 6529,
+          "base": 3776
+        },
+        "bladeStops": {},
+        "wall": {
+          "bare": 10305,
+          "rearHits": 5193
+        },
+        "otherFirstHits": {
+          "T0 · Meridians": 6507,
+          "Glass · Hollow crown": 64464,
+          "Signal · Tensioners": 1292,
+          "Signal · Polar wires": 104,
+          "Signal · Tidal divisions": 141,
+          "Signal · Witness": 131
+        },
+        "incidenceDeg": [
+          0.10467832346762979,
+          15.804958154984972
+        ],
+        "pathMm": [
+          15.993500888640447,
+          16.271505220342846
+        ],
+        "response": {
+          "bare": {
+            "topAreaMM2": 7217.935298262647,
+            "baseAreaMM2": 4174.4274197466,
+            "forwardPerHit": 0.8954695586208142,
+            "vsBareJewel": 0.8627350225867138
+          },
+          "design": {
+            "topAreaMM2": 7217.935298262647,
+            "baseAreaMM2": 4174.4274197466,
+            "forwardPerHit": 0.8954695586208142,
+            "vsBareJewel": 0.8627350225867138
+          },
+          "fitLossless": {
+            "topAreaMM2": 7217.935298262647,
+            "baseAreaMM2": 4174.4274197466,
+            "forwardPerHit": 0.8954695586208142,
+            "vsBareJewel": 0.8627350225867138
+          },
+          "fit": {
+            "topAreaMM2": 7217.935298262647,
+            "baseAreaMM2": 4174.4274197466,
+            "forwardPerHit": 0.8954695586208142,
+            "vsBareJewel": 0.8627350225867138
+          }
+        }
+      }
+    ]
+  }
+}

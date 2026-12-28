@@ -1,0 +1,36 @@
+{
+  "receipts": [
+    "9002a2803293acead5a8ffde9bd2df56a00770a125c4756ce92b4fa525d816cc",
+    "a3da06bd0cb60f6038b94d882251192779634e525884c2a05b06241ff99cdabb"
+  ],
+  "width": 544,
+  "seed": 173,
+  "samples": 32,
+  "pixels": 44251,
+  "mean": 0.7659751,
+  "median": 0.01738066,
+  "p95": 0.6136095,
+  "over01": 0.2419606,
+  "tail": [
+    {
+      "count": 1,
+      "shareOfSum": 0.07958496,
+      "meanRemainder": 0.705031
+    },
+    {
+      "count": 5,
+      "shareOfSum": 0.2775759,
+      "meanRemainder": 0.5534214
+    },
+    {
+      "count": 20,
+      "shareOfSum": 0.756687,
+      "meanRemainder": 0.186456
+    },
+    {
+      "count": 100,
+      "shareOfSum": 0.8529346,
+      "meanRemainder": 0.1129036
+    }
+  ]
+}

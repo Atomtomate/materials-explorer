@@ -1,0 +1,40 @@
+{
+  "key": "dawn-flare-dressed",
+  "box": {
+    "left": 123,
+    "top": 423,
+    "width": 966,
+    "height": 417
+  },
+  "source": "d07fe256ae4dc55d10ce168e2f4522b6c3d9ec29c2eb153858636affd38a3994",
+  "seed": 23,
+  "samples": 56,
+  "clips": {
+    "Noisy": {
+      "linear": "d9477578edc69ae3466ac5737f4f8bd1fc82e5ae66c65765d343871dcdfc6438",
+      "rgb": "18dd588fee5ca57c1ec1577ecc9572118860f1cc0598a188338045ef5a964789",
+      "webp": "5fc4e81d3e5054a026f7f312590438ce0d2a41052d4e0d1c2efd575bc9a9f558",
+      "webpMAE": 0.95169,
+      "structure": 8.6523
+    },
+    "Clean": {
+      "linear": "5677fcecde9196d88cefd89efc170b3862c47459f6f52b6ce22d6136846ab783",
+      "rgb": "64fe2881adde4c4fba3af81b285391b34c09a7e83f5c2f351495fddb92662a1b",
+      "webp": "45ab26270b0d8a47daaf01424141580df0e548bb6c35bf854613e01fe17fc343",
+      "webpMAE": 0.741,
+      "structure": 1.089
+    },
+    "Glow": {
+      "linear": "e0ef74b396fed5cdf2a900a43f0e4a366f9a760f4e2306157214851fe7b40c26",
+      "rgb": "2d72f7080ab988fbfe8ef0e651302eabff94db13e5091696ee3372b6e367cd26",
+      "webp": "c8364c363b8e49fc499aaae60b0a07e5a7a9600fa7162d7ba46c6eb4a0bcd370",
+      "webpMAE": 0.73633,
+      "structure": 1.06708
+    }
+  },
+  "metrics": {
+    "denoising": 7.12446,
+    "bloom": 0.874,
+    "control": 0.27679
+  }
+}

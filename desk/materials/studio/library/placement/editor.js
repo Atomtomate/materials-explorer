@@ -59,11 +59,10 @@
     ].join('');
   }
 
-  function create({dialog,notice,report,back}) {
+  function create({dialog,notice,report,back,onChange}) {
     const root=byId('placement'), instrument=byId('instrument');
     const save=document.querySelector('.files [data-action=export]'), share=document.querySelector('.files [data-action=share]');
-    const instrumentTab=document.querySelector('.switch [aria-current]');
-    const originalTab=instrumentTab.getAttribute('href');
+    const instrumentTabs=document.querySelectorAll('#mx-primary [data-mx-to="instrument"], #mx-sections [data-mx-to="instrument"]');
     const historyBack=[],historyNext=[],rendered=new Map();
     let record=null,pairs,view,lastFit,dragging=false,job,live,match,failedImages=new Set();
     function refreshHeader(active) {
@@ -75,7 +74,7 @@
       save.querySelector('span').textContent=active?'Save JSON':'Export';
       share.setAttribute('aria-label',active?'Share placement':'Share design');
       share.title=active?'Copy the placement link or JSON':'Copy a link or JSON';
-      instrumentTab.setAttribute('href',active?Explorer.engine.link(record.design):originalTab);
+      for(const tab of instrumentTabs)tab.setAttribute('href',active?Explorer.engine.link(record.design):'index.html');
       document.title=(active?titles[view.host]+' · Scene placement':'Instrument')+' · Materials Explorer';
     }
     function resume(design) {
@@ -217,6 +216,7 @@
     function refresh() {
       const hash=P.link(record).slice('index.html'.length);
       if(location.hash!==hash)history.replaceState(null,'',hash);
+      onChange?.();
       byId('placement-error').hidden=true;
       byId('placement-undo').disabled=!historyBack.length;
       byId('placement-redo').disabled=!historyNext.length;

@@ -1,0 +1,434 @@
+{
+  "mood": "dawn",
+  "version": "5.2.6 LTS",
+  "originalObjects": 230,
+  "originalFaces": 684770,
+  "addedFaces": 51649,
+  "carriers": {
+    "pivots": {
+      "object": "T0 · Polar mounts",
+      "originalFaces": 16318,
+      "faces": 20958,
+      "vertices": 23446
+    },
+    "meridians": {
+      "object": "T0 · Meridians",
+      "originalFaces": 14268,
+      "faces": 16436,
+      "vertices": 17294
+    },
+    "valve": {
+      "object": "T0 · Hydraulic lines",
+      "originalFaces": 5598,
+      "faces": 18182,
+      "vertices": 20226
+    },
+    "staff": {
+      "object": "T0 · Tide staff",
+      "originalFaces": 1586,
+      "faces": 14905,
+      "vertices": 17002
+    },
+    "buoys": {
+      "object": "T0 · Mooring lights",
+      "originalFaces": 5154,
+      "faces": 21064,
+      "vertices": 22366
+    },
+    "stand": {
+      "object": "T0 · Enamel stand",
+      "originalFaces": 11176,
+      "faces": 14204,
+      "vertices": 15862
+    }
+  },
+  "beforeAndAfter": {
+    "sun": {
+      "azimuth": 22.5,
+      "elevation": 8.2,
+      "open": 31,
+      "blockers": {
+        "clear": 31
+      }
+    },
+    "targets": {
+      "Near": {
+        "u": 0.74243,
+        "v": 0.408273,
+        "blocker": null,
+        "closest_m": 130.5839
+      },
+      "Far": {
+        "u": 0.807842,
+        "v": 0.440067,
+        "blocker": null,
+        "closest_m": 208.4082
+      },
+      "Beam": {
+        "u": 0.699443,
+        "v": 0.372688,
+        "blocker": null,
+        "closest_m": 67.3458
+      },
+      "Buoy1": {
+        "u": 0.916491,
+        "v": 0.564993,
+        "blocker": null,
+        "closest_m": 17.0831
+      },
+      "Buoy2": {
+        "u": 0.860106,
+        "v": 0.539274,
+        "blocker": null,
+        "closest_m": 38.2577
+      },
+      "Buoy3": {
+        "u": 0.830425,
+        "v": 0.531081,
+        "blocker": null,
+        "closest_m": 63.6417
+      },
+      "Hatch": {
+        "u": 0.222686,
+        "v": 0.876715,
+        "blocker": null,
+        "closest_m": 2.8829
+      },
+      "Pilot": {
+        "u": 0.255912,
+        "v": 0.649781,
+        "blocker": null,
+        "closest_m": 2.9942
+      },
+      "Star": {
+        "u": 0.223842,
+        "v": 0.326077,
+        "blocker": null,
+        "closest_m": 2.9033
+      },
+      "Staff": {
+        "u": 0.755392,
+        "v": 0.533956,
+        "blocker": null,
+        "closest_m": 7.6018
+      }
+    }
+  },
+  "observed": {
+    "overlaps": {
+      "Polar mounts": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Meridians": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Hydraulic lines": {
+        "glass": 0,
+        "dew": 0
+      },
+      "Enamel stand": {
+        "glass": 0,
+        "dew": 0
+      }
+    },
+    "staffSeatMm": -350.0,
+    "staffGapMm": 3e-05,
+    "valve": {
+      "original": {
+        "boreMm": -1.0,
+        "slotMm": -1.8
+      },
+      "study": {
+        "boreMm": 26.0,
+        "slotMm": 3.85
+      }
+    },
+    "buoyOptics": {
+      "T0 · Buoy mantle": {
+        "faces": 384,
+        "sha256": "ff445d127eeb26e57c646ab061ce92c4426e3f74bd4603ff343f813cfab2bb09"
+      },
+      "T0 · Flint lantern": {
+        "faces": 768,
+        "sha256": "dc53bd6776b0b6baaf708713fd46c53148db128b2f35d031f02f5ee873e14c2a"
+      }
+    },
+    "chart": {
+      "original": {
+        "studs": [
+          [
+            -242.0,
+            1300.0,
+            1.899,
+            18.363
+          ],
+          [
+            -172.0,
+            1328.0,
+            1.671,
+            6.729
+          ],
+          [
+            -159.0,
+            1350.0,
+            4.571,
+            10.414
+          ],
+          [
+            -143.0,
+            1396.0,
+            -1.884,
+            12.884
+          ],
+          [
+            -110.0,
+            1413.0,
+            0.56,
+            7.691
+          ],
+          [
+            -108.0,
+            1414.0,
+            0.591,
+            7.702
+          ],
+          [
+            -88.0,
+            1370.0,
+            -0.249,
+            8.649
+          ],
+          [
+            -82.0,
+            1439.0,
+            0.883,
+            7.315
+          ],
+          [
+            -67.0,
+            1405.0,
+            3.623,
+            9.23
+          ],
+          [
+            -37.0,
+            1463.0,
+            -1.33,
+            9.118
+          ]
+        ],
+        "otherElements": [
+          [
+            -7.501,
+            18.362
+          ],
+          [
+            -5.254,
+            14.267
+          ],
+          [
+            -0.237,
+            30.485
+          ],
+          [
+            2.351,
+            5.8
+          ],
+          [
+            2.367,
+            7.595
+          ],
+          [
+            2.537,
+            7.281
+          ],
+          [
+            2.55,
+            7.283
+          ],
+          [
+            2.583,
+            5.55
+          ],
+          [
+            3.03,
+            11.72
+          ],
+          [
+            3.135,
+            7.734
+          ],
+          [
+            3.135,
+            8.705
+          ],
+          [
+            3.135,
+            8.836
+          ],
+          [
+            6.2,
+            10.0
+          ]
+        ],
+        "wires": {
+          "sections": 0
+        },
+        "looseStuds": 7,
+        "embeddedStuds": 0,
+        "looseRelief": 10
+      },
+      "study": {
+        "studs": [
+          [
+            -243.4,
+            1301.4,
+            -0.403,
+            9.479
+          ],
+          [
+            -172.0,
+            1328.0,
+            -2.0,
+            3.7
+          ],
+          [
+            -159.2,
+            1350.4,
+            -3.172,
+            4.549
+          ],
+          [
+            -143.4,
+            1396.5,
+            -3.284,
+            6.075
+          ],
+          [
+            -110.9,
+            1414.3,
+            -0.315,
+            6.872
+          ],
+          [
+            -88.0,
+            1370.0,
+            -0.2,
+            4.7
+          ],
+          [
+            -82.8,
+            1440.0,
+            -0.532,
+            5.765
+          ],
+          [
+            -67.1,
+            1405.1,
+            -2.279,
+            3.965
+          ],
+          [
+            -37.1,
+            1463.4,
+            -2.337,
+            4.218
+          ]
+        ],
+        "otherElements": [
+          [
+            -2.864,
+            5.994
+          ],
+          [
+            -2.443,
+            5.008
+          ],
+          [
+            -2.443,
+            8.263
+          ],
+          [
+            -2.0,
+            4.1
+          ],
+          [
+            -1.787,
+            3.731
+          ],
+          [
+            -1.363,
+            2.738
+          ]
+        ],
+        "wires": {
+          "sections": 196,
+          "leastExposedMm": 1.802,
+          "leastEmbeddedMm": 0.882,
+          "loose": 0,
+          "buried": 0
+        },
+        "looseStuds": 0,
+        "embeddedStuds": 0,
+        "looseRelief": 0
+      }
+    }
+  },
+  "source": {
+    "air/module.py": "44f4f169d601c8246e089d6d223753666b99c8d64c2f1c3eefca45e47c346ae5",
+    "bench/paths.py": "30f880a27afc4834985c3c4d3f74ac19a4cac1ed4712f3df2145ed9fe24bcca8",
+    "cascade.py": "fa713315fba13268a0db950d364f20f3944bbd5d9445b37286956ad568c776ea",
+    "city.py": "53d64c41f3e4801b6805bd0550e0d2cc5768a832cc23450c84d01dcb9fd1130f",
+    "dust/module.py": "4bb5e3248934f6fac57b3dfe6f63f11d20c756d6757f10db60d1c48d42e4ed7b",
+    "expose.py": "4c796ea9147744f4ca3deccb5d16e1b199b4b203e00e045d5c5e46c6057010b9",
+    "ferry.py": "d4fcf75aab3942fbdefee6c93a3216a99b1b0a6fa1eba89569713adcd172bc75",
+    "fluids/module.py": "bb4fed47593c28b0f237986d2cceb39b09a951f60208a087ed097cb613d01c0a",
+    "frame.py": "7dbfe3214b5810f1f98f677e2515cc9fff46bd462451a716ea3a967d67cfcb15",
+    "gardens.py": "7f5c7f04140d43ed501a23b3e0ed189f895b756ba01e7159e837fd270fbe6e32",
+    "glass/module.py": "bcef4464ca0d28b985611eb25514267725d042789bac3e9670d136e4db239062",
+    "inventory/armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+    "inventory/buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+    "inventory/contacts.py": "39ab1cc28551733264330f758c5340862717d216cf44467dfd95e3735bb49db0",
+    "inventory/metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+    "inventory/module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f",
+    "inventory/pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+    "inventory/staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+    "inventory/survey.py": "c306b4920de807369a11ce29081705feb08a33a0759ff660088b44d7fbebe981",
+    "inventory/valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999",
+    "joinery.py": "e41d569477f6e0fd1fcced1d80c9437d841428edf7534ad5c2d2012d247fcd53",
+    "paint.py": "6306aaff4fb705872fba98d456bff3e8d8bc6e4757efd4539ab4d8c7d53d8693",
+    "port.py": "82e91e2fac88cde2aeba1ca5193a6ca0a4f1c188840fe890da81022b1174bd62",
+    "quay.py": "33ba71ec6aeee4f1739211889b475152b3aab6ebd3544a7aabd570e6fdbc2246",
+    "signal/module.py": "ef3deeba6d376c44e7bab7494f87b730eadc1df9786295ce93c9389746f57ee9",
+    "sky/module.py": "94ce21c9cbbe839fc124581fab9f060621e2391ce0c5e9044be53373d8642be7",
+    "vault.py": "2eb416b9f175b22019c7766422610355e2c38249bdf8404423a32943ebea0137",
+    "water/module.py": "6116c53f71052573011319d7785c5185c1bef2cd14f5f28f1493c72784dc7779"
+  },
+  "study": {
+    "armillary.py": "26dfb17d20a7a9d066f20dcdd8ab34fd79ae73410b7d3085bdb9c47f0510e639",
+    "buoy/fitting.py": "6c3cafff876ed3316c8ccda5a4a5ad9c9e371b4a11c8ce4ee65f218b4e2e491e",
+    "check.py": "08ed874f58e583e5ab03396c430e59622ee72055849babc988bf47a27b3ac911",
+    "contacts.py": "39ab1cc28551733264330f758c5340862717d216cf44467dfd95e3735bb49db0",
+    "metal.py": "366a9169544ae4fda2b4fe6643408e1923d281c180d7df78737b77d201be3d39",
+    "model.py": "9a27a80381b1a2cd7612a56933f798b2f3cce4abc69c8a109f662ec67221a3f7",
+    "module.py": "24f9f23f1fb49eb3d9c0b2e46dc4cac50062259e97cb6e167a5af41f976be66f",
+    "pedestal.py": "9ad47d42bf504aec91ee178f338437a3d948ee40a18f2f8e4abb0c547a0c13a1",
+    "proof.py": "0e82ef5dec837c4c80693c72f03a18685005b41395af2399ec50c0d562337130",
+    "register.py": "4f045809831a14cad2a23c867c2ff9c4d47f0a088d624c77e034c3052e4f1b57",
+    "staff.py": "db7ad93b4f28ec511e29cd630655f7cd2488d3baf7383701933f024c73836289",
+    "survey.py": "c306b4920de807369a11ce29081705feb08a33a0759ff660088b44d7fbebe981",
+    "valve.py": "3e02228d7185b21c2961f2536644c3d3461103e4e22332dc6848310623413999"
+  },
+  "copy": {
+    "verified": true,
+    "mood": "dawn",
+    "objects": 230,
+    "carriers": 6,
+    "externalImages": 0,
+    "linkedLibraries": 0,
+    "savedBytes": 23065019,
+    "sha256": "df8ca4d41c8d39eae260784ebd56c9e56375b3966e5f043315aa4e01120ef93c"
+  }
+}

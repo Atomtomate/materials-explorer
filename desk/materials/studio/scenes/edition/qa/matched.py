@@ -1,10 +1,12 @@
 """Replay one archived 18× view using the production sampling budget. See MATCHED.md."""
 import argparse
+from functools import partial
 import json
 import os
 from pathlib import Path
 import sys
 from types import SimpleNamespace
+from unittest.mock import patch
 
 from scenes.edition.inspection import render
 from scenes.edition.qa import patches, quality
@@ -46,7 +48,8 @@ def main():
     render.VIEWS = SNAPSHOT / 'targets.json'
     render.inputs = archived_inputs
     print('Replaying', subject, args.frame, args.samples, 'samples', args.threads, 'threads', flush=True)
-    render.run(args)
+    with patch.object(render, 'replacements', partial(render.replacements, edition=False)):
+        render.run(args)
     file = Path(subject) / '0615-off-18.json'
     before = read(SNAPSHOT / 'zoom' / file)
     after = read(OUTPUT / file)

@@ -51,6 +51,14 @@ node verify.cjs cabinet.zip
 
 The [agent guide](AGENT-API.md) covers the 17 commands, exact JSON shapes, local HTTP endpoint and stdio MCP server. To print a client configuration with local absolute paths, run `node examples/mcp-config.cjs`. No client settings are changed. The [Concepts library](../concepts/README.md#design-briefs-over-mcp) can suggest techniques, point to controls and show a comparison. The calling agent interprets the brief and chooses the combination.
 
+## Adding a page
+
+The [navigation map](../../../navigation.js) supplies the main bar, object gallery, scene selector and searchable directory. Register the page once in `sections`. Add an object study to the existing object's `pages` list. Give each place one entry in `scenes` with its Lightroom, Scene objects and Notebook addresses in order. Additional experiments belong under `sceneReferences`.
+
+Load [navigation.css](../../../navigation.css), the navigation script and [workspace.js](../workspace.js) in that order before the page scripts. A page with local links needs a single `#mx-context` header. Use `data-mx-link` for a return address that belongs to the page and `.mx-tools` for actions such as Save. The [reading lamp](../scenes/studies/reading_lamp/index.html) also shows how to keep the scene selection when visiting a study.
+
+The [route tests](qa/navigation.test.cjs) check every public HTML file. The browser checks below exercise complete pages, object and scene changes, and recovery when local study files are missing.
+
 ## Verification
 
 Run the following in `desk/materials/studio`. The Node suite uses local loopback for service tests. The locked dependencies include Playwright. Browser checks use installed Chrome or Edge on Windows. Set `CHROME_PATH` to a Chromium executable or run `pnpm --dir composer exec playwright install chromium` to provide one elsewhere. The mechanism test needs WebGL 2 and also checks the no-GPU fallback. The full preview audit and render checks need the prepared stock. The launchers support `--check` without opening a window.
@@ -59,6 +67,10 @@ Run the following in `desk/materials/studio`. The Node suite uses local loopback
 node library/scenes/compile.js --check
 node library/station/compile.js --check
 pnpm --dir composer test
+node composer/qa/editor-actions.cjs
+node composer/qa/cabinet-preview.cjs
+node composer/qa/library-history.cjs
+node composer/qa/release-browser.cjs
 node catalog/audit.cjs
 node patterns/qa/contract.cjs
 node composer/qa/archive.cjs
@@ -73,6 +85,11 @@ node composer/qa/mechanism.cjs
 node composer/qa/live-view.cjs
 node composer/qa/surfaces.cjs
 node composer/qa/workspaces.cjs
+node composer/qa/navigation.cjs
+node composer/qa/object-paths.cjs
+node composer/qa/scene-paths.cjs
+node composer/qa/study-navigation.cjs
+node composer/qa/workshop.cjs
 node composer/qa/library-navigation.cjs --live
 node composer/qa/library-replay.cjs
 node composer/qa/library-replay.cjs --live
@@ -91,7 +108,11 @@ node composer/qa/placement-replay.cjs
 & '.\Open Instrument.cmd' --check
 ~~~
 
+The [editor actions](qa/editor-actions.cjs) and [Library history](qa/library-history.cjs) checks exercise saving from two tabs, inherited settings, slider undo, navigation and Reset. The [Cabinet preview check](qa/cabinet-preview.cjs) simulates a missing image and checks that a retry requests the original size. The [renderer setup check](qa/release-browser.cjs) uses private fixtures to test retry without downloading stock. The Node suite covers command errors, job cancellation and package replay. Run it on Windows to exercise file replacement while another process reads status.
+
 To check a ZIP you generated in the editor, pass its path to `node composer/verify.cjs`. Generated archives stay outside version control. The [bench study guide](../library/trial/README.md#cuff-on-oak) covers replaying a single frame and rebuilding the image comparisons.
+
+The verifier reports source differences in `local` on success. For instrument and Station packages it also reproduces the design and recipe bytes, render keys and manifest with the installed code. The guide must match a supported template. If those rules change, an intact archive can fail verification in a newer Studio. Recheck it with the original version.
 
 The following checks use the Python interpreter selected by `NOCTURNE_PYTHON` or the system Python. Run each from the same Studio directory after setting up the renderer.
 

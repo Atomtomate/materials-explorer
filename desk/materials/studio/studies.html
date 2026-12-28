@@ -9,6 +9,9 @@
 <link rel="stylesheet" href="../../../assets/fonts/ibm-plex-sans.css">
 <link rel="stylesheet" href="../../../assets/fonts/ibm-plex-mono.css">
 <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="../../navigation.css">
+  <script defer src="../../navigation.js"></script>
+  <script defer src="workspace.js"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -33,11 +36,12 @@
  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m-14 0L19 5"/></symbol>
 </defs>
 </svg>
-<header>
- <a class="brand" href="#cabinet"><svg aria-hidden="true"><use href="#mark"/></svg><h1>Nocturne</h1><span>Materials studio</span></a>
- <nav aria-label="Studio"><a href="#textures">Textures</a><a class="collection" href="catalog/index.html">Catalog</a><a href="#details">Close-ups</a><a href="#scale">Desk scale</a><a href="#notes">Research</a><a class="back" href="index.html">← &nbsp;Editor</a></nav>
+<header id="mx-context" role="group">
+  <a data-mx-link="cabinet" class="back" href="index.html">Cabinet editor</a>
+  <nav class="mx-extra" aria-label="On this page"><a href="#textures">Textures</a><a href="#details">Close-ups</a><a href="#scale">Desk scale</a><a href="#notes">Research</a></nav>
 </header>
 <main>
+ <h1 class="mx-page-title">Cabinet studies</h1>
 <section id="cabinet" aria-label="The Nocturne cabinet">
  <div class="exhibit">
   <div class="device">

@@ -1,0 +1,2 @@
+'use strict';
+globalThis.lampPasses={"dawn-flare-fitting":{"local":{"noisy":7.08,"clean":0.95,"glow":0.92},"denoising":5.78,"bloom":1.38},"dawn-flare-dressed":{"local":{"noisy":8.65,"clean":1.09,"glow":1.07},"denoising":7.12,"bloom":0.87},"night-flare-fitting":{"local":{"noisy":6.89,"clean":1.14,"glow":1.13},"denoising":5.49,"bloom":0.47},"night-flare-dressed":{"local":{"noisy":7.09,"clean":1.23,"glow":1.23},"denoising":5.6,"bloom":0.03}};

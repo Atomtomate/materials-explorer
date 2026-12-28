@@ -1,0 +1,71 @@
+# Where does the glow come from?
+
+[Concepts](../README.md) · [The star pair](../../scenes/lighting/index.html#page=glass) · [Reading lamp](../../scenes/lighting/index.html#page=lamp) · [Lanterns](../../scenes/lighting/index.html#page=wicks)
+
+Look at the [warm opal](../../scenes/studies/star_glass/plates/opal.webp). The centre is almost white. You can still follow the mottled edge under four brass clips. Now look at the [two stars from the desk](../../scenes/lighting/evidence/flint.webp). Where did the long white points come from? How much of the light on the brass came from the beads?
+
+Those questions need different tests. **Look at the source, the space around it and a surface it might light.** Then change what supplies the energy. A single bright picture leaves all three open to interpretation.
+
+## What makes the light?
+
+**[Emission](https://cie.co.at/eilvterm/17-24-001)** means a source gives out radiation. A hot wire, a powered display and a patch of fluorescent ink can all present a luminous surface. The useful difference is what supplies the energy. Heat produces **incandescence**. Other processes can produce **[luminescence](https://cie.co.at/eilvterm/17-24-021)**. When absorbed light supplies the energy, we call it **[photoluminescence](https://cie.co.at/eilvterm/17-24-022)**. Both fluorescence and phosphorescence can follow that route.
+
+| What you might see | Where the energy comes from | What to change or watch |
+| --- | --- | --- |
+| A window glint on brass | The metal redirects incoming light. Ordinary [reflection](https://cie.co.at/eilvterm/17-24-047) preserves its frequency. | Move the eye. The glint can cross a stationary mark. |
+| A filament warming up | **[Incandescence](https://cie.co.at/eilvterm/17-24-018)** is thermal emission. As the wire heats, its visible output grows and the [colour changes](https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-types-of-spectra-and-spectroscopy/). | Cut the current. A hot wire can still shine while it cools. |
+| A powered indicator | In an [LED](https://cie.co.at/eilvterm/17-27-050), current drives **[electroluminescence](https://cie.co.at/eilvterm/17-24-027)**. Some [white LEDs](https://www.energy.gov/cmei/ssl/led-basics) also use a phosphor to convert part of the coloured light. | Switch off the room lights while keeping the indicator powered. Then switch the indicator itself. |
+| A mark that lights up under a particular lamp | In **[prompt fluorescence](https://cie.co.at/eilvterm/17-24-023)** the pigment can emit within nanoseconds of absorbing light. To the eye the added light switches on and off with the lamp. | Block the exciting light over half the mark. Keep a weak viewing light that barely excites it. The ordinary ink colour can remain. |
+| A trace that survives the flash | In molecular **[phosphorescence](https://goldbook.iupac.org/terms/view/P04569)** the emitting transition changes the electron spin arrangement, commonly from a triplet to a singlet. That transition can be slow. | Compare the mark just after switch-off and again later. A visible delay alone cannot identify the transition. [Delayed fluorescence](https://goldbook.iupac.org/terms/view/D01579) also exists. |
+| A dial that stays legible in the dark | In many **persistent luminescent** pigments, defects in a crystal trap charge. Gradual release can feed emission for minutes or longer. [Doped strontium aluminates](https://www.mdpi.com/1996-1944/3/4/2536) are one example. | Cover a stripe during charging. Remove the cover in the dark. Look for its outline in the fading dial. Record exposure history, temperature and elapsed time. |
+
+Use **[afterglow](https://cie.co.at/eilvterm/17-24-024)** to describe luminescence that persists after excitation stops. The word *phosphor* on a lamp tells us little about how long its light lasts.
+
+## Which light sets it off?
+
+[Quinine in tonic water](https://www.acs.org/education/chemmatters/articles/light-it-up.html) fluoresces blue-green under ultraviolet light. Under [488 nm blue light](https://flowcytometry.medicine.uiowa.edu/sites/flowcytometry.medicine.uiowa.edu/files/2026-05/flow-cytometry-basics-guide.pdf#page=10), the dye FITC emits in a band with a green peak. [Daylight fluorescent paints](https://cie.co.at/eilvterm/17-22-055) can use short visible wavelengths, UV or both. Two lamps that look equally white can have [different spectra](https://www.energy.gov/sites/default/files/2016/08/f33/led-color-characteristics-factsheet.pdf#page=1) and excite the same paint differently.
+
+Keep three pieces of information with a sample.
+
+1. **What reaches the pigment?** Record the lamp spectrum, light level at the mark and which wavelengths the pigment absorbs. A cover that looks clear in visible light may remove the useful band. Check the cover's transmission there.
+2. **What comes out?** Keep the ordinary reflection and the added emission separate. The emitted band often peaks at a longer wavelength than the absorption band. The displacement of the corresponding band peaks is the [Stokes shift](https://goldbook.iupac.org/terms/view/S06031). For a specified excitation wavelength, [fluorescence quantum yield](https://goldbook.iupac.org/terms/view/Q04991) counts emitted photons per absorbed photon. A longer-wavelength photon carries less energy, so this ratio alone cannot set a power or an RGB brightness.
+3. **When does it come out?** For a fading mark, keep the charging spectrum, duration and intensity with the measured decay curve. State the time after switch-off for every picture. A claim that something glows for an hour also needs a threshold for visibility.
+
+## What lights the paper? What makes a halo?
+
+**On the paper.** Any of these emitters can light another surface. Reflected light can reach it too. A tiny bead can look white and contribute very little light to a page. How large does it look from the page? How obliquely does its light arrive? At fixed radiance, bringing a facing strip closer makes it fill more of the view from the paper. The paper receives more light. A screen between the two can remove the direct contribution while leaving the strip fully visible to the camera. [Area lights](https://pbr-book.org/4ed/Light_Sources/Area_Lights) · [Light arriving at a surface](https://www.pbr-book.org/4ed/Radiometry%2C_Spectra%2C_and_Color/Working_with_Radiometric_Integrals)
+
+**In the air.** Suspended droplets can [scatter light towards the eye](https://docs.blender.org/manual/en/5.2/render/shader_nodes/shader/volume_scatter.html). Block the source's path to part of the mist. A dimmer region can appear in the air. Check the [air study](AIR.md) before adding a general veil.
+
+**In the image.** A lens or eye can spread a bright point over its surroundings. Blender's [Glare node](https://docs.blender.org/manual/en/5.2/compositing/types/filter/glare.html) imitates this after rendering. Even a reflection can trigger it. A halo may overlap the paper in the finished image while the light reaching the paper stays unchanged.
+
+## What the Star Glass already shows
+
+- **A star in the sky.** A star's visible continuum often follows a [thermal spectrum](https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-types-of-spectra-and-spectroscopy/) with absorption lines. The crosses on [Hubble's stars](https://science.nasa.gov/missions/hubble/hubbles-slice-of-sagittarius/) come from diffraction at the telescope's mirror supports. The points tell us something about the instrument.
+- **A star on the bench.** The [two 5.95 mm radius beads](../../scenes/studies/star_glass/study.py) sit in separate mounts. Their [warm and cool materials](../../scenes/studies/star_glass/optics.py) combine a reflective finish with emission that rises towards a face-on view. The [chamber variant](../../scenes/chamber/optic.py) adds [blue emission](../../scenes/trial/pigment.py) to both and builds the crosses from fine wires named *Silver diffraction*. The [room compositor](../../scenes/trial/build.py) also applies Fog Glow. These are authored choices. The model calculates neither stellar temperatures nor excitation in the opals.
+- **A mark lost in glare.** Compare the [bare](../../scenes/studies/star_glass/plates/physics-detail-refraction.webp) and [coated](../../scenes/studies/star_glass/plates/physics-detail-coating.webp) glass. Follow the upper gold zigzag through the reflected window. The [coating test](../../scenes/studies/star_glass/INVESTIGATION.md#did-a-thin-film-solve-the-glare) kept the emitters fixed. The [star visibility check](../../scenes/studies/star_glass/check_views.py) measures contrast between each core and its surroundings. It cannot say how much light reaches the brass.
+- **A lamp with several sources.** The [reading lamp switch](../../scenes/lighting/index.html#page=lamp) changes the bulb, lining, dust and several lights together. In a separate [bunk trial](../../scenes/chamber/INVESTIGATION.md#why-the-second-lantern-stayed-bright), removing an area light cleared reflections on the bars and dimmed the pillow. The wick was still emitting. A switch test can answer whether you can read the page. Isolating the bulb takes another test.
+
+## What to ask of Cycles
+
+Use [Principled emission](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html) to keep a material's ordinary surface response or a plain [Emission shader](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html) to isolate the source. Set colour, strength and emitting area separately. Keep the receiving surface matte for the first check. A polished reflector can show a bright image of a tiny source.
+
+The [Studio setup](../../composer/RENDERER.md#set-up-a-fresh-working-copy) uses Cycles with [three colour channels](https://raw.githubusercontent.com/blender/blender/v5.2.6/intern/cycles/util/types_spectrum.h). Both [Blackbody](https://raw.githubusercontent.com/blender/blender/v5.2.6/intern/cycles/kernel/svm/blackbody.h) and [Wavelength](https://raw.githubusercontent.com/blender/blender/v5.2.6/intern/cycles/kernel/svm/wavelength.h) return RGB. The first gives a colour for a temperature in kelvin. Supply the brightness separately. A violet RGB light gives visible violet illumination. It supplies no independent UV band.
+
+For an **illustration**, multiply a pigment mask by a separate map of excitation reaching it and an adjustable gain. Feed that strength and a chosen emission colour into the surface. Keep visible light reflected from a blue lamp in the ordinary lighting pass. For persistence, save the charge pattern and drive its gain from elapsed time. Label these responses as authored. Cycles can trace the resulting light onto nearby objects. The shader does not deduce the absorbed spectrum, conserve that excitation energy automatically or remember an earlier exposure.
+
+## First comparisons to make
+
+These are proposals. Keep the camera, exposure, colour transform, geometry, sample count, seed and [device](../../composer/RENDERER.md#render-device) fixed within each pair. Compare the same patches in scene-linear images before glare, grading and paint. Check the final image at reading size as well.
+
+1. **Can one mark light a card?** Put a luminous strip beside a folded matte grey card with a small opaque fin casting a shadow on one half. Keep the world dim and omit helper lights. Change only emission strength from zero to on. Look for a rise on the exposed fold and a smaller change behind the fin. Keep a patch of the dark background as a control. Compare the *Combined* images. The [Emission pass](https://docs.blender.org/manual/en/5.2/render/layers/passes.html) records directly visible emitters and misses the light they send onto the card.
+2. **Does a wider glow light it more?** Process the same lit image with Glare bypassed and enabled. Record threshold, size and strength. Check the width of the halo against black and the legibility of the fin's shadow. The input values on the card are identical by construction. A difference here belongs to the image treatment.
+3. **Which stripe stays visible?** Put plain, fluorescent and persistent marks side by side. Mask half of each from the exciting light. Show them before charging, during it, immediately after switch-off and later. Leave the viewing light weak and constant. The added fluorescence should vanish at switch-off. Only the charged half of the persistent stripe should continue to shine and fade. For visible blue excitation, include a second comparison with the blue lamp held on and conversion disabled to reveal ordinary blue reflection.
+
+**Back at the brass clips**, switch off just one bead's emission, including its extra blue component if present. Leave its reflective surface, the wires and the rest of the chart intact. Compare the same clip and a nearby dark patch before glare. Check any small change against a repeat with another sampling seed. The room's [bounce limits and clamping](../../scenes/studies/star_glass/PHYSICS.md) can weaken paths through glass. An inconclusive result sets a limit on what this image can tell us.
+
+## What belongs in Concepts?
+
+Give **surface emission**, **fluorescence**, **afterglow** and **lens glow** distinct checks. A designer can ask “Does it light the page?”, “Does this ink react to blue light?”, “Can I read it after dark?” or “Can I shrink the halo without dimming the lamp?” Route *photoluminescence* to the prompt and persistent cases. Let *phosphorescence* find afterglow with the mechanism caveat. Keep *UV light* separate from [UV texture coordinates](../index.html#concept=textures), and *glare on glass* close to [specular reflection](../index.html#concept=specular).
+
+For a later **incandescence** comparison, use a filament at two temperatures. Compare colour at matched brightness first, then use measured output at each temperature and inspect the card. For **fluorescent materials**, replace the illustrative gain with measured excitation and emission data. A [bispectral material model](https://publikationen.bibliothek.kit.edu/en/1000120191) relates incoming wavelengths to outgoing ones. Test it under a second lamp before predicting how the same ink will look under the observatory window.

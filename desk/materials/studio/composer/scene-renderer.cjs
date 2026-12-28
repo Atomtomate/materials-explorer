@@ -34,7 +34,9 @@ function lookup(key,baked){
 }
 function record(key,data){
   const output=save(data,'webp');
-  write(address('cache/'+key+'.json'),JSON.stringify({key,sha256:output.sha256}));
+  const file=address('cache/'+key+'.json'),entry=json(file);
+  if(entry?.key!==key||entry.sha256!==output.sha256)
+    write(file,JSON.stringify({key,sha256:output.sha256}));
   return output;
 }
 
