@@ -1,6 +1,8 @@
 # Materials Explorer
 
-Compare materials and lighting on 3D objects and scenes in your browser.
+**Create realistic materials and 3D scenes.** The [design database](desk/materials/studio/concepts/README.md) groups concepts by visual problem and links practical solutions to the [studies](desk/materials/studio/scenes/studies/README.md) that test them.
+
+Compare results in your browser. The [local MCP server](desk/materials/studio/concepts/README.md#design-briefs-over-mcp) lets LLMs find techniques, edit designs and render variations.
 
 **[Get the editor](#get-the-editor)** · [Try a scene (ZIP)](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.3/Scenes-and-Light.zip) · [Artwork (ZIP)](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.3/Star-Glass.zip)
 
