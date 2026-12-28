@@ -1,6 +1,12 @@
 # Materials Explorer
 
-Compare the light in an observatory and a harbour. Try finishes on a cabinet or wrist gauge, then save a design you can edit later. The editor runs in your browser.
+Materials Explorer is a browser-based design tool for exploring how materials and lighting work together. Use it to develop a consistent look across interface controls, objects and 3D scenes.
+
+- **Design an object.** Try the same gauge on a leather cuff or a signal panel. Switch from brass to nickel and compare the finishes side by side.
+- **Explore a scene.** Move from dawn to midnight in the observatory, or switch on a single harbour light and follow its reflection across the water.
+- **Study the materials.** Use the [optical experiments](desk/materials/studio/concepts/transport/README.md) to see how light passes through glass, scatters in mist or reflects off a surface.
+
+You can browse previews, edit designs and save them offline. Enable the optional local renderer to create a new image when there’s no matching preview.
 
 **[Three offline viewers](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.3/Scenes-and-Light.zip)** · [Windows x64 offline ZIP](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.3/Materials-Explorer-win32-x64.zip) · [All installers](#desktop-installers) · [Star Glass art and Blender scenes](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.3/Star-Glass.zip) · [Project ZIP](https://github.com/Atomtomate/materials-explorer/archive/refs/heads/main.zip)
 
