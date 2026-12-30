@@ -6,9 +6,9 @@ This record keeps every finding that changed the figures, and the ones that did 
 
 ## The short answer
 
-1. **Use a real person where a fixed pose is enough.** The scans in HSRD-100 read as photographs, at full figure and in a portrait. They are CC BY 4.0.
-2. **Use a finished film character where the person has to move.** Blender Studio's Einar holds up in a portrait and can be posed. He is CC BY 4.0. He is also one old man, so he fills one role.
-3. **Build with MPFB only when neither fits.** It gives any age, build and pose. Its hair, clothes and averaged faces still look computer made.
+1. **Start from a finished film character when one fits the role.** Blender Studio's Einar holds up in a portrait and can be posed. He is CC BY 4.0. He is also one old man, so he fills one role.
+2. **Build with MPFB for everyone else.** It gives any age, build and pose. Its hair, clothes and averaged faces are what give it away, so spend the effort there.
+3. **Judge the result against a scan of a real person, in private.** The scans in HSRD-100 look like photographs. They show what skin, cloth and stance should look like. No picture of them goes into this repository or a published scene.
 
 ## Why the first people looked like wax
 
@@ -33,4 +33,6 @@ None of these fixes makes the MPFB figure pass for a real person in a portrait. 
 
 ## People in scans
 
-The scans show real people. This project uses them only as background figures whose faces cannot be recognised: small, turned away or out of focus. No picture of a recognisable scanned face is kept here. The dataset page says that all of them gave informed consent. It does not mention signed model releases. Leave the face and body as scanned, do not try to find out who they are, and do not suggest that they endorse anything. The archives also hold a file with an alias, age and body data. Do not publish it. Print the credit next to the picture.
+The scans show real people. The project owner decided on 30 December 2026 that they serve as private reference only. Never commit, publish or share a scan or a render of one, at any size and from any side. Report what you learn from them in words or numbers.
+
+The licence would allow more. The [dataset page](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) says CC BY 4.0 and that everyone gave informed consent for data collection. It does not mention signed model releases, and a free licence for a file does not settle the rights of the person it shows. The archives also hold a file with an alias, age and body data. Do not copy it.

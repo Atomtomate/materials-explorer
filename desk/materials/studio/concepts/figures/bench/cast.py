@@ -1,7 +1,8 @@
 """Finished people: photogrammetry scans in a fixed pose, and Einar, a film character with a rig.
 
 Both are optional downloads: python -B -m concepts.figures.bench.setup --add scans einar
-A scan shows a real person. Leave the face and body as scanned.
+A scan shows a real person. Use it only as a private reference to judge skin, cloth and stance.
+Never commit, publish or share a picture of one.
 """
 from math import radians
 

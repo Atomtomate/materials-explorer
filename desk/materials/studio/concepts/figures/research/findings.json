@@ -22,7 +22,8 @@
    "source": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
    "licence": "CC BY 4.0",
    "credit": "HSRD-100 by Digital Reality Lab",
-   "bench": "cast.scan"
+   "bench": "cast.scan",
+   "use": "Private reference only. Never commit, publish or share a scan or a render of one. Decided by the project owner on 30 December 2026."
   },
   {
    "id": "scan-missing-colour",
@@ -43,7 +44,8 @@
    },
    "limits": "A count at the smallest size (LOD2) named 21 affected poses and missed HSR0161-Body-002. Count the file you use.",
    "source": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
-   "bench": "cast.scan"
+   "bench": "cast.scan",
+   "use": "Private reference only."
   },
   {
    "id": "einar",
