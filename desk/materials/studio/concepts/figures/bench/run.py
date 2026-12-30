@@ -64,6 +64,9 @@ def locks(parts, recipe, count, radius, curl=True):
                    Factor_End=1., Frequency=6., Random_Offset=.8, Guide_Distance=.011, Existing_Guide_Map=True)
     groom.node(hair, 'Frizz Hair Curves', Distance=.0035, Factor=.6)
     parts['hair'].hide_render = True
+    # Without a parent the hair stays behind when the figure is moved.
+    hair.parent = parts['rig']
+    hair.matrix_parent_inverse = parts['rig'].matrix_world.inverted()
     return hair
 
 
