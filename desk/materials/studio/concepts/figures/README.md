@@ -1,6 +1,6 @@
 # People and animals
 
-[Open the study](index.html) · [Agent guide](AGENT-GUIDE.md) · [People](PEOPLE.md) · [Animals](ANIMALS.md) · [Skin, hair, fur and eyes](FINISH.md) · [Concepts library](../index.html#collection=figures)
+[Open the study](index.html) · [Agent guide](AGENT-GUIDE.md) · [Investigation](INVESTIGATION.md) · [People](PEOPLE.md) · [Animals](ANIMALS.md) · [Skin, hair, fur and eyes](FINISH.md) · [Concepts library](../index.html#collection=figures)
 
 Other projects already provide most of what a scene needs for people and animals, so this study draws on their work. It names what to use, shows how to finish it in Blender 5.2 and records what was tried. The bench adds a few short scripts around existing tools.
 
@@ -81,6 +81,8 @@ This measures a dressed figure before you render it. It counts test rays that fi
 | [Eyes](index.html#gaze) | Iris, gaze and light | A clear film restores the small highlights that the shipped eyes lack. | Any visible face |
 | [Fur](index.html#fur) | Body, camera and light | A coat softens the outline and hides the plastic look, but cannot hide a 290-point body. | Mammals with a detailed body |
 | [Fish](index.html#animal) | Model, texture and light | The model works as imported. A film of water sharpens the highlights. | Wet animals |
+
+The [investigation](INVESTIGATION.md) has the failed attempts and the reasons for each choice.
 
 Two more pictures show what the free libraries give without extra work. [Two travellers](index.html#figure) wear formal suits, hats and boots from MPFB’s packs. [Street Rat](index.html#animal) is a Poly Haven model as downloaded, with its own fur.
 

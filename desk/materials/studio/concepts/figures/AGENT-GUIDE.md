@@ -1,6 +1,6 @@
 # Agent guide: people and animals
 
-[People](PEOPLE.md) · [Animals](ANIMALS.md) · [Skin, hair, fur and eyes](FINISH.md) · [Results](README.md#results) · [Study page](index.html)
+[People](PEOPLE.md) · [Animals](ANIMALS.md) · [Skin, hair, fur and eyes](FINISH.md) · [Investigation](INVESTIGATION.md) · [Study page](index.html)
 
 Follow this in order to put a person or an animal in a Blender scene. Open the other notes only where a step links to them.
 

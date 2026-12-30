@@ -10,24 +10,21 @@ This is a proposal. It says what each document is for, what is written and what 
 | --- | --- | --- |
 | A person who needs a figure in a scene | [README.md](README.md) and [the page](index.html). Size in the picture, model, finishing steps, visual check, known limits. | Written. To be reordered into that path. |
 | A language model doing the work | [AGENT-GUIDE.md](AGENT-GUIDE.md). Decisions in order, exact names, code, checks and what to report. | Written. Its code was run as printed. |
-| Anyone asking why | `INVESTIGATION.md`. What was tried, what it showed and what was rejected. | Not started. The sections are proposed below. |
+| Anyone asking why | [INVESTIGATION.md](INVESTIGATION.md). What was tried, what it showed and what was rejected. | First version written. Sections 2, 3 and 7 wait for pictures. |
 
 [People](PEOPLE.md), [Animals](ANIMALS.md) and [Skin, hair, fur and eyes](FINISH.md) stay as reference. Trials and rejected tools move from them into the investigation, so each fact has one home.
 
-## Proposed investigation
+## Next change to the guides
 
-Each entry gives the question, what was held fixed, the picture or number, the decision and what would change it.
+The first question becomes what the scene needs. Size in the picture comes second. This waits for the pictures of scans and Einar.
 
-1. **Why the people look artificial.** Faults by distance, each marked on a picture: stance, hands, cloth without folds, face, hair outline.
-2. **Choosing a body.** Size in the picture against result, with the range from 10% to 40% filled in.
-3. **Clothes.** The skirt, the first check that missed render-time smoothing, the jagged collar and the notched hem.
-4. **Hair.** Mesh against strands, the hair pack, and strands that still come through a hat.
-5. **Skin.** The 200-times error in depth, the corrected value and why it made almost no visible difference.
-6. **Eyes.** The invisible shell, trapped light and the black iris.
-7. **Animals.** Rat, fish, fox, and scans that were only read about.
-8. **Rejected tools and models**, with the reason: licence, quality or not opened.
+| Need | Proposed source |
+| --- | --- |
+| A finished person in one pose and modern clothes | A scan, if the licence and consent suit the scene |
+| A film character who can be posed | Einar |
+| Any age, build, costume or pose | MPFB, as a stand-in |
 
-Several earlier trials left a note but no picture. The record will mark those as “noted, picture not kept”.
+After that, the trials still described in [People](PEOPLE.md), [Animals](ANIMALS.md) and [Skin, hair, fur and eyes](FINISH.md) shrink to a link to the investigation.
 
 ## Renders needed
 
