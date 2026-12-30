@@ -61,9 +61,7 @@ This measures a dressed figure before you render it. It counts test rays that fi
    parts = person.build(recipe)
    skin.tune(parts['body'])
    skin.wet_eyes(parts['eyes'])
-   strands = run.locks(parts, recipe, 75000, 3.6e-5)  # count, then radius in metres
-   strands.parent = parts['rig']  # or the hair stays behind when you move the figure
-   strands.matrix_parent_inverse = parts['rig'].matrix_world.inverted()
+   run.locks(parts, recipe, 75000, 3.6e-5)  # number of strands, then radius in metres
    bpy.ops.wm.save_as_mainfile(filepath='.work/figures/person.blend')
    ```
 

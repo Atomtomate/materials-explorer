@@ -93,6 +93,8 @@ The research session reports that both sources below do. It rendered them in thi
 
 The scans show real people. Their page mentions informed consent for data collection and does not mention model releases. See [the research notes](research/README.md#people-in-scans) before using one.
 
+**Decision, 30 December 2026.** The project owner allows scans of real people as background figures. Keep the face too small, turned away or out of focus to be recognised. Close views of scanned faces are not part of this decision.
+
 ## 8 · What works for animals?
 
 | Trial | Result | Decision |

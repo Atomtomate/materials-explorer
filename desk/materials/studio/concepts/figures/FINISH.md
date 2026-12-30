@@ -34,7 +34,7 @@ One depth for everyone is a simplification. In a slit test the same numbers spre
 3. Under a hat, push the strands inside the crown, then look closely. A few still come through in [the portrait](plates/hair-strands.webp).
 4. Add Blender’s own clump, curl and frizz nodes. They ship with Blender as CC0.
 5. Write a `radius` of about 0.036 mm on every curve, thinner towards the tip. **Curves without that attribute render 1 cm thick.** Use thicker strands only when there are few of them and they are far away. The group picture uses 30,000 a head at 0.06 mm.
-6. Tie the strands to the figure’s skeleton before you move it. [`locks`](bench/run.py) makes a separate object that otherwise stays behind.
+6. Tie the strands to the figure’s skeleton before you move it. [`locks`](bench/run.py) does this. Strands made directly with `groom.curves` otherwise stay behind.
 7. Use the Principled Hair shader with the Chiang model and set melanin and redness. The Huang model was about 45% darker in red in a test.
 
 The method needs strips that run from root to tip. It suits `long01`, `bob01` and `bob02`, and mostly `short03` and `ponytail01`. Keep the mesh for `afro01`, `braid01`, `short01` and `short04`. `short02` was not judged.
