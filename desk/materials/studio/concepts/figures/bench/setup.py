@@ -1,7 +1,7 @@
 """Install the pinned MPFB add-on, asset packs and sample animals into .work/figures.
 
 From Studio, with the renderer's Python: python -B -m concepts.figures.bench.setup
-Add the scanned people (270 MB) or the film character Einar (580 MB) with --add scans einar.
+Add the scanned people (333 MB) or the film character Einar (580 MB) with --add scans einar.
 Nothing is written outside .work. Rerun it to verify an existing copy.
 """
 import argparse
