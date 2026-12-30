@@ -13,7 +13,8 @@ const sharp = createRequire(path.join(studio, 'composer/package.json'))('sharp')
 const source = path.resolve(process.argv[2] || path.join(studio, '.work/figures/plates'));
 const output = path.resolve(__dirname, '../plates');
 // Plates that the notes use although no divider on the page shows them.
-const single = ['people', 'cast-coat', 'cast-jacket', 'cast-hat', 'einar-portrait', 'einar-platform'];
+// The other cast renders show the face of a real person and stay out of the repository.
+const single = ['people', 'cast-far', 'einar-portrait', 'einar-platform'];
 const pairs = [...Object.values(figures).map(([, , , , a, b]) => [a, b]), ['pores-map', 'pores-detail'], ['light-dusk', 'light-window']];
 const names = [...new Set([...single, ...pairs.flat(), ...Object.values(studies).flatMap(s => s.also ? [s.also.plate] : [])])];
 const SAMPLES = 64;

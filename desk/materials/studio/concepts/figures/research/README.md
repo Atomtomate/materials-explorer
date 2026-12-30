@@ -33,4 +33,4 @@ None of these fixes makes the MPFB figure pass for a real person in a portrait. 
 
 ## People in scans
 
-The scans show real people. The dataset page says that all of them gave informed consent. It does not mention signed model releases. Leave the face and body as scanned, do not try to find out who they are, and do not suggest that they endorse anything. The archives also hold a file with an alias, age and body data. Do not publish it. Print the credit next to the picture.
+The scans show real people. This project uses them only as background figures whose faces cannot be recognised: small, turned away or out of focus. No picture of a recognisable scanned face is kept here. The dataset page says that all of them gave informed consent. It does not mention signed model releases. Leave the face and body as scanned, do not try to find out who they are, and do not suggest that they endorse anything. The archives also hold a file with an alias, age and body data. Do not publish it. Print the credit next to the picture.

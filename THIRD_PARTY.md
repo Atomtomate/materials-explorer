@@ -53,7 +53,7 @@ The [figure study](desk/materials/studio/concepts/figures/README.md) contains pi
 | [MakeHuman asset packs](https://github.com/Makehuman-2/MH2_Asset_Repository_CCO) | Skins, hair, clothes, shoes and poses | CC0 |
 | [MPFB asset packs](https://static.makehumancommunity.org/assets/assetpacks.html) | Suits by Margaret Toigo and strand hair by Tomáš Klecer | CC0 |
 | [MPFB hats and boots](https://static.makehumancommunity.org/assets/assetpacks.html) | The two travellers | Top hat by Elvaerwyn and bowler hat by culturalibre under CC BY, version not stated. Riding boots by punkduck under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
-| [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) by Digital Reality Lab | Three scanned people: coat, jacket and hat plates | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) by Digital Reality Lab | One scanned person as a background figure. Two more can be downloaded for tests. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Einar](https://studio.blender.org/characters/einar/v1/) | Portrait and platform plates. Credit: Einar Rig (CC-BY) Blender Foundation, studio.blender.org | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Skin colour and pose changed. |
 | [Skin stamps](https://studio.blender.org/training/realistic-human-research/reprojection-sculpt-layers/) by Blender Studio | Pores and fine wrinkles | CC0 |
 | [Street Rat](https://polyhaven.com/a/street_rat) by Sean Buckley, Poly Haven | Rat plate | CC0 |

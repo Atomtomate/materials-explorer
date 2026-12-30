@@ -26,7 +26,7 @@ PLATES = {
     'people': ('people',),
     'passengers': ('passengers',),
     'rat': ('rat',),
-    'cast': ('coat', 'jacket', 'hat'),
+    'cast': ('coat', 'jacket', 'hat', 'far'),
     'einar': ('portrait', 'platform'),
     'pores': ('map', 'detail'),
     'light': ('dusk', 'window'),
@@ -219,12 +219,25 @@ def rat(plate, variant, quick):
 
 
 def cast(plate, variant, quick):
-    """Real people from photographs, exactly as scanned."""
+    """Real people from photographs, exactly as scanned.
+
+    Only `far` is published. The others show a face well enough to recognise a real person.
+    """
     from . import cast as people, person, stage
-    name = dict(coat='HSR0081-Body-004-LOD1', jacket='HSR0040-Body-004-LOD1', hat='HSR0161-Body-002-LOD0')[variant]
+    name = dict(coat='HSR0081-Body-004-LOD1', far='HSR0081-Body-004-LOD1', jacket='HSR0040-Body-004-LOD1', hat='HSR0161-Body-002-LOD0')[variant]
     body = people.scan(name)
     at = person.points(body)
     top = float(at[:, 2].max())
+    if variant == 'far':
+        import bpy
+        from mathutils import Matrix, Vector
+        body.rotation_euler.z = 2.75
+        body.location = Matrix.Rotation(2.75, 4, 'Z') @ body.location + Vector((.35, 3.4, -.01))
+        bpy.context.view_layer.update()
+        stage.platform()
+        stage.light()
+        stage.camera((-1., -4.4, 1.45), (.55, 3.4, 1.15), 50, 2.8, focus=(.35, 3.4, 1.2))
+        return dict(height=round(top, 3), without_colour=body['faces_without_colour'], credit=people.SCAN_CREDIT)
     head = at[at[:, 2] > top - .24]
     face = (float(head[:, 0].mean()), float(head[:, 1].min()), top - .17)
     stage.window(face, full=variant != 'hat')
