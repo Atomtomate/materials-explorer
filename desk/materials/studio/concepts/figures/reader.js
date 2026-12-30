@@ -38,7 +38,7 @@
     section.id = id;
     // Two framings cannot share a divider. Show them next to each other.
     const picture = el('figure'), wipe = el('div', '', study.beside ? 'pair' : 'wipe');
-    const upright = !/^(?:eyes|fur|scan|pose)/.test(a);
+    const tall = plate => !/^(?:eyes|fur|scan|pose|rat)/.test(plate), upright = tall(a);
     section.classList.toggle('tall', !study.beside && upright);
     for (const [side, plate, label] of [['a', a, left], ['b', b, right]]) {
       const img = el('img', '', side);
@@ -59,6 +59,15 @@
     const sides = el('div', '', 'sides');
     sides.append(el('span', left), el('span', right));
     picture.append(wipe, sides);
+    if (study.also) {
+      const more = el('div', '', 'also'), img = el('img');
+      img.src = 'plates/' + study.also.plate + '.webp';
+      img.alt = study.also.alt;
+      img.decoding = 'async';
+      [img.width, img.height] = tall(study.also.plate) ? [720, 900] : [900, 720];
+      more.append(img, el('p', study.also.caption, 'note'));
+      picture.append(more);
+    }
 
     const text = el('div'), steps = el('ol');
     for (const step of study.how) steps.append(el('li', step));

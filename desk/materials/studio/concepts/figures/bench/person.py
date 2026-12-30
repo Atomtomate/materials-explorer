@@ -34,6 +34,15 @@ PEOPLE = [
          clothes=['male_casualsuit05', 'shoes02'], pose='standing04'),
 ]
 
+# Two travellers in older formal dress. The hats and boots are CC BY, so credit their makers.
+PASSENGERS = [
+    {**KEEPER, 'clothes': ['toigo_female_suit', 'punkduck_riding_boots', 'elvs_tophat1'], 'pose': 'standing04'},
+    dict(macros=dict(gender=1., age=.72, muscle=.55, weight=.55, height=.55, asian=0., african=0., caucasian=1.),
+         skin='middleage_caucasian_male', iris='brown', eyebrows='eyebrow008', melanin=.8, redness=.6,
+         ready=['short_crown', 'wild_thick_beard', 'wild_thick_moustache'],
+         clothes=['toigo_male_suit_3', 'shoes04', 'culturalibre_cl_bowler_hat'], pose='idle2'),
+]
+
 
 def build(recipe, pose=True, tidy=True):
     """Return the parts by role. Order matters: shape, rig, skin, garments, then pose.

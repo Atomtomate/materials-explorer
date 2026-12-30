@@ -51,6 +51,9 @@ The [figure study](desk/materials/studio/concepts/figures/README.md) contains pi
 |---|---|---|
 | [MPFB 2](https://github.com/makehumancommunity/mpfb2) | Building and dressing people | Code under GPL 3, bundled assets under CC0 |
 | [MakeHuman asset packs](https://github.com/Makehuman-2/MH2_Asset_Repository_CCO) | Skins, hair, clothes, shoes and poses | CC0 |
+| [MPFB asset packs](https://static.makehumancommunity.org/assets/assetpacks.html) | Suits by Margaret Toigo and strand hair by Tomáš Klecer | CC0 |
+| [MPFB hats and boots](https://static.makehumancommunity.org/assets/assetpacks.html) | The two travellers | Top hat by Elvaerwyn and bowler hat by culturalibre under CC BY, version not stated. Riding boots by punkduck under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
+| [Street Rat](https://polyhaven.com/a/street_rat) by Sean Buckley, Poly Haven | Rat plate | CC0 |
 | [Barramundi](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish) by Microsoft | Fish plates | CC0 |
 | [Fox](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox) | Fur plates | Model by PixelMannen under CC0. Rig and animation by tomkranis, glTF conversion by @AsoboStudio and @scurest, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
 

@@ -1,6 +1,6 @@
 """Measure dressed figures before rendering them.
 
-python -B -m concepts.figures.bench.check [keeper 0 1 2 3 4]
+python -B -m concepts.figures.bench.check [keeper 0 1 2 3 4 lady gentleman]
 Casts rays through the main garment from 16 sides and counts those that meet skin
 just in front of the cloth. A hand resting on a garment is left out.
 Also reports height, sole level and skin depth.
@@ -50,7 +50,8 @@ def poke(parts, person, reach=.012):
 def measure(name, tidy):
     run.clear()
     from . import person, skin
-    recipe = person.KEEPER if name == 'keeper' else person.PEOPLE[int(name)]
+    recipe = dict(keeper=person.KEEPER, lady=person.PASSENGERS[0], gentleman=person.PASSENGERS[1]).get(name) \
+        or person.PEOPLE[int(name)]
     parts = person.build(recipe, tidy=tidy)
     person.ground(parts)
     hits, seen = poke(parts, person)
@@ -63,6 +64,6 @@ def measure(name, tidy):
 
 
 if __name__ == '__main__':
-    for name in sys.argv[1:] or ['keeper', '0', '1', '2', '3', '4']:
+    for name in sys.argv[1:] or ['keeper', '0', '1', '2', '3', '4', 'lady', 'gentleman']:
         for tidy in (False, True):
             print('CHECK', json.dumps(measure(name, tidy)), flush=True)

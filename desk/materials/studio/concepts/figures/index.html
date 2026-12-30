@@ -30,7 +30,7 @@
       <div>
         <h1 id="heading">People and animals</h1>
         <p class="lead">Use a finished body and spend the effort on how it sits in the scene. For most people, that means <b>MPFB</b>, a free add-on that builds a dressed, posed adult inside Blender. For animals, start from a scan or a finished model with a clear licence.</p>
-        <p class="lead">Decide by how large the figure appears in the final image. Closer than a small portrait, a free person stops looking real.</p>
+        <p class="lead">Decide by how large the figure appears in the final image. The free people shown here do not look convincing yet, least of all up close. Improving them is the current work.</p>
       </div>
       <figure>
         <img src="plates/people.webp" width="1120" height="700" alt="Five standing adults of different ages, heights and builds in everyday clothes, on plain ground under an overcast sky.">
@@ -57,11 +57,11 @@
         <p>Selling a picture and passing on a model are different rights. This project publishes its source under the GPL, so a model file can only be added when its own licence allows that.</p>
         <ul>
           <li><b>CC0 and MIT</b> files can be shared. Keep the MIT notice.</li>
-          <li><b>CC BY</b> files can be shared with the maker’s name.</li>
+          <li><b>CC BY</b> files can be shared with the maker’s name. Credit the maker beside the picture too.</li>
           <li><b>Bought models and MetaHumans</b> stay out of the repository. Only pictures made with them can go in.</li>
           <li><b>Non-commercial</b> models are not used at all.</li>
         </ul>
-        <p>Record the address, licence, date and file hash when you download a model. Some of these pages change or disappear.</p>
+        <p>Record the address, licence, date and file hash when you download a model. Some of these pages change or disappear. Read the licence inside the file as well, because a few MPFB clothes state a different one from their page.</p>
       </div>
       <div>
         <h2>Left out</h2>
@@ -71,7 +71,7 @@
 
     <section id="run" aria-labelledby="run-title">
       <h2 id="run-title">Run it</h2>
-      <p>From the Studio directory, with its Blender Python installed. The first line tells Python where that is. The second downloads the add-on, the CC0 packs and the two animals, and checks every file against its recorded hash.</p>
+      <p>From the Studio directory, with its Blender Python installed. The first line tells Python where that is. The second downloads the add-on, nine asset packs and three animals, and checks every file against its recorded hash.</p>
       <pre><code>export PYTHONPATH="$PWD/.work/blender:$PWD"
 python3.13 -B -m concepts.figures.bench.setup
 python3.13 -B -m concepts.figures.bench.run hair fur --quick</code></pre>

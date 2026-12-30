@@ -53,6 +53,19 @@ def load(path, length, turn=0):
     return dict(body=body, rig=rig, root=root, welded=welded)
 
 
+def append(path, name):
+    """Bring one object, with its materials and fur, out of a .blend file and stand it on Z = 0."""
+    with bpy.data.libraries.load(str(path), link=False) as (found, wanted):
+        assert name in found.objects, name
+        wanted.objects = [name]
+    body = wanted.objects[0]
+    bpy.context.scene.collection.objects.link(body)
+    bpy.context.view_layer.update()
+    body.location.z -= float(person.points(body)[:, 2].min())
+    bpy.context.view_layer.update()
+    return body
+
+
 def wet(body, coat=.8):
     """A thin film of water over an imported skin. Nothing else changes."""
     for slot in body.material_slots:

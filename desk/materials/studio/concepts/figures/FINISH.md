@@ -40,7 +40,7 @@ The method needs strips that run from root to tip. It suits `long01`, `bob01` an
 
 Pale hair needs many light bounces. In a test lock, 4 bounces lost 40% of its brightness and 12 lost 11%. Use 24 to 32 for blond, white or cream hair and fur. The bench uses 24 for the fur and the group, and 16 for the copper hair. The project’s room renderer stops at 5, so give a scene with pale hair its own setting.
 
-MPFB also has a hair editor with ready-made strand styles. Its pack was on a blocked site, so it has not been rendered here.
+MPFB’s [hair editor pack](PEOPLE.md#more-clothes-and-hair) has ready-made strand styles. Use it for beards, moustaches and short cuts, which have no suitable mesh. For long hair the mesh method gave a fuller result. In a trial, the pack’s `hair_to_shoulder` drew 23,430 strands and showed the scalp at the parting. A typical strand there is 0.18 mm thick, more than twice a real hair, which suits a full figure better than a portrait.
 
 ## Eyes
 

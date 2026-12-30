@@ -32,7 +32,7 @@ Each study should leave a [reusable guide](scenes/studies/README.md). Keep a qui
 
 ## In progress · people and animals
 
-[The figure study](concepts/figures/index.html) names the ready-made people and animals to use, how to finish them and what may be shared. Free people from MPFB work as part of a scene. Still open are [hands that hold something, period clothes, a furred animal for close views and a tested MetaHuman](concepts/figures/README.md#what-is-still-open).
+[The figure study](concepts/figures/index.html) names the ready-made people and animals to use, how to finish them and what may be shared. Free people from MPFB work as part of a scene. Still open are [hands that hold something, special costume such as goggles, a furred animal that can be posed and a tested MetaHuman](concepts/figures/README.md#what-is-still-open).
 
 ## Next decision
 

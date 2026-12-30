@@ -1,16 +1,18 @@
-"""Install the pinned MPFB add-on, CC0 packs and sample animals into .work/figures.
+"""Install the pinned MPFB add-on, asset packs and sample animals into .work/figures.
 
 From Studio, with the renderer's Python: python -B -m concepts.figures.bench.setup
 Nothing is written outside .work. Rerun it to verify an existing copy.
 """
 import argparse
 import hashlib
+from http.client import HTTPException
 from importlib.util import find_spec
 import json
 from pathlib import Path
 import shutil
 import subprocess
 import sys
+import time
 import urllib.request
 
 HERE = Path(__file__).resolve().parent
@@ -30,16 +32,26 @@ def digest(path):
 
 def fetch(pack, cache):
     path = cache / pack['file']
-    if not path.exists() or digest(path) != pack['sha256']:
-        partial = path.with_suffix('.part')
+    if path.exists() and digest(path) == pack['sha256']:
+        return path
+    path.parent.mkdir(parents=True, exist_ok=True)
+    partial = path.with_suffix('.part')
+    # The MakeHuman server sometimes drops a connection, so try three times.
+    for attempt in range(3):
         print('Downloading', pack['file'], round(pack['bytes'] / 1e6), 'MB', flush=True)
-        with urllib.request.urlopen(pack['url'], timeout=60) as reply, partial.open('wb') as out:
-            shutil.copyfileobj(reply, out, 1 << 20)
-        if digest(partial) != pack['sha256']:
-            partial.unlink()
-            raise SystemExit(pack['file'] + ' does not match its recorded SHA-256.')
-        partial.replace(path)
-    return path
+        try:
+            with urllib.request.urlopen(pack['url'], timeout=60) as reply, partial.open('wb') as out:
+                shutil.copyfileobj(reply, out, 1 << 20)
+        except (OSError, HTTPException) as error:
+            problem = str(error)
+            time.sleep(2)
+            continue
+        if digest(partial) == pack['sha256']:
+            partial.replace(path)
+            return path
+        problem = 'it does not match its recorded SHA-256'
+    partial.unlink(missing_ok=True)
+    raise SystemExit(f"{pack['file']} was not downloaded: {problem}.")
 
 
 def addon():

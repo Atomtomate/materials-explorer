@@ -8,9 +8,9 @@ Other projects already provide most of what a scene needs for people and animals
 
 | In the frame | People | Animals |
 | --- | --- | --- |
-| **Part of the scene.** A full figure, or a head up to about a third of the picture height | [MPFB 2](PEOPLE.md#mpfb) with its CC0 packs. Rendered here. | [A CC0 scan or model](ANIMALS.md#where-to-look). Rendered here with a fish. |
+| **Part of the scene.** A full figure, or a head up to about a third of the picture height | [MPFB 2](PEOPLE.md#mpfb) with its CC0 packs. Rendered here. | [A CC0 scan or model](ANIMALS.md#where-to-look). Rendered here with a rat and a fish. |
 | **Small, or in a group** | [Rocketbox](PEOPLE.md#rocketbox). One figure was imported as a trial. | One light model, repeated as instances. Not tested here. |
-| **Fills the frame** | [MetaHuman](PEOPLE.md#metahuman). Not tested here. | [A bought, groomed model](ANIMALS.md#bought-models). Not tested here. |
+| **Fills the frame** | [MetaHuman](PEOPLE.md#metahuman). Not tested here. | The [CC0 rat](ANIMALS.md#where-to-look), rendered here. For other mammals and birds, [a bought, groomed model](ANIMALS.md#bought-models), not tested here. |
 
 The first row covers most scenes. A MetaHuman or a bought animal needs an account or a payment, and its files can never enter this repository.
 
@@ -28,7 +28,7 @@ On Windows, skip that line and start the commands below with `.\run.ps1 -m` in p
 python3.13 -B -m concepts.figures.bench.setup
 ```
 
-This downloads about 610 MB into `.work/figures`, which Git ignores. It fetches the add-on at a fixed commit, five CC0 packs and two sample animals, and checks each file against [the recorded hashes](bench/sources.json). A clean checkout completed it in 20 seconds on a fast connection.
+This downloads about 820 MB into `.work/figures`, which Git ignores. It fetches the add-on at a fixed commit, nine asset packs and three sample animals, and checks each file against [the recorded hashes](bench/sources.json). A clean copy took 96 seconds on a fast connection.
 
 ```bash
 python3.13 -B -m concepts.figures.bench.run hair --quick
@@ -69,23 +69,26 @@ This measures a dressed figure before you render it. It counts test rays that fi
 
 | Comparison | Held fixed | What happened | Use it for |
 | --- | --- | --- | --- |
-| [Two framings](index.html#figure) | Figure and light | The same free figure works at full height and as a small portrait. A closer view shows the smooth skin map. | Choosing the model |
+| [Two framings](index.html#figure) | Figure and light | The free figure is usable as a small part of a scene. A portrait shows the smooth skin, even face and stiff pose. | Choosing the model |
 | [Clothes](index.html#garment) | Body, pose, camera and light | Rays that met skin through the skirt fell from 64 of 6,770 to 0. A second figure fell from 9 of 6,496 to 0. | Every dressed figure |
 | [Hair](index.html#hair) | Hairstyle, body and light | 75,000 strands separate at the edge and let the low sun through. Their pigment also changes the colour from brown to copper. | Hair near the camera or lit from behind |
 | [Eyes](index.html#gaze) | Iris, gaze and light | A clear film restores the small highlights that the shipped eyes lack. | Any visible face |
 | [Fur](index.html#fur) | Body, camera and light | A coat softens the outline and hides the plastic look, but cannot hide a 290-point body. | Mammals with a detailed body |
 | [Fish](index.html#animal) | Model, texture and light | The model works as imported. A film of water sharpens the highlights. | Wet animals |
 
-All six figures were [measured](checks.json) before and after the clothing check, and all end at 0. [Skin depth](FINISH.md#skin) made almost no visible difference in a portrait and is reported as such.
+Two more pictures show what the free libraries give without extra work. [Two travellers](index.html#figure) wear formal suits, hats and boots from MPFB’s packs. [Street Rat](index.html#animal) is a Poly Haven model as downloaded, with its own fur.
+
+All eight figures were [measured](checks.json) before and after the clothing check, and all end at 0. [Skin depth](FINISH.md#skin) made almost no visible difference in a portrait and is reported as such.
 
 ## What is still open
 
+- **Convincing people.** The people here still look computer made. The next round tests better skin detail, faces, poses, cloth and scanned models.
 - **Hands holding things.** No plate shows a hand gripping a tool, rail or strap. MPFB has finger bones, but each grip needs its own pose.
-- **Period clothes.** No free wardrobe with a clear licence was found for coats, corsets, uniforms or goggles. These have to be modelled, as the project already does for hardware.
-- **A furred animal for close views.** A rigged CC0 horse with hair is [listed](ANIMALS.md#the-gap) but has not been opened. The fox here only shows the method.
+- **Special costume.** MPFB’s packs cover [suits, long skirts, hats and boots](PEOPLE.md#more-clothes-and-hair). No corset, flying goggles or railway uniform was found in them. Model those, as the project already does for hardware.
+- **A furred animal that moves.** The rat holds up close but has one pose and no skeleton. A rigged CC0 horse with hair is [listed](ANIMALS.md#the-gap) and has not been opened.
 - **Close faces.** The advice to use a MetaHuman rests on its reputation. Nobody here has rendered one, and [its licence](PEOPLE.md#read-the-licence-first) needs reading first.
 - **Viewers.** Nobody was asked which pictures look real.
 
 ## Files
 
-[`guide.js`](guide.js) feeds the page and the agent catalogue. [`../library.js`](../library.js) holds the six library entries and names the plates. Each plate has [its settings](plates/settings.json). The research was done in December 2026, partly from search extracts because several sites were not reachable from the test machine. The notes say where that applies.
+[`guide.js`](guide.js) feeds the page and the agent catalogue. [`../library.js`](../library.js) holds the six library entries and names the plates. Each plate has [its settings](plates/settings.json). The research was done in December 2026. Where a point rests on a search extract or a shop page, the notes say so.

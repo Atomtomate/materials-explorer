@@ -54,6 +54,7 @@ img { display:block; width:100%; height:auto }
 .wipe:has(input:focus-visible) { outline:2px solid #ffd08c; outline-offset:3px }
 .sides { display:flex; justify-content:space-between; gap:20px; margin-top:9px; font-size:14px; color:var(--muted) }
 .sides span:last-child { text-align:right }
+.also { margin-top:28px } .also img { border-radius:4px } .also p { margin-top:10px }
 .study .result { margin-top:12px; color:var(--milk) }
 .study h4 { font:500 15px/1.4 "IBM Plex Sans",system-ui,sans-serif; color:var(--gold); margin:18px 0 4px }
 .study ol { padding-left:21px }

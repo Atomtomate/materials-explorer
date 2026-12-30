@@ -5,7 +5,9 @@ Load it once per process, after any factory reset.
 """
 import importlib
 import os
+from pathlib import Path
 import sys
+from zipfile import ZipFile
 
 from .setup import ADDON, HOME
 
@@ -45,11 +47,16 @@ def install(packs):
     assets, folder = service('AssetService'), service('LocationService').get_user_data()
     installed = {}
     for path in packs:
-        name = assets.mh2_pack_name_from_zip_filename(str(path))
+        # MakeHuman 2 packs are converted. MPFB's own packs carry their name inside.
+        if assets.is_mh2_asset_pack_zip(str(path)):
+            name = assets.mh2_pack_name_from_zip_filename(str(path))
+        else:
+            with ZipFile(path) as pack:
+                name = next(Path(n).stem for n in pack.namelist() if n.startswith('packs/') and n.endswith('.json'))
         assets.rescan_pack_metadata()
         if name not in assets.get_pack_names():
-            error, skipped = assets.convert_and_extract_mh2_asset_pack_zip(str(path), folder)
-            if error:
+            done, error, _, _ = assets.install_asset_pack_zip(str(path), folder, 'BLOCK')
+            if not done:
                 raise SystemExit(path.name + ': ' + error)
         assets.rescan_pack_metadata()
         installed[name] = len(assets.get_asset_names_in_pack(name))

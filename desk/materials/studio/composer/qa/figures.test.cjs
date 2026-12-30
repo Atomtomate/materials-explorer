@@ -23,6 +23,7 @@ test('the figure page, library and agent share the same studies, notes and sourc
     assert.equal(byId.get(id).group, 'living');
     for (const key of ['kind', 'change', 'held', 'result', 'limit', 'next']) assert(s[key]?.length > 5, id + ' / ' + key);
     assert(s.how.length >= 3 && read(notes[s.note]).length > 1000);
+    if (s.also) assert(s.also.alt && s.also.caption && fs.existsSync(path.join(root, 'plates', s.also.plate + '.webp')), id);
     const {research} = query({id});
     assert.equal(research.result, s.result);
     assert.deepEqual(research.steps, s.how);
@@ -74,7 +75,7 @@ test('each pair changes one thing and its plates match the recorded renders', as
 
 test('the clothing check never makes a figure worse and leaves it standing on the ground', () => {
   const rows = JSON.parse(read('checks.json'));
-  assert.equal(rows.length, 12);
+  assert.equal(rows.length, 16);
   for (const row of rows.filter(r => r.tidy)) {
     const before = rows.find(r => r.figure === row.figure && !r.tidy);
     assert(row.poke <= before.poke, row.figure);
@@ -93,8 +94,11 @@ test('downloads are pinned, open and kept out of the repository', () => {
   const pinned = JSON.parse(read('bench/sources.json'));
   assert.match(JSON.stringify(pinned), /894957c40086d0751655c05fd75554014d186503/);
   const files = [...Object.values(pinned).flat().filter(f => f?.sha256)];
-  assert.equal(files.length, 7);
-  for (const {url, sha256, bytes} of files) {
+  assert.equal(files.length, 16);
+  for (const {url, sha256, bytes, licence, credit} of files) {
+    assert.match(licence, /^CC(?:0| BY)/);
+    // CC BY asks for the maker’s name.
+    if (licence.includes('BY')) assert(credit);
     assert.equal(new URL(url).protocol, 'https:');
     assert.match(sha256, /^[0-9a-f]{64}$/);
     assert(bytes > 1000);

@@ -24,6 +24,8 @@ PLATES = {
     'scan': ('imported', 'wet'),
     'figure': ('figure',),
     'people': ('people',),
+    'passengers': ('passengers',),
+    'rat': ('rat',),
 }
 
 
@@ -174,7 +176,45 @@ def people(plate, variant, quick):
     return dict(heights=[round(person.height(p), 2) for p in everyone], hidden=[p['hidden'] for p in everyone])
 
 
-SCENES = dict(figure=keeper, hair=keeper, eyes=keeper, skin=keeper, pose=fitting, fur=fox, scan=fish, people=people)
+def passengers(plate, variant, quick):
+    """Older formal dress from the MPFB packs, one hairstyle made from strips and one from the hair pack."""
+    from . import groom, person, skin, stage
+    import bpy
+    everyone = [person.build(r) for r in person.PASSENGERS]
+    for x, parts in zip((-.42, .42), everyone):
+        parts['rig'].location.x += x
+    bpy.context.view_layer.update()
+    for parts in everyone:
+        skin.tune(parts['body'])
+        skin.wet_eyes(parts['eyes'])
+    locks(everyone[0], person.PASSENGERS[0], 12000 if quick else 60000, 1.1e-4 if quick else 4.5e-5)
+    recipe = person.PASSENGERS[1]
+    dye = groom.hair_material('Beard', recipe['melanin'], recipe['redness'])
+    for style in recipe['ready']:
+        groom.ready(everyone[1]['body'], style, dye)
+    stage.platform()
+    stage.light()
+    stage.camera((-1.1, -4.3, 1.25), (0, 0, .93), 58)
+    return dict(heights=[round(person.height(p), 2) for p in everyone], hidden=[p['hidden'] for p in everyone])
+
+
+def rat(plate, variant, quick):
+    """A finished CC0 mammal, opened as it comes."""
+    from . import animal, person, stage
+    import bpy
+    body = animal.append(sample('street_rat'), 'street_rat')
+    stage.platform()
+    stage.light()
+    at = person.points(body)
+    # Focus beside the eye. This close, a wide aperture would blur half of the body.
+    near = at[np.argmin(at[:, 1])] + (.006, .022, .008)
+    stage.camera((.15, -.15, .05), (0, -.012, .018), 85, 20, focus=near.tolist())
+    bpy.context.scene.camera.data.clip_start = .004
+    return dict(length=round(float(np.ptp(at[:, 1])), 3))
+
+
+SCENES = dict(figure=keeper, hair=keeper, eyes=keeper, skin=keeper, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers,
+              rat=rat)
 
 
 def sample(name):
@@ -201,11 +241,11 @@ def main():
             from . import stage
             started = time.time()
             facts = SCENES[plate](plate, variant, args.quick)
-            size = (1120, 700) if plate == 'people' else (900, 720) if plate in ('fur', 'scan', 'eyes', 'pose') else (720, 900)
+            size = (1120, 700) if plate == 'people' else (900, 720) if plate in ('fur', 'scan', 'eyes', 'pose', 'rat') else (720, 900)
             if args.quick:
                 size = tuple(v // 2 for v in size)
             # White fur and blond hair pass light on many times before it leaves.
-            scene = stage.exposure(*size, 16 if args.quick else 64, bounces=24 if plate in ('fur', 'people') else 16)
+            scene = stage.exposure(*size, 16 if args.quick else 64, bounces=24 if plate in ('fur', 'people', 'rat') else 16)
             device = cycles_device.configure(scene)
             built = time.time() - started
             name = f'{plate}-{variant}' if variant != plate else plate

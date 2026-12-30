@@ -46,6 +46,42 @@
       "sha256": "8ce4b71dcc935658a1d7197dca8dbb7d57bbb718f3f71cf536d40635ed125c5b",
       "licence": "CC0-1.0",
       "contents": "Dresses and skirts"
+    },
+    {
+      "file": "hats03_cc-by.zip",
+      "url": "https://files.makehumancommunity.org/asset_packs/hats03/hats03_cc-by.zip",
+      "bytes": 76001637,
+      "sha256": "2702d58fa04e57235881551c45adcda36a6eafde8043c2695375bc0b4b79f550",
+      "licence": "CC BY, version not stated",
+      "credit": "Elvaerwyn (elvs_tophat1), culturalibre (culturalibre_cl_bowler_hat)",
+      "contents": "Hats"
+    },
+    {
+      "file": "shoes03_ccby.zip",
+      "url": "https://files.makehumancommunity.org/asset_packs/shoes03/shoes03_ccby.zip",
+      "bytes": 50300350,
+      "sha256": "7818b43a520a90bb0286aaa1e137ddb9bbe59640c3edbdf4d9d849064ec2761b",
+      "licence": "CC BY, 4.0 for the boots used here",
+      "credit": "punkduck (punkduck_riding_boots)",
+      "contents": "Boots"
+    },
+    {
+      "file": "suits01_cc0.zip",
+      "url": "https://files.makehumancommunity.org/asset_packs/suits01/suits01_cc0.zip",
+      "bytes": 42624017,
+      "sha256": "2b1d8676f3863b188e9eea98c1d8f234543d54c440e791d92b819f8ee1861f19",
+      "licence": "CC0-1.0",
+      "credit": "MargaretToigo",
+      "contents": "Formal suits"
+    },
+    {
+      "file": "haireditor.zip",
+      "url": "https://files.makehumancommunity.org/functional/haireditor.zip",
+      "bytes": 18251712,
+      "sha256": "e47ade8e58e31c12c1331fe96801059cb1bf0178f064b9bd4a63f343bcecbe72",
+      "licence": "CC0-1.0",
+      "credit": "Tomáš Klecer",
+      "contents": "Ready-made strand hair, beards, brows and body fur"
     }
   ],
   "animals": [
@@ -66,6 +102,51 @@
       "licence": "CC0-1.0 model, CC-BY-4.0 rig, animation and conversion",
       "credit": "PixelMannen (model), tomkranis (rig and animation), @AsoboStudio and @scurest (glTF conversion)",
       "contents": "Low-detail rigged fox, 290 welded vertices, three clips"
+    },
+    {
+      "file": "street_rat/street_rat_2k.blend",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/2k/street_rat/street_rat_2k.blend",
+      "bytes": 1512059,
+      "sha256": "a46cc8506dbcfe48f64f48a9215c77510f937c75f557b99cd04c38eafd7bb561",
+      "licence": "CC0-1.0",
+      "credit": "Sean Buckley, Poly Haven",
+      "contents": "Street Rat, 148 mm long, with its own fur and whiskers"
+    },
+    {
+      "file": "street_rat/textures/street_rat_diff_2k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_rat/street_rat_diff_2k.jpg",
+      "bytes": 1823103,
+      "sha256": "834646d350d4f8b4598cd800ae78b67ac6fa6cd08b7fa1b3257a8221e46b5e8c",
+      "licence": "CC0-1.0",
+      "credit": "Sean Buckley, Poly Haven",
+      "contents": "Colour"
+    },
+    {
+      "file": "street_rat/textures/street_rat_rough_2k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/street_rat/street_rat_rough_2k.exr",
+      "bytes": 4249681,
+      "sha256": "5f69198a4638df99c2ca1ae8b546cd12a7a579bb6675ba9fcbca438b4384c45b",
+      "licence": "CC0-1.0",
+      "credit": "Sean Buckley, Poly Haven",
+      "contents": "Roughness"
+    },
+    {
+      "file": "street_rat/textures/street_rat_nor_gl_2k.exr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/2k/street_rat/street_rat_nor_gl_2k.exr",
+      "bytes": 6627965,
+      "sha256": "73b556aa01c25caf144c25f8c729d4bf9eb3f1320db7304e0f1679da5f3544b5",
+      "licence": "CC0-1.0",
+      "credit": "Sean Buckley, Poly Haven",
+      "contents": "Surface direction"
+    },
+    {
+      "file": "street_rat/textures/street_rat_sss_2k.png",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/street_rat/street_rat_sss_2k.png",
+      "bytes": 1938021,
+      "sha256": "d1ffd3b83da845ce4c6bb0e1d12c7745d05e269f49e82a3397ec9082cef7c85f",
+      "licence": "CC0-1.0",
+      "credit": "Sean Buckley, Poly Haven",
+      "contents": "Light depth in the skin"
     }
   ]
 }

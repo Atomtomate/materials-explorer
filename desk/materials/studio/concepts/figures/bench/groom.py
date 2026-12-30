@@ -123,6 +123,18 @@ def curves(name, lines, radius, material, collection=None):
     return obj
 
 
+def ready(body, style, material):
+    """Add one ready-made style from MPFB's hair pack. Several can be combined, such as a cut and a beard."""
+    view = bpy.context.view_layer
+    view.objects.active = body
+    before = set(bpy.data.objects)
+    bpy.ops.mpfb.apply_hair_operator(hair_asset=style)
+    hair = next(o for o in bpy.data.objects if o not in before and o.type == 'CURVES' and len(o.data.curves))
+    hair.data.materials.clear()
+    hair.data.materials.append(material)
+    return hair
+
+
 def node(obj, group, **values):
     """Add one of Blender's own hair modifiers and set its inputs by label."""
     tree = bpy.data.node_groups.get(group)

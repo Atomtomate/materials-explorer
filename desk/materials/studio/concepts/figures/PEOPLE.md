@@ -4,18 +4,18 @@
 
 ## MPFB
 
-[MPFB 2](https://github.com/makehumancommunity/mpfb2) is the MakeHuman body as a Blender add-on. It gives a body with sliders for age, sex, build and ancestry, a skeleton, skins, eyes, hair, clothes and poses. The code is GPL. The packs used here are CC0, so figures made with them can be sold, changed and passed on.
+[MPFB 2](https://github.com/makehumancommunity/mpfb2) is the MakeHuman body as a Blender add-on. It gives a body with sliders for age, sex, build and ancestry, a skeleton, skins, eyes, hair, clothes and poses. The code is GPL. Most packs are CC0, so figures made with them can be sold, changed and passed on. Some clothes are CC BY and need the maker’s name.
 
 It is the default because it is free, can be shared, runs without a window and lets you shape the person. It was rendered here in Blender 5.2.6. A dressed and posed adult takes about 3 seconds to build. With strand hair, eyes and a set, allow 10 to 25 seconds.
 
 ### Use it well
 
 - **Use the recorded version.** The bench pins 2.0.19 by commit. The latest tagged release, 2.0.18, cannot read the newer packs.
-- **Keep the downloads.** MakeHuman’s community services closed in October 2026. The packs now come from a GitHub release.
+- **Keep the downloads.** MakeHuman’s community services closed in October 2026. The packs can still be downloaded from a GitHub release and from [the project’s file server](https://static.makehumancommunity.org/assets/assetpacks.html), which sometimes drops a connection.
 - **Turn it on as an extension**, before `bpy` is imported elsewhere. Importing its services directly fails. [`mpfb.py`](bench/mpfb.py) does this and keeps its data inside `.work`.
 - **Shape first.** Set the sliders, then the face, skeleton, skin and clothes, and pose last. Brows and lashes are fitted to the face you have shaped.
 - **Read the age slider with care.** In MPFB, 0.5 means 25 years and 1 means 90.
-- **Check the height.** The sliders do not state it. The six figures here came out between 1.54 m and 1.88 m.
+- **Check the height.** The sliders do not state it. The eight figures here came out between 1.55 m and 1.88 m.
 - **Add a slight expression.** A completely neutral face looks like a mannequin.
 - **Build everyone first, then make materials.** Dressing the next person deletes materials that nothing uses yet.
 - **Clear old shader groups between scenes.** MPFB names a skin’s shader group after the figure and reuses any group with that name. Delete a person and build another in the same session, and the new one can wear the old skin. Blender’s “Purge Unused Data” fixes it, and `clear` in [`run.py`](bench/run.py) does the same.
@@ -33,6 +33,23 @@ Skin comes through clothes when a joint bends, and also when Blender smooths the
 Earlier versions cut a jagged hole at the collar or left notches along the hem. Keeping two rings of skin removed both, judged by eye in the renders.
 
 A separate test casts rays at the main garment from 16 sides. [checks.json](checks.json) has its counts. It covers the middle 36 cm and leaves out the lowest 6 cm and the top 22 cm, so it says nothing about collars, hems or most sleeves. A hand resting on the cloth is not counted.
+
+### More clothes and hair
+
+[MPFB’s asset packs](https://static.makehumancommunity.org/assets/assetpacks.html) add about 40 downloads to the basic wardrobe. Something from each of these is worn in [the picture of two travellers](index.html#figure).
+
+| Pack | What it has | Licence |
+| --- | --- | --- |
+| [suits01](https://static.makehumancommunity.org/assets/assetpacks/suits01.html) | Eight formal suits for men and women, by Margaret Toigo | CC0 |
+| [hats03](https://static.makehumancommunity.org/assets/assetpacks/hats03.html) | Top hat, bowler, trilby, flat cap and others | CC BY |
+| [shoes03](https://static.makehumancommunity.org/assets/assetpacks/shoes03.html) | Riding, knee and work boots | CC BY |
+| [Hair editor](https://static.makehumancommunity.org/assets/assetpacks/haireditor.html) | Strand cuts, ponytails, beards, brows, lashes and body fur, by Tomáš Klecer | CC0 |
+
+Two more were downloaded but not worn: [skirts01](https://static.makehumancommunity.org/assets/assetpacks/skirts01.html) has a long full skirt, and [gloves01](https://static.makehumancommunity.org/assets/assetpacks/gloves01.html) has short, medium and long gloves. The goggles in [glasses02](https://static.makehumancommunity.org/assets/assetpacks/glasses02.html) are for swimming.
+
+**Read the licence inside each item.** Every `.mhclo` file names its own. In eight clothing packs, 10 of 82 items said AGPL3 while the page said CC0 or CC BY. Leave those out unless the maker confirms the terms. Everything used in this study says CC0 or CC BY in both places.
+
+The hair styles are separate parts to combine. The bearded man in [the study](index.html#figure) wears `short_crown`, `wild_thick_beard` and `wild_thick_moustache`, all added by `ready` in [`groom.py`](bench/groom.py). Here `short_crown` is the hair around the sides and `short_cap` is the top of the head.
 
 ## Rocketbox
 

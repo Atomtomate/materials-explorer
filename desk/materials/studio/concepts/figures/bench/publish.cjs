@@ -6,13 +6,15 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const {createRequire} = require('node:module');
 const {figures} = require('../../library.js');
+const {studies} = require('../guide.js');
 
 const studio = path.resolve(__dirname, '../../..');
 const sharp = createRequire(path.join(studio, 'composer/package.json'))('sharp');
 const source = path.resolve(process.argv[2] || path.join(studio, '.work/figures/plates'));
 const output = path.resolve(__dirname, '../plates');
 // Skin is measured in the notes. Its two sides look alike, so it gets no divider.
-const names = [...new Set(['people', ...Object.values(figures).flatMap(([, , , , a, b]) => [a, b])])];
+const names = [...new Set(['people', ...Object.values(figures).flatMap(([, , , , a, b]) => [a, b]),
+  ...Object.values(studies).flatMap(s => s.also ? [s.also.plate] : [])])];
 const SAMPLES = 64;
 
 (async () => {

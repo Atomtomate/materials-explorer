@@ -298,5 +298,40 @@
   "blender": "5.2.6 LTS",
   "bytes": 34896,
   "sha256": "3887cba38dbfd71a30c979742bb8f6559d1de643c662b819999deba529e19962"
+ },
+ "passengers": {
+  "heights": [
+   1.7,
+   1.78
+  ],
+  "hidden": [
+   5138,
+   8257
+  ],
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 46620,
+  "sha256": "5263836e116a87c9fa6b4a345a8f4fa66673e41b327ffd11ed794394527574dc"
+ },
+ "rat": {
+  "length": 0.148,
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 24,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 23234,
+  "sha256": "b969787a8098c6439e77bef862ae7c68531d532320d5adff56cf4b31134ad284"
  }
 }
