@@ -10,6 +10,8 @@ Follow this in order to put a person or an animal in a Blender scene. Open the o
 
 - Figures are clothed adults.
 - Commit pictures and scripts. Never commit a model file, a texture or a `.blend` that contains one.
+- Prefer assets with a free licence, and keep the credit it asks for.
+- Never publish a scan or photograph of a real person, or a render of one. [Scans are for private reference only](INVESTIGATION.md#7--would-a-finished-person-work-better).
 - Say “tested” only for something that has a picture in [`plates/`](plates/settings.json) or a number in [`checks.json`](checks.json).
 
 ## 1 · Work out the size in the picture

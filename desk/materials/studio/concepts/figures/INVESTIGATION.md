@@ -84,7 +84,7 @@ The painted iris is also too large, about 13.5 mm against [a measured average of
 
 ## 7 · Would a finished person work better?
 
-The research session reports that both sources below do. It rendered them in this bench. The pictures are not in the repository yet, so no recipe here recommends them.
+The research session reports that both sources below do. It rendered them in this bench. Einar’s pictures are not in the repository yet, so no recipe here recommends him. Pictures of the scans will not be added.
 
 | Source | Reported | Limits |
 | --- | --- | --- |
@@ -93,7 +93,7 @@ The research session reports that both sources below do. It rendered them in thi
 
 The scans show real people. Their page mentions informed consent for data collection and does not mention model releases. See [the research notes](research/README.md#people-in-scans) before using one.
 
-**Decision, 30 December 2026.** The project owner allows scans of real people as background figures. Keep the face too small, turned away or out of focus to be recognised. Close views of scanned faces are not part of this decision.
+**Decision.** Use scans of real people only as a private reference while working, for example to compare skin, cloth or stance. Do not put a scan, or a render of one at any size, in this repository or in a published scene. A free licence covers the file, but publishing pictures of real people may need more than that. This replaces an earlier decision that allowed them as background figures. The findings about scans therefore stay without a picture.
 
 ## 8 · What works for animals?
 

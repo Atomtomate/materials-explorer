@@ -16,13 +16,14 @@ This is a proposal. It says what each document is for, what is written and what 
 
 ## Next change to the guides
 
-The first question becomes what the scene needs. Size in the picture comes second. This waits for the pictures of scans and Einar.
+The first question becomes what the scene needs. Size in the picture comes second. This waits for the pictures of Einar.
 
 | Need | Proposed source |
 | --- | --- |
-| A background figure in one pose and modern clothes | A scan of a real person, small or turned away so that the face cannot be recognised |
 | A film character who can be posed | Einar |
 | Any age, build, costume or pose | MPFB, as a stand-in |
+
+Scans of real people serve only as [a private reference](INVESTIGATION.md#7--would-a-finished-person-work-better) and are not offered as a source.
 
 After that, the trials still described in [People](PEOPLE.md), [Animals](ANIMALS.md) and [Skin, hair, fur and eyes](FINISH.md) shrink to a link to the investigation.
 
