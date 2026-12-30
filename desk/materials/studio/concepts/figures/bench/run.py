@@ -64,10 +64,7 @@ def locks(parts, recipe, count, radius, curl=True):
                    Factor_End=1., Frequency=6., Random_Offset=.8, Guide_Distance=.011, Existing_Guide_Map=True)
     groom.node(hair, 'Frizz Hair Curves', Distance=.0035, Factor=.6)
     parts['hair'].hide_render = True
-    # Without a parent the hair stays behind when the figure is moved.
-    hair.parent = parts['rig']
-    hair.matrix_parent_inverse = parts['rig'].matrix_world.inverted()
-    return hair
+    return groom.follow(hair, parts['rig'])
 
 
 def keeper(plate, variant, quick):
@@ -135,7 +132,7 @@ def fox(plate, variant, quick):
         over = animal.fur(body, nose, 26000 * many, guard, 3e-5, lift=.55, seed=9)
         dye = animal.coat_material('Fox coat', animal.picture(body), saturation=.78, value=.8)
         for name, (lines, uv), radius in (('Undercoat', under, 3.6e-5), ('Guard hair', over, 6.5e-5)):
-            hair = animal.coat(name, lines, uv, radius * (1 if quick else .7), dye)
+            hair = groom.follow(animal.coat(name, lines, uv, radius * (1 if quick else .7), dye), beast['root'])
             groom.node(hair, 'Clump Hair Curves', Factor=.6, Shape=.3, Tip_Spread=.001, Guide_Distance=.012,
                        Existing_Guide_Map=False)
             groom.node(hair, 'Frizz Hair Curves', Distance=.0015, Factor=.6)

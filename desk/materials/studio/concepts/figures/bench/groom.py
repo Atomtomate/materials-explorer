@@ -123,6 +123,13 @@ def curves(name, lines, radius, material, collection=None):
     return obj
 
 
+def follow(hair, root):
+    """Tie strands to the object that moves the figure. Without this the hair stays behind."""
+    hair.parent = root
+    hair.matrix_parent_inverse = root.matrix_world.inverted()
+    return hair
+
+
 def ready(body, style, material):
     """Add one ready-made style from MPFB's hair pack. Several can be combined, such as a cut and a beard."""
     view = bpy.context.view_layer
