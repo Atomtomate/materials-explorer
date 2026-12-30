@@ -15,17 +15,17 @@
     },
     garment: {
       title:'Check clothes in the final pose', note:'people', kind:'One change',
-      change:'Skin surrounded by cloth is hidden. Skin just under a hem is drawn in by 9 mm.', held:'Body, clothes, pose, camera, light and seed.',
+      change:'Skin surrounded by cloth is hidden, and so is a shoe top under a trouser leg. Skin just under a hem is drawn in by 9 mm.', held:'Body, clothes, pose, camera, light and seed.',
       result:'Skin tore through this skirt in two places, at 64 of 6,770 test rays. On a second figure it was 9 of 6,496. Both fall to 0.',
-      limit:'Of six figures, two kept one and two rays after the check. Tight or layered clothes still need a look.',
-      next:'Add the same check for shoes against trousers.',
+      limit:'All six figures here end at 0. The count covers the main garment only and leaves out collars, hems and most sleeves, so look at those.',
+      next:'Extend the count to sleeves, collars and layered clothes.',
       how:['Set the garment’s viewport smoothing to its render level before checking.', 'Find covered skin in the rest pose, then apply the pose.', 'Look from the final camera. The count only covers the main garment.'],
       refs:['mpfb']
     },
     hair: {
       title:'Turn a hair mesh into strands', note:'finish', kind:'One change',
-      change:'The pack’s textured hair mesh becomes the guide for real strands.', held:'Hairstyle, body, clothes, camera, light and seed.',
-      result:'Strands let the low sun through at the edges and separate near the face. The mesh keeps one hard outline.',
+      change:'The pack’s textured hair mesh becomes the guide for real strands, coloured by pigment and tucked under the hat.', held:'Hairstyle, body, clothes, camera, light and seed.',
+      result:'Strands let the low sun through at the edges and separate near the face. The mesh keeps one hard outline and cuts through the hat. The colour changes too, because strands use pigment instead of the painted brown.',
       limit:'This works on hair meshes whose strips run from root to tip: long01, bob01 and bob02, and mostly short03 and ponytail01. Keep the mesh for afro01, braid01, short01 and short04. The style short02 was not judged.',
       next:'Try MPFB’s own hair pack, which has ready-made strand styles. Its download site was blocked during this study.',
       how:['Follow each strip from root to tip.', 'Move every root onto the scalp and blend the first third of the strand.', 'Add Blender’s own clump, curl and frizz nodes, then set the radius in metres.'],

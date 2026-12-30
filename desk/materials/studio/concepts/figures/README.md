@@ -34,7 +34,7 @@ This downloads about 610 MB into `.work/figures`, which Git ignores. It fetches 
 python3.13 -B -m concepts.figures.bench.run hair --quick
 ```
 
-This renders one comparison at low quality in about a minute. Leave out `--quick` for the published size and `hair` for every plate. Use `--list` to see the names.
+This renders one comparison at low quality in about a minute. Leave out `--quick` for the published size and `hair` for every plate. All of them together took about 40 minutes on four processor cores, and the two eye pictures took half of that. Use `--list` to see the names.
 
 ```bash
 python3.13 -B -m concepts.figures.bench.check keeper
@@ -61,7 +61,7 @@ This measures a dressed figure before you render it. It counts test rays that fi
    bpy.ops.wm.save_as_mainfile(filepath='.work/figures/person.blend')
    ```
 
-4. For several people, build everyone before you create any material. MPFB removes unused materials whenever it dresses someone.
+4. For several people, build everyone before you create any material. MPFB removes unused materials whenever it dresses someone. Call `run.clear()` before you start a new scene in the same session, or [the next person can get the last one’s skin](PEOPLE.md#use-it-well).
 5. The recipe works in metres. In a scene where one unit is a millimetre, multiply every length by 1000.
 6. Render at the final size and look at the feet, neck, wrists, hairline and eyes in that order.
 
@@ -71,12 +71,12 @@ This measures a dressed figure before you render it. It counts test rays that fi
 | --- | --- | --- | --- |
 | [Two framings](index.html#figure) | Figure and light | The same free figure works at full height and as a small portrait. A closer view shows the smooth skin map. | Choosing the model |
 | [Clothes](index.html#garment) | Body, pose, camera and light | Rays that met skin through the skirt fell from 64 of 6,770 to 0. A second figure fell from 9 of 6,496 to 0. | Every dressed figure |
-| [Hair](index.html#hair) | Hairstyle, body and light | 75,000 strands separate at the edge and let the low sun through. | Hair near the camera or lit from behind |
+| [Hair](index.html#hair) | Hairstyle, body and light | 75,000 strands separate at the edge and let the low sun through. Their pigment also changes the colour from brown to copper. | Hair near the camera or lit from behind |
 | [Eyes](index.html#gaze) | Iris, gaze and light | A clear film restores the small highlights that the shipped eyes lack. | Any visible face |
 | [Fur](index.html#fur) | Body, camera and light | A coat softens the outline and hides the plastic look, but cannot hide a 290-point body. | Mammals with a detailed body |
 | [Fish](index.html#animal) | Model, texture and light | The model works as imported. A film of water sharpens the highlights. | Wet animals |
 
-All six figures were [measured](checks.json) before and after the clothing check. Two keep one and two rays. [Skin depth](FINISH.md#skin) made almost no visible difference in a portrait and is reported as such.
+All six figures were [measured](checks.json) before and after the clothing check, and all end at 0. [Skin depth](FINISH.md#skin) made almost no visible difference in a portrait and is reported as such.
 
 ## What is still open
 

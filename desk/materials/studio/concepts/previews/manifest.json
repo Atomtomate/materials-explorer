@@ -174,5 +174,29 @@
   "afterglow": {
     "input": "f7bf35e05b4515df939c8d1a38d95ddd322f19a003596427a78cc298cdd85108",
     "sha256": "ae30b01b412ca0d79e40e6ad9b8322a5ace03b5c94fc5af58b25927dc07212a3"
+  },
+  "figure": {
+    "input": "84debe39898d5162940b2d070ef188f59fb081bb805891fcd9d1ba175b731cc1",
+    "sha256": "ddd3cdb0a0a64dfbdab872e15be90e0549d301af62133179f0df9b4693a3f0ce"
+  },
+  "garment": {
+    "input": "f0e15825bf197c114458cc4f2cf6dadbf646b2d3ec2b4efa31663c48534a465d",
+    "sha256": "cfc9697eb95a9e09f5ed82005193944086550667f18586dcfcf3d728188ee0c3"
+  },
+  "hair": {
+    "input": "36586916f36e5ebb4c2dbd8d7d749c939a951241262eaff89201983108603d24",
+    "sha256": "97853e6700da0f169f92df051efef50efb44218a80f0e6d117dff9a300dd05dc"
+  },
+  "gaze": {
+    "input": "f23e578f7c436539a2184693be545bcb7c65fc842b07aee37dbd558c4cc5a528",
+    "sha256": "dafe632dd41aef9425a1380b7aac45ca3eb4a1426ff41b22f250e4f270a4be82"
+  },
+  "fur": {
+    "input": "c55f08999fd99bb16fe2cd8e7f2bb0d727814d2e8319df7737f600c6e82a9a8f",
+    "sha256": "7234c88b47a40d414d089b62a5d3d5519afdbc30cb9c1bd499e05ac69ae967c4"
+  },
+  "animal": {
+    "input": "2d154fe307933f2eb0bcd63980f5bef8ec1bcc6fdf52ed948b4362b77c723c4e",
+    "sha256": "f113e0e2b45d9655667eb255d269768fa35e8e3d488fef855a6ac24d56b5ce0f"
   }
 }

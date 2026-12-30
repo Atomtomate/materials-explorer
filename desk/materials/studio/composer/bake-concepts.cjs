@@ -32,7 +32,7 @@ async function draw({id,title,labels,subject,images}) {
     : [conceptIllustration(id,false),conceptIllustration(id,true)];
   const ratio = pair[0].width / pair[0].height;
   const w = Math.min(900, ...pair.map(pic => pic.width), Math.round(512*ratio));
-  const h = Math.round(w/ratio);
+  const h = Math.min(512, Math.round(w/ratio)); // rounding w up can add a pixel
   const bar = 48;
   const sheet = document.createElement('canvas');
   sheet.width = w;

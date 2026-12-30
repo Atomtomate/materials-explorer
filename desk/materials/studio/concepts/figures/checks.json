@@ -7,8 +7,8 @@
   {"figure": "1", "tidy": true, "poke": 0, "rays": 5556, "height": 1.671, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
   {"figure": "2", "tidy": false, "poke": 0, "rays": 1816, "height": 1.878, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
   {"figure": "2", "tidy": true, "poke": 0, "rays": 922, "height": 1.878, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
-  {"figure": "3", "tidy": false, "poke": 5, "rays": 1758, "height": 1.543, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
-  {"figure": "3", "tidy": true, "poke": 1, "rays": 1742, "height": 1.543, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
-  {"figure": "4", "tidy": false, "poke": 2, "rays": 2462, "height": 1.738, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
-  {"figure": "4", "tidy": true, "poke": 2, "rays": 482, "height": 1.738, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]}
+  {"figure": "3", "tidy": false, "poke": 5, "rays": 2156, "height": 1.551, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "3", "tidy": true, "poke": 0, "rays": 2152, "height": 1.551, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "4", "tidy": false, "poke": 0, "rays": 2772, "height": 1.754, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "4", "tidy": true, "poke": 0, "rays": 1078, "height": 1.754, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]}
 ]

@@ -1,0 +1,302 @@
+{
+ "people": {
+  "heights": [
+   1.74,
+   1.67,
+   1.88,
+   1.55,
+   1.75
+  ],
+  "hidden": [
+   6922,
+   6314,
+   8112,
+   6687,
+   7242
+  ],
+  "size": [
+   1120,
+   700
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 24,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 40128,
+  "sha256": "d1f29767503d0a57c18d1dd97f41c655927358260a600ffc7e1958975e11d678"
+ },
+ "hair-strands": {
+  "height": 1.661,
+  "hidden": 6677,
+  "skin": {
+   "colorMixInStrength": 0,
+   "Roughness": 0.44,
+   "Brightness": 0,
+   "Contrast": 0,
+   "Clearcoat": 0.12,
+   "Clearcoat Roughness": 0.28,
+   "Pore scale": 1500,
+   "Pore detail": 2,
+   "Pore distortion": 1,
+   "Pore strength": 0.18,
+   "SSS strength": 1,
+   "SSS radius scale": 0.001,
+   "SSS radius R": 3.67,
+   "SSS radius G": 1.37,
+   "SSS radius B": 0.68,
+   "scale": 1,
+   "method": "RANDOM_WALK_SKIN"
+  },
+  "strands": 75000,
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 36436,
+  "sha256": "c24a9ac05093679c3dc1a59d02b15154098de2dbfdf3d0ecc1a2432846bb788c"
+ },
+ "figure": {
+  "height": 1.661,
+  "hidden": 6677,
+  "skin": {
+   "colorMixInStrength": 0,
+   "Roughness": 0.44,
+   "Brightness": 0,
+   "Contrast": 0,
+   "Clearcoat": 0.12,
+   "Clearcoat Roughness": 0.28,
+   "Pore scale": 1500,
+   "Pore detail": 2,
+   "Pore distortion": 1,
+   "Pore strength": 0.18,
+   "SSS strength": 1,
+   "SSS radius scale": 0.001,
+   "SSS radius R": 3.67,
+   "SSS radius G": 1.37,
+   "SSS radius B": 0.68,
+   "scale": 1,
+   "method": "RANDOM_WALK_SKIN"
+  },
+  "strands": 75000,
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 41386,
+  "sha256": "9b67cd66fed39fdcb632de25b66357e6d293258952cbda8c294680023851fe67"
+ },
+ "pose-dressed": {
+  "height": 1.671,
+  "hidden": 0,
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 17730,
+  "sha256": "ce6f6579ba4a999a739488c3674e261bc7eaf432df5b712144d67a1a5d42ca0a"
+ },
+ "pose-checked": {
+  "height": 1.671,
+  "hidden": 6314,
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 17424,
+  "sha256": "2122f746d3745b29befdf04171794409b662452388b8d5601caa4d7f2ed96359"
+ },
+ "hair-shell": {
+  "height": 1.661,
+  "hidden": 6677,
+  "skin": {
+   "colorMixInStrength": 0,
+   "Roughness": 0.44,
+   "Brightness": 0,
+   "Contrast": 0,
+   "Clearcoat": 0.12,
+   "Clearcoat Roughness": 0.28,
+   "Pore scale": 1500,
+   "Pore detail": 2,
+   "Pore distortion": 1,
+   "Pore strength": 0.18,
+   "SSS strength": 1,
+   "SSS radius scale": 0.001,
+   "SSS radius R": 3.67,
+   "SSS radius G": 1.37,
+   "SSS radius B": 0.68,
+   "scale": 1,
+   "method": "RANDOM_WALK_SKIN"
+  },
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 35280,
+  "sha256": "26ad73ad862ef63995f3b096446a4c707c31e50b6ff7ada4ed82ba276f37ff49"
+ },
+ "eyes-shipped": {
+  "height": 1.661,
+  "hidden": 6677,
+  "skin": {
+   "colorMixInStrength": 0,
+   "Roughness": 0.44,
+   "Brightness": 0,
+   "Contrast": 0,
+   "Clearcoat": 0.12,
+   "Clearcoat Roughness": 0.28,
+   "Pore scale": 1500,
+   "Pore detail": 2,
+   "Pore distortion": 1,
+   "Pore strength": 0.18,
+   "SSS strength": 1,
+   "SSS radius scale": 0.001,
+   "SSS radius R": 3.67,
+   "SSS radius G": 1.37,
+   "SSS radius B": 0.68,
+   "scale": 1,
+   "method": "RANDOM_WALK_SKIN"
+  },
+  "strands": 75000,
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 30066,
+  "sha256": "69181b10c1718936908a3c484835d6afff5f38149e8cd42799256fa5d540355f"
+ },
+ "eyes-film": {
+  "height": 1.661,
+  "hidden": 6677,
+  "skin": {
+   "colorMixInStrength": 0,
+   "Roughness": 0.44,
+   "Brightness": 0,
+   "Contrast": 0,
+   "Clearcoat": 0.12,
+   "Clearcoat Roughness": 0.28,
+   "Pore scale": 1500,
+   "Pore detail": 2,
+   "Pore distortion": 1,
+   "Pore strength": 0.18,
+   "SSS strength": 1,
+   "SSS radius scale": 0.001,
+   "SSS radius R": 3.67,
+   "SSS radius G": 1.37,
+   "SSS radius B": 0.68,
+   "scale": 1,
+   "method": "RANDOM_WALK_SKIN"
+  },
+  "strands": 75000,
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 28690,
+  "sha256": "1a226291774b4e04fc42ea4bd23b7655edead8e1cb73732c9410a31f7f8b2ea3"
+ },
+ "fur-bare": {
+  "welded": [
+   1728,
+   290
+  ],
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 24,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 28948,
+  "sha256": "2953d53e7d5b483851459293221b3653355133bee8c7037dc70e1605fbf41e58"
+ },
+ "fur-coat": {
+  "welded": [
+   1728,
+   290
+  ],
+  "strands": 384000,
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 24,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 31218,
+  "sha256": "1564b9b91337ad91688a3f5ce5db0d24824abab49885ef110a7c557a93beef42"
+ },
+ "scan-imported": {
+  "welded": [
+   2188,
+   1938
+  ],
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 35734,
+  "sha256": "c56fcf41a705974aaea9e1a801e84633f50c251df1d84e3ffa7b55530322d1d6"
+ },
+ "scan-wet": {
+  "welded": [
+   2188,
+   1938
+  ],
+  "size": [
+   900,
+   720
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 34896,
+  "sha256": "3887cba38dbfd71a30c979742bb8f6559d1de643c662b819999deba529e19962"
+ }
+}

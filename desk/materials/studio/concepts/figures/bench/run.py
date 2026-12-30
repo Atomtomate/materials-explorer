@@ -32,11 +32,9 @@ def clear():
     bpy = mpfb.enable()
     bpy.ops.object.select_all(action='SELECT')
     bpy.ops.object.delete()
-    for data in (bpy.data.meshes, bpy.data.materials, bpy.data.curves, bpy.data.hair_curves, bpy.data.lights,
-                 bpy.data.cameras, bpy.data.worlds, bpy.data.armatures, bpy.data.images):
-        for item in list(data):
-            if not item.users:
-                data.remove(item)
+    # MPFB reuses a skin group that has the same name, such as Human.body. If the old group
+    # stays, the next person gets the last person's skin.
+    bpy.data.orphans_purge(do_recursive=True)
     return bpy
 
 

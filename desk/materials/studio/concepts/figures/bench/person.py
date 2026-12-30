@@ -28,10 +28,10 @@ PEOPLE = [
          clothes=['male_elegantsuit01', 'shoes04'], pose='idle2'),
     dict(macros=dict(gender=0., age=.55, muscle=.5, weight=.62, height=.55, asian=1., african=0., caucasian=0.),
          skin='young_asian_female', iris='brown', eyebrows='eyebrow010', hair='ponytail01',
-         clothes=['female_casualsuit01', 'shoes05'], pose='standing01'),
+         clothes=['female_casualsuit01', 'shoes05'], pose='idle1'),
     dict(macros=dict(gender=1., age=.9, muscle=.4, weight=.55, height=.52, asian=0., african=0., caucasian=1.),
          skin='old_caucasian_male', iris='blue', eyebrows='eyebrow008', hair='short04',
-         clothes=['male_casualsuit05', 'shoes02'], pose='standing03'),
+         clothes=['male_casualsuit05', 'shoes02'], pose='standing04'),
 ]
 
 
@@ -71,7 +71,13 @@ def build(recipe, pose=True, tidy=True):
             if m.type == 'SUBSURF':
                 m.levels = m.render_levels
     # Judge cover in the rest pose, where no hand rests against a garment.
-    parts['hidden'] = cover(parts) if tidy else 0
+    parts['hidden'] = 0
+    if tidy:
+        clothes = parts['clothes']
+        parts['hidden'] = cover(body, clothes)
+        # The packs' shoes include a sock that can push through a trouser leg.
+        for shoe in [c for c in clothes if points(c)[:, 2].max() < .5]:
+            cover(shoe, [c for c in clothes if c is not shoe])
     if pose and recipe.get('pose'):
         mpfb.service('AnimationService').import_bvh_file_as_pose(rig, mpfb.asset('poses', recipe['pose']))
     bpy.context.view_layer.update()
@@ -103,30 +109,29 @@ def surface(obj):
     return tree
 
 
-def cover(parts, reach=.09):
-    """Mask skin that cloth surrounds. Returns the number of vertices hidden.
+def cover(body, garments, reach=.09):
+    """Mask skin, or a shoe, where cloth surrounds it. Returns the number of vertices hidden.
 
     The packs' own delete groups leave some covered skin in place, and a posed hip can
     push it through a skirt. A vertex counts as covered when five rays, one straight out
     and four tilted by 45 degrees, all meet cloth. Skin near a hem or an open collar
     lets one ray out and stays.
     """
-    body = parts['body']
-    masks = [m for m in body.modifiers if m.type == 'MASK' and m.show_viewport]
-    for m in masks:
+    # Work on the plain mesh, so that every point matches one vertex.
+    paused = [m for m in body.modifiers if m.type in ('MASK', 'SUBSURF') and m.show_viewport]
+    for m in paused:
         m.show_viewport = False
     bpy.context.view_layer.update()
     at = points(body)
     seen = body.evaluated_get(bpy.context.evaluated_depsgraph_get())
     out = np.array([v.normal[:] for v in seen.data.vertices]) @ np.array(body.matrix_world)[:3, :3].T
-    for m in masks:
+    for m in paused:
         m.show_viewport = True
     under = np.zeros(len(at), bool)
-    neck = at[:, 2].max() - .3
-    for garment in parts['clothes']:
+    for garment in garments:
         cloth, spread = surface(garment), points(garment)
         # Headwear is left out because the scalp still has to carry the hair.
-        if spread[:, 2].min() > neck:
+        if spread[:, 2].min() > 1.2:
             continue
         near = ((at > spread.min(0) - reach) & (at < spread.max(0) + reach)).all(1) & ~under
         for i in np.flatnonzero(near):

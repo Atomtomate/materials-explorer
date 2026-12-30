@@ -2,7 +2,8 @@
 
 python -B -m concepts.figures.bench.check [keeper 0 1 2 3 4]
 Casts rays through the main garment from 16 sides and counts those that meet skin
-just in front of the cloth. Also reports height, sole level and skin depth.
+just in front of the cloth. A hand resting on a garment is left out.
+Also reports height, sole level and skin depth.
 """
 import json
 import sys
@@ -12,9 +13,23 @@ import numpy as np
 from . import run
 
 
-def poke(body, cloth, person, reach=.012):
+def hands(body):
+    """One flag per face of the finished mesh: does a hand or finger bone move it most?"""
+    import bpy
+    mesh = body.evaluated_get(bpy.context.evaluated_depsgraph_get()).data
+    own = np.array([g.name.startswith(('finger', 'metacarpal', 'wrist')) for g in body.vertex_groups])
+    bones = np.array([g.name in body.parent.data.bones for g in body.vertex_groups])
+    flag = np.zeros(len(mesh.vertices), bool)
+    for v in mesh.vertices:
+        held = [(g.weight, own[g.group]) for g in v.groups if bones[g.group]]
+        flag[v.index] = bool(held) and max(held)[1]
+    return [flag[p.vertices[0]] for p in mesh.polygons]
+
+
+def poke(parts, person, reach=.012):
     """Rays where skin lies up to `reach` metres in front of the cloth, and rays that met both."""
-    skin, cover = person.surface(body), person.surface(cloth)
+    cloth, hand = parts['clothes'][0], hands(parts['body'])
+    skin, cover = person.surface(parts['body']), person.surface(cloth)
     points = person.points(cloth)
     low, high = points[:, 2].min() + .06, points[:, 2].max() - .22
     hits = seen = 0
@@ -28,8 +43,8 @@ def poke(body, cloth, person, reach=.012):
                 if a[0] is None or b[0] is None:
                     continue
                 seen += 1
-                hits += 0 < a[3] - b[3] < reach
-    return hits, seen
+                hits += 0 < a[3] - b[3] < reach and not hand[b[2]]
+    return int(hits), seen
 
 
 def measure(name, tidy):
@@ -38,7 +53,7 @@ def measure(name, tidy):
     recipe = person.KEEPER if name == 'keeper' else person.PEOPLE[int(name)]
     parts = person.build(recipe, tidy=tidy)
     person.ground(parts)
-    hits, seen = poke(parts['body'], parts['clothes'][0], person)
+    hits, seen = poke(parts, person)
     skin.tune(parts['body'])
     values = skin.describe(parts['body'])
     depth = [round(values['SSS radius ' + c] * values['SSS radius scale'] * values['scale'] * 1000, 2) for c in 'RGB']

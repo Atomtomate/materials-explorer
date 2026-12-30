@@ -18,6 +18,7 @@ It is the default because it is free, can be shared, runs without a window and l
 - **Check the height.** The sliders do not state it. The six figures here came out between 1.54 m and 1.88 m.
 - **Add a slight expression.** A completely neutral face looks like a mannequin.
 - **Build everyone first, then make materials.** Dressing the next person deletes materials that nothing uses yet.
+- **Clear old shader groups between scenes.** MPFB names a skin’s shader group after the figure and reuses any group with that name. Delete a person and build another in the same session, and the new one can wear the old skin. Blender’s “Purge Unused Data” fixes it, and `clear` in [`run.py`](bench/run.py) does the same.
 
 ### Clothes
 
@@ -26,11 +27,12 @@ Skin comes through clothes when a joint bends, and also when Blender smooths the
 1. Match the garment’s viewport smoothing to its render level.
 2. In the rest pose, cast five rays out of each skin point. Hide the point when all five meet cloth.
 3. Keep two rings of skin near every opening and draw them in by 9 mm.
-4. Pose the figure and rest its lowest point on the ground.
+4. Do the same for a shoe under a trouser leg. Some shoes in the pack include a sock that pushes through.
+5. Pose the figure and rest its lowest point on the ground. Then look at both feet, because some poses lift one.
 
 Earlier versions cut a jagged hole at the collar or left notches along the hem. Keeping two rings of skin removed both, judged by eye in the renders.
 
-A separate test casts rays at the main garment from 16 sides. [checks.json](checks.json) has its counts. It covers the middle 36 cm and leaves out the lowest 6 cm and the top 22 cm, so it says nothing about collars, hems or most sleeves.
+A separate test casts rays at the main garment from 16 sides. [checks.json](checks.json) has its counts. It covers the middle 36 cm and leaves out the lowest 6 cm and the top 22 cm, so it says nothing about collars, hems or most sleeves. A hand resting on the cloth is not counted.
 
 ## Rocketbox
 
