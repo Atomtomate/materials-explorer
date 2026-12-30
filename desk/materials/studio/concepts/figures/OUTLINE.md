@@ -20,7 +20,7 @@ The first question becomes what the scene needs. Size in the picture comes secon
 
 | Need | Proposed source |
 | --- | --- |
-| A finished person in one pose and modern clothes | A scan, if the licence and consent suit the scene |
+| A background figure in one pose and modern clothes | A scan of a real person, small or turned away so that the face cannot be recognised |
 | A film character who can be posed | Einar |
 | Any age, build, costume or pose | MPFB, as a stand-in |
 
