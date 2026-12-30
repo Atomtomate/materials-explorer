@@ -105,11 +105,7 @@ assert hits == 0 and abs(low) < .001 and 1.4 < top < 2.1
 skin.tune(parts['body'])
 skin.wet_eyes(parts['eyes'])
 # Number of strands, then their radius in metres.
-strands = run.locks(parts, recipe, 12000 if QUICK else 75000, 1.1e-4 if QUICK else 3.6e-5)
-# The strands are a separate object. Tie them to the skeleton or they stay behind when it moves.
-rig = parts['rig']
-strands.parent = rig
-strands.matrix_parent_inverse = rig.matrix_world.inverted()
+run.locks(parts, recipe, 12000 if QUICK else 75000, 1.1e-4 if QUICK else 3.6e-5)
 
 stage.daylight()  # replace with your own set and light
 scene = stage.exposure(*((360, 450, 16) if QUICK else (720, 900, 64)))
@@ -134,7 +130,7 @@ for style in recipe['ready']:
     groom.ready(parts['body'], style, pigment)
 ```
 
-**Placing the figure.** Move and turn `parts['rig']`. In another file, append every object whose name starts with `Human`. Each further person gets a number, such as `Human.001`, so save one person per file. The textures stay in `.work`, so the saved file works only on this machine.
+**Placing the figure.** Move and turn `parts['rig']`. The hair from `locks` follows it. Strands you make yourself with `groom.curves` stay behind unless you parent them. In another file, append every object whose name starts with `Human`. Each further person gets a number, such as `Human.001`, so save one person per file. The textures stay in `.work`, so the saved file works only on this machine.
 
 **Scenes in millimetres.** Multiply every length by 1000, including the strand radius and the skin depth.
 
