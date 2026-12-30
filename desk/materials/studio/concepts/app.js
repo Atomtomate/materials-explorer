@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const { groups, concepts, byId, examples, examplesFor, sources, find } = DesignConcepts;
+  const { groups, concepts, byId, examples, examplesFor, sources, shelves, find } = DesignConcepts;
   const $ = selector => document.querySelector(selector);
   const query = $('#query'), collection = $('#collection'), reveal = $('#reveal');
   const choices = [...document.querySelectorAll('#choices button')];
@@ -22,7 +22,8 @@
     a.rel = 'noopener noreferrer';
     return a;
   }
-  for (const [id, title] of Object.entries({all: 'All concepts', studies: 'Studies', transport: 'Light in matter',
+  for (const [id, title] of Object.entries({all: 'All concepts', studies: 'Studies',
+    ...Object.fromEntries(Object.entries(shelves).map(([key, [title]]) => [key, title])),
     ...Object.fromEntries(Object.entries(sources).map(([key, source]) => [key, source.title]))})) {
     collection.add(new Option(title + ' · ' + find('', id).length, id));
   }

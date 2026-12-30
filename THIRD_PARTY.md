@@ -43,6 +43,17 @@ The [painting gallery](desk/materials/studio/scenes/paintings/index.json) contai
 
 The 3D room and lighting studies use Blender Cycles. The expressive version adds brushwork guided by surface normals and depth, with the project’s material maps and an engraved atlas that uses [Cinzel](assets/games/wow/fonts/OFL-Cinzel.txt). The comparison paintings are separate from the renderer. When moving the packed scenes, keep the accompanying notices with them.
 
+### People and animals
+
+The [figure study](desk/materials/studio/concepts/figures/README.md) contains pictures only. Its models are downloaded on request and are not distributed here. [The source record](desk/materials/studio/concepts/figures/bench/sources.json) pins each file.
+
+| Source | Used for | Terms |
+|---|---|---|
+| [MPFB 2](https://github.com/makehumancommunity/mpfb2) | Building and dressing people | Code under GPL 3, bundled assets under CC0 |
+| [MakeHuman asset packs](https://github.com/Makehuman-2/MH2_Asset_Repository_CCO) | Skins, hair, clothes, shoes and poses | CC0 |
+| [Barramundi](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish) by Microsoft | Fish plates | CC0 |
+| [Fox](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox) | Fur plates | Model by PixelMannen under CC0. Rig and animation by tomkranis, glTF conversion by @AsoboStudio and @scurest, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
+
 ### The Tide Gate and Light in matter
 
 The [harbour](desk/materials/studio/scenes/tide_gate/README.md) includes five Constellate concept illustrations made with OpenAI ImageGen and separate Blender scene studies. The [optical studies](desk/materials/studio/concepts/transport/README.md) use project images. The research links in the guides point to external publications. Artwork and third-party material retain their original terms. Each standalone HTML viewer includes the typeface and code notices.

@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "mpfb": {
+    "repository": "https://github.com/makehumancommunity/mpfb2",
+    "commit": "894957c40086d0751655c05fd75554014d186503",
+    "version": "2.0.19",
+    "licence": "GPL-3.0-or-later code, CC0-1.0 assets"
+  },
+  "packs": [
+    {
+      "file": "hm08-mh_system_CC0.zip",
+      "url": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-mh_system_CC0.zip",
+      "bytes": 405306394,
+      "sha256": "344e7caee49f3b39d4c5474f32157ea819ff10a40edebd65c259e7d7e8cc3986",
+      "licence": "CC0-1.0",
+      "contents": "Skins, eyes, brows, lashes, teeth, hair meshes, suits, shoes and hats"
+    },
+    {
+      "file": "hm08-CC0_Footwear_pk.zip",
+      "url": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-CC0_Footwear_pk.zip",
+      "bytes": 121908834,
+      "sha256": "c93b26b4349c5fd8cb10cd7689a2a687709ede92c50166a9dfe406255f56c596",
+      "licence": "CC0-1.0",
+      "contents": "Boots and shoes"
+    },
+    {
+      "file": "hm08-mh_system_poses_CC0.zip",
+      "url": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-mh_system_poses_CC0.zip",
+      "bytes": 643691,
+      "sha256": "a9bfe584e98a6a82c05b7d4e863eae84d7a341049e967dea8134b21019ba32aa",
+      "licence": "CC0-1.0",
+      "contents": "Standing, walking and sitting poses"
+    },
+    {
+      "file": "hm08-model_fashion_poses_CC0.zip",
+      "url": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-model_fashion_poses_CC0.zip",
+      "bytes": 468361,
+      "sha256": "080af856bd375286d54ac3db0c796bcde9c7d060b1a83c212b3648a1e6924313",
+      "licence": "CC0-1.0",
+      "contents": "Relaxed standing poses"
+    },
+    {
+      "file": "hm08-dresses_pk1_CC0.zip",
+      "url": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-dresses_pk1_CC0.zip",
+      "bytes": 70648602,
+      "sha256": "8ce4b71dcc935658a1d7197dca8dbb7d57bbb718f3f71cf536d40635ed125c5b",
+      "licence": "CC0-1.0",
+      "contents": "Dresses and skirts"
+    }
+  ],
+  "animals": [
+    {
+      "file": "BarramundiFish.glb",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/BarramundiFish/glTF-Binary/BarramundiFish.glb",
+      "bytes": 12488144,
+      "sha256": "ecc3bafb6b00f2c8b810863c388e3768a7b7ea0d0335e8cb8c574c266e571f4a",
+      "licence": "CC0-1.0",
+      "credit": "Microsoft",
+      "contents": "Textured barramundi, 1,938 welded vertices, 2K maps"
+    },
+    {
+      "file": "Fox.glb",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/Fox/glTF-Binary/Fox.glb",
+      "bytes": 162852,
+      "sha256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7",
+      "licence": "CC0-1.0 model, CC-BY-4.0 rig, animation and conversion",
+      "credit": "PixelMannen (model), tomkranis (rig and animation), @AsoboStudio and @scurest (glTF conversion)",
+      "contents": "Low-detail rigged fox, 290 welded vertices, three clips"
+    }
+  ]
+}

@@ -8,7 +8,8 @@
     world: 'Build a landscape',
     air: 'Show air and motion',
     medium: 'Pass light through matter',
-    camera: 'Direct the eye'
+    camera: 'Direct the eye',
+    living: 'Bring in people and animals'
   };
 
   // IDs follow the creators’ caption order. Different wording can name the same technique.
@@ -538,6 +539,72 @@
       prompt: 'After switching off the blue source, leave just the exposed half of the right-hand star glowing. Let its excess brightness fade with time.',
       check: 'Compare the right and middle stars after switch-off. Check the lower points to distinguish direct emission from light reflected by nearby surfaces.',
       related: ['fluorescence', 'emission', 'bloom']
+    },
+    {
+      id: 'figure', title: 'Human figure', group: 'living', aliases: 'person people character MPFB MakeHuman MetaHuman Rocketbox body rig pose crowd',
+      need: 'Put a believable person in the scene',
+      cues: ['human', 'person', 'people', 'woman', 'women', 'man', 'men', 'child', 'children', 'mannequin', 'passenger', 'bystander', 'pedestrian', 'uncanny', 'waxwork', 'crowd of', 'a crowd', 'the crowd', 'realistic person', 'realistic people', 'add people', 'group of people', 'human character', 'character model', 'digital human', 'portrait of a', 'standing figure', 'seated figure', 'lone figure', 'two figures', 'three figures'],
+      apply: 'Choose a ready-made body by how large the face appears in the frame. Give it a true height, a pose with its weight on the ground and clothes that suit the scene.',
+      verify: 'At the final size, does the person stand on the ground at the right height, with no part more detailed than the rest?',
+      description: 'A finished figure already solves proportion, skin and skeleton. The distance to the camera decides how much detail it needs.',
+      prompt: 'Place one adult figure 4 m from the camera. Use a free MPFB body at 1.66 m with a relaxed standing pose, soles on the ground and clothes from the CC0 packs.',
+      check: 'Compare the two framings. Look at the skin and the edge of the hair first, because those give a computer-made person away soonest.',
+      related: ['garment', 'hair', 'gaze', 'scattering', 'camera']
+    },
+    {
+      id: 'garment', title: 'Clothing fit', group: 'living', aliases: 'clothes garment poke-through intersect hem collar body mask',
+      need: 'Stop skin showing through clothes',
+      cues: ['clothes', 'clothing', 'outfit', 'costume', 'trousers', 'corset', 'leather jacket', 'her jacket', 'his jacket', 'their jacket', 'her skirt', 'long skirt', 'dressed in', 'in uniform', 'wearing a uniform', 'railway uniform', 'skin shows through', 'skin pokes through', 'body pokes through', 'poke through', 'clothes clip', 'cloth intersects', 'clothing fits'],
+      apply: 'Dress the figure in its rest pose. Hide the skin that cloth surrounds, keep the skin near openings, then pose it and look from the final camera.',
+      verify: 'With the final pose and smoothing applied, is there any skin inside the cloth or a gap at a collar, cuff or hem?',
+      description: 'A garment lies a few millimetres above the body. Bending a joint or smoothing the cloth can push skin through it.',
+      prompt: 'Check the dressed figure in its final pose. Hide covered skin, keep the neck, wrists and ankles whole, and leave the cloth unchanged.',
+      check: 'Look for two torn patches of skin low on the front of the skirt. They should be gone in the checked view, with the hem unchanged.',
+      related: ['figure', 'textures', 'contact']
+    },
+    {
+      id: 'hair', title: 'Strand hair', group: 'living', aliases: 'hairstyle groom curves melanin scalp hairline frizz curls beard',
+      need: 'Make hair look like separate strands',
+      cues: ['hair', 'hairstyle', 'curly hair', 'long hair', 'windblown hair', 'beard', 'moustache', 'ponytail', 'braided hair', 'frizz', 'flyaway', 'hair strands', 'loose strands of hair', 'helmet hair', 'backlit hair'],
+      apply: 'Grow strands from the scalp at a real thickness. Clump and curl them first, then add a little frizz. Colour them with pigment instead of a painted texture.',
+      verify: 'With a light behind the head, does the edge break into fine lit strands, and does every root meet the scalp?',
+      description: 'A strand is about 0.07 mm wide and lets light pass through. Thousands of them give a soft bright rim that a textured sheet cannot.',
+      prompt: 'Replace the hair mesh with strands that follow the same style. Use a radius of 0.036 mm and a copper pigment. Seat the roots on the scalp and keep the light fixed.',
+      check: 'Compare the outline against the sky and the parting near the face. The mesh keeps one smooth edge where the strands separate.',
+      related: ['figure', 'fur', 'lighting', 'scattering']
+    },
+    {
+      id: 'gaze', title: 'Eye highlights', group: 'living', aliases: 'eyes iris cornea tear film pupil sclera look stare catchlight',
+      need: 'Bring lifeless eyes to life',
+      cues: ['gaze', 'cornea', 'eyeball', 'catchlight', 'iris of the eye', 'iris colour', 'iris color', 'flat iris', 'dead eyes', 'lifeless eyes', 'glassy eyes', 'flat eyes', 'their eyes', 'her eyes', 'his eyes', 'eyes look', 'eyes of the', 'eye contact', 'tear film'],
+      apply: 'Give the eye a clear, sharp reflecting surface over the iris. Aim both eyes at one point and place a light or window where it can reflect in them.',
+      verify: 'Is there a small sharp highlight in each eye that moves with the light, and do both eyes look at the same point?',
+      description: 'A living eye is wet. People notice the small reflection of a lamp or window even when the eye is only a few pixels wide.',
+      prompt: 'Add a clear reflecting film to the outer shell of the eyes. Keep the iris, the gaze and the light unchanged.',
+      check: 'Find the small bright spots near the top of each iris. They are missing from the eyes as shipped.',
+      related: ['figure', 'specular', 'lighting', 'animal']
+    },
+    {
+      id: 'fur', title: 'Fur', group: 'living', aliases: 'coat pelt groom undercoat guard hair whiskers mane animal hair',
+      need: 'Give an animal a natural coat',
+      cues: ['fur', 'furry', 'pelt', 'mane', 'undercoat', 'whiskers', 'shaggy', 'guard hair', 'animal hair', 'matted fur'],
+      apply: 'Combine a dense short undercoat with fewer, longer guard hairs. Lay both away from the nose, keep the face and feet short, and take the colour from the animal’s own texture.',
+      verify: 'Does the coat lie back along the body and break the outline without hiding the face, joints or feet?',
+      description: 'Most coats have two layers. The short one hides the skin and the longer one catches the light and gives the direction.',
+      prompt: 'Add a two-layer coat to the fox. Point it away from the nose, shorten it on the face and legs, and keep the body and light fixed.',
+      check: 'Follow the lit edge along the back and tail. Then look at the head, where strands cannot hide a simple shape.',
+      related: ['animal', 'hair', 'lighting']
+    },
+    {
+      id: 'animal', title: 'Animal model', group: 'living', aliases: 'creature bird gull fish horse dog cat rat insect scan taxidermy wildlife rig',
+      need: 'Add a realistic animal',
+      cues: ['animal', 'creature', 'wildlife', 'bird', 'gull', 'seagull', 'pigeon', 'sparrow', 'owl', 'raven', 'horse', 'pony', 'cow', 'sheep', 'deer', 'rabbit', 'dog', 'puppy', 'cat', 'kitten', 'fox', 'wolf', 'rat', 'fish', 'insect', 'crab', 'octopus', 'taxidermy'],
+      apply: 'Start from a scanned or finished animal with a licence you can record. Set its real length, then fix the surface response before adding anything else.',
+      verify: 'Beside an object of known size, are its length, stance and surface right for that species?',
+      description: 'A scan carries the colour and small irregularities of a real animal. A generated body has to invent them.',
+      prompt: 'Place a textured fish on the wet stone at its real length. Add a thin film of water and keep the texture, camera and light fixed.',
+      check: 'Compare the highlights along the head and back. The colours and scales should stay the same.',
+      related: ['fur', 'gaze', 'textures', 'contact']
     }
   ];
 
@@ -563,13 +630,27 @@
   for (const [id, [title]] of Object.entries(bench)) {
     byId.get(id).study = [title + ' · Light in matter', 'transport/index.html#study=' + id];
   }
+  // Same order as the bench records: title, subject, labels and plates.
+  const figures = {
+    figure: ['Pick the body by distance', 'One CC0 figure', 'Head and shoulders', 'Full height', 'hair-strands', 'figure'],
+    garment: ['Check clothes in the final pose', 'Skirt in a standing pose', 'As the pack dresses it', 'Covered skin hidden', 'pose-dressed', 'pose-checked'],
+    hair: ['Turn a hair mesh into strands', 'The same hairstyle', 'Textured mesh', 'Strands', 'hair-shell', 'hair-strands'],
+    gaze: ['Give the eye a wet surface', 'MPFB high-poly eyes', 'As shipped', 'Tear film', 'eyes-shipped', 'eyes-film'],
+    fur: ['Comb a coat away from the nose', 'Low-detail fox', 'Bare model', 'Two-layer coat', 'fur-bare', 'fur-coat'],
+    animal: ['Start from a finished animal', 'Textured barramundi', 'As imported', 'Wet film', 'scan-imported', 'scan-wet']
+  };
+  for (const [id, [title]] of Object.entries(figures)) {
+    byId.get(id).study = [title + ' · People and animals', 'figures/index.html#' + id];
+  }
+  const shelves = {transport: ['Light in matter', bench], figures: ['People and animals', figures]};
   const examplesFor = id => Object.keys(examples).filter(key => examples[key].concepts.includes(id));
   const hasStudy = c => Boolean(c.study || examplesFor(c.id).length);
   const normalize = value => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
   function find(query = '', collection = 'all') {
     const source = Object.hasOwn(sources, collection) && sources[collection];
-    const pool = collection === 'transport' ? Object.keys(bench).map(id => byId.get(id))
+    const shelf = Object.hasOwn(shelves, collection) && shelves[collection][1];
+    const pool = shelf ? Object.keys(shelf).map(id => byId.get(id))
       : source ? Object.keys(source.terms).map(id => byId.get(id))
       : collection === 'studies' ? concepts.filter(hasStudy) : concepts;
     const search = normalize(query);
@@ -584,7 +665,7 @@
     });
   }
 
-  const library = { groups, concepts, byId, bench, examples, examplesFor, sources, hasStudy, find };
+  const library = { groups, concepts, byId, bench, figures, shelves, examples, examplesFor, sources, hasStudy, find };
   if (typeof module === 'object' && module.exports) module.exports = library;
   else globalThis.DesignConcepts = library;
 })();

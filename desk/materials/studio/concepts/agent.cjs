@@ -2,13 +2,14 @@
 // Browser and agent views share the same ordered records and source terms.
 // Discovery is local and read-only, including when a saved design is supplied.
 const {InputError} = require('../composer/design.js');
-const {byId, groups, examples, examplesFor, sources, hasStudy} = require('./library.js');
+const {byId, groups, examples, examplesFor, sources, shelves, hasStudy} = require('./library.js');
 const {suggest, combine} = require('./plan.cjs');
 const {search} = require('./matcher.js');
 const {existsSync} = require('node:fs');
 const {posix, join} = require('node:path');
 const own = Object.hasOwn;
-const collections = {all:'All concepts', studies:'Explorer studies', transport:'Light in matter',
+const collections = {all:'All concepts', studies:'Explorer studies',
+  ...Object.fromEntries(Object.entries(shelves).map(([id,[title]]) => [id, title])),
   ...Object.fromEntries(Object.entries(sources).map(([id,s]) => [id, s.title]))};
 const ids = Object.freeze([...byId.keys()]);
 const uri = id => 'materials://concepts/' + id;
@@ -67,10 +68,24 @@ function validate(p) {
     fail('INVALID_VALUE', 'limit', 'Choose a limit from 1 to ' + limits.limit + '.');
 }
 
+// Say which ready-made body fits the shot, what this project has seen of it
+// and what may be shared, before listing the steps that improve it.
+function living(id) {
+  if (!existsSync(join(__dirname,'figures','guide.js'))) return {};
+  const {studies, sources:bodies, status, distances, references, notes} = require('./figures/guide.js');
+  const {note,kind,change,held,result,limit,next,how,refs} = studies[id];
+  const subject = {figure:'people', animal:'animals'}[id];
+  const choices = bodies.filter(b => b.kind===subject).map(({distance,name,status:seen,ship,use,care,refs}) =>
+    ({distance:distances[distance],name,evidence:status[seen],share:ship,use,care,links:refs.map(k=>references[k].url)}));
+  return {research:{kind,change,held,result,limit,next,steps:how,notes:'concepts/figures/'+notes[note],
+    ...(choices.length ? {choices} : {}), references:refs.map(k=>references[k])}};
+}
+
 // The portable editor can omit the research reader. Expand a single topic
 // only on a detail query. A research setting never becomes a host control.
 function research(id) {
-  if (!require('./library.js').bench[id] || !existsSync(join(__dirname,'transport','guide.js'))) return {};
+  if (own(shelves.figures[1],id)) return living(id);
+  if (!own(shelves.transport[1],id) || !existsSync(join(__dirname,'transport','guide.js'))) return {};
   const {studies, references, sections, future, cases} = require('./transport/guide.js');
   const {section,kind,change,held,result,limit,next,refs,field,cases:applications} = studies[id];
   const notes='concepts/transport/'+sections[section].file;

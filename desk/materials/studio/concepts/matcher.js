@@ -1,7 +1,7 @@
 // Shared between the offline viewer and the agent. Keep input text out of recommendations.
 (() => {
 'use strict';
-const {byId, sources, find, bench} = typeof module === 'object' && module.exports
+const {byId, sources, find, shelves} = typeof module === 'object' && module.exports
   ? require('./library.js') : globalThis.DesignConcepts;
 
 // Compare whole words and simple plurals. Return the original cue labels to
@@ -50,6 +50,25 @@ for (const c of byId.values()) {
 }
 // Only normalized library names enter this expression. Match longer names
 // first so “no contact shadows” leaves other shadow techniques available.
+// Workshop words borrow from people and animals. A dog clutch, a bird's-eye view
+// or an instruction to lead the eye is no request for a figure. Text here is normalized.
+const idiom = new RegExp('\\b(?:'+[
+  'bird s? ?(?:eye|mouth|cage)', 'fish ?(?:eye|plate|hook)', 'fish scale (?:pattern|texture|motif|engraving|finish)',
+  'cat s? ?eye', 'dog (?:eared|clutch\\w*|tooth|screw)', 'dog ear (?:page|corner|the)', '(?:saw|clothes) horse',
+  'horse ?(?:power|shoe)', 'rat tail', 'pigeon ?hole', 'gull ?wing', 'crab winch', 'fox wedge', 'tin whiskers?',
+  'hair ?(?:spring|trigger|width|crack|line)', 'hair s breadth',
+  'human (?:scale|size|readable|error|factor|hand size)\\w*', 'man (?:made|power|hole)',
+  'child (?:object|node|element|mesh|process|component|part|proof|lock)', 'parent and child',
+  // People who will use or see the object, not people in the scene.
+  '(?:where|when) (?:a |the |most |many )?(?:person|people|passenger|child|children) \\w+',
+  '(?:for|by|let|help|allow) (?:a |the |most |many |older )?(?:person|people|passenger|child|children)',
+  '(?:person|people|passenger|child|children) (?:can|could|should|must|would|will|may|might|need|expect|touch\\w*|use|used|notice|see|think|read the)',
+  // Attention, not anatomy.
+  '(?:lead|guide|draw|pull|direct|steer|catch|attract|bring) (?:the |a |your |our |their |his |her )?(?:(?:viewer|reader|visitor|audience|observer|player) (?:s )?)?(?:eye|gaze)',
+  '(?:viewer|reader|visitor|audience|observer|player) (?:s )?(?:eye|gaze)',
+  'eye of the (?:viewer|reader|visitor|audience|observer|player|needle|hook|storm)',
+  'where the eye \\w+', 'the eye look first'
+].join('|')+')\\b','g');
 methodNames.set('steam plume','condensation');
 const namedMethod = new RegExp('\\b(?:'+[...methodNames.keys()].sort((a,b)=>b.length-a.length).join('|')+')\\b','g');
 
@@ -415,6 +434,7 @@ function suggest(pool, task, limit = pool.length) {
       // A cloudy flask describes its surface. Keep separate sky cues in mixed briefs.
       if (c.id==='clouds' && cue.phrase==='cloudy' &&
           !/\bcloudy\b/.test(desired.replace(/\bcloudy (?:(?!sky |and |over |with )[a-z]+ ){0,3}(?:pane|bottle|glass|window|flask|lens)\b/g,''))) continue;
+      if (c.group==='living' && !matchesCue(desired.replace(idiom,' | '),cue)) continue;
       if (matches.some(term => contains(term.phrase,cue.phrase))) continue;
       matches.push(cue);
       score += cue.weight;
@@ -457,7 +477,7 @@ function search(q, collection, group, limit = 4) {
   const words = normalize(q);
   // A named bench study leads the literal matches, including broad words
   // such as water which can also describe waves and planar reflections.
-  if (rows.length && Object.hasOwn(bench,words) && rows.includes(byId.get(words)))
+  if (rows.length && Object.values(shelves).some(([,studies]) => Object.hasOwn(studies,words)) && rows.includes(byId.get(words)))
     return {rows:[byId.get(words),...rows.filter(c => c.id!==words)]};
   if (rows.length && !hideName.test(words) && !paperName.test(words) && !/\battachment\b/.test(words)) return {rows};
   const selection = suggest(find('',collection).filter(filter),q,limit);

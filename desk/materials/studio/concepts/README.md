@@ -1,6 +1,6 @@
 # Concepts library
 
-[Browse by need](index.html) · [Light in matter](transport/index.html) · [Explorer studies](index.html#collection=studies) · [Worked examples](../../../../examples/constellate/index.html)
+[Browse by need](index.html) · [Light in matter](transport/index.html) · [People and animals](figures/index.html) · [Explorer studies](index.html#collection=studies) · [Worked examples](../../../../examples/constellate/index.html)
 
 Start with a change you can describe. If a handle looks like it is floating, search for [floating](index.html#q=floating), compare the hanging and lifted grip, then follow **Lift the drawer pull** to see how its shadow moves. If the problem is a bright streak, follow **Specular reflection** from the cabinet example. Both routes use the same records.
 
@@ -50,6 +50,18 @@ On an optical detail query, follow `research.field` to the principal application
 | [Sparks in a shaft of daylight](index.html#concept=dust) | [Resolvable flecks](transport/index.html#study=dust), [condensed droplets](transport/index.html#study=condensation) and [cloud self-shadow](transport/index.html#study=clouds) |
 | [The edge of thick glass looks dark](index.html#concept=absorption) | [Bulk tint](transport/index.html#study=absorption), [angle and index](transport/index.html#study=transmission), [rough interfaces](transport/index.html#study=frost) and [a long water path](transport/index.html#study=water) |
 | [A glowing bead seems painted on](index.html#concept=emission) | [Received light](transport/index.html#study=emission), [bloom](transport/index.html#study=bloom), [prompt response](transport/index.html#study=fluorescence) and [persistence](transport/index.html#study=afterglow) |
+
+## People and animals
+
+[Six comparisons](figures/index.html) show how to choose a ready-made person or animal and finish it in Blender. The [guide](figures/README.md) starts with the size of the figure in the picture, then gives the tool, its licence, the settings and what was tried.
+
+| Visible problem | Start here |
+| --- | --- |
+| [The scene needs a believable person](index.html#concept=figure) | [Pick the body by distance](figures/index.html#figure) |
+| [Skin shows through a skirt or sleeve](index.html#concept=garment) | [Check clothes in the final pose](figures/index.html#garment) |
+| [Hair looks like a solid cap](index.html#concept=hair) | [Turn a hair mesh into strands](figures/index.html#hair) |
+| [The eyes look dead](index.html#concept=gaze) | [Give the eye a wet surface](figures/index.html#gaze) |
+| [An animal looks like a toy](index.html#concept=animal) | [Start from a finished animal](figures/index.html#animal), then [add its coat](figures/index.html#fur) |
 
 ## What the comparisons show
 
@@ -103,8 +115,9 @@ Use `concepts` alone at the top level of `catalog`. These requests also work wit
 
 | Inside `concepts` | What the model receives |
 | --- | --- |
-| `{}` | Index with seven needs, collection names, concept IDs and resource URIs |
+| `{}` | Index with eight needs, collection names, concept IDs and resource URIs |
 | `{"collection":"transport"}` | All light-in-matter studies in bench order |
+| `{"collection":"figures"}` | People and animals, in the order of the study page |
 | `{"id":"dust"}` | One comparison, the research brief, observations, limits, next test and references in `research` |
 | `{"group":"surface","collection":"rally"}` | Browse one need within a collection, in source order |
 | `{"q":"gauge.roughness"}` | The same search as the viewer, including suggestions for descriptions |

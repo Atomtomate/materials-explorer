@@ -42,7 +42,7 @@ For new images, choose **Enable local rendering**. The built-in previews work of
 - **Local rendering** — Follow the [setup guide](docs/preview.md#install-the-editor). The app sets up Blender and uses a compatible GPU when available. Otherwise it uses the CPU.
 - **Star Glass artwork** — Extract [Star-Glass.zip](https://github.com/Atomtomate/materials-explorer/releases/download/v0.1.0-preview.3/Star-Glass.zip) and open **Start here.html** for the paintings, art book, renders and Blender files.
 
-[Six Constellate examples](examples/constellate/README.md) · [Instrument guide](desk/materials/studio/library/README.md) · [Object studies](desk/materials/studio/scenes/studies/README.md) · [Star Glass](desk/materials/studio/scenes/README.md) · [Tide Gate](desk/materials/studio/scenes/tide_gate/README.md) · [Light in matter](desk/materials/studio/concepts/transport/README.md) · [Station 3A](output/nocturne/scene-trial/README.md)
+[Six Constellate examples](examples/constellate/README.md) · [Instrument guide](desk/materials/studio/library/README.md) · [Object studies](desk/materials/studio/scenes/studies/README.md) · [Star Glass](desk/materials/studio/scenes/README.md) · [People and animals](desk/materials/studio/concepts/figures/README.md) · [Tide Gate](desk/materials/studio/scenes/tide_gate/README.md) · [Light in matter](desk/materials/studio/concepts/transport/README.md) · [Station 3A](output/nocturne/scene-trial/README.md)
 
 [Build from source](docs/development.md) · [Automation](desk/materials/studio/concepts/README.md#design-briefs-over-mcp) · [Project status](desk/materials/studio/workstreams/PAUSE-2026-12-28.md)
 

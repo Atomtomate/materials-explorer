@@ -80,7 +80,8 @@
       ['concepts', 'Concepts library', studio + 'concepts/index.html', 'design methods materials surface camera environment shade'],
       ['optics', 'Light in matter', studio + 'concepts/transport/index.html', 'optical studies transport scattering'],
       ['table', 'Study table', studio + 'concepts/transport/index.html#view=table', 'optical studies transport'],
-      ['experiments', 'Open experiments', studio + 'concepts/transport/index.html#view=next', 'optical studies transport']
+      ['experiments', 'Open experiments', studio + 'concepts/transport/index.html#view=next', 'optical studies transport'],
+      ['figures', 'People and animals', studio + 'concepts/figures/index.html', 'human character person crowd hair fur animal bird fish MPFB']
     ]],
     examples: ['Examples', [
       ['examples', 'Constellate', 'examples/constellate/index.html', 'gallery six designs'],
@@ -331,7 +332,7 @@
   // contains every destination, including deeper studies and compact views.
   const groups = [
     ['library','catalog'],
-    ['concepts','optics','table','experiments'],
+    ['concepts','optics','table','experiments','figures'],
     ['examples','stationStudy','cuffStudy'],
     ['guides','cabinetGuide','dialGuide']
   ];

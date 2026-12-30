@@ -1,0 +1,201 @@
+"""Build a dressed, posed MakeHuman figure from a small recipe."""
+from pathlib import Path
+
+import bpy
+import numpy as np
+from mathutils import Vector
+
+from . import mpfb
+
+# A recipe is plain data. Every name is an asset in the pinned packs.
+KEEPER = dict(
+    macros=dict(gender=0., age=.54, muscle=.52, weight=.46, height=.56, proportions=.62, cupsize=.5, firmness=.5,
+                african=0., asian=0., caucasian=1.),
+    face={'mouth-corner-puller': .22, 'eyebrows-left-extern-up': .12, 'eyebrows-right-extern-up': .12},
+    skin='young_caucasian_female', eyes='high-poly', iris='brownlight', eyebrows='eyebrow001', eyelashes='eyelashes01',
+    teeth='teeth_base', hair='long01', clothes=['female_elegantsuit01', 'male_boots', 'fedora01'], pose='standing01')
+
+# Five more adults from the same packs. MPFB counts age .5 as 25 years and 1 as 90.
+PEOPLE = [
+    dict(macros=dict(gender=1., age=.62, muscle=.6, weight=.58, height=.6, asian=1., african=0., caucasian=0.),
+         skin='middleage_asian_male', iris='brown', eyebrows='eyebrow001', hair='short01',
+         clothes=['male_worksuit01', 'shoes01'], pose='standing02'),
+    dict(macros=dict(gender=0., age=.86, muscle=.42, weight=.6, height=.47, asian=0., african=1., caucasian=0.),
+         skin='old_african_female', iris='brown', eyebrows='eyebrow012', hair='short03', melanin=.12, redness=.2,
+         clothes=['female_elegantsuit01', 'shoes03'], pose='standing04'),
+    dict(macros=dict(gender=1., age=.56, muscle=.7, weight=.5, height=.56, asian=0., african=1., caucasian=0.),
+         skin='young_african_male', iris='brown', eyebrows='eyebrow009', hair='afro01',
+         clothes=['male_elegantsuit01', 'shoes04'], pose='idle2'),
+    dict(macros=dict(gender=0., age=.55, muscle=.5, weight=.62, height=.55, asian=1., african=0., caucasian=0.),
+         skin='young_asian_female', iris='brown', eyebrows='eyebrow010', hair='ponytail01',
+         clothes=['female_casualsuit01', 'shoes05'], pose='standing01'),
+    dict(macros=dict(gender=1., age=.9, muscle=.4, weight=.55, height=.52, asian=0., african=0., caucasian=1.),
+         skin='old_caucasian_male', iris='blue', eyebrows='eyebrow008', hair='short04',
+         clothes=['male_casualsuit05', 'shoes02'], pose='standing03'),
+]
+
+
+def build(recipe, pose=True, tidy=True):
+    """Return the parts by role. Order matters: shape, rig, skin, garments, then pose.
+
+    MPFB discards unused materials whenever it dresses someone. Build every person
+    before making materials of your own.
+    """
+    recipe = {'eyes': 'high-poly', 'eyelashes': 'eyelashes01', 'teeth': 'teeth_base', **recipe}
+    human, props = mpfb.service('HumanService'), mpfb.properties()
+    body = human.create_human()
+    for name, value in recipe['macros'].items():
+        assert name in mpfb.MACROS, name
+        props.set_value(name, value, entity_reference=body)
+    targets = mpfb.service('TargetService')
+    targets.reapply_macro_details(body)
+    # Face units go in before the brows and lashes, which are fitted to the shaped face.
+    for name, value in recipe.get('face', {}).items():
+        targets.load_target(body, mpfb.face(name), weight=value)
+    rig = human.add_builtin_rig(body, 'default')
+    human.set_character_skin(mpfb.asset('skins', recipe['skin']), body, skin_type='ENHANCED_SSS')
+    parts = dict(body=body, rig=rig, clothes=[])
+    for kind, role in mpfb.PARTS.items():
+        names = recipe.get(kind) or []
+        for name in [names] if isinstance(names, str) else names:
+            path = mpfb.asset(kind, name)
+            other = {mpfb.uuid(path): 'materials/' + recipe['iris'] + '.mhmat'} if kind == 'eyes' and 'iris' in recipe else None
+            piece = human.add_mhclo_asset(path, body, asset_type=role, alternative_materials=other)
+            if kind == 'clothes':
+                parts['clothes'].append(piece)
+            else:
+                parts[kind] = piece
+    # MPFB smooths garments only at render time, which shrinks them. Check what will be rendered.
+    for piece in [body, *parts['clothes']]:
+        for m in piece.modifiers:
+            if m.type == 'SUBSURF':
+                m.levels = m.render_levels
+    # Judge cover in the rest pose, where no hand rests against a garment.
+    parts['hidden'] = cover(parts) if tidy else 0
+    if pose and recipe.get('pose'):
+        mpfb.service('AnimationService').import_bvh_file_as_pose(rig, mpfb.asset('poses', recipe['pose']))
+    bpy.context.view_layer.update()
+    if tidy:
+        ground(parts)
+    return parts
+
+
+def points(obj):
+    """World positions after pose, masks and subdivision."""
+    seen = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    mesh = seen.to_mesh()
+    out = np.empty(len(mesh.vertices) * 3, np.float32)
+    mesh.vertices.foreach_get('co', out)
+    out = out.reshape(-1, 3)
+    m = np.array(obj.matrix_world)
+    seen.to_mesh_clear()
+    return out @ m[:3, :3].T + m[:3, 3]
+
+
+def surface(obj):
+    """A ray and nearest-point tree over the posed mesh."""
+    from mathutils.bvhtree import BVHTree
+    seen = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    mesh = seen.to_mesh()
+    tree = BVHTree.FromPolygons([obj.matrix_world @ v.co for v in mesh.vertices],
+                                [tuple(p.vertices) for p in mesh.polygons])
+    seen.to_mesh_clear()
+    return tree
+
+
+def cover(parts, reach=.09):
+    """Mask skin that cloth surrounds. Returns the number of vertices hidden.
+
+    The packs' own delete groups leave some covered skin in place, and a posed hip can
+    push it through a skirt. A vertex counts as covered when five rays, one straight out
+    and four tilted by 45 degrees, all meet cloth. Skin near a hem or an open collar
+    lets one ray out and stays.
+    """
+    body = parts['body']
+    masks = [m for m in body.modifiers if m.type == 'MASK' and m.show_viewport]
+    for m in masks:
+        m.show_viewport = False
+    bpy.context.view_layer.update()
+    at = points(body)
+    seen = body.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    out = np.array([v.normal[:] for v in seen.data.vertices]) @ np.array(body.matrix_world)[:3, :3].T
+    for m in masks:
+        m.show_viewport = True
+    under = np.zeros(len(at), bool)
+    neck = at[:, 2].max() - .3
+    for garment in parts['clothes']:
+        cloth, spread = surface(garment), points(garment)
+        # Headwear is left out because the scalp still has to carry the hair.
+        if spread[:, 2].min() > neck:
+            continue
+        near = ((at > spread.min(0) - reach) & (at < spread.max(0) + reach)).all(1) & ~under
+        for i in np.flatnonzero(near):
+            n = Vector(out[i]).normalized()
+            side = n.orthogonal().normalized()
+            across = n.cross(side)
+            start = Vector(at[i]) - n * .008  # begin just inside, so skin already through the cloth counts too
+            under[i] = all(cloth.ray_cast(start, d.normalized(), reach)[0] is not None
+                           for d in (n, n + side, n - side, n + across, n - across))
+    edges = np.array([e.vertices[:] for e in body.data.edges])
+    # Close pinholes, then keep two rings of skin under every edge. A mask also drops
+    # the faces next to a hidden vertex, so one ring would show as a notch at the hem.
+    covered = under.copy()
+    for flip in (False, True, True, True):
+        more = under ^ flip
+        ring = more.copy()
+        np.logical_or.at(ring, edges[:, 0], more[edges[:, 1]])
+        np.logical_or.at(ring, edges[:, 1], more[edges[:, 0]])
+        under = ring ^ flip
+    chosen = np.flatnonzero(under)
+    # The rings that stay are drawn in slightly, so that a bent leg does not reach the cloth.
+    rim = body.vertex_groups.new(name='Under an edge')
+    rim.add(np.flatnonzero(covered & ~under).tolist(), 1, 'REPLACE')
+    draw = body.modifiers.new('Under an edge', 'DISPLACE')
+    draw.vertex_group, draw.mid_level, draw.strength = rim.name, 0, -.009
+    group = body.vertex_groups.new(name='Under garments')
+    group.add(chosen.tolist(), 1, 'REPLACE')
+    mask = body.modifiers.new('Under garments', 'MASK')
+    mask.vertex_group, mask.invert_vertex_group = group.name, True
+    bpy.context.view_layer.update()
+    return len(chosen)
+
+
+def ground(parts):
+    """A BVH pose can lift or sink the figure. Seat its lowest point, shod or barefoot, at Z = 0."""
+    low = min(float(points(o)[:, 2].min()) for o in [parts['body'], *parts['clothes']])
+    parts['rig'].location.z -= low
+    bpy.context.view_layer.update()
+    return low
+
+
+def height(parts):
+    return float(points(parts['body'])[:, 2].max())
+
+
+def triangles(obj):
+    """Posed triangles with their UVs."""
+    seen = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
+    mesh = seen.to_mesh()
+    mesh.calc_loop_triangles()
+    n = len(mesh.loop_triangles)
+    vi, li = np.empty(n * 3, np.int32), np.empty(n * 3, np.int32)
+    mesh.loop_triangles.foreach_get('vertices', vi)
+    mesh.loop_triangles.foreach_get('loops', li)
+    co = np.empty(len(mesh.vertices) * 3, np.float32)
+    mesh.vertices.foreach_get('co', co)
+    uv = np.empty(len(mesh.loops) * 2, np.float32)
+    mesh.uv_layers.active.data.foreach_get('uv', uv)
+    m = np.array(obj.matrix_world)
+    co = co.reshape(-1, 3) @ m[:3, :3].T + m[:3, 3]
+    seen.to_mesh_clear()
+    return co[vi].reshape(-1, 3, 3), uv.reshape(-1, 2)[li].reshape(-1, 3, 2)
+
+
+def folder(path):
+    path = Path(path)
+    path.mkdir(parents=True, exist_ok=True)
+    return path
+
+
+def aim(obj, target):
+    obj.rotation_euler = (Vector(target) - obj.location).to_track_quat('-Z', 'Y').to_euler()

@@ -54,6 +54,17 @@ const interactions = [
   ['volume','hierarchy','Keep a low-density corridor in front of the primary reading. Judge it at the intended display size.'],
   ['clouds','rays','Align the bright shafts with gaps in the cloud layer and one shared sun direction.'],
   ['particles','blur','Derive streaks from particle velocity and exposure. Keep the point of emission recognizable.'],
+  ['figure','camera','Fix the crop first. The size of the face in the final image decides which model is good enough.'],
+  ['figure','garment','Pose the body before the last clothing check. A fit that is clean in the rest pose can fail at the hip or knee.'],
+  ['figure','hair','Match the detail of the hair to the skin. Fine strands around a smooth face draw attention to the face.'],
+  ['figure','scattering','Set the depth of light in skin in millimetres. It shows most on ears and other thin parts lit from behind.'],
+  ['figure','contact','Rest the lowest sole on the ground and check its shadow. A figure that floats by a centimetre looks pasted in.'],
+  ['figure','gaze','Aim the head and both eyes at something in the scene before adding their highlights.'],
+  ['hair','lighting','Put one light behind the head to show the strands, and keep a softer one in front for the face.'],
+  ['gaze','specular','Place the light so its reflection sits near the top of the iris and leaves the pupil clear.'],
+  ['animal','fur','Judge the bare model first. A coat softens an outline but cannot repair a head or a leg.'],
+  ['animal','contact','Set each foot, or the lowest side of a lying animal, on the ground before judging the surface.'],
+  ['fur','lighting','Check the direction of the coat under a low side light. A front light hides it.'],
   ['shading','hierarchy','Simplify the secondary forms first and compare the primary reading in both treatments.']
 ];
 
@@ -61,8 +72,9 @@ const interactions = [
 // dependency, e.g. orient the light before tuning the width of a highlight.
 const order = [
   'hierarchy','camera','shading','terrain','noise','city','foliage','ocean',
+  'figure','animal','garment',
   'pbr','textures','height','normals','wear','hdri','lighting','contact',
-  'shadows','occlusion','planar','ssr','specular','roughness','scattering',
+  'shadows','occlusion','planar','ssr','specular','roughness','scattering','hair','fur','gaze',
   'absorption','transmission','frost','water','emission','fluorescence','afterglow',
   'clouds','extinction','volume','airlight','phase','vapor','condensation','rays','dust',
   'particles','blur','anamorphic','bloom','grade'

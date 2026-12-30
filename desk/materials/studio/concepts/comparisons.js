@@ -3,9 +3,9 @@
 ((factory) => {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(require('../composer/previews.js'), require('../library/previews.js'),
-      require('../library/station/previews.js'), require('./library.js').bench);
-  } else globalThis.ConceptComparisons = factory(CabinetPlates, InstrumentPlates, StationPlates, DesignConcepts.bench);
-})((cabinet, instrument, station, benchPairs) => {
+      require('../library/station/previews.js'), require('./library.js'));
+  } else globalThis.ConceptComparisons = factory(CabinetPlates, InstrumentPlates, StationPlates, DesignConcepts);
+})((cabinet, instrument, station, library) => {
   'use strict';
   function plate(pack, changes) {
     const keys = Object.keys(changes);
@@ -55,8 +55,9 @@
     city: sketch('Empty quay', 'City blocks'),
     ocean: sketch('Calm', 'Wind & swell'),
     rays: sketch('Haze', 'Sun shafts'),
-    ...Object.fromEntries(Object.entries(benchPairs).map(([id,[,subject,left,right,a,b]]) =>
-      [id,pair(subject,left,right,'transport/plates/'+a+'.webp','transport/plates/'+b+'.webp')])),
+    ...Object.fromEntries(Object.entries(library.shelves).flatMap(([folder,[,studies]]) =>
+      Object.entries(studies).map(([id,[,subject,left,right,a,b]]) =>
+        [id,pair(subject,left,right,...[a,b].map(name => folder+'/plates/'+name+'.webp'))]))),
     vapor: sketch('Clear air', 'Low vapor'),
     particles: sketch('Still snow', 'Spray'),
     blur: sketch('Short exposure', 'Long exposure'),

@@ -1,0 +1,122 @@
+/* One record for the page, the concepts library and the agent catalogue. */
+(() => {
+  'use strict';
+  const notes = {people:'PEOPLE.md', animals:'ANIMALS.md', finish:'FINISH.md'};
+
+  const studies = {
+    figure: {
+      title:'Pick the body by distance', note:'people', kind:'Same figure, two framings', beside:true,
+      change:'Camera distance and lens.', held:'Body, clothes, hair, pose and light.',
+      result:'The MPFB figure holds up at full height and as a small portrait. Closer than that, the skin map is too smooth and the face reads as computer made.',
+      limit:'One adult figure in one light. Nobody was asked which pictures look real, and there is no MetaHuman beside it.',
+      next:'Build one MetaHuman, import it into Blender 5.2 and render it in this same light.',
+      how:['Decide how tall the face will be in the final image.', 'Start with MPFB for middle ground and groups.', 'Change to a MetaHuman only when a face fills much of the frame.'],
+      refs:['mpfb','metahuman','rocketbox']
+    },
+    garment: {
+      title:'Check clothes in the final pose', note:'people', kind:'One change',
+      change:'Skin surrounded by cloth is hidden. Skin just under a hem is drawn in by 9 mm.', held:'Body, clothes, pose, camera, light and seed.',
+      result:'Skin tore through this skirt in two places, at 64 of 6,770 test rays. On a second figure it was 9 of 6,496. Both fall to 0.',
+      limit:'Of six figures, two kept one and two rays after the check. Tight or layered clothes still need a look.',
+      next:'Add the same check for shoes against trousers.',
+      how:['Set the garment’s viewport smoothing to its render level before checking.', 'Find covered skin in the rest pose, then apply the pose.', 'Look from the final camera. The count only covers the main garment.'],
+      refs:['mpfb']
+    },
+    hair: {
+      title:'Turn a hair mesh into strands', note:'finish', kind:'One change',
+      change:'The pack’s textured hair mesh becomes the guide for real strands.', held:'Hairstyle, body, clothes, camera, light and seed.',
+      result:'Strands let the low sun through at the edges and separate near the face. The mesh keeps one hard outline.',
+      limit:'This works on hair meshes whose strips run from root to tip: long01, bob01 and bob02, and mostly short03 and ponytail01. Keep the mesh for afro01, braid01, short01 and short04. The style short02 was not judged.',
+      next:'Try MPFB’s own hair pack, which has ready-made strand styles. Its download site was blocked during this study.',
+      how:['Follow each strip from root to tip.', 'Move every root onto the scalp and blend the first third of the strand.', 'Add Blender’s own clump, curl and frizz nodes, then set the radius in metres.'],
+      refs:['hairnodes','hairbsdf','mpfb']
+    },
+    gaze: {
+      title:'Give the eye a wet surface', note:'finish', kind:'One change',
+      change:'The invisible outer shell gets a clear reflecting film.', held:'Iris, skin, hair, camera, light and seed.',
+      result:'The lamp and sky now show as small highlights on the eye. Without them the gaze looks flat.',
+      limit:'The film does not bend light, so the iris has no real depth in a macro shot.',
+      next:'Compare a refracting cornea for a frame that contains only the eye.',
+      how:['Find the faces whose texture is fully transparent.', 'Give them a clear film with an index of 1.376.', 'Do not use shadow caustics on a life-size eye in a scene measured in metres. The iris turned black in a test.'],
+      refs:['eyeindex','caustics']
+    },
+    fur: {
+      title:'Comb a coat away from the nose', note:'animals', kind:'One change',
+      change:'Two layers of strands coloured by the model’s own texture.', held:'Body, pose, camera, light and seed.',
+      result:'The coat gives a soft lit edge and hides the plastic look. It cannot hide the simple head, ears and legs of a 290-point model.',
+      limit:'The fox is a test body, not a realistic animal. Lengths were set by eye and no fur measurement was used.',
+      next:'Put the same coat on Poly Haven’s Street Rat, which has a detailed body.',
+      how:['Merge the imported points first. A glTF file can store every triangle separately.', 'Measure the walking distance from the nose. Fur lies along it.', 'Keep strands short on the face and feet, longer on the neck and tail.'],
+      refs:['fox','hairnodes','hairbsdf']
+    },
+    animal: {
+      title:'Start from a finished animal', note:'animals', kind:'One change',
+      change:'A thin film of water over the skin.', held:'Model, texture, position, camera, light and seed.',
+      result:'The imported model already looks convincing at this distance. The film adds sharper highlights along the head and back.',
+      limit:'The model is stiff and has no skeleton. One fin had to sink slightly into the stone.',
+      next:'Try the original ffish.asia files. A reduced copy of the sea bream showed black specks up close.',
+      how:['Choose a scan or a finished model with its own licence page.', 'Set its real length in metres before judging the material.', 'Record the address, licence, date and file hash.'],
+      refs:['fish','ffish','polyhaven']
+    }
+  };
+
+  // Status says what this project has seen for itself.
+  const status = {
+    rendered:'Rendered here', tried:'Rendered once as a trial', listed:'Not tested here'
+  };
+  const sources = [
+    {kind:'people', distance:'close', name:'MetaHuman', status:'listed', ship:'Pictures only',
+      use:'The usual choice for a face that fills the frame. You design the person in Unreal 5.6 or newer, export it, and bring it into Blender with a free add-on.',
+      care:'The export leaves out hair and clothes. Epic’s own texts disagree about use outside Unreal, so read the licence note first. Never commit the files.', refs:['metahuman','epicterms','mhblender','dna']},
+    {kind:'people', distance:'middle', name:'MPFB 2 with CC0 packs', status:'rendered', ship:'Pictures and files',
+      use:'The project default. Free, runs without a window in Blender 5.2, and builds a dressed, posed adult in about 3 seconds.',
+      care:'Finish the hair, eyes and clothes with this bench. There is no period wardrobe.', refs:['mpfb','packs']},
+    {kind:'people', distance:'crowd', name:'Microsoft Rocketbox', status:'tried', ship:'Files, with its notice',
+      use:'115 ready-dressed people under the MIT licence. One was imported and rendered in Blender 5.2.',
+      care:'Modern clothes and low-detail hair. Materials have to be rebuilt by script. The project was archived in October 2026, so keep a copy.', refs:['rocketbox']},
+    {kind:'animals', distance:'close', name:'A bought, groomed model', status:'listed', ship:'Pictures only',
+      use:'VFX Grace is the strongest candidate found for a dog or a gull, judging only by its shop pages. Its retriever starts at $349 and lists Blender 5.2.',
+      care:'Its licence has a clause against AI use. Ask the seller whether an AI-assisted scene is allowed before paying.', refs:['vfxgrace']},
+    {kind:'animals', distance:'middle', name:'An open scan or model', status:'rendered', ship:'Check each file',
+      use:'A CC0 fish looked convincing as imported. A scanned sea bream and a CC0 rat also held up at a distance in trials. Fur can be added with Blender’s own nodes.',
+      care:'Most scans are stiff and have no skeleton. A rigged CC0 horse with hair is listed on BlendSwap but has not been opened.', refs:['fish','ffish','polyhaven','badger','horse']},
+    {kind:'animals', distance:'crowd', name:'One light model, repeated', status:'listed', ship:'Check each file',
+      use:'Place copies of one simple mesh with Blender’s instancing. At this size the outline and the movement matter most.',
+      care:'The gull that was found carries a notice against AI use. Its licence could not be confirmed.', refs:['gull']}
+  ];
+  const distances = {close:'Fills the frame', middle:'Part of the scene', crowd:'Small or in a group'};
+
+  const rejected = [
+    ['SMPL, SMPL-X, SMAL, VAREN, BITE and similar body models', 'Non-commercial terms. They also give a bare shape, not a finished figure.'],
+    ['Infinigen creatures', 'The licence is fine. One fish, bird and big cat made here looked like toys.'],
+    ['Mixamo, Rokoko and paid characters as project files', 'Fine for pictures under their own terms. The raw files cannot be passed on.'],
+    ['Digital Life 3D animals', 'Most are non-commercial. Two turtle models are listed as CC BY and need a question to the project.'],
+    ['Image-to-3D tools', 'No good animal result was found, and rights in the output are unclear for several of them.']
+  ];
+
+  const references = {
+    mpfb:{title:'MPFB 2, the MakeHuman add-on for Blender', url:'https://github.com/makehumancommunity/mpfb2', note:'GPL code with CC0 assets. Pinned by commit in this bench.'},
+    packs:{title:'MakeHuman CC0 asset packs', url:'https://github.com/Makehuman-2/MH2_Asset_Repository_CCO', note:'Skins, hair, clothes, shoes and poses.'},
+    metahuman:{title:'MetaHuman licence', url:'https://www.metahuman.com/license', note:'Says any engine or creative software. Seen only as a search extract.'},
+    epicterms:{title:'Epic content licence', url:'https://www.unrealengine.com/eula/content', note:'Limits some content to use with Unreal. It conflicts with the page above for items you acquire.'},
+    mhblender:{title:'MetaHuman for Blender', url:'https://github.com/Mesh-Wrights/MetaHumanForBlender', note:'Free GPL importer with a Cycles look.'},
+    dna:{title:'Character DNA add-on', url:'https://github.com/poly-hammer/character-dna-addon', note:'GPL importer for exact face rigs. Needs an account and supplier files.'},
+    rocketbox:{title:'Microsoft Rocketbox', url:'https://github.com/microsoft/Microsoft-Rocketbox', note:'115 rigged people under the MIT licence. Archived on 2 October 2026.'},
+    hairnodes:{title:'Blender’s hair node assets', url:'https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/index.html', note:'Installed with Blender 5.2 and released as CC0.'},
+    hairbsdf:{title:'Principled Hair shader', url:'https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/hair_principled.html', note:'Pigment-based hair colour in Cycles.'},
+    eyeindex:{title:'The refractive index of the human cornea, a review', url:'https://doi.org/10.1016/j.clae.2019.04.018', note:'Patel and Tutchenko, 2019. The usual figure is 1.376. Recent measurements with the tear film run from 1.423 to 1.436.'},
+    caustics:{title:'Cycles shadow caustics report', url:'https://projects.blender.org/blender/blender/issues/96991', note:'Explains why a failed solution can leave the iris dark.'},
+    fish:{title:'Barramundi, Khronos sample assets', url:'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish', note:'CC0, by Microsoft.'},
+    fox:{title:'Fox, Khronos sample assets', url:'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox', note:'CC0 model by PixelMannen. CC BY rig and animation by tomkranis, conversion by @AsoboStudio and @scurest.'},
+    ffish:{title:'ffish.asia and floraZia scans', url:'https://sketchfab.com/ffishAsia-and-floraZia/collections/cc0-public-domain-68d21405825940b79ec393fe4e07f7bc', note:'About 3,000 scanned specimens. Read the licence field on each page. Two fish were tried from a reduced copy.'},
+    polyhaven:{title:'Poly Haven Street Rat', url:'https://polyhaven.com/a/street_rat', note:'CC0 rat with detailed maps and no skeleton. Tried once from a copy.'},
+    badger:{title:'Badger taxidermy scan', url:'https://sketchfab.com/3d-models/badger-taxidermy-dbd716aed8e24091a32c171fd7a17cf7', note:'Reported as CC BY. Fur is part of the surface, not strands.'},
+    vfxgrace:{title:'VFX Grace animals', url:'https://superhivemarket.com/products/photorealistic-golden-retriever', note:'Paid. Quality judged from the seller’s pages only.'},
+    gull:{title:'Dayvable’s seagull', url:'https://sketchfab.com/3d-models/seagull-dc42ffc81c86480e9e7f7752fa134174', note:'Light model with a notice against AI use. Its licence could not be confirmed.'},
+    horse:{title:'Horse Rigged All Gaits, BlendSwap', url:'https://blendswap.com/blend/28627', note:'Listed as CC0, with a skeleton, four gaits and particle hair. Made for Blender 2.9. Not opened here.'}
+  };
+
+  const guide = {notes, studies, sources, status, distances, rejected, references};
+  if (typeof module === 'object' && module.exports) module.exports = guide;
+  else globalThis.FigureGuide = guide;
+})();

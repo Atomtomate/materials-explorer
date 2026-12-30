@@ -30,6 +30,10 @@ Choose **Place in scene** on a saved signal panel or wrist cuff, or open a fitte
 
 Each study should leave a [reusable guide](scenes/studies/README.md). Keep a quick check in the app, a construction recipe for agents and a record of experiments to consult for specific questions. Keep failed attempts with their measurements and images so the next study can test a different explanation.
 
+## In progress · people and animals
+
+[The figure study](concepts/figures/index.html) names the ready-made people and animals to use, how to finish them and what may be shared. Free people from MPFB work as part of a scene. Still open are [hands that hold something, period clothes, a furred animal for close views and a tested MetaHuman](concepts/figures/README.md#what-is-still-open).
+
 ## Next decision
 
 The next proposed placement test is a side-by-side comparison of two saved scenes at the intended display size. Can someone spot a reflection covering the pointer at 240 px, identify the single setting that changed and reopen either view? Use the existing cuff and bench before adding another support.
