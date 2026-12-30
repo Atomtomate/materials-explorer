@@ -7,7 +7,7 @@ const {createHash} = require('node:crypto');
 const {figures, byId} = require('../../concepts/library.js');
 const pairs = require('../../concepts/comparisons.js');
 const {query} = require('../../concepts/agent.cjs');
-const {studies, sources, status, distances, rejected, references, notes} = require('../../concepts/figures/guide.js');
+const {studies, sources, status, distances, rejected, references, notes, recipe} = require('../../concepts/figures/guide.js');
 const root = path.resolve(__dirname, '../../concepts/figures');
 const read = file => fs.readFileSync(path.join(root, file));
 
@@ -27,6 +27,8 @@ test('the figure page, library and agent share the same studies, notes and sourc
     const {research} = query({id});
     assert.equal(research.result, s.result);
     assert.deepEqual(research.steps, s.how);
+    assert.equal(research.agentGuide, 'concepts/figures/' + recipe);
+    assert(read(recipe).length > 1000);
     assert.deepEqual(research.references, s.refs.map(k => references[k]));
   }
   const used = new Set([...Object.values(studies), ...sources].flatMap(s => s.refs));

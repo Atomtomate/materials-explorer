@@ -1,16 +1,20 @@
 # People and animals
 
-[Open the study](index.html) · [People](PEOPLE.md) · [Animals](ANIMALS.md) · [Skin, hair, fur and eyes](FINISH.md) · [Concepts library](../index.html#collection=figures)
+[Open the study](index.html) · [Agent guide](AGENT-GUIDE.md) · [People](PEOPLE.md) · [Animals](ANIMALS.md) · [Skin, hair, fur and eyes](FINISH.md) · [Concepts library](../index.html#collection=figures)
 
 Other projects already provide most of what a scene needs for people and animals, so this study draws on their work. It names what to use, shows how to finish it in Blender 5.2 and records what was tried. The bench adds a few short scripts around existing tools.
+
+**The people do not look convincing yet.** Stiff poses, cloth without folds and smooth, even faces give them away. Use them as stand-ins while [the next round of tests](OUTLINE.md) looks for something better.
 
 ## What to use
 
 | In the frame | People | Animals |
 | --- | --- | --- |
-| **Part of the scene.** A full figure, or a head up to about a third of the picture height | [MPFB 2](PEOPLE.md#mpfb) with its CC0 packs. Rendered here. | [A CC0 scan or model](ANIMALS.md#where-to-look). Rendered here with a rat and a fish. |
+| **Part of the scene.** A full figure, with the head at up to about 9% of the picture height | [MPFB 2](PEOPLE.md#mpfb) with its CC0 packs, as a stand-in. Rendered here. | [A CC0 scan or model](ANIMALS.md#where-to-look). Rendered here with a rat and a fish. |
 | **Small, or in a group** | [Rocketbox](PEOPLE.md#rocketbox). One figure was imported as a trial. | One light model, repeated as instances. Not tested here. |
 | **Fills the frame** | [MetaHuman](PEOPLE.md#metahuman). Not tested here. | The [CC0 rat](ANIMALS.md#where-to-look), rendered here. For other mammals and birds, [a bought, groomed model](ANIMALS.md#bought-models), not tested here. |
+
+The head sizes between 9% and 43% have not been rendered. At 43% the free figure looks artificial. [The agent guide](AGENT-GUIDE.md#1--work-out-the-size-in-the-picture) shows how to work out the size.
 
 The first row covers most scenes. A MetaHuman or a bought animal needs an account or a payment, and its files can never enter this repository.
 
@@ -53,23 +57,25 @@ This measures a dressed figure before you render it. It counts test rays that fi
    bpy = run.clear()  # starts MPFB and empties the scene, so do this first
    from concepts.figures.bench import person, skin
 
-   recipe = {**person.KEEPER, 'pose': 'standing02'}
+   recipe = {**person.KEEPER, 'pose': 'standing01'}
    parts = person.build(recipe)
    skin.tune(parts['body'])
    skin.wet_eyes(parts['eyes'])
-   run.locks(parts, recipe, 75000, 3.6e-5)  # strands and their radius in metres
+   strands = run.locks(parts, recipe, 75000, 3.6e-5)  # count, then radius in metres
+   strands.parent = parts['rig']  # or the hair stays behind when you move the figure
+   strands.matrix_parent_inverse = parts['rig'].matrix_world.inverted()
    bpy.ops.wm.save_as_mainfile(filepath='.work/figures/person.blend')
    ```
 
 4. For several people, build everyone before you create any material. MPFB removes unused materials whenever it dresses someone. Call `run.clear()` before you start a new scene in the same session, or [the next person can get the last one’s skin](PEOPLE.md#use-it-well).
 5. The recipe works in metres. In a scene where one unit is a millimetre, multiply every length by 1000.
-6. Render at the final size and look at the feet, neck, wrists, hairline and eyes in that order.
+6. Render at the final size and [check the picture part by part](AGENT-GUIDE.md#8--look-at-the-picture), starting with the feet.
 
 ## Results
 
 | Comparison | Held fixed | What happened | Use it for |
 | --- | --- | --- | --- |
-| [Two framings](index.html#figure) | Figure and light | The free figure is usable as a small part of a scene. A portrait shows the smooth skin, even face and stiff pose. | Choosing the model |
+| [Two framings](index.html#figure) | Figure and light | The free figure can stand in for a person when it is small, though its pose and clothes look computer made. A portrait also shows the smooth skin and even face. | Choosing the model |
 | [Clothes](index.html#garment) | Body, pose, camera and light | Rays that met skin through the skirt fell from 64 of 6,770 to 0. A second figure fell from 9 of 6,496 to 0. | Every dressed figure |
 | [Hair](index.html#hair) | Hairstyle, body and light | 75,000 strands separate at the edge and let the low sun through. Their pigment also changes the colour from brown to copper. | Hair near the camera or lit from behind |
 | [Eyes](index.html#gaze) | Iris, gaze and light | A clear film restores the small highlights that the shipped eyes lack. | Any visible face |

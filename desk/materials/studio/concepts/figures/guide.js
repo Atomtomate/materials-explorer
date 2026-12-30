@@ -2,13 +2,15 @@
 (() => {
   'use strict';
   const notes = {people:'PEOPLE.md', animals:'ANIMALS.md', finish:'FINISH.md'};
+  // Steps an agent can follow from the brief to the report.
+  const recipe = 'AGENT-GUIDE.md';
 
   const studies = {
     figure: {
       title:'Pick the body by distance', note:'people', kind:'Same figure, two framings', beside:true,
       change:'Camera distance and lens.', held:'Body, clothes, hair, pose and light.',
-      result:'The MPFB figure is usable as a small part of a scene. In a portrait, the smooth skin, even face and stiff pose read as computer made.',
-      limit:'One adult figure in one light. Nobody was asked which pictures look real, and there is no MetaHuman beside it.',
+      result:'The MPFB figure does not look convincing yet. With the head at about 9% of the picture height, it can stand in for a person, but the pose and clothes look computer made. At 43%, the smooth skin and even face do too.',
+      limit:'One adult figure in one light, and nothing between those two sizes. Nobody was asked which pictures look real, and there is no MetaHuman beside it.',
       next:'Build one MetaHuman, import it into Blender 5.2 and render it in this same light.',
       how:['Decide how tall the face will be in the final image.', 'Start with MPFB for middle ground and groups.', 'Change to a MetaHuman only when a face fills much of the frame.'],
       also:{plate:'passengers', alt:'A woman in a pinstripe skirt suit, riding boots and top hat beside a bearded man in a dark suit and bowler hat, on a station platform at dusk.',
@@ -19,7 +21,7 @@
       title:'Check clothes in the final pose', note:'people', kind:'One change',
       change:'Skin surrounded by cloth is hidden, and so is a shoe top under a trouser leg. Skin just under a hem is drawn in by 9 mm.', held:'Body, clothes, pose, camera, light and seed.',
       result:'Skin tore through this skirt in two places, at 64 of 6,770 test rays. On a second figure it was 9 of 6,496. Both fall to 0.',
-      limit:'All six figures here end at 0. The count covers the main garment only and leaves out collars, hems and most sleeves, so look at those.',
+      limit:'All eight figures here end at 0. The count covers the main garment only and leaves out collars, hems and most sleeves, so look at those.',
       next:'Extend the count to sleeves, collars and layered clothes.',
       how:['Set the garment’s viewport smoothing to its render level before checking.', 'Find covered skin in the rest pose, then apply the pose.', 'Look from the final camera. The count only covers the main garment.'],
       refs:['mpfb']
@@ -28,7 +30,7 @@
       title:'Turn a hair mesh into strands', note:'finish', kind:'One change',
       change:'The pack’s textured hair mesh becomes the guide for real strands, coloured by pigment and tucked under the hat.', held:'Hairstyle, body, clothes, camera, light and seed.',
       result:'Strands let the low sun through at the edges and separate near the face. The mesh keeps one hard outline and cuts through the hat. The colour changes too, because strands use pigment instead of the painted brown.',
-      limit:'This works on hair meshes whose strips run from root to tip: long01, bob01 and bob02, and mostly short03 and ponytail01. Keep the mesh for afro01, braid01, short01 and short04. The style short02 was not judged.',
+      limit:'A few strands still come through the crown of this hat. The method works on hair meshes whose strips run from root to tip: long01, bob01 and bob02, and mostly short03 and ponytail01. Keep the mesh for afro01, braid01, short01 and short04. The style short02 was not judged.',
       next:'Style the parts in MPFB’s hair pack. It supplied the beard and short hair of the man in the first study. Its shoulder-length style looked thinner than this one in a trial.',
       how:['Follow each strip from root to tip.', 'Move every root onto the scalp and blend the first third of the strand.', 'Add Blender’s own clump, curl and frizz nodes, then set the radius in metres.'],
       refs:['hairnodes','hairbsdf','hairpack']
@@ -122,7 +124,7 @@
     horse:{title:'Horse Rigged All Gaits, BlendSwap', url:'https://blendswap.com/blend/28627', note:'Listed as CC0, with a skeleton, four gaits and particle hair. Made for Blender 2.9. Not opened here.'}
   };
 
-  const guide = {notes, studies, sources, status, distances, rejected, references};
+  const guide = {notes, recipe, studies, sources, status, distances, rejected, references};
   if (typeof module === 'object' && module.exports) module.exports = guide;
   else globalThis.FigureGuide = guide;
 })();

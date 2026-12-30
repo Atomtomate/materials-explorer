@@ -72,12 +72,12 @@ function validate(p) {
 // and what may be shared, before listing the steps that improve it.
 function living(id) {
   if (!existsSync(join(__dirname,'figures','guide.js'))) return {};
-  const {studies, sources:bodies, status, distances, references, notes} = require('./figures/guide.js');
+  const {studies, sources:bodies, status, distances, references, notes, recipe} = require('./figures/guide.js');
   const {note,kind,change,held,result,limit,next,how,refs} = studies[id];
   const subject = {figure:'people', animal:'animals'}[id];
   const choices = bodies.filter(b => b.kind===subject).map(({distance,name,status:seen,ship,use,care,refs}) =>
     ({distance:distances[distance],name,evidence:status[seen],share:ship,use,care,links:refs.map(k=>references[k].url)}));
-  return {research:{kind,change,held,result,limit,next,steps:how,notes:'concepts/figures/'+notes[note],
+  return {research:{kind,change,held,result,limit,next,steps:how,agentGuide:'concepts/figures/'+recipe,notes:'concepts/figures/'+notes[note],
     ...(choices.length ? {choices} : {}), references:refs.map(k=>references[k])}};
 }
 

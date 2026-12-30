@@ -53,7 +53,7 @@ On an optical detail query, follow `research.field` to the principal application
 
 ## People and animals
 
-[Six comparisons](figures/index.html) show how to choose a ready-made person or animal and finish it in Blender. The [guide](figures/README.md) starts with the size of the figure in the picture, then gives the tool, its licence, the settings and what was tried.
+[Six comparisons](figures/index.html) show how to choose a ready-made person or animal and finish it in Blender. The [guide](figures/README.md) starts with the size of the figure in the picture, then gives the tool, its licence, the settings and what was tried. Agents can follow the [step-by-step guide](figures/AGENT-GUIDE.md). The people do not look convincing yet.
 
 | Visible problem | Start here |
 | --- | --- |
