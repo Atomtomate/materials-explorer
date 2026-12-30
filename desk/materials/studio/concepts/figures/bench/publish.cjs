@@ -12,9 +12,10 @@ const studio = path.resolve(__dirname, '../../..');
 const sharp = createRequire(path.join(studio, 'composer/package.json'))('sharp');
 const source = path.resolve(process.argv[2] || path.join(studio, '.work/figures/plates'));
 const output = path.resolve(__dirname, '../plates');
-// Skin is measured in the notes. Its two sides look alike, so it gets no divider.
-const names = [...new Set(['people', ...Object.values(figures).flatMap(([, , , , a, b]) => [a, b]),
-  ...Object.values(studies).flatMap(s => s.also ? [s.also.plate] : [])])];
+// Plates that the notes use although no divider on the page shows them.
+const single = ['people', 'cast-coat', 'cast-jacket', 'cast-hat', 'einar-portrait', 'einar-platform'];
+const pairs = [...Object.values(figures).map(([, , , , a, b]) => [a, b]), ['pores-map', 'pores-detail'], ['light-dusk', 'light-window']];
+const names = [...new Set([...single, ...pairs.flat(), ...Object.values(studies).flatMap(s => s.also ? [s.also.plate] : [])])];
 const SAMPLES = 64;
 
 (async () => {
@@ -25,7 +26,7 @@ const SAMPLES = 64;
     if (settings.samples !== SAMPLES) throw Error(name + ' has ' + settings.samples + ' samples. Expected ' + SAMPLES + '.');
     return [name, settings];
   });
-  for (const [, , , , a, b] of Object.values(figures)) {
+  for (const [a, b] of pairs) {
     const [left, right] = [a, b].map(name => records.find(([key]) => key === name)[1]);
     for (const key of ['size', 'seed', 'bounces', 'height', 'device', 'blender'])
       if (JSON.stringify(left[key]) !== JSON.stringify(right[key])) throw Error(a + ' and ' + b + ' differ in ' + key + '.');

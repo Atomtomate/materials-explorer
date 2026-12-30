@@ -96,7 +96,7 @@ test('downloads are pinned, open and kept out of the repository', () => {
   const pinned = JSON.parse(read('bench/sources.json'));
   assert.match(JSON.stringify(pinned), /894957c40086d0751655c05fd75554014d186503/);
   const files = [...Object.values(pinned).flat().filter(f => f?.sha256)];
-  assert.equal(files.length, 16);
+  assert.equal(files.length, 21);
   for (const {url, sha256, bytes, licence, credit} of files) {
     assert.match(licence, /^CC(?:0| BY)/);
     // CC BY asks for the maker’s name.

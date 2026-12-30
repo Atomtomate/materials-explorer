@@ -1,6 +1,7 @@
 """Install the pinned MPFB add-on, asset packs and sample animals into .work/figures.
 
 From Studio, with the renderer's Python: python -B -m concepts.figures.bench.setup
+Add the scanned people (270 MB) or the film character Einar (580 MB) with --add scans einar.
 Nothing is written outside .work. Rerun it to verify an existing copy.
 """
 import argparse
@@ -14,11 +15,13 @@ import subprocess
 import sys
 import time
 import urllib.request
+import zipfile
 
 HERE = Path(__file__).resolve().parent
 STUDIO = HERE.parents[2]
 HOME = STUDIO / '.work' / 'figures'
 SOURCES = json.loads((HERE / 'sources.json').read_text('utf-8'))
+CAST = HOME / 'cast'
 ADDON = HOME / 'user' / 'extensions' / 'user_default' / 'mpfb'
 
 
@@ -54,6 +57,26 @@ def fetch(pack, cache):
     raise SystemExit(f"{pack['file']} was not downloaded: {problem}.")
 
 
+def unpack(archive, folder):
+    """Extract a checked archive once, and refuse any path that leaves its folder."""
+    stamp = folder / '.complete'
+    if stamp.exists():
+        return
+    folder.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(archive) as z:
+        for entry in z.infolist():
+            if not (folder / entry.filename).resolve().is_relative_to(folder.resolve()):
+                raise SystemExit(f'{archive.name} holds an unsafe path: {entry.filename}')
+        z.extractall(folder)
+    stamp.touch()
+
+
+def extras(groups, cache):
+    for item in SOURCES['extras']:
+        if item['group'] in groups:
+            unpack(fetch(item, cache), CAST / Path(item['file']).stem)
+
+
 def addon():
     """Check out one commit. The published 2.0.18 cannot read the hm08 packs."""
     pin = SOURCES['mpfb']
@@ -77,7 +100,9 @@ def addon():
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument('--cache', type=Path, help='Folder with packs already downloaded')
-    cache = args.parse_args().cache or HOME / 'packs'
+    args.add_argument('--add', nargs='+', choices=['scans', 'einar'], default=[], help='Optional finished people')
+    args = args.parse_args()
+    cache = args.cache or HOME / 'packs'
     if not find_spec('bpy'):
         raise SystemExit('This Python has no bpy. From Studio, set PYTHONPATH to .work/blender and the Studio folder. '
                          'See composer/RENDERER.md.')
@@ -88,6 +113,7 @@ def main():
     animals.mkdir(parents=True, exist_ok=True)
     for a in SOURCES['animals']:
         fetch(a, animals)
+    extras({'skin', *args.add}, cache)
     from . import mpfb
     mpfb.enable()
     print(json.dumps(mpfb.install(packs), indent=1))

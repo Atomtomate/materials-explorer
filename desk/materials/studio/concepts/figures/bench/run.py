@@ -26,14 +26,19 @@ PLATES = {
     'people': ('people',),
     'passengers': ('passengers',),
     'rat': ('rat',),
+    'cast': ('coat', 'jacket', 'hat'),
+    'einar': ('portrait', 'platform'),
+    'pores': ('map', 'detail'),
+    'light': ('dusk', 'window'),
 }
 
 
 def clear():
     from . import mpfb
     bpy = mpfb.enable()
-    bpy.ops.object.select_all(action='SELECT')
-    bpy.ops.object.delete()
+    # Remove by data, not by selection: Einar keeps many objects hidden.
+    bpy.data.batch_remove(bpy.data.objects)
+    bpy.data.batch_remove(bpy.data.collections)
     # MPFB reuses a skin group that has the same name, such as Human.body. If the old group
     # stays, the next person gets the last person's skin.
     bpy.data.orphans_purge(do_recursive=True)
@@ -213,7 +218,81 @@ def rat(plate, variant, quick):
     return dict(length=round(float(np.ptp(at[:, 1])), 3))
 
 
-SCENES = dict(figure=keeper, hair=keeper, eyes=keeper, skin=keeper, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers,
+def cast(plate, variant, quick):
+    """Real people from photographs, exactly as scanned."""
+    from . import cast as people, person, stage
+    name = dict(coat='HSR0081-Body-004-LOD1', jacket='HSR0040-Body-004-LOD1', hat='HSR0161-Body-002-LOD0')[variant]
+    body = people.scan(name)
+    at = person.points(body)
+    top = float(at[:, 2].max())
+    head = at[at[:, 2] > top - .24]
+    face = (float(head[:, 0].mean()), float(head[:, 1].min()), top - .17)
+    stage.window(face, full=variant != 'hat')
+    if variant != 'hat':
+        # The scans keep scraps of the studio floor round the shoes. A floor 1 cm higher hides them.
+        body.location.z -= .01
+        stage.camera((-.9, -4.8, 1.25), (0, 0, top * .5), 75, 5.6, focus=face)
+    else:
+        stage.camera((face[0] - .25, face[1] - 1.35, face[2] + .02), (face[0], face[1], face[2] - .04), 90, 5.6, focus=face)
+    return dict(height=round(top, 3), without_colour=body['faces_without_colour'], credit=people.SCAN_CREDIT)
+
+
+def film(plate, variant, quick):
+    """Einar, alone under a portrait light or on the platform in his whole outfit."""
+    from . import cast as people, stage
+    people.einar()
+    if variant == 'portrait':
+        stage.window((0, -.12, 1.66))
+        stage.camera((-.42, -1.5, 1.68), (.02, -.08, 1.64), 95, 5.6, focus=(-.03, -.13, 1.66))
+    else:
+        stage.platform()
+        stage.light()
+        stage.camera((-1.2, -4.4, 1.3), (.1, 0, .92), 62, 4, focus=(0, -.13, 1.66))
+    return dict(credit=people.EINAR_CREDIT)
+
+
+def pores(plate, variant, quick):
+    """The 2K skin map alone, then with the second layer that is laid out in millimetres."""
+    from . import face, person, skin, stage
+    parts = person.build({**person.KEEPER, 'pose': 'standing02'})
+    skin.tune(parts['body'])
+    skin.wet_eyes(parts['eyes'])
+    if variant == 'detail':
+        face.iris(parts['eyes'])
+        face.detail(parts['body'], parts['eyes'])
+        face.down(parts['body'], parts['eyes'], 40000 if quick else 170000)
+    for item in parts['clothes']:
+        item.hide_render = bool(person.points(item)[:, 2].min() > person.height(parts) - .3)
+    parts['hair'].hide_render = True
+    e = person.points(parts['eyes'])
+    x, y, z = float(e[:, 0].mean()), float(e[:, 1].min()), float(e[:, 2].mean())
+    stage.window((x, y, z))
+    stage.camera((x - .22, y - 1.05, z), (x - .016, y, z - .022), 330, 16, focus=(x - .03, y, z))
+    return dict(height=round(person.height(parts), 3))
+
+
+def lamps(plate, variant, quick):
+    """One portrait under the platform's lamps, then under one large light from the side."""
+    from . import face, person, skin, stage
+    parts = person.build({**person.KEEPER, 'pose': 'standing02'})
+    skin.tune(parts['body'])
+    skin.wet_eyes(parts['eyes'])
+    face.iris(parts['eyes'])
+    face.detail(parts['body'], parts['eyes'])
+    count = 12000 if quick else 75000
+    locks(parts, person.KEEPER, count, 1.1e-4 if quick else 3.6e-5)
+    e = person.points(parts['eyes'])
+    x, y, z = float(e[:, 0].mean()), float(e[:, 1].min()), float(e[:, 2].mean())
+    if variant == 'dusk':
+        stage.room()
+        stage.light()
+    else:
+        stage.window((x, y, z))
+    stage.camera((x - .3, y - 1.4, z + .01), (x, y, z - .05), 95, 5.6, focus=(x - .03, y, z))
+    return dict(height=round(person.height(parts), 3), strands=count)
+
+
+SCENES = dict(cast=cast, einar=film, pores=pores, light=lamps, figure=keeper, hair=keeper, eyes=keeper, skin=keeper, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers,
               rat=rat)
 
 
@@ -248,6 +327,9 @@ def main():
             scene = stage.exposure(*size, 16 if args.quick else 64, bounces=24 if plate in ('fur', 'people', 'rat') else 16)
             device = cycles_device.configure(scene)
             built = time.time() - started
+            # Height of the picture in metres at the focus distance. A head is about .23 m high.
+            lens = scene.camera.data
+            facts['view_height_m'] = round(lens.sensor_width * lens.dof.focus_distance / lens.lens * size[1] / max(size), 3)
             name = f'{plate}-{variant}' if variant != plate else plate
             scene.render.image_settings.file_format = 'PNG'
             scene.render.filepath = str(OUT / (name + '.png'))

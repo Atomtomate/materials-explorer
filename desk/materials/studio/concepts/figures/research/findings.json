@@ -1,0 +1,204 @@
+{
+ "format": 1,
+ "statuses": {
+  "tested": "Rendered or measured in this project",
+  "read": "Read at the source, not rendered in the bench",
+  "rejected": "Did not hold up"
+ },
+ "findings": [
+  {
+   "id": "scan-people",
+   "round": 1,
+   "status": "tested",
+   "topic": "people",
+   "finding": "Scanned clothed people look like photographs at full figure and in portraits.",
+   "values": {
+    "import": "up_axis='Z', forward_axis='NEGATIVE_Y'",
+    "roughness": 0.75,
+    "LOD1": "100,000 faces, 8K colour, for a full figure",
+    "LOD0": "1,000,000 faces, 16K colour, for a portrait"
+   },
+   "limits": "Fixed pose, modern clothes, ages 21 to 64, painted eyes, torn long hair, colour map only.",
+   "source": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+   "licence": "CC BY 4.0",
+   "credit": "HSRD-100 by Digital Reality Lab",
+   "bench": "cast.scan"
+  },
+  {
+   "id": "scan-missing-colour",
+   "round": 1,
+   "status": "tested",
+   "topic": "people",
+   "finding": "Some scan files assign faces to a second colour picture that the archive lacks.",
+   "values": {
+    "HSR0161-Body-002 LOD0": "56,743 of 1,000,003 faces",
+    "HSR0161-Body-002 LOD1": "5,882 of 100,008",
+    "HSR0161-Body-015 LOD0": "35,521 of 1,000,004",
+    "HSR0161-Body-015 LOD1": "4,960 of 100,002",
+    "none missing": [
+     "HSR0081-Body-004 LOD0 and LOD1",
+     "HSR0040-Body-004 LOD1",
+     "HSR0112-Body-018 LOD0"
+    ]
+   },
+   "limits": "A count at the smallest size (LOD2) named 21 affected poses and missed HSR0161-Body-002. Count the file you use.",
+   "source": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+   "bench": "cast.scan"
+  },
+  {
+   "id": "einar",
+   "round": 1,
+   "status": "tested",
+   "topic": "people",
+   "finding": "Blender Studio's Einar opens in Blender 5.2.6 with scripts off and holds up in a portrait.",
+   "values": {
+    "skin saturation": 0.75,
+    "Subsurface Scale": 0.001,
+    "Subsurface Radius": [
+     3.67,
+     1.37,
+     0.68
+    ],
+    "IOR": 1.4,
+    "arms": "Properties: ik_left_upperarm and ik_right_upperarm = 0, then turn the FK bones"
+   },
+   "limits": "One old man with a mechanical arm. Made for Blender 3.5.",
+   "source": "https://studio.blender.org/characters/einar/v1/",
+   "licence": "CC BY 4.0",
+   "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+   "bench": "cast.einar"
+  },
+  {
+   "id": "skin-stamps",
+   "round": 1,
+   "status": "tested",
+   "topic": "skin",
+   "finding": "Real pore and wrinkle stamps turn the airbrushed surface into skin in a close view.",
+   "values": {
+    "tile": "2048 px covers 48 mm",
+    "depth_m": 9e-05,
+    "mix": "pores-big by zone + 0.45 pores-small + 0.5 wrinkles-small at 0.62 tile size"
+   },
+   "limits": "Hardly visible when a pixel covers more than about 0.25 mm.",
+   "source": "https://studio.blender.org/training/realistic-human-research/reprojection-sculpt-layers/",
+   "licence": "CC0-1.0 on the page. The PDF in the archive holds the Public Domain Mark 1.0.",
+   "bench": "face.detail"
+  },
+  {
+   "id": "iris-size",
+   "round": 1,
+   "status": "tested",
+   "topic": "eyes",
+   "finding": "The visible iris is 11.74 mm wide (SD 0.42). MPFB paints about 13.5 mm.",
+   "values": {
+    "scale": 0.84,
+    "brightness": 0.62,
+    "saturation": 0.62
+   },
+   "source": "https://doi.org/10.1371/journal.pone.0207710",
+   "bench": "face.iris"
+  },
+  {
+   "id": "window-light",
+   "round": 1,
+   "status": "tested",
+   "topic": "light",
+   "finding": "One large key light to the side gives the face shape. The first rig was nearly flat.",
+   "values": {
+    "key": "0.9 m wide, 1.6 m away, 40 degrees to the side of the face, 40 W",
+    "world": 0.12,
+    "cheek ratio before": "1.5 : 1",
+    "target": "2 : 1 to 3 : 1"
+   },
+   "limits": "The gain is small on the MPFB figure at portrait size. Better light does not hide its hair, cloth and averaged face. Compare plates light-dusk and light-window.",
+   "source": "own test",
+   "bench": "stage.window"
+  },
+  {
+   "id": "skin-depth",
+   "round": 1,
+   "status": "read",
+   "topic": "skin",
+   "finding": "OpenPBR lists longer light paths for light skin (4.82, 1.69, 1.09) than for dark skin (3.67, 1.37, 0.68).",
+   "limits": "Read as millimetres. The files give no unit. A longer path makes skin softer, so this is a correct default and no cure for wax.",
+   "source": "https://github.com/AcademySoftwareFoundation/OpenPBR",
+   "licence": "Apache-2.0",
+   "bench": "face.LIGHT_PATH_MM"
+  },
+  {
+   "id": "down",
+   "round": 1,
+   "status": "tested",
+   "topic": "skin",
+   "finding": "Peach fuzz of 0.6 to 1.8 mm softens the edge of the face against a rim light.",
+   "limits": "Not visible in a front-lit portrait.",
+   "source": "https://github.com/MikkoNurminenn/eye-face-asset",
+   "licence": "Idea only. Own code.",
+   "bench": "face.down"
+  },
+  {
+   "id": "gnm",
+   "round": 1,
+   "status": "read",
+   "topic": "face",
+   "finding": "Google GNM gives head shapes learned from scans. Clay renders look like different people.",
+   "limits": "No skin or hair. Moving a shape onto MPFB is being tested.",
+   "source": "https://huggingface.co/google/gnm-v4",
+   "licence": "Apache-2.0"
+  },
+  {
+   "id": "eye-cc0",
+   "round": 1,
+   "status": "read",
+   "topic": "eyes",
+   "finding": "A CC0 procedural eye with a real cornea removes the painted look.",
+   "limits": "Tested by a researcher on a copy of our figure. Not in the bench.",
+   "source": "https://github.com/StoryUniverseStudio/human-eye",
+   "licence": "CC0-1.0"
+  },
+  {
+   "id": "stance",
+   "round": 1,
+   "status": "read",
+   "topic": "pose",
+   "finding": "The CC0 clip idle-listening from Mesh2Motion gives weight on one leg by copying bone rotations by name.",
+   "limits": "Only 2 of 32 measured clips tilt the hips clearly. Fingers have to be replaced.",
+   "source": "https://github.com/Mesh2Motion/mesh2motion-app",
+   "licence": "CC0-1.0 animations, MIT code"
+  },
+  {
+   "id": "random-sliders",
+   "round": 1,
+   "status": "rejected",
+   "topic": "face",
+   "finding": "Random MakeHuman face sliders do not make an individual. They look distorted, because real features vary together.",
+   "source": "own test"
+  },
+  {
+   "id": "narrow-lids",
+   "round": 1,
+   "status": "rejected",
+   "topic": "eyes",
+   "finding": "Making the eyes smaller with eye-scale-decr goes the wrong way. The opening is already narrow beside published sizes.",
+   "source": "https://doi.org/10.1007/s10792-023-02669-3"
+  },
+  {
+   "id": "zozo-cloth",
+   "round": 1,
+   "status": "rejected",
+   "topic": "cloth",
+   "finding": "The ZOZO contact solver is not a plan for clothes here. Its makers call it not production ready and the processor mode slow.",
+   "source": "https://github.com/st-tech/ppf-contact-solver",
+   "licence": "Apache-2.0"
+  },
+  {
+   "id": "non-commercial-heads",
+   "round": 1,
+   "status": "rejected",
+   "topic": "people",
+   "finding": "Digital Emily 2, the free Ten24 and 3D Scan Store heads and the Hair20K set are reported as non-commercial or research only.",
+   "limits": "Seen in search extracts. The pages were not opened.",
+   "source": "search extracts"
+  }
+ ]
+}

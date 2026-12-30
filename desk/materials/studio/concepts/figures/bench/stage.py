@@ -137,6 +137,32 @@ def daylight():
     bpy.context.scene.world = world
 
 
+def room():
+    """A plaster wall and a dark floor, so that only the lamps shape the figure."""
+    box('Wall', (12, .1, 6), (0, 2.8, 2), material('Plaster', (.23, .2, .17), .9, bump=.001, scale=3))
+    box('Floor', (12, 12, .1), (0, 0, -.05), material('Floor', (.12, .1, .09), .7, bump=.0006, scale=12))
+
+
+def window(face, full=False):
+    """A plain room lit from one side: a large key, a weak fill, a small rim and a dim world.
+
+    `face` is the point between the eyes. The key stands 40 degrees to one side of it.
+    """
+    x, y, z = face
+    room()
+    if full:
+        area('Window', (x - 1.9, y - 1.8, z + .8), (0, 0, z - .35), 1.6, 130, (1, .96, .9))
+    else:
+        area('Window', (x - .95, y - 1.15, z + .55), face, .9, 40, (1, .95, .88))
+    area('Fill', (x + 1.6, y - 1.7, z), face, 1.6, 9, (.74, .85, 1))
+    area('Rim', (x + 1.1, y + 1.4, z + .65), face, .5, 32, (1, .86, .7))
+    world = bpy.data.worlds.new('Room')
+    world.use_nodes = True
+    world.node_tree.nodes['Background'].inputs[0].default_value = (.5, .56, .66, 1)
+    world.node_tree.nodes['Background'].inputs[1].default_value = .12
+    bpy.context.scene.world = world
+
+
 def camera(at, to, lens, aperture=4, focus=None):
     data = bpy.data.cameras.new('Camera')
     obj = bpy.data.objects.new('Camera', data)

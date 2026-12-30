@@ -80,7 +80,7 @@
       "bytes": 18251712,
       "sha256": "e47ade8e58e31c12c1331fe96801059cb1bf0178f064b9bd4a63f343bcecbe72",
       "licence": "CC0-1.0",
-      "credit": "Tomáš Klecer",
+      "credit": "Tom\u00e1\u0161 Klecer",
       "contents": "Ready-made strand hair, beards, brows and body fur"
     }
   ],
@@ -147,6 +147,62 @@
       "licence": "CC0-1.0",
       "credit": "Sean Buckley, Poly Haven",
       "contents": "Light depth in the skin"
+    }
+  ],
+  "extras": [
+    {
+      "group": "skin",
+      "file": "skin_stamps.zip",
+      "url": "https://studio.blender.org/download-source/files/4e/4e17963458fa53d6e05f18302715bf81/4e17963458fa53d6e05f18302715bf81.zip",
+      "bytes": 10801090,
+      "sha256": "aaea4b75868e6f2d8fd32cc581bedeb9d6663b9ed261549d9f550d4c8f707a8b",
+      "licence": "CC0-1.0 on the page; the PDF inside carries the Public Domain Mark 1.0",
+      "page": "https://studio.blender.org/training/realistic-human-research/reprojection-sculpt-layers/",
+      "contents": "Height stamps for pores, fine wrinkles, neck and lip lines"
+    },
+    {
+      "group": "scans",
+      "file": "HSR0081-Body-004-LOD1.zip",
+      "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/30afa4d7d40a2096bd9394c1d62a27002928a381/data/HSR0081/HSR0081-Body-004/scans/HSR0081-Body-004-Scan-LOD1.zip",
+      "bytes": 80237612,
+      "sha256": "27126fcfb053222b1600e89561de3ed9264b99795710ff617d0d659cc0180eb9",
+      "licence": "CC BY 4.0",
+      "credit": "HSRD-100 by Digital Reality Lab",
+      "page": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+      "contents": "Person walking in a beige coat and a bucket hat"
+    },
+    {
+      "group": "scans",
+      "file": "HSR0040-Body-004-LOD1.zip",
+      "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/30afa4d7d40a2096bd9394c1d62a27002928a381/data/HSR0040/HSR0040-Body-004/scans/HSR0040-Body-004-Scan-LOD1.zip",
+      "bytes": 80977868,
+      "sha256": "66397e71c5e74b161b426b1460ad0e60133bfec8eee1e3060f49860f6c26be91",
+      "licence": "CC BY 4.0",
+      "credit": "HSRD-100 by Digital Reality Lab",
+      "page": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+      "contents": "Person in an olive jacket with folded arms"
+    },
+    {
+      "group": "scans",
+      "file": "HSR0161-Body-002-LOD0.zip",
+      "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/30afa4d7d40a2096bd9394c1d62a27002928a381/data/HSR0161/HSR0161-Body-002/scans/HSR0161-Body-002-Scan-LOD0.zip",
+      "bytes": 171408084,
+      "sha256": "48ed3ccaf71bef8c77dddd31bc610c2b00448f0e4a5fb680b96f3de81ff795a3",
+      "licence": "CC BY 4.0",
+      "credit": "HSRD-100 by Digital Reality Lab",
+      "page": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100",
+      "contents": "Person in a dark hooded top and a hat with folded arms"
+    },
+    {
+      "group": "einar",
+      "file": "einar.zip",
+      "url": "https://studio.blender.org/download-source/files/41/419e83fb75f30b989adf7920dec7a21c/419e83fb75f30b989adf7920dec7a21c.zip",
+      "bytes": 579834421,
+      "sha256": "3cbb5a1dd9ffd3ca39edab420a83ea7f7db337b435a78ef27a0c87ff3e6977f7",
+      "licence": "CC BY 4.0",
+      "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+      "page": "https://studio.blender.org/characters/einar/v1/",
+      "contents": "Rigged man with hair, layered clothes, a satchel and a mechanical arm"
     }
   ]
 }
