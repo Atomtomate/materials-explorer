@@ -36,6 +36,8 @@ PLATES = {
     'rat': ('rat',),
     'cast': ('coat', 'jacket', 'hat'),
     'einar': ('portrait', 'platform', '15', '25', '35'),
+    # Compare with einar-portrait: another base in the same light, seen by the same camera.
+    'base': ('standin',),
 }
 # These need an optional download, so ask for them by name.
 OPTIONAL = ('cast', 'einar')
@@ -280,6 +282,18 @@ def cast(plate, variant, quick):
     return dict(height=round(top, 3), without_colour=body['faces_without_colour'], credit=people.SCAN_CREDIT)
 
 
+def standin(plate, variant, quick):
+    """An old man from the MakeHuman base, finished with every step here, in Einar's portrait light and camera."""
+    from . import person, stage
+    recipe = person.CAST['captain']
+    parts = person.build(recipe)
+    person.finish(parts, recipe, .15 if quick else 1.)
+    x, y, z = eye_level(parts)
+    stage.window((x, y, z))
+    stage.camera((x - .62, y - 1.28, z - .02), (x - .02, y + .04, z - .04), 95, 8, focus=(x - .05, y - .01, z))
+    return dict(own_height=round(person.height(parts), 3), strands=parts['strands'], **parts['head'])  # Einar's differs
+
+
 def film(plate, variant, quick):
     """Einar, alone under a portrait light or on the platform in his whole outfit."""
     from . import cast as people, stage
@@ -301,7 +315,7 @@ def film(plate, variant, quick):
     return dict(credit=people.EINAR_CREDIT)
 
 
-SCENES = dict(cast=cast, einar=film, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers, rat=rat,
+SCENES = dict(cast=cast, einar=film, base=standin, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers, rat=rat,
               **dict.fromkeys(('head', 'hair', 'eyes', 'pores', 'light', 'stance', 'dress', 'figure', 'size'), keeper))
 
 

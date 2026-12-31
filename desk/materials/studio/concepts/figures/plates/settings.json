@@ -26,6 +26,21 @@
   "bytes": 40128,
   "sha256": "d1f29767503d0a57c18d1dd97f41c655927358260a600ffc7e1958975e11d678"
  },
+ "einar-platform": {
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "view_height_m": 2.584,
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 42538,
+  "sha256": "e3c90a28a73232918ae55c3548beae14cc8387b583b52eb519a8459e9b22a127"
+ },
  "hair-strands": {
   "height": 1.661,
   "hidden": 6677,
@@ -298,6 +313,39 @@
   "blender": "5.2.6 LTS",
   "bytes": 34896,
   "sha256": "3887cba38dbfd71a30c979742bb8f6559d1de643c662b819999deba529e19962"
+ },
+ "base-standin": {
+  "own_height": 1.772,
+  "strands": 143120,
+  "uneven_mm": 0.78,
+  "eye_scale": 0.9177,
+  "view_height_m": 0.528,
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 26756,
+  "sha256": "cba5e42f831edae3123def6b5305d329372aba7f9e7b71029fcdf963c9f9bf6e"
+ },
+ "einar-portrait": {
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "view_height_m": 0.528,
+  "size": [
+   720,
+   900
+  ],
+  "samples": 64,
+  "seed": 173,
+  "bounces": 16,
+  "device": "CPU",
+  "blender": "5.2.6 LTS",
+  "bytes": 59276,
+  "sha256": "203a8d850e63d0003c7a68595e1acfa2ccf84a4b0b13a683c93211dd4c9a2815"
  },
  "passengers": {
   "heights": [

@@ -375,7 +375,11 @@
    "topic": "people",
    "finding": "MPFB with every finishing step is not a realistic person at full figure or in a portrait. The owner's verdict on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses, no skin folds.",
    "limits": "Stand-ins and small background figures only.",
-   "source": "own test, judged by the project owner"
+   "source": "own test, judged by the project owner",
+   "plates": [
+    "base-standin",
+    "einar-portrait"
+   ]
   }
  ]
 }

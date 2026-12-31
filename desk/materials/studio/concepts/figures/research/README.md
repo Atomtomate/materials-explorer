@@ -8,6 +8,12 @@ This record keeps every finding that changed the figures, and the ones that did 
 
 **The people built here are not realistic enough.** The project owner judged them on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses and no skin folds. Beside Einar, in the same renderer and light, that is plain to see.
 
+| MakeHuman base with every finishing step | Einar |
+| --- | --- |
+| ![An old man with grey hair in a green jacket. His skin is even and his cloth is smooth.](../plates/base-standin.webp) | ![An old man in a knitted cap and leather coat. His face has deep furrows, eye bags and blotched skin.](../plates/einar-portrait.webp) |
+
+The light, the camera, the seed and the renderer are the same. Einar Rig (CC-BY) Blender Foundation, studio.blender.org.
+
 1. **The base decides.** MakeHuman's body and its 2048 pixel skin hold no folds, no blotches and no worn cloth. Two rounds of finishing made the figures better, and none of it could add what the base lacks. Use them only as stand-ins or small in the background.
 2. **For one old man, use Einar.** Blender Studio made him for film. His furrows, knitted wool and scuffed leather are in the file. He is CC BY 4.0.
 3. **For everyone else, the next base to test is MetaHuman.** It is built from scan data, and the sources we read single it out for skin and wrinkles. It needs Unreal Engine and a graphics card, so it could not run in this environment. [What is known about it](../PEOPLE.md#metahuman).
