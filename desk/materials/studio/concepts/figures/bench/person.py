@@ -147,7 +147,8 @@ def build(recipe, pose=True, tidy=True):
     parts['hidden'] = 0
     if tidy:
         clothes = parts['clothes']
-        parts['hidden'] = cover(body, clothes)
+        # A full skirt stands further off the leg than a trouser does. This does not catch every leg in a wide stride.
+        parts['hidden'] = cover(body, clothes, .35 if recipe.get('wardrobe') else .09)
         # The packs' shoes include a sock that can push through a trouser leg.
         for shoe in [c for c in clothes if points(c)[:, 2].max() < .5]:
             cover(shoe, [c for c in clothes if c is not shoe])
