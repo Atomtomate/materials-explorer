@@ -16,20 +16,26 @@ from .setup import HOME, SOURCES
 
 OUT = HOME / 'plates'
 PLATES = {
-    'hair': ('shell', 'strands'),
+    # One woman throughout. hair-strands is the finished portrait and figure is the finished full figure.
+    # Every other picture here takes one thing away from one of those two.
+    'hair': ('strands', 'shell'),
+    'head': ('averaged',),
+    'light': ('dusk',),
     'eyes': ('shipped', 'film'),
-    'skin': ('stock', 'measured'),
+    'pores': ('map', 'detail'),
+    'figure': ('figure',),
+    'stance': ('pack',),
+    'dress': ('pack',),
+    # Everyone else.
+    'passengers': ('passengers',),
+    'people': ('people',),
+    'size': ('15', '25', '35'),
     'pose': ('dressed', 'checked'),
     'fur': ('bare', 'coat'),
     'scan': ('imported', 'wet'),
-    'figure': ('figure',),
-    'people': ('people',),
-    'passengers': ('passengers',),
     'rat': ('rat',),
     'cast': ('coat', 'jacket', 'hat'),
-    'einar': ('portrait', 'platform'),
-    'pores': ('map', 'detail'),
-    'light': ('dusk', 'window'),
+    'einar': ('portrait', 'platform', '15', '25', '35'),
 }
 # These need an optional download, so ask for them by name.
 OPTIONAL = ('cast', 'einar')
@@ -69,30 +75,60 @@ def locks(parts, recipe, count, radius, curl=True):
     return groom.follow(hair, parts['rig'])
 
 
+def framed(eye, share, distance=3.6):
+    """Frame a standing figure so that the head fills this share of the picture height, with the eyes at 30 per cent."""
+    from . import stage
+    x, y, z = eye
+    view = .23 / share
+    stage.camera((x - .27 * distance, y - .96 * distance, z - .1), (x, y, z - .2 * view), 36 * distance / view, 5.6, focus=eye)
+
+
+def eye_level(parts):
+    from . import person
+    e = person.points(parts['eyes'])
+    return float(e[:, 0].mean()), float(e[:, 1].min()), float(e[:, 2].mean())
+
+
 def keeper(plate, variant, quick):
-    from . import person, skin, stage
-    parts = person.build(person.KEEPER)
-    if variant != 'stock':
-        skin.tune(parts['body'])
-    if variant != 'shipped':
-        skin.wet_eyes(parts['eyes'])
-    facts = dict(height=round(person.height(parts), 3), hidden=parts['hidden'], skin=skin.describe(parts['body']))
-    if variant != 'shell':
-        count = 12000 if quick else 75000
-        # .036 mm is a real strand. The quick view has fewer, so they are thicker.
-        locks(parts, person.KEEPER, count, 1.1e-4 if quick else 3.6e-5)
-        facts['strands'] = count
-    stage.platform()
-    stage.light()
-    top = person.height(parts)
-    if plate == 'figure':
-        stage.camera((-1, -3.6, 1.2), (0, 0, .88), 52)
-    elif plate == 'eyes':
-        stage.camera((-.2, -.7, top - .1), (0, -.09, top - .118), 135, 5.6, focus=(-.02, -.13, top - .115))
-    elif plate == 'skin':
-        stage.camera((-.3, -.95, top - .13), (.005, -.05, top - .145), 105, 4, focus=(-.02, -.12, top - .13))
+    """One woman, seven comparisons. The recipe loses one thing at a time."""
+    from . import person, stage
+    recipe, skip = dict(person.CAST['keeper']), ()
+    if variant == 'averaged':
+        recipe.pop('head')
+    if variant == 'shell':
+        recipe.update(style=None, hair='long01')
+    if plate == 'stance':
+        recipe.update(stance=None, pose='standing01')
+    if plate == 'dress':
+        recipe.update(wardrobe=[], clothes=['female_elegantsuit01', 'male_boots'])
+    if variant == 'shipped':
+        skip = ('eyes',)
+    if variant == 'map':
+        skip = ('pores',)
+    parts = person.build(recipe)
+    whole = plate in ('figure', 'stance', 'dress', 'size')
+    person.finish(parts, recipe, .15 if quick else .4 if whole else 1., skip)
+    facts = dict(height=round(person.height(parts), 3), strands=parts.get('strands', 0), credits=parts.get('credits', []), **parts.get('head', {}))
+    x, y, z = eye_level(parts)
+    if whole:
+        stage.platform()
+        stage.light()
+        if plate == 'size':
+            framed((x, y, z), int(variant) / 100)
+        else:
+            stage.camera((-.9, -3.6, 1.3), (0, 0, .87), 58, focus=(x, y, z))
+        return facts
+    if variant == 'dusk':
+        stage.room()
+        stage.light()
     else:
-        stage.camera((-.34, -1.25, top - .12), (0, -.02, top - .13), 85, 2.8, focus=(0, -.1, top - .12))
+        stage.window((x, y, z))
+    if plate == 'eyes':
+        stage.camera((x - .2, y - .75, z + .01), (x, y, z - .004), 175, 11, focus=(x - .03, y, z))
+    elif plate == 'pores':
+        stage.camera((x - .22, y - 1.05, z), (x - .016, y, z - .022), 330, 16, focus=(x - .03, y, z))
+    else:
+        stage.camera((x - .3, y - 1.4, z + .01), (x, y, z - .035), 105, 5.6, focus=(x - .03, y, z))
     return facts
 
 
@@ -166,43 +202,39 @@ def fish(plate, variant, quick):
 
 
 def people(plate, variant, quick):
-    from . import person, skin, stage
+    """Five more adults in everyday clothes from the packs."""
+    from . import person, stage
     import bpy
-    everyone = [person.build(r) for r in person.PEOPLE]
+    recipes = [person.CAST[name] for name in ('smith', 'elder', 'clerk', 'student', 'captain')]
+    everyone = [person.build(r) for r in recipes]
     for i, parts in enumerate(everyone):
-        parts['rig'].location.x += (i - 2) * .82
-        parts['rig'].location.y += .25 * (i % 2)
+        parts['rig'].location.x += (i - 2) * .74
+        parts['rig'].location.y += .28 * (i % 2)
     bpy.context.view_layer.update()
-    for recipe, parts in zip(person.PEOPLE, everyone):
-        skin.tune(parts['body'])
-        skin.wet_eyes(parts['eyes'])
-        if 'melanin' in recipe:
-            locks(parts, recipe, 8000 if quick else 30000, 1.2e-4 if quick else 6e-5, curl=False)
+    for recipe, parts in zip(recipes, everyone):
+        person.finish(parts, recipe, .06 if quick else .25)
     stage.daylight()
-    stage.camera((-.5, -7.2, 1.35), (0, 0, .9), 58, 8)
+    stage.camera((-.5, -7.2, 1.35), (0, 0, .9), 62, 8)
     return dict(heights=[round(person.height(p), 2) for p in everyone], hidden=[p['hidden'] for p in everyone])
 
 
 def passengers(plate, variant, quick):
-    """Older formal dress from the MPFB packs, one hairstyle made from strips and one from the hair pack."""
-    from . import groom, person, skin, stage
+    """Two travellers in period dress, turned towards each other."""
+    from . import person, stage
     import bpy
-    everyone = [person.build(r) for r in person.PASSENGERS]
-    for x, parts in zip((-.42, .42), everyone):
+    recipes = [person.CAST['traveller'], person.CAST['gentleman']]
+    everyone = [person.build(r) for r in recipes]
+    for x, turn, parts in zip((-.36, .4), (.35, -.45), everyone):
         parts['rig'].location.x += x
+        parts['rig'].rotation_euler.z += turn
     bpy.context.view_layer.update()
-    for parts in everyone:
-        skin.tune(parts['body'])
-        skin.wet_eyes(parts['eyes'])
-    locks(everyone[0], person.PASSENGERS[0], 12000 if quick else 60000, 1.1e-4 if quick else 4.5e-5)
-    recipe = person.PASSENGERS[1]
-    dye = groom.hair_material('Beard', recipe['melanin'], recipe['redness'])
-    for style in recipe['ready']:
-        groom.ready(everyone[1]['body'], style, dye)
+    for recipe, parts in zip(recipes, everyone):
+        person.finish(parts, recipe, .1 if quick else .4)
     stage.platform()
     stage.light()
-    stage.camera((-1.1, -4.3, 1.25), (0, 0, .93), 58)
-    return dict(heights=[round(person.height(p), 2) for p in everyone], hidden=[p['hidden'] for p in everyone])
+    stage.camera((-1.1, -4.3, 1.25), (0, 0, .95), 60)
+    return dict(heights=[round(person.height(p), 2) for p in everyone], hidden=[p['hidden'] for p in everyone],
+                credits=[c for p in everyone for c in p.get('credits', [])])
 
 
 def rat(plate, variant, quick):
@@ -245,60 +277,26 @@ def cast(plate, variant, quick):
 def film(plate, variant, quick):
     """Einar, alone under a portrait light or on the platform in his whole outfit."""
     from . import cast as people, stage
-    people.einar()
-    if variant == 'portrait':
+    portrait = variant == 'portrait'
+    rig = people.einar(look=(-.7, -2.6, 1.95) if portrait else (-1.2, -4.4, 1.3))
+    if portrait:
+        # Chin up a little, so that the window reaches his eyes under the brow.
+        people.turn(rig, 'FK-Head', 'X', -7)
+        people.gaze(rig, (-.7, -2.6, 1.75))
         stage.window((0, -.12, 1.66))
-        stage.camera((-.42, -1.5, 1.68), (.02, -.08, 1.64), 95, 5.6, focus=(-.03, -.13, 1.66))
+        stage.camera((-.62, -1.4, 1.64), (-.02, -.08, 1.62), 95, 8, focus=(-.05, -.13, 1.66))
     else:
         stage.platform()
         stage.light()
-        stage.camera((-1.2, -4.4, 1.3), (.1, 0, .92), 62, 4, focus=(0, -.13, 1.66))
+        if variant == 'platform':
+            stage.camera((-1.2, -4.4, 1.3), (.1, 0, .92), 62, 4, focus=(0, -.13, 1.66))
+        else:
+            framed((-.05, -.13, 1.66), int(variant) / 100)
     return dict(credit=people.EINAR_CREDIT)
 
 
-def pores(plate, variant, quick):
-    """The 2K skin map alone, then with the second layer that is laid out in millimetres."""
-    from . import face, person, skin, stage
-    parts = person.build({**person.KEEPER, 'pose': 'standing02'})
-    skin.tune(parts['body'])
-    skin.wet_eyes(parts['eyes'])
-    if variant == 'detail':
-        face.iris(parts['eyes'])
-        face.detail(parts['body'], parts['eyes'])
-        face.down(parts['body'], parts['eyes'], 40000 if quick else 170000)
-    for item in parts['clothes']:
-        item.hide_render = bool(person.points(item)[:, 2].min() > person.height(parts) - .3)
-    parts['hair'].hide_render = True
-    e = person.points(parts['eyes'])
-    x, y, z = float(e[:, 0].mean()), float(e[:, 1].min()), float(e[:, 2].mean())
-    stage.window((x, y, z))
-    stage.camera((x - .22, y - 1.05, z), (x - .016, y, z - .022), 330, 16, focus=(x - .03, y, z))
-    return dict(height=round(person.height(parts), 3))
-
-
-def lamps(plate, variant, quick):
-    """One portrait under the platform's lamps, then under one large light from the side."""
-    from . import face, person, skin, stage
-    parts = person.build({**person.KEEPER, 'pose': 'standing02'})
-    skin.tune(parts['body'])
-    skin.wet_eyes(parts['eyes'])
-    face.iris(parts['eyes'])
-    face.detail(parts['body'], parts['eyes'])
-    count = 12000 if quick else 75000
-    locks(parts, person.KEEPER, count, 1.1e-4 if quick else 3.6e-5)
-    e = person.points(parts['eyes'])
-    x, y, z = float(e[:, 0].mean()), float(e[:, 1].min()), float(e[:, 2].mean())
-    if variant == 'dusk':
-        stage.room()
-        stage.light()
-    else:
-        stage.window((x, y, z))
-    stage.camera((x - .3, y - 1.4, z + .01), (x, y, z - .05), 95, 5.6, focus=(x - .03, y, z))
-    return dict(height=round(person.height(parts), 3), strands=count)
-
-
-SCENES = dict(cast=cast, einar=film, pores=pores, light=lamps, figure=keeper, hair=keeper, eyes=keeper, skin=keeper, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers,
-              rat=rat)
+SCENES = dict(cast=cast, einar=film, pose=fitting, fur=fox, scan=fish, people=people, passengers=passengers, rat=rat,
+              **dict.fromkeys(('head', 'hair', 'eyes', 'pores', 'light', 'stance', 'dress', 'figure', 'size'), keeper))
 
 
 def sample(name):

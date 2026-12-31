@@ -96,15 +96,17 @@ test('downloads are pinned, open and kept out of the repository', () => {
   const pinned = JSON.parse(read('bench/sources.json'));
   assert.match(JSON.stringify(pinned), /894957c40086d0751655c05fd75554014d186503/);
   const files = [...Object.values(pinned).flat().filter(f => f?.sha256)];
-  assert.equal(files.length, 21);
+  assert.equal(files.length, 25);
   for (const {url, sha256, bytes, licence, credit} of files) {
-    assert.match(licence, /^CC(?:0| BY)/);
+    assert.match(licence, /^(?:CC(?:0| BY)|Apache-2\.0$)/);
     // CC BY asks for the maker’s name.
-    if (licence.includes('BY')) assert(credit);
+    if (!licence.startsWith('CC0')) assert(credit);
     assert.equal(new URL(url).protocol, 'https:');
     assert.match(sha256, /^[0-9a-f]{64}$/);
     assert(bytes > 1000);
   }
+  // The map between the two head meshes is our own. It must stay small and free of the downloaded shapes.
+  assert(fs.statSync(path.join(root, 'bench/heads.npz')).size < 1e6);
   const walk = dir => fs.readdirSync(dir, {withFileTypes:true}).flatMap(e =>
     e.isDirectory() ? walk(path.join(dir, e.name)) : [e.name]);
   assert(!walk(root).some(f => /\.(?:glb|gltf|fbx|blend|zip|dna|obj|mhclo|bvh)$/i.test(f)));

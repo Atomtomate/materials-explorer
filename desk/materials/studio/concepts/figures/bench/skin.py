@@ -39,6 +39,43 @@ def tune(body, pore=.18, oil=.12):
                 n.inputs['Subsurface Anisotropy'].default_value = 0
 
 
+def balance(body, brightest=.56):
+    """Bring an oversaturated skin map back to the colour of skin. Returns the gain for red, green and blue.
+
+    The packs paint dark skin with 2.5 to 5.3 times as much red as green, which renders brick red. The two skin
+    patches of a ColorChecker give 2.05 for dark and 1.77 for light skin, and 1.45 and 1.37 for green to blue.
+    """
+    image = next(n.image for s in body.material_slots for n in _nodes(s.material.node_tree)
+                 if n.type == 'TEX_IMAGE' and n.image and 'diffuse' in n.image.name.lower())
+    a = np.empty(len(image.pixels), np.float32)
+    image.pixels.foreach_get(a)
+    a = a.reshape(-1, 4)[::97, :3]
+    a = np.where(a <= .04045, a / 12.92, ((a + .055) / 1.055) ** 2.4)  # pixels hold the file's own sRGB values
+    r, g, b = np.median(a[a.sum(1) > .02], 0)
+    light = np.array([.2126, .7152, .0722])
+    level = light @ (r, g, b)
+    green = max(g, r / np.interp(level, [.06, .33], [2.05, 1.77]))
+    blue = max(b, green / np.interp(level, [.06, .33], [1.45, 1.37]))
+    new = np.array([r, green, blue])
+    new *= min(level / (light @ new), brightest / r)
+    gain = new / (r, g, b)
+    for tree in {n.node_tree for n in group(body)}:
+        bsdf = next(n for n in tree.nodes if n.type == 'BSDF_PRINCIPLED')
+        mix = tree.nodes.new('ShaderNodeVectorMath')
+        mix.operation = 'MULTIPLY'
+        mix.inputs[1].default_value = gain
+        tree.links.new(bsdf.inputs['Base Color'].links[0].from_socket, mix.inputs[0])
+        tree.links.new(mix.outputs[0], bsdf.inputs['Base Color'])
+    return gain.round(3).tolist()
+
+
+def _nodes(tree):
+    for n in tree.nodes:
+        yield n
+        if n.type == 'GROUP' and n.node_tree:
+            yield from _nodes(n.node_tree)
+
+
 def wet_eyes(eyes, roughness=.03):
     """Give the outer shell of MPFB's high-poly eyes a reflecting tear film.
 

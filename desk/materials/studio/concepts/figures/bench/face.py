@@ -61,7 +61,9 @@ def _near(at, centre, size):
 
 def zones(body, eyes):
     """Store rest positions in metres, and where the face is red, oily and porous."""
-    at = np.array([v.co[:] for v in body.data.vertices])
+    from . import heads
+    # The shaped body. The base mesh alone would put the zones where an average person has a face.
+    at = heads.shape(body)[0]
     e = np.array([v.co[:] for v in eyes.data.vertices])
     e = np.array([np.abs(e[:, 0]).mean(), e[:, 1].mean(), e[:, 2].mean()])
     middle = at[(np.abs(at[:, 0]) < .006) & (at[:, 2] < e[2]) & (at[:, 2] > e[2] - .06)]

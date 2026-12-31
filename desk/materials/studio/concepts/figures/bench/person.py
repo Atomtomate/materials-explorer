@@ -7,7 +7,58 @@ from mathutils import Vector
 
 from . import mpfb
 
-# A recipe is plain data. Every name is an asset in the pinned packs.
+# A recipe is plain data. Start from the cast below. Names under clothes, skin and eyebrows are assets in the
+# pinned packs, wardrobe names are in wardrobe.py, stances in stance.py and hairstyles in scalp.py.
+_MACROS = dict(gender=0., age=.5, muscle=.5, weight=.5, height=.5, proportions=.6, cupsize=.5, firmness=.5,
+               african=0., asian=0., caucasian=0.)
+
+
+def macros(**changes):
+    """MPFB counts age .5 as 25 years and 1 as 90. African, asian and caucasian are its shape targets."""
+    return {**_MACROS, **changes}
+
+
+# head draws one face: sex 0 or 1, group as in heads.numbers, seed any whole number. Look at the result and
+# draw again if you do not like it. The same seed always gives the same face.
+CAST = {
+    'keeper': dict(
+        macros=macros(age=.54, muscle=.52, weight=.46, height=.56, proportions=.62, caucasian=1.), head=dict(sex=0, group=2, seed=5),
+        skin='young_caucasian_female', iris='brownlight', eyebrows='eyebrow001', style='knot', melanin=.42, redness=.85,
+        clothes=['punkduck_riding_boots'], wardrobe=['working_dress'], stance='easy'),
+    'gentleman': dict(
+        macros=macros(gender=1., age=.66, muscle=.55, weight=.5, height=.56, caucasian=1.), head=dict(sex=1, group=2, seed=3),
+        skin='middleage_caucasian_male', iris='brown', eyebrows='eyebrow008', style='short', melanin=.75, redness=.3,
+        clothes=['toigo_male_suit_3', 'shoes04', 'elvs_tophat1'], wardrobe=['frock_coat'], stance='attentive',
+        dye={'suit': dict(saturation=.3, value=.55), 'tophat': dict(saturation=.05, value=.35)}),
+    'traveller': dict(
+        macros=macros(age=.6, weight=.42, height=.58, proportions=.65, caucasian=1.), head=dict(sex=0, group=2, seed=7),
+        skin='middleage_caucasian_female', iris='brownlight', eyebrows='eyebrow001', style='knot', melanin=.8, redness=.35,
+        clothes=['punkduck_riding_boots'], wardrobe=['working_dress'], stance='attentive',
+        dye={'Faldaa': dict(saturation=.5, value=.9, tint=(1, .62, .5))}),
+    'smith': dict(
+        macros=macros(gender=1., age=.62, muscle=.6, weight=.58, height=.6, asian=1.), head=dict(sex=1, group=1, seed=2),
+        skin='middleage_asian_male', iris='brown', eyebrows='eyebrow001', style='short', melanin=.95, redness=.4,
+        clothes=['male_worksuit01', 'shoes01'], stance='easy'),
+    'elder': dict(
+        macros=macros(age=.86, muscle=.42, weight=.6, height=.47, african=1.), head=dict(sex=0, group=3, seed=12),
+        skin='old_african_female', iris='brown', eyebrows='eyebrow012', style='knot', melanin=.6, redness=.2, grey=.8,
+        clothes=['female_elegantsuit01', 'shoes03'], stance='attentive'),
+    'clerk': dict(
+        macros=macros(gender=1., age=.56, muscle=.7, height=.56, african=1.), head=dict(sex=1, group=3, seed=12),
+        skin='young_african_male', iris='brown', eyebrows='eyebrow009', style='short', melanin=.97, redness=.3,
+        clothes=['male_elegantsuit01', 'shoes04'], stance='easy'),
+    'student': dict(
+        macros=macros(age=.55, height=.55, asian=1.), head=dict(sex=0, group=1, seed=2),
+        skin='young_asian_female', iris='brown', eyebrows='eyebrow010', style='waves', melanin=.95, redness=.3,
+        clothes=['female_casualsuit01', 'shoes05'], stance='attentive'),
+    'captain': dict(
+        macros=macros(gender=1., age=.88, muscle=.45, weight=.55, height=.55, caucasian=1.), head=dict(sex=1, group=2, seed=2),
+        skin='old_caucasian_male', iris='blue', eyebrows='eyebrow008', style='short', melanin=.5, redness=.2, grey=.85,
+        clothes=['male_casualsuit05', 'shoes02'], stance='easy'),
+}
+
+# The recipes below use the packs alone, with MakeHuman's averaged face. check.py counts skin that comes through
+# their clothes. They are kept for that and as the state before.
 KEEPER = dict(
     macros=dict(gender=0., age=.54, muscle=.52, weight=.46, height=.56, proportions=.62, cupsize=.5, firmness=.5,
                 african=0., asian=0., caucasian=1.),
@@ -58,12 +109,17 @@ def build(recipe, pose=True, tidy=True):
         props.set_value(name, value, entity_reference=body)
     targets = mpfb.service('TargetService')
     targets.reapply_macro_details(body)
+    parts = dict(body=body, clothes=[])
+    if recipe.get('head'):
+        # One individual instead of the averaged face. It comes first, because all else is fitted to it.
+        from . import heads
+        parts['head'] = heads.put(body, recipe['head'])
     # Face units go in before the brows and lashes, which are fitted to the shaped face.
     for name, value in recipe.get('face', {}).items():
         targets.load_target(body, mpfb.face(name), weight=value)
     rig = human.add_builtin_rig(body, 'default')
     human.set_character_skin(mpfb.asset('skins', recipe['skin']), body, skin_type='ENHANCED_SSS')
-    parts = dict(body=body, rig=rig, clothes=[])
+    parts['rig'] = rig
     for kind, role in mpfb.PARTS.items():
         names = recipe.get(kind) or []
         for name in [names] if isinstance(names, str) else names:
@@ -74,6 +130,14 @@ def build(recipe, pose=True, tidy=True):
                 parts['clothes'].append(piece)
             else:
                 parts[kind] = piece
+    # Garments that were made for someone else are fitted after the pack's own, which may lie beneath.
+    for name in recipe.get('wardrobe', ()):
+        from . import wardrobe
+        wardrobe.wear(parts, name)
+    for name, colour in recipe.get('dye', {}).items():
+        from . import wardrobe
+        for piece in (c for c in parts['clothes'] if name in c.name):
+            wardrobe.dye(piece, **colour)
     # MPFB smooths garments only at render time, which shrinks them. Check what will be rendered.
     for piece in [body, *parts['clothes']]:
         for m in piece.modifiers:
@@ -87,11 +151,41 @@ def build(recipe, pose=True, tidy=True):
         # The packs' shoes include a sock that can push through a trouser leg.
         for shoe in [c for c in clothes if points(c)[:, 2].max() < .5]:
             cover(shoe, [c for c in clothes if c is not shoe])
-    if pose and recipe.get('pose'):
+    if recipe.get('head') or recipe.get('style'):
+        # The base mesh is a coarse cage, which shows as corners on the skull. A drawn head is fitted to its smooth surface.
+        smooth = body.modifiers.new('Round', 'SUBSURF')
+        smooth.levels = smooth.render_levels = 2
+    if pose and recipe.get('stance'):
+        from . import stance
+        stance.stand(rig, recipe['stance'])
+    elif pose and recipe.get('pose'):
         mpfb.service('AnimationService').import_bvh_file_as_pose(rig, mpfb.asset('poses', recipe['pose']))
     bpy.context.view_layer.update()
     if tidy:
         ground(parts)
+    return parts
+
+
+def finish(parts, recipe, share=1., skip=()):
+    """Skin with pores, wet eyes, and hair grown from the scalp. Call it once everyone is built and posed.
+
+    share: 1 for a portrait, .3 for a preview or a figure that fills less than a third of the picture.
+    skip: 'eyes' or 'pores', to see what one step adds.
+    """
+    from . import face, scalp, skin
+    skin.tune(parts['body'])
+    parts['skin_gain'] = skin.balance(parts['body'])
+    if 'eyes' not in skip:
+        skin.wet_eyes(parts['eyes'])
+        face.iris(parts['eyes'], wide=.84 / parts.get('head', {}).get('eye_scale', 1))
+    if 'pores' not in skip:
+        face.detail(parts['body'], parts['eyes'])
+        if share > .6:
+            face.down(parts['body'], parts['eyes'])
+    hats = [c for c in parts['clothes'] if points(c)[:, 2].min() > height(parts) - .3]
+    if recipe.get('style'):
+        scalp.dress(parts, recipe['style'], recipe.get('melanin', .42), recipe.get('redness', .85), share,
+                    male=recipe['macros']['gender'] > .5, grey=recipe.get('grey', 0), hat=hats[0] if hats else None)
     return parts
 
 

@@ -54,6 +54,10 @@ The [figure study](desk/materials/studio/concepts/figures/README.md) contains pi
 | [MPFB asset packs](https://static.makehumancommunity.org/assets/assetpacks.html) | Suits by Margaret Toigo and strand hair by Tomáš Klecer | CC0 |
 | [MPFB hats and boots](https://static.makehumancommunity.org/assets/assetpacks.html) | The two travellers | Top hat by Elvaerwyn and bowler hat by culturalibre under CC BY, version not stated. Riding boots by punkduck under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
 | [Einar](https://studio.blender.org/characters/einar/v1/) | Portrait and platform plates. Credit: Einar Rig (CC-BY) Blender Foundation, studio.blender.org | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Skin colour and pose changed. |
+| [GNM Head 4.0](https://huggingface.co/google/gnm-v4) by Google | Learned head shapes and the network that draws new ones. Downloaded on request. `bench/heads.npz` is our own map from the MakeHuman head to this mesh | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| [Human base meshes](https://download.blender.org/demo/asset-bundles/human-base-meshes/) by Blender Studio | The fine lip and eyelid layer in `bench/heads.npz`: one mirrored, filtered average for women and one for men | CC0 |
+| ["Dress of a poor woman - Victorian era"](https://sketchfab.com/3d-models/1f10c47b2a1c47f5bbf75f5016ca4b68) by tijerin_art | The keeper’s and the traveller’s dress, refitted and in one case dyed | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| ["1830s Frock Coat (Unbuttoned)"](https://sketchfab.com/3d-models/bb2d52721c394447904afa41f70ca56c) by digitaldressmaker | The gentleman’s coat, refitted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Skin stamps](https://studio.blender.org/training/realistic-human-research/reprojection-sculpt-layers/) by Blender Studio | Pores and fine wrinkles | CC0 |
 | [Street Rat](https://polyhaven.com/a/street_rat) by Sean Buckley, Poly Haven | Rat plate | CC0 |
 | [Barramundi](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BarramundiFish) by Microsoft | Fish plates | CC0 |

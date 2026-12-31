@@ -80,7 +80,7 @@
       "bytes": 18251712,
       "sha256": "e47ade8e58e31c12c1331fe96801059cb1bf0178f064b9bd4a63f343bcecbe72",
       "licence": "CC0-1.0",
-      "credit": "Tom\u00e1\u0161 Klecer",
+      "credit": "Tomáš Klecer",
       "contents": "Ready-made strand hair, beards, brows and body fur"
     }
   ],
@@ -161,6 +161,28 @@
       "contents": "Height stamps for pores, fine wrinkles, neck and lip lines"
     },
     {
+      "group": "heads",
+      "file": "gnm_head.npz",
+      "url": "https://huggingface.co/google/gnm-v4/resolve/8d61589a34a9d2edbaf29a36bf280421f3aab632/v4_0/gnm_head.npz",
+      "bytes": 53838789,
+      "sha256": "89bfb586614cf9baf7afbbe552877d6e96ea9d1877117fb8d01ebca0b0a2fc44",
+      "licence": "Apache-2.0",
+      "credit": "GNM Head by Google",
+      "page": "https://huggingface.co/google/gnm-v4",
+      "contents": "Average head and learned head shapes"
+    },
+    {
+      "group": "heads",
+      "file": "identity_decoder_model.npz",
+      "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/data/semantic_sampler/identity_decoder_model.npz",
+      "bytes": 1232418,
+      "sha256": "8fea40438bcf168a4e921964900576f45b480fad5bb7bd73601aab6f7b2ea309",
+      "licence": "Apache-2.0",
+      "credit": "GNM Head by Google",
+      "page": "https://github.com/google/GNM",
+      "contents": "Network that draws plausible heads"
+    },
+    {
       "group": "scans",
       "file": "HSR0081-Body-004-LOD1.zip",
       "url": "https://huggingface.co/datasets/digitalrealitylab/HSRD-100/resolve/30afa4d7d40a2096bd9394c1d62a27002928a381/data/HSR0081/HSR0081-Body-004/scans/HSR0081-Body-004-Scan-LOD1.zip",
@@ -203,6 +225,28 @@
       "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
       "page": "https://studio.blender.org/characters/einar/v1/",
       "contents": "Rigged man with hair, layered clothes, a satchel and a mechanical arm"
+    },
+    {
+      "group": "garments",
+      "file": "victorian-working-dress.glb",
+      "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-072/1f10c47b2a1c47f5bbf75f5016ca4b68.glb",
+      "bytes": 11563568,
+      "sha256": "e1160194a819a0b367c39d431a9714d3277218771e9ab4b16d5918258459120c",
+      "licence": "CC BY 4.0",
+      "credit": "Dress of a poor woman - Victorian era by tijerin_art",
+      "page": "https://sketchfab.com/3d-models/1f10c47b2a1c47f5bbf75f5016ca4b68",
+      "contents": "Blouse and draped double skirt, 1024 px maps"
+    },
+    {
+      "group": "garments",
+      "file": "frock-coat-1830s.glb",
+      "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-112/bb2d52721c394447904afa41f70ca56c.glb",
+      "bytes": 4925656,
+      "sha256": "958d3214f11f1f28f0d34a72e4bf0bd0d7cdeb1557457b6a47fd14ccaa302cd3",
+      "licence": "CC BY 4.0",
+      "credit": "1830s Frock Coat (Unbuttoned) by digitaldressmaker",
+      "page": "https://sketchfab.com/3d-models/bb2d52721c394447904afa41f70ca56c",
+      "contents": "Long wool coat, 1024 px maps"
     }
   ]
 }

@@ -73,7 +73,13 @@ def unpack(archive, folder):
 
 def extras(groups, cache):
     for item in SOURCES['extras']:
-        if item['group'] in groups:
+        if item['group'] not in groups:
+            continue
+        if item['group'] == 'heads':
+            fetch(item, CAST / 'gnm')
+        elif item['group'] == 'garments':
+            fetch(item, CAST / Path(item['file']).stem)
+        else:
             unpack(fetch(item, cache), CAST / Path(item['file']).stem)
 
 
@@ -113,7 +119,7 @@ def main():
     animals.mkdir(parents=True, exist_ok=True)
     for a in SOURCES['animals']:
         fetch(a, animals)
-    extras({'skin', *args.add}, cache)
+    extras({'skin', 'heads', 'garments', *args.add}, cache)
     from . import mpfb
     mpfb.enable()
     print(json.dumps(mpfb.install(packs), indent=1))
