@@ -43,7 +43,9 @@ def fetch(pack, cache):
     for attempt in range(3):
         print('Downloading', pack['file'], round(pack['bytes'] / 1e6), 'MB', flush=True)
         try:
-            with urllib.request.urlopen(pack['url'], timeout=60) as reply, partial.open('wb') as out:
+            # Blender Studio turns away Python's default client name.
+            ask = urllib.request.Request(pack['url'], headers={'User-Agent': 'materials-research/1.0'})
+            with urllib.request.urlopen(ask, timeout=60) as reply, partial.open('wb') as out:
                 shutil.copyfileobj(reply, out, 1 << 20)
         except (OSError, HTTPException) as error:
             problem = str(error)

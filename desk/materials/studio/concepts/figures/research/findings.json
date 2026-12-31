@@ -125,7 +125,7 @@
    "limits": "Read as millimetres. The files give no unit. A longer path makes skin softer, so this is a correct default and no cure for wax.",
    "source": "https://github.com/AcademySoftwareFoundation/OpenPBR",
    "licence": "Apache-2.0",
-   "bench": "face.LIGHT_PATH_MM"
+   "bench": "face.LIGHT_PATH_MM and face.DARK_PATH_MM. face.detail blends them by the lightness of the skin map."
   },
   {
    "id": "down",

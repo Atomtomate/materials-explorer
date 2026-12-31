@@ -14,5 +14,21 @@
   {"figure": "lady", "tidy": false, "poke": 1, "rays": 6620, "height": 1.7, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
   {"figure": "lady", "tidy": true, "poke": 0, "rays": 5246, "height": 1.7, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
   {"figure": "gentleman", "tidy": false, "poke": 0, "rays": 846, "height": 1.785, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
-  {"figure": "gentleman", "tidy": true, "poke": 0, "rays": 814, "height": 1.785, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]}
+  {"figure": "gentleman", "tidy": true, "poke": 0, "rays": 814, "height": 1.785, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-keeper", "tidy": false, "poke": 764, "rays": 16770, "height": 1.687, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-keeper", "tidy": true, "poke": 3, "rays": 6764, "height": 1.687, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-gentleman", "tidy": false, "poke": 0, "rays": 956, "height": 1.787, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-gentleman", "tidy": true, "poke": 0, "rays": 934, "height": 1.787, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-traveller", "tidy": false, "poke": 20, "rays": 17382, "height": 1.713, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-traveller", "tidy": true, "poke": 0, "rays": 6944, "height": 1.713, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-smith", "tidy": false, "poke": 1, "rays": 3678, "height": 1.72, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-smith", "tidy": true, "poke": 0, "rays": 3454, "height": 1.72, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-elder", "tidy": false, "poke": 1, "rays": 6980, "height": 1.655, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-elder", "tidy": true, "poke": 1, "rays": 5786, "height": 1.655, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-clerk", "tidy": false, "poke": 0, "rays": 2212, "height": 1.859, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-clerk", "tidy": true, "poke": 0, "rays": 1178, "height": 1.859, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-student", "tidy": false, "poke": 6, "rays": 2792, "height": 1.551, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-student", "tidy": true, "poke": 1, "rays": 2738, "height": 1.551, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-captain", "tidy": false, "poke": 0, "rays": 3102, "height": 1.772, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]},
+  {"figure": "cast-captain", "tidy": true, "poke": 0, "rays": 994, "height": 1.772, "sole_mm": 0.0, "skin_mm": [3.67, 1.37, 0.68]}
 ]

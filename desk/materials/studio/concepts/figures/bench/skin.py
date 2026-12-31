@@ -54,6 +54,7 @@ def balance(body, brightest=.56):
     r, g, b = np.median(a[a.sum(1) > .02], 0)
     light = np.array([.2126, .7152, .0722])
     level = light @ (r, g, b)
+    body['skin_level'] = float(level)  # face.detail reads how far light travels in this skin from it
     green = max(g, r / np.interp(level, [.06, .33], [2.05, 1.77]))
     blue = max(b, green / np.interp(level, [.06, .33], [1.45, 1.37]))
     new = np.array([r, green, blue])

@@ -77,7 +77,7 @@ test('each pair changes one thing and its plates match the recorded renders', as
 
 test('the clothing check never makes a figure worse and leaves it standing on the ground', () => {
   const rows = JSON.parse(read('checks.json'));
-  assert.equal(rows.length, 16);
+  assert.equal(rows.length, 32);
   for (const row of rows.filter(r => r.tidy)) {
     const before = rows.find(r => r.figure === row.figure && !r.tidy);
     assert(row.poke <= before.poke, row.figure);

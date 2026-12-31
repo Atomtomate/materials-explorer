@@ -12,7 +12,7 @@ from .setup import CAST
 STAMPS = CAST / 'skin_stamps' / 'CGC_skin-stamps_CC0'
 TILE_M = .048  # one tile covers 48 mm of skin, so a pore is .25 to .5 mm wide
 # Light skin (types I to III) from the OpenPBR reference set, Apache-2.0.
-LIGHT_PATH_MM = (4.82, 1.69, 1.09)
+LIGHT_PATH_MM, DARK_PATH_MM = (4.82, 1.69, 1.09), (3.67, 1.37, .68)
 
 
 def _blur(a, size):
@@ -127,9 +127,13 @@ class _Nodes:
         return self.add('MixRGB', 0, {'Fac': factor, 'Color1': base}, {'Color2': (*colour, 1)}, blend_type='MULTIPLY')
 
 
-def detail(body, eyes, depth_m=.00009, flush=1., path_mm=LIGHT_PATH_MM):
+def detail(body, eyes, depth_m=.00009, flush=1., path_mm=None):
     """Lay pores, fine lines, gloss and blood colour over the 2K map. Call after skin.tune."""
     zones(body, eyes)
+    if path_mm is None:
+        # Between the two published values by the lightness that skin.balance measured.
+        fair = np.clip((body.get('skin_level', .33) - .06) / .27, 0, 1)
+        path_mm = [fair * a + (1 - fair) * b for a, b in zip(LIGHT_PATH_MM, DARK_PATH_MM)]
     big, small, lines, crease = (tile(n) for n in ('pores-big', 'pores-small', 'wrinkles-small', 'wrinkles-lips'))
     for slot in body.material_slots:
         g = next((n for n in slot.material.node_tree.nodes if n.type == 'GROUP' and 'SSS strength' in n.inputs), None)

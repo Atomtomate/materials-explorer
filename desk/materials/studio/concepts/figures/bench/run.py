@@ -75,6 +75,12 @@ def locks(parts, recipe, count, radius, curl=True):
     return groom.follow(hair, parts['rig'])
 
 
+def cast_names():
+    clear()
+    from . import person
+    return list(person.CAST)
+
+
 def framed(eye, share, distance=3.6):
     """Frame a standing figure so that the head fills this share of the picture height, with the eyes at 30 per cent."""
     from . import stage
