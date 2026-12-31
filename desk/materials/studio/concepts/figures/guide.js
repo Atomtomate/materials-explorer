@@ -21,7 +21,7 @@
       title:'Check clothes in the final pose', note:'people', kind:'One change',
       change:'Skin surrounded by cloth is hidden, and so is a shoe top under a trouser leg. Skin just under a hem is drawn in by 9 mm.', held:'Body, clothes, pose, camera, light and seed.',
       result:'Skin tore through this skirt in two places, at 64 of 6,770 test rays. On a second figure it was 9 of 6,496. Both fall to 0.',
-      limit:'All eight figures here end at 0. The count covers the main garment only and leaves out collars, hems and most sleeves, so look at those.',
+      limit:'All eight figures from the first round end at 0. Three of the eight newer recipes keep 1 to 3 rays. The count covers the main garment only and leaves out collars, hems and most sleeves, so look at those.',
       next:'Extend the count to sleeves, collars and layered clothes.',
       how:['Set the garment’s viewport smoothing to its render level before checking.', 'Find covered skin in the rest pose, then apply the pose.', 'Look from the final camera. The count only covers the main garment.'],
       refs:['mpfb']

@@ -80,12 +80,6 @@ python3.13 -B -m concepts.figures.bench.setup
 
 Add `--add einar` for Einar, another 580 MB. On Windows, skip the first line and use `.\run.ps1 -m` in place of `python3.13 -B -m`. Only Linux was tried.
 
-If `skin_stamps.zip` stops with error 403, the server has refused Python’s downloader. Fetch the file with `curl`, then run setup again. It checks the hash.
-
-```bash
-curl -L -o .work/figures/packs/skin_stamps.zip https://studio.blender.org/download-source/files/4e/4e17963458fa53d6e05f18302715bf81/4e17963458fa53d6e05f18302715bf81.zip
-```
-
 ## 4 · Write the recipe
 
 A recipe is plain data. Copy the nearest one from `CAST` in [`person.py`](bench/person.py) and change one entry at a time.
@@ -127,7 +121,6 @@ Save this as `.work/figures/my_figure.py` and run `python3.13 -B .work/figures/m
 from concepts.figures.bench import run
 bpy = run.clear()  # starts MPFB and empties the scene, so call it before anything imports bpy
 import cycles_device
-import numpy as np
 from concepts.figures.bench import check, person, stage
 
 QUICK = True  # False for the picture you keep
@@ -137,9 +130,8 @@ recipe = {**person.CAST['smith'], 'stance': 'easy'}
 # Shape, face, clothes, hidden skin, stance, then the lowest point at Z = 0.
 parts = person.build(recipe)
 
-# Measure at the origin, where the test rays are aimed. The tallest garment is the main one.
-main = max(parts['clothes'], key=lambda o: np.ptp(person.points(o)[:, 2]))
-hits, rays = check.poke({**parts, 'clothes': [main]}, person)
+# Measure at the origin, where the test rays are aimed.
+hits, rays = check.poke(parts, person)
 low = min(float(person.points(o)[:, 2].min()) for o in [parts['body'], *parts['clothes']])
 top = person.height(parts)
 print(f'FIGURE height {top:.3f} m, sole {low * 1000:.1f} mm, skin through cloth {hits} of {rays}')
@@ -162,6 +154,8 @@ for name, view in views.items():
     bpy.ops.render.render(write_still=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(out / 'person.blend'))
 ```
+
+A few rays may still find skin. Among [the eight recipes](checks.json), `keeper` has 3 of 6,764, `elder` 1 of 5,786 and `student` 1 of 2,738. The other five have none. If your count is above 0, look for the spot in the final view.
 
 **Several people.** Build all of them, place all of them, then finish each one. MPFB removes unused materials whenever it dresses someone, so finishing early loses work. Give everyone a different `seed`, stance and height.
 
@@ -193,7 +187,7 @@ Move `rat` or `fish['root']`. The fish arrives upright. `fish` in [`run.py`](ben
 
 | Setting | Value | Basis |
 | --- | --- | --- |
-| Skin depth, red, green and blue | 4.82, 1.69 and 1.09 mm for light skin. 3.67, 1.37 and 0.68 mm for dark skin. The bench uses the first set for everyone so far. | [OpenPBR](research/findings.json) |
+| Skin depth, red, green and blue | 4.82, 1.69 and 1.09 mm for light skin. 3.67, 1.37 and 0.68 mm for dark skin. The bench blends between them by the lightness of the skin. | [OpenPBR](research/findings.json) |
 | Skin colour | Red about 1.8 to 2 times green | Skin patches of a colour chart |
 | Visible iris | 11.7 mm wide | [Measured average](https://doi.org/10.1371/journal.pone.0207710) |
 | Eye film | Index 1.376, roughness 0.03 | Index from literature, roughness by eye |
@@ -208,7 +202,7 @@ The printed numbers do not cover collars, hems, sleeves, hands or hats. Open the
 | Look at | It is wrong when | What to do |
 | --- | --- | --- |
 | Feet | A heel or toe floats, or the shadow starts away from the sole | Change the `feet` entry of the stance, then ground the figure again |
-| Stance | Weight is even on both legs, or the arms hang away from the body | Use another stance. A bent arm can also cross the clothes badly, so check it for each garment. |
+| Stance | Weight is even on both legs, or the arms hang away from the body | Use another stance. In `attentive`, the hand can lie awkwardly across the front. The owner called the poses questionable, so check each one. |
 | Hands | Fingers curl around nothing, or a hand should hold something | No tested grip. Hide the hands or crop. |
 | Clothes | Skin comes through, the cloth hangs like a tube, or it looks like plastic with no weave or wear | Choose a finished garment. Only two period garments are ready, and they show little weave up close. |
 | Cuffs and hems | Cloth is crumpled in a close view | Known fault of the refitted garments. Keep them small. |

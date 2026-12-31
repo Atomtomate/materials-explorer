@@ -38,7 +38,7 @@ This downloads about 900 MB into `.work/figures`, which Git ignores. It fetches 
 python3.13 -B -m concepts.figures.bench.run hair --quick
 ```
 
-This renders one comparison at low quality in about a minute. Leave out `--quick` for the published size and `hair` for every plate. All of them together took about 40 minutes on four processor cores, and the two eye pictures took half of that. Use `--list` to see the names.
+This renders one comparison at low quality in about a minute. Leave out `--quick` for the published size and `hair` for every plate. All of them together took about 40 minutes on four processor cores, and the two eye pictures took half of that. Use `--list` to see the names. The published people were made with [an earlier version of the bench](INVESTIGATION.md#reproduce-the-pictures), so a new run gives different people.
 
 ```bash
 python3.13 -B -m concepts.figures.bench.check keeper
@@ -72,7 +72,7 @@ The [investigation](INVESTIGATION.md) has the failed attempts and the reasons fo
 
 Two more pictures show what the free libraries give without extra work. [Two travellers](index.html#figure) wear formal suits, hats and boots from MPFB’s packs. [Street Rat](index.html#animal) is a Poly Haven model as downloaded, with its own fur.
 
-All eight figures were [measured](checks.json) before and after the clothing check, and all end at 0. [Skin depth](FINISH.md#skin) made almost no visible difference in a portrait and is reported as such.
+All eight figures of the first round were [measured](checks.json) before and after the clothing check, and all end at 0. Three of the eight newer recipes keep 1 to 3 rays that find skin. [Skin depth](FINISH.md#skin) made almost no visible difference in a portrait and is reported as such.
 
 ## What is still open
 
