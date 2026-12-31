@@ -51,7 +51,7 @@ Only a little, so far. The first set lit both cheeks almost equally, at [1.5 to 
 
 ## 4 · Why does skin come through the clothes?
 
-**Picture and number.** The body and pose stayed the same in [this pair](index.html#garment). Two patches of skin broke through the skirt, at 64 of 6,770 test rays. After the repair the count was 0 of 5,556. Across [all eight figures](checks.json), four showed skin before the repair and none did after it.
+**Picture and number.** The body and pose stayed the same in [this pair](index.html#garment). Two patches of skin broke through the skirt, at 64 of 6,770 test rays. After the repair the count was 0 of 5,556. Across [the eight figures of the first round](checks.json), four showed skin before the repair and none did after it. Of the eight newer recipes, three keep 1 to 3 rays that find skin.
 
 | Attempt | Result |
 | --- | --- |
@@ -124,6 +124,10 @@ The scans show real people. Their page mentions informed consent for data collec
 | Image-to-3D tools | No good animal result was found | Read |
 
 MetaHuman is not on this list. It is the next base to test. [Its licence](PEOPLE.md#read-the-licence-first) needs reading first.
+
+## Reproduce the pictures
+
+The published people, their hair and their eyes came from the bench at commit `d36f6d2`. The bench has changed since then. To repeat those pictures, check out that commit in a separate working copy. The clothing pair and the animals use steps that are still in the current bench.
 
 ## Add an entry
 
