@@ -6,21 +6,47 @@ This record keeps every finding that changed the figures, and the ones that did 
 
 ## The short answer
 
-1. **Start from a finished film character when one fits the role.** Blender Studio's Einar holds up in a portrait and can be posed. He is CC BY 4.0. He is also one old man, so he fills one role.
-2. **Build with MPFB for everyone else.** It gives any age, build and pose. Its hair, clothes and averaged faces are what give it away, so spend the effort there.
-3. **Judge the result against a scan of a real person, in private.** The scans in HSRD-100 look like photographs. They show what skin, cloth and stance should look like. No picture of them goes into this repository or a published scene.
+**The people built here are not realistic enough.** The project owner judged them on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses and no skin folds. Beside Einar, in the same renderer and light, that is plain to see.
 
-## Why the first people looked like wax
+1. **The base decides.** MakeHuman's body and its 2048 pixel skin hold no folds, no blotches and no worn cloth. Two rounds of finishing made the figures better, and none of it could add what the base lacks. Use them only as stand-ins or small in the background.
+2. **For one old man, use Einar.** Blender Studio made him for film. His furrows, knitted wool and scuffed leather are in the file. He is CC BY 4.0.
+3. **For everyone else, the next base to test is MetaHuman.** It is built from scan data, and the sources we read single it out for skin and wrinkles. It needs Unreal Engine and a graphics card, so it could not run in this environment. [What is known about it](../PEOPLE.md#metahuman).
+4. **Judge against a scan of a real person, in private.** No picture of a scan goes into this repository or a published scene.
 
-| Fault | Measured cause | What changed it |
+## The method, for any kind of figure
+
+None of this depends on a period, a costume or a setting. It is what two rounds of research and testing taught us, mistakes included.
+
+1. **Choose the base by its worst close view.** Render it bare at the size you need, beside the best reference you have. If folds, colour variation or cloth wear are missing, change the base. We finished a weak one for a day first.
+2. **Name what gives the figure away.** Put it beside a reference in the same light and at the same size. Write down the first thing that looks false, not everything.
+3. **Fix the large shapes first.** Stance, then clothes, then hair, then the shape of the face, then skin, then eyes. Pores cannot rescue a doll's face and a wig.
+4. **Reuse finished work and fit it.** A tailored garment, a learned head shape and a film character each beat what we could generate. The effort goes into fitting them to your body, once, in a script.
+5. **Use what differs between people.** Averages look artificial. Draw one individual, let the two halves of the face differ by 0.8 mm, put the weight on one leg and let the hairline wander.
+6. **Take numbers from measurements.** Iris width, hair density, light paths in skin and skin colour all have published values. Guesses were wrong each time we checked one.
+7. **Draw several and choose by eye.** Eight small portraits take about four minutes on four processor cores. No number told us which face worked.
+8. **Change one thing per picture.** Keep the camera, light and seed. Otherwise you cannot tell which step helped.
+9. **Put everything together early, and let someone else judge.** Each part passed on its own while the whole person still failed. We grew used to our own pictures and called them convincing too soon.
+
+The rest of the library covers the setting: [light and shadow on form](../../index.html#concept=lighting), [roughness](../../index.html#concept=roughness), [light passing through thin parts](../../index.html#concept=scattering) and [the final grade](../../index.html#concept=grade).
+
+## What was wrong and what improved it
+
+Each step helped. Together they did not make a realistic person.
+
+| Fault | Cause | What improved it |
 | --- | --- | --- |
+| Doll's face | MakeHuman averages its faces, and both halves match | A face drawn from Google's GNM model, 0.8 mm uneven |
+| Wig-like hair | Strands followed flat strips and stopped at a hard line. The crown was bald. | Hair grown from the scalp with a drawn hairline |
+| Shop-dummy stance | Weight on both legs, arms held away from the body | Weight on one leg, turned chest, uneven arms |
+| Clothes like tubes | Pack garments follow the body and have no folds | Tailored CC BY garments, refitted by script |
+| Brick-red dark skin | The pack's maps hold 2.5 to 5.3 times as much red as green | Colour scaled to a reference chart |
+| Blond instead of grey hair | One low pigment value for every strand | White strands mixed with dark ones |
 | Smooth skin | One 2048 pixel picture covers the whole body, so the face gets about 1.5 pixels per millimetre. A pore is 0.25 to 0.5 mm wide. | A second layer laid out in millimetres, made from real skin stamps |
 | Glowing eyes | The painted iris is about 13.5 mm wide. A real one is [11.7 mm](https://doi.org/10.1371/journal.pone.0207710). It is also bright yellow. | Iris reduced to 11.7 mm, darkened, with less colour |
 | Even shine | One roughness value for the whole face | Forehead and nose glossier than the cheeks, broken up at the pores |
 | Flat face | A large sky light and a lamp beside the camera gave only 1.5 : 1 between the cheeks | One large window-like light to the side, a weak fill, a small rim |
-| Wig-like hair | Strands follow flat strips and stop at a hard line | Still open |
 
-None of these fixes makes the MPFB figure pass for a real person in a portrait. New skin and better light help a little at that size. The gain from the skin is clear only in a close view. Hair, clothes and face shape are what still give it away.
+**Still wrong.** There are no folds at the eyes, mouth, forehead or neck. Skin has pores but no blotches or veins, so it looks like tinted plaster up close. Cloth shows little weave or wear. Expressions are stern. The parting is slightly wide. Hands are empty and cannot hold anything yet. There are no curls, plaits or beards grown from the scalp, and only two period garments. A leg comes through the working dress in poses other than the three in `stance.py`.
 
 ## Traps found while testing
 

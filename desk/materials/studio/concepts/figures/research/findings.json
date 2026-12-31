@@ -140,13 +140,22 @@
   },
   {
    "id": "gnm",
-   "round": 1,
-   "status": "read",
+   "round": 2,
+   "status": "tested",
    "topic": "face",
-   "finding": "Google GNM gives head shapes learned from scans. Clay renders look like different people.",
-   "limits": "No skin or hair. Moving a shape onto MPFB is being tested.",
+   "finding": "Google GNM gives every seed its own face shape. Carried onto the MPFB head, it keeps the body, skin map, skeleton, clothes and hats working.",
+   "limits": "The gain is clear in three-quarter view and smaller from the front. The model has no age control, so age comes from MPFB. Some seeds look heavy or stern. Choose by eye.",
    "source": "https://huggingface.co/google/gnm-v4",
-   "licence": "Apache-2.0"
+   "licence": "Apache-2.0, licence text and notices must go along",
+   "values": {
+    "spread": 0.85,
+    "left-right difference mm": 0.8,
+    "eye scale": 0.918,
+    "link": "24 GNM points per MPFB point, largest error 0.22 mm",
+    "build": "7 to 10 s per person"
+   },
+   "credit": "GNM Head by Google",
+   "bench": "heads.put"
   },
   {
    "id": "eye-cc0",
@@ -160,13 +169,24 @@
   },
   {
    "id": "stance",
-   "round": 1,
-   "status": "read",
+   "round": 2,
+   "status": "tested",
    "topic": "pose",
-   "finding": "The CC0 clip idle-listening from Mesh2Motion gives weight on one leg by copying bone rotations by name.",
-   "limits": "Only 2 of 32 measured clips tilt the hips clearly. Fingers have to be replaced.",
-   "source": "https://github.com/Mesh2Motion/mesh2motion-app",
-   "licence": "CC0-1.0 animations, MIT code"
+   "finding": "Weight on one leg, a turned chest and uneven arms remove the shop-dummy look. A few plain numbers are enough. The knees are solved from where the feet stand.",
+   "limits": "Three stances, on level ground, with empty hands.",
+   "source": "own test",
+   "licence": "Own code",
+   "values": {
+    "hips to the side m": 0.045,
+    "hip tilt degrees": 4,
+    "collar bones lowered degrees": 7,
+    "finger curl degrees": [
+     14,
+     22,
+     14
+    ]
+   },
+   "bench": "stance.stand"
   },
   {
    "id": "random-sliders",
@@ -201,6 +221,161 @@
    "finding": "Digital Emily 2, the free Ten24 and 3D Scan Store heads and the Hair20K set are reported as non-commercial or research only.",
    "limits": "Seen in search extracts. The pages were not opened.",
    "source": "search extracts"
+  },
+  {
+   "id": "hair-from-scalp",
+   "round": 2,
+   "status": "tested",
+   "topic": "hair",
+   "finding": "Hair grown from the scalp looks better than the pack's hair mesh. The hairline wanders by a few millimetres, density rises over about 11 mm, and edge hairs are finer and shorter.",
+   "values": {
+    "density per cm2": 226,
+    "clump levels": 3,
+    "styles": [
+     "knot",
+     "waves",
+     "loose",
+     "short"
+    ]
+   },
+   "limits": "The parting is still a little wide. Hair can look like felt below about 64 samples. No curls, plaits or beards yet.",
+   "source": "https://studio.blender.org/blog/procedural-hair-nodes",
+   "licence": "Own code",
+   "bench": "scalp.dress"
+  },
+  {
+   "id": "strand-brows",
+   "round": 2,
+   "status": "tested",
+   "topic": "hair",
+   "finding": "Brows and lashes grown as strands from the figure's own painted cards replace the drawn-on look.",
+   "limits": "Slightly orange on very pale people. The outer end of a brow can be blunt.",
+   "source": "own test",
+   "licence": "Own code",
+   "bench": "scalp.dress"
+  },
+  {
+   "id": "grey-hair",
+   "round": 2,
+   "status": "tested",
+   "topic": "hair",
+   "finding": "Grey hair is a mix of white strands and dark ones. Lowering the pigment of every strand gives blond hair.",
+   "values": {
+    "share of white strands": 0.8,
+    "melanin of the rest": 0.5
+   },
+   "source": "own test",
+   "licence": "Own code",
+   "bench": "scalp.dress, grey"
+  },
+  {
+   "id": "skin-colour",
+   "round": 2,
+   "status": "tested",
+   "topic": "skin",
+   "finding": "MPFB's dark skin maps hold 2.5 to 5.3 times as much red as green and render brick red. Scaling them to the skin patches of a ColorChecker corrects this. The code only adds the missing green and blue and keeps the lightness.",
+   "values": {
+    "red to green": {
+     "dark": 2.05,
+     "light": 1.77
+    },
+    "green to blue": {
+     "dark": 1.45,
+     "light": 1.37
+    },
+    "brightest red, linear": 0.56
+   },
+   "limits": "One pair of reference patches, not a measured range of people.",
+   "source": "own measurement of 20 skin maps",
+   "licence": "Own code",
+   "bench": "skin.balance"
+  },
+  {
+   "id": "finished-garments",
+   "round": 2,
+   "status": "tested",
+   "topic": "cloth",
+   "finding": "A finished garment made for another body, refitted by script, looks better than the pack garments. Its folds, seams and painted wear come along.",
+   "values": {
+    "working_dress": "tijerin_art",
+    "frock_coat": "digitaldressmaker"
+   },
+   "limits": "Two garments fitted. Cuffs crumple slightly and the maps are about 1024 px, so avoid close views of the cloth.",
+   "source": "https://sketchfab.com/3d-models/1f10c47b2a1c47f5bbf75f5016ca4b68",
+   "licence": "CC BY 4.0",
+   "credit": "tijerin_art and digitaldressmaker",
+   "bench": "wardrobe.wear"
+  },
+  {
+   "id": "einar-clothes",
+   "round": 2,
+   "status": "read",
+   "topic": "cloth",
+   "finding": "Einar's film clothes can be moved onto an MPFB figure bone by bone. They stay the best cloth seen up close.",
+   "limits": "Modern workwear. Tried in a side test, not part of the bench.",
+   "source": "https://studio.blender.org/characters/einar/v1/",
+   "licence": "CC BY 4.0",
+   "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org"
+  },
+  {
+   "id": "cloth-modifier",
+   "round": 2,
+   "status": "read",
+   "topic": "cloth",
+   "finding": "Blender's cloth modifier helps long skirts. On jackets and trousers the gain did not repay 60 to 70 s per garment.",
+   "limits": "Side test, not part of the bench.",
+   "source": "https://docs.blender.org/manual/en/latest/physics/cloth/index.html"
+  },
+  {
+   "id": "unevenness",
+   "round": 2,
+   "status": "tested",
+   "topic": "face",
+   "finding": "The two halves of a healthy adult face differ by about 0.8 mm. At 1.5 mm the face looks injured.",
+   "values": {
+    "difference mm, root mean square": 0.8
+   },
+   "source": "https://doi.org/10.3390/diagnostics14222573",
+   "bench": "heads.fit"
+  },
+  {
+   "id": "einar-gaze",
+   "round": 2,
+   "status": "tested",
+   "topic": "eyes",
+   "finding": "Einar's left eye points about 5 degrees outward in the file. Aim both eyes at a point instead of trusting the file.",
+   "source": "https://studio.blender.org/characters/einar/v1/",
+   "licence": "CC BY 4.0",
+   "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+   "bench": "cast.gaze"
+  },
+  {
+   "id": "winter-girl",
+   "round": 2,
+   "status": "read",
+   "topic": "people",
+   "finding": "Winter Girl by jakobscheidt is a finished woman in a layered costume. She holds up at full figure.",
+   "limits": "One fixed pose. Side test only.",
+   "source": "https://sketchfab.com/3d-models/none-f9fc06b8d4044a50a09e75ec3736ac5e",
+   "licence": "CC BY 4.0",
+   "credit": "jakobscheidt"
+  },
+  {
+   "id": "scan-cleaning",
+   "round": 2,
+   "status": "rejected",
+   "topic": "people",
+   "finding": "Cleaning floor scraps, colour patches and torn hair off body scans works, but the scans may not be published here. Do not spend more time on it.",
+   "source": "own test"
+  },
+  {
+   "id": "weak-base",
+   "round": 2,
+   "status": "rejected",
+   "topic": "people",
+   "finding": "MPFB with every finishing step is not a realistic person at full figure or in a portrait. The owner's verdict on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses, no skin folds.",
+   "limits": "Stand-ins and small background figures only.",
+   "source": "own test, judged by the project owner"
   }
  ]
 }
