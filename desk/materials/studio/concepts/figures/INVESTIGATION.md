@@ -116,7 +116,7 @@ The scans show real people. Their page mentions informed consent for data collec
 | Random MakeHuman face sliders | Faces look distorted, because real features vary together | Noted |
 | The ZOZO cloth solver | Its makers call it not production ready, and slow on a processor | Read |
 | Digital Emily 2, free Ten24 and 3D Scan Store heads, Hair20K | Reported as non-commercial or research only. The pages were not opened. | Read |
-| Four clothing items in the installed packs | Marked AGPL3 inside the file. [Their names](AGENT-GUIDE.md#4--pick-assets-by-exact-name) are in the agent guide. | Number |
+| Four clothing items in the installed packs | Marked AGPL3 inside the file. [Their names](AGENT-GUIDE.md#4--write-the-recipe) are in the agent guide. | Number |
 | Image-to-3D tools | No good animal result was found | Read |
 
 MetaHuman is not on this list. It was neither tested nor rejected. [Its licence](PEOPLE.md#read-the-licence-first) needs reading first.

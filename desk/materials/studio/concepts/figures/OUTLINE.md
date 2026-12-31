@@ -9,7 +9,7 @@ This is a proposal. It says what each document is for, what is written and what 
 | Reader | Document | State |
 | --- | --- | --- |
 | A person who needs a figure in a scene | [README.md](README.md) and [the page](index.html). Size in the picture, model, finishing steps, visual check, known limits. | Written. To be reordered into that path. |
-| A language model doing the work | [AGENT-GUIDE.md](AGENT-GUIDE.md). Decisions in order, exact names, code, checks and what to report. | Written. Its code was run as printed. |
+| A language model doing the work | [AGENT-GUIDE.md](AGENT-GUIDE.md). Decisions in order, exact names, code, checks and what to report. | Rewritten. A general method comes first, then the newer recipe. Its pictures are still to come. |
 | Anyone asking why | [INVESTIGATION.md](INVESTIGATION.md). What was tried, what it showed and what was rejected. | First version written. Sections 2, 3 and 7 wait for pictures. |
 
 [People](PEOPLE.md), [Animals](ANIMALS.md) and [Skin, hair, fur and eyes](FINISH.md) stay as reference. Trials and rejected tools move from them into the investigation, so each fact has one home.

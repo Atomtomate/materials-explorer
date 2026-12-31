@@ -32,7 +32,7 @@ On Windows, skip that line and start the commands below with `.\run.ps1 -m` in p
 python3.13 -B -m concepts.figures.bench.setup
 ```
 
-This downloads about 820 MB into `.work/figures`, which Git ignores. It fetches the add-on at a fixed commit, nine asset packs and three sample animals, and checks each file against [the recorded hashes](bench/sources.json). A clean copy took 96 seconds on a fast connection.
+This downloads about 900 MB into `.work/figures`, which Git ignores. It fetches the add-on at a fixed commit, nine asset packs, three sample animals, skin stamps, a head model and two garments, and checks each file against [the recorded hashes](bench/sources.json). A clean copy took 96 seconds on a fast connection.
 
 ```bash
 python3.13 -B -m concepts.figures.bench.run hair --quick
@@ -48,26 +48,14 @@ This measures a dressed figure before you render it. It counts test rays that fi
 
 ## Put a figure in your own scene
 
-1. Choose the model by the size of the figure in the final image.
-2. Copy a recipe from [`person.py`](bench/person.py) and change the age, build, clothes and pose. `KEEPER` and `PEOPLE` are examples.
-3. Build and finish it. `build` dresses, checks and poses the figure and rests its lowest point at zero.
+1. **Say what you need.** A person, a crowd or an animal, and what they are doing.
+2. **Work out the size.** The height of the head in the final picture decides how much detail counts.
+3. **Copy the nearest recipe** from `CAST` in [`person.py`](bench/person.py). Change the face, age, build, clothes, hair and stance.
+4. **Build, place, then finish.** With several people, build all of them first.
+5. **Light from one main direction** and keep the far side darker.
+6. **Check the picture part by part**, starting with the feet. Fix the first thing that looks false, or change the shot.
 
-   ```python
-   from concepts.figures.bench import run
-   bpy = run.clear()  # starts MPFB and empties the scene, so do this first
-   from concepts.figures.bench import person, skin
-
-   recipe = {**person.KEEPER, 'pose': 'standing01'}
-   parts = person.build(recipe)
-   skin.tune(parts['body'])
-   skin.wet_eyes(parts['eyes'])
-   run.locks(parts, recipe, 75000, 3.6e-5)  # number of strands, then radius in metres
-   bpy.ops.wm.save_as_mainfile(filepath='.work/figures/person.blend')
-   ```
-
-4. For several people, build everyone before you create any material. MPFB removes unused materials whenever it dresses someone. Call `run.clear()` before you start a new scene in the same session, or [the next person can get the last one’s skin](PEOPLE.md#use-it-well).
-5. The recipe works in metres. In a scene where one unit is a millimetre, multiply every length by 1000.
-6. Render at the final size and [check the picture part by part](AGENT-GUIDE.md#8--look-at-the-picture), starting with the feet.
+The [agent guide](AGENT-GUIDE.md) has the code for each step, and [the general method](AGENT-GUIDE.md#the-method) for scenes the recipes do not cover. The recipes in `CAST` are newer than the pictures of people below.
 
 ## Results
 
