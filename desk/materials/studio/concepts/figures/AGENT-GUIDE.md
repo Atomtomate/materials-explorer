@@ -4,7 +4,7 @@
 
 This guide has two parts. **The method** fits any figure, in any period or costume. **The recipe** is the way this project carries it out in Blender 5.2. When the recipe has no part for your scene, keep the method and find another part.
 
-**Where this stands.** The published pictures of people come from an earlier recipe and do not look convincing. The recipe below is newer. Its pictures are not in the repository yet, so treat it as promising and check your own render. The rat and the fish hold up at the distances rendered here.
+**Where this stands.** The people this project can build are not realistic. The owner judged them on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses and no skin folds. The newer recipe below makes better stand-ins, and no more than that. The rat and the fish hold up at the distances rendered here.
 
 **The rules**
 
@@ -18,20 +18,21 @@ This guide has two parts. **The method** fits any figure, in any period or costu
 
 Each rule names the ideas in the [Concepts library](../README.md) that explain it.
 
-1. **Decide the size first.** Work out how tall the head will be in the picture, in step 1 below. Everything else depends on it. [Camera](../index.html#concept=camera), [hierarchy](../index.html#concept=hierarchy).
-2. **Start from finished parts.** Look for a body, a garment or an animal that someone has already made well. Spend your time on how the parts meet.
-3. **Use true sizes.** Give the figure its height in metres. Do the same for an iris, a strand of hair and the depth of light in skin. A wrong size looks false even when nobody can say why.
-4. **Match detail to pixels.** Detail smaller than a pixel is lost, and a map with fewer pixels than the picture looks smooth. Work both out before adding either. [Textures](../index.html#concept=textures).
-5. **Make one individual.** An average has no character. Give each person their own face, build and age. Then make the two sides differ slightly.
-6. **Give the weight somewhere to go.** Put it on one leg, let hips and shoulders tilt against each other, and turn the head. Check that the feet touch the ground. [Contact shadows](../index.html#concept=contact).
-7. **Let each surface answer the light.** Skin, hair, wool and leather differ in shine and in how far light enters them. Vary the shine within one surface too. [Roughness](../index.html#concept=roughness), [scattering](../index.html#concept=scattering).
-8. **Light for shape, then judge.** Choose one main direction and keep the other side darker. Look at the final size, name the first thing that looks false, change only that and look again. [Lighting](../index.html#concept=lighting), [soft shadows](../index.html#concept=shadows), [grading](../index.html#concept=grade).
+1. **Choose the base by its worst close view.** Render it bare, at the size you need, beside the best reference you have. If skin folds, uneven colour or wear in the cloth are missing, change the base. Finishing cannot add them. This project spent two rounds on a weak base before it learned that.
+2. **Decide the size.** Work out how tall the head will be in the picture, in step 1 below. It tells you which details can be seen at all. [Camera](../index.html#concept=camera), [hierarchy](../index.html#concept=hierarchy).
+3. **Fix the large shapes first.** Stance, clothes, hair, face, skin, then eyes. Good pores cannot rescue a stiff pose.
+4. **Fit finished parts.** A tailored garment made by someone else beats one you generate. Spend your time on how the parts meet.
+5. **Take sizes from measurements.** Height, iris, strand width and the depth of light in skin all have published values.
+6. **Match detail to pixels.** Detail smaller than a pixel is lost, and a map with fewer pixels than the picture looks smooth. [Textures](../index.html#concept=textures).
+7. **Make one individual with weight.** An average has no character. Give each person their own face, let the two sides differ slightly, and put the weight on one leg. Check that the feet touch the ground. [Contact shadows](../index.html#concept=contact).
+8. **Let light show the form.** Choose one main direction and keep the far side darker. Skin, wool and leather must differ in shine and in how light enters them. [Lighting](../index.html#concept=lighting), [soft shadows](../index.html#concept=shadows), [roughness](../index.html#concept=roughness), [scattering](../index.html#concept=scattering), [grading](../index.html#concept=grade).
+9. **Change one thing, then let someone else judge.** Keep camera, light and seed. Put the whole figure together early, because parts can pass alone and fail together. Your own eye gets used to the picture.
 
 To carry the method to another subject, replace one part at a time.
 
 | Part | A modern crowd | A medieval cook | What must stay |
 | --- | --- | --- | --- |
-| Body and face | Several ages and builds, a new face for each | One older, heavier build | True height, one individual |
+| Body and face | Several ages and builds, a new face for each | One older, heavier build | A base that passes rule 1, true height, one individual |
 | Clothes | Everyday clothes from the packs | A finished garment with real folds and a free licence. None has been tried here. | No skin through the cloth, real thickness at the edges |
 | Hair | Different styles and colours | Covered or tied back | Roots on the scalp, true strand width |
 | Stance | A different one for each person | Leaning over the work. It needs its own pose. | Weight on the ground |
@@ -62,8 +63,9 @@ If the figure is not good enough at its size, first ask whether the shot can cha
 
 | You need | Use | Known limits |
 | --- | --- | --- |
-| A person of any age, build or pose | MPFB with a recipe from step 4 | Listed in step 9 |
-| One film-quality man who can be posed | [Einar](https://studio.blender.org/characters/einar/) by Blender Studio, CC BY 4.0. Load him with `cast.einar()`. | One old man. Reported to hold up in a portrait, with no picture here yet. |
+| A realistic person of your own choice | **Nothing here does this yet.** Tell the user before you build. MetaHuman is the next base to test. [What is known about it](PEOPLE.md#metahuman). | Not tested. It needs Unreal Engine and a graphics card, and its files stay out of the repository. |
+| One old man, posable | [Einar](https://studio.blender.org/characters/einar/) by Blender Studio, CC BY 4.0. Load him with `cast.einar()`. | Reported to have real skin folds and worn cloth. No picture here yet. |
+| A stand-in of any age, build or pose, or someone small in the background | MPFB with a recipe from step 4 | Not realistic at any size. The faults are listed in step 9. |
 | A rat or a fish | Step 7 | One fixed pose each |
 | Any other animal | [Search the listed sources](ANIMALS.md#where-to-look) | None has been shown to work here |
 
@@ -208,12 +210,13 @@ The printed numbers do not cover collars, hems, sleeves, hands or hats. Open the
 | Feet | A heel or toe floats, or the shadow starts away from the sole | Change the `feet` entry of the stance, then ground the figure again |
 | Stance | Weight is even on both legs, or the arms hang away from the body | Use another stance. A bent arm can also cross the clothes badly, so check it for each garment. |
 | Hands | Fingers curl around nothing, or a hand should hold something | No tested grip. Hide the hands or crop. |
-| Clothes | Skin comes through, or the cloth hangs like a tube | Choose a finished garment. Only two period garments are ready. |
+| Clothes | Skin comes through, the cloth hangs like a tube, or it looks like plastic with no weave or wear | Choose a finished garment. Only two period garments are ready, and they show little weave up close. |
 | Cuffs and hems | Cloth is crumpled in a close view | Known fault of the refitted garments. Keep them small. |
 | Hairline | The parting is wide, or the edge is a hard line | Known fault. Add a hat, change the style or move back. |
 | Eyes | There is no small highlight, or they look past the subject | Move the main light in front of the face |
 | Face | It is stern, or two people look alike | Draw another `seed`. Stern faces are a known fault. |
-| Skin | It is smooth at more than 4 pixels per mm, or brick red | Check that `finish` ran with share 1 |
+| Skin | It is brick red, or smooth at more than 4 pixels per mm | Check that `finish` ran, with share 1 for a close view |
+| Folds and blotches | There are none at the eyes, mouth, forehead or neck, and the skin has one even colour | The MPFB base lacks them. Change the base or make the figure smaller. |
 | Scale | A door, step or rail looks wrong beside the figure | Compare with the printed height |
 
 Then look at the whole picture at its final size. If the figure is the first thing that looks false, change the shot before adding detail.

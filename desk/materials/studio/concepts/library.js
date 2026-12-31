@@ -544,10 +544,10 @@
       id: 'figure', title: 'Human figure', group: 'living', aliases: 'person people character MPFB MakeHuman MetaHuman Rocketbox body rig pose crowd',
       need: 'Put a believable person in the scene',
       cues: ['human', 'person', 'people', 'woman', 'women', 'man', 'men', 'child', 'children', 'mannequin', 'passenger', 'bystander', 'pedestrian', 'uncanny', 'waxwork', 'crowd of', 'a crowd', 'the crowd', 'realistic person', 'realistic people', 'add people', 'group of people', 'human character', 'character model', 'digital human', 'portrait of a', 'standing figure', 'seated figure', 'lone figure', 'two figures', 'three figures'],
-      apply: 'Choose a ready-made body by how large the face appears in the frame. Give it a true height, a pose with its weight on the ground and clothes that suit the scene.',
+      apply: 'Render the bare body at the size you need, beside a good reference. If skin folds or worn cloth are missing, change the body before finishing it. Give it a true height, a pose with its weight on the ground and clothes that suit the scene.',
       verify: 'At the final size, does the person stand on the ground at the right height, with no part more detailed than the rest?',
-      description: 'A finished figure already solves proportion, skin and skeleton. The distance to the camera decides how much detail it needs.',
-      prompt: 'Place one adult figure 4 m from the camera. Use a free MPFB body at 1.66 m with a relaxed standing pose, soles on the ground and clothes from the CC0 packs.',
+      description: 'The body you start from sets the limit. Finishing cannot add skin folds or worn cloth that it lacks. The distance to the camera decides which faults show.',
+      prompt: 'Place one adult stand-in 4 m from the camera. Use a free MPFB body at 1.66 m with a relaxed standing pose, soles on the ground and clothes from the CC0 packs.',
       check: 'Compare the two framings. Look at the skin and the edge of the hair first, because those give a computer-made person away soonest.',
       related: ['garment', 'hair', 'gaze', 'scattering', 'camera']
     },
