@@ -6,6 +6,17 @@
   const recipe = 'AGENT-GUIDE.md';
 
   const studies = {
+    base: {
+      title:'Choose the base by its worst close view', note:'people', kind:'Same light, another base', beside:true,
+      change:'The model. These are two different men in different clothes.', held:'Camera, lens, light, seed, samples and renderer.',
+      result:'The man on the left has every finishing step in this bench: pores, wet eyes, grown hair and his own face. His skin is still even and his jacket smooth. Einar’s furrows, eye bags, blotched skin and scuffed leather were in the file from the start.',
+      limit:'Einar is one old man, so he fits few roles. A lined face also hides more than a young one would. The project owner has not judged this pair.',
+      next:'Put the bare face of a MetaHuman in the same light and camera.',
+      how:['Render the bare model close up, beside the best reference you have.', 'Look for folds, uneven colour and worn cloth. Finishing cannot add them.', 'If they are missing, change the model. Only then work on hair, eyes and light.'],
+      also:{plate:'einar-platform', alt:'An old bearded man in a knitted cap, worn leather jacket and mechanical arm, standing on a station platform at dusk.',
+        caption:'Einar at full figure, with the weight on one leg. Einar Rig (CC-BY) Blender Foundation | studio.blender.org. Skin colour and pose changed.'},
+      refs:['einar','metahuman','mpfb']
+    },
     figure: {
       title:'Pick the body by distance', note:'people', kind:'Same figure, two framings', beside:true,
       change:'Camera distance and lens.', held:'Body, clothes, hair, pose and light.',
@@ -71,6 +82,9 @@
     rendered:'Rendered here', tried:'Rendered once as a trial', listed:'Not tested here'
   };
   const sources = [
+    {kind:'people', distance:'close', name:'Einar', status:'rendered', ship:'Pictures, with credit',
+      use:'One old man, made for film by Blender Studio. Real skin folds, knitted wool and worn leather are in the file, and he can be posed.',
+      care:'He fills one role only. His skin turns too red in Cycles, and the bench corrects that. Credit Blender Foundation under CC BY 4.0.', refs:['einar']},
     {kind:'people', distance:'close', name:'MetaHuman', status:'listed', ship:'Pictures only',
       use:'The usual choice for a face that fills the frame. You design the person in Unreal 5.6 or newer, export it, and bring it into Blender with a free add-on.',
       care:'The export leaves out hair and clothes. Epic’s own texts disagree about use outside Unreal, so read the licence note first. Never commit the files.', refs:['metahuman','epicterms','mhblender','dna']},
@@ -102,6 +116,7 @@
 
   const references = {
     mpfb:{title:'MPFB 2, the MakeHuman add-on for Blender', url:'https://github.com/makehumancommunity/mpfb2', note:'GPL code with CC0 assets. Pinned by commit in this bench.'},
+    einar:{title:'Einar, Blender Studio', url:'https://studio.blender.org/characters/einar/', note:'CC BY 4.0. Credit: Einar Rig (CC-BY) Blender Foundation | studio.blender.org. Made for Blender 3.5, opened here in 5.2.6.'},
     packs:{title:'MakeHuman CC0 asset packs', url:'https://github.com/Makehuman-2/MH2_Asset_Repository_CCO', note:'Skins, hair, clothes, shoes and poses.'},
     clothes:{title:'MPFB asset packs', url:'https://static.makehumancommunity.org/assets/assetpacks.html', note:'About 40 more packs, CC0 or CC BY. Read the licence line in each item, because some differ from the page.'},
     hairpack:{title:'MPFB hair editor pack', url:'https://static.makehumancommunity.org/assets/assetpacks/haireditor.html', note:'Strand hair, beards, brows and body fur by Tomáš Klecer. CC0.'},

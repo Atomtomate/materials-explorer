@@ -88,12 +88,14 @@ The painted iris is also too large, about 13.5 mm against [a measured average of
 
 ## 7 · Would a finished person work better?
 
-The research session reports that both sources below do. It rendered them in this bench. Einar’s pictures are not in the repository yet, so no recipe here recommends him. Pictures of the scans will not be added.
+Yes. **Picture.** [This pair](index.html#base) puts the MakeHuman base, with every finishing step, beside Einar. Camera, light, seed and renderer are the same. They are two different men, so it compares two starting points and not a single change. In a portrait with the head at about 44% of the picture height, Einar shows furrows, eye bags, blotched skin and scuffed leather. The other face is even and his jacket smooth. [At full figure](plates/einar-platform.webp), with the head at 9%, Einar’s clothes still look worn and layered.
 
-| Source | Reported | Limits |
+**Limit.** He is one old man, and a lined, bearded face hides more than a young one. The project owner has not judged these pictures.
+
+| Source | Result | Limits |
 | --- | --- | --- |
-| [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100), scans of 10 people in 10 poses each, CC BY 4.0 | Looks like a photograph at full figure and in a portrait | Fixed pose, modern clothes, torn long hair. Some files lack part of their colour. |
-| [Einar](https://studio.blender.org/characters/einar/) by Blender Studio, CC BY 4.0 | Holds up in a portrait and can be posed | One old man. His skin turns too red in Cycles and needs [a correction](bench/cast.py). |
+| [Einar](https://studio.blender.org/characters/einar/) by Blender Studio, CC BY 4.0 | Kept for that one role. **Picture.** | His skin turns too red in Cycles and needs [a correction](bench/cast.py). Credit: Einar Rig (CC-BY) Blender Foundation, studio.blender.org. |
+| [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100), scans of 10 people in 10 poses each, CC BY 4.0 | Looks like a photograph at full figure and in a portrait. **Noted.** Pictures will not be added. | Private reference only. Fixed pose, modern clothes, torn long hair. Some files lack part of their colour. |
 
 The scans show real people. Their page mentions informed consent for data collection and does not mention model releases. See [the research notes](research/README.md#people-in-scans) before using one.
 

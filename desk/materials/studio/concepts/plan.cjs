@@ -54,6 +54,8 @@ const interactions = [
   ['volume','hierarchy','Keep a low-density corridor in front of the primary reading. Judge it at the intended display size.'],
   ['clouds','rays','Align the bright shafts with gaps in the cloud layer and one shared sun direction.'],
   ['particles','blur','Derive streaks from particle velocity and exposure. Keep the point of emission recognizable.'],
+  ['base','figure','Settle the base first. A body that lacks folds and worn cloth stays weak after every finishing step.'],
+  ['base','hair','Judge the bare model before adding hair. Good strands draw attention to a weak face.'],
   ['figure','camera','Fix the crop first. The size of the face in the final image decides which model is good enough.'],
   ['figure','garment','Pose the body before the last clothing check. A fit that is clean in the rest pose can fail at the hip or knee.'],
   ['figure','hair','Match the detail of the hair to the skin. Fine strands around a smooth face draw attention to the face.'],
@@ -72,7 +74,7 @@ const interactions = [
 // dependency, e.g. orient the light before tuning the width of a highlight.
 const order = [
   'hierarchy','camera','shading','terrain','noise','city','foliage','ocean',
-  'figure','animal','garment',
+  'base','figure','animal','garment',
   'pbr','textures','height','normals','wear','hdri','lighting','contact',
   'shadows','occlusion','planar','ssr','specular','roughness','scattering','hair','fur','gaze',
   'absorption','transmission','frost','water','emission','fluorescence','afterglow',

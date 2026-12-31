@@ -12,7 +12,7 @@ Other projects already provide most of what a scene needs for people and animals
 | --- | --- | --- |
 | **Part of the scene.** A full figure, with the head at up to about 9% of the picture height | [MPFB 2](PEOPLE.md#mpfb) with its CC0 packs, as a stand-in. Rendered here. | [A CC0 scan or model](ANIMALS.md#where-to-look). Rendered here with a rat and a fish. |
 | **Small, or in a group** | [Rocketbox](PEOPLE.md#rocketbox). One figure was imported as a trial. | One light model, repeated as instances. Not tested here. |
-| **Fills the frame** | [MetaHuman](PEOPLE.md#metahuman). Not tested here. | The [CC0 rat](ANIMALS.md#where-to-look), rendered here. For other mammals and birds, [a bought, groomed model](ANIMALS.md#bought-models), not tested here. |
+| **Fills the frame** | [Einar](PEOPLE.md#einar) for one old man. Rendered here. For anyone else, [MetaHuman](PEOPLE.md#metahuman) is the next to test. | The [CC0 rat](ANIMALS.md#where-to-look), rendered here. For other mammals and birds, [a bought, groomed model](ANIMALS.md#bought-models), not tested here. |
 
 The head sizes between 9% and 43% have not been rendered. At 43% the free figure looks artificial. [The agent guide](AGENT-GUIDE.md#1--work-out-the-size-in-the-picture) shows how to work out the size.
 
@@ -61,6 +61,7 @@ The [agent guide](AGENT-GUIDE.md) has the code for each step, and [the general m
 
 | Comparison | Held fixed | What happened | Use it for |
 | --- | --- | --- | --- |
+| [Two base models](index.html#base) | Camera, light and renderer | Skin folds and worn cloth have to be in the model. Every finishing step here could not add them. | The first decision |
 | [Two framings](index.html#figure) | Figure and light | The free figure can stand in for a person when it is small, though its pose and clothes look computer made. A portrait also shows the smooth skin and even face. | Choosing the model |
 | [Clothes](index.html#garment) | Body, pose, camera and light | Rays that met skin through the skirt fell from 64 of 6,770 to 0. A second figure fell from 9 of 6,496 to 0. | Every dressed figure |
 | [Hair](index.html#hair) | Hairstyle, body and light | 75,000 strands separate at the edge and let the low sun through. Their pigment also changes the colour from brown to copper. | Hair near the camera or lit from behind |
@@ -85,4 +86,4 @@ All eight figures of the first round were [measured](checks.json) before and aft
 
 ## Files
 
-[`guide.js`](guide.js) feeds the page and the agent catalogue. [`../library.js`](../library.js) holds the six library entries and names the plates. Each plate has [its settings](plates/settings.json). The research was done in December 2026. Where a point rests on a search extract or a shop page, the notes say so.
+[`guide.js`](guide.js) feeds the page and the agent catalogue. [`../library.js`](../library.js) holds the seven library entries and names the plates. Each plate has [its settings](plates/settings.json). The research was done in December 2026. Where a point rests on a search extract or a shop page, the notes say so.

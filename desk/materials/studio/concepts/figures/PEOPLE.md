@@ -57,6 +57,17 @@ The hair styles are separate parts to combine. The bearded man in [the study](in
 
 One FBX figure was imported and rendered in Blender 5.2.6 during the research. It has 4,025 points, 80 bones and 2K textures. The import did not bring usable materials, so connect the colour, normal and opacity maps by script. The hair is made of flat cards and gives the figure away in a close view. The clothes are modern.
 
+## Einar
+
+[Einar](https://studio.blender.org/characters/einar/) is an old man made for film by Blender Studio, under CC BY 4.0. His skin folds, knitted cap and worn leather are part of the file. [A portrait beside the MakeHuman base](index.html#base) shows the difference in the same light.
+
+- **Get him** with `--add einar` in the bench setup, 580 MB. Load him with `cast.einar()` from [`cast.py`](bench/cast.py), which also poses him.
+- **Colour.** He was made for the preview renderer and turns too red in Cycles. The bench corrects it.
+- **Eyes.** One eye points about 5 degrees outward in the file. `cast.gaze` aims both at a point.
+- **Credit** him beside every picture: Einar Rig (CC-BY) Blender Foundation | studio.blender.org.
+
+He is one old man with a mechanical arm, so he fits few scenes.
+
 ## MetaHuman
 
 A MetaHuman is the usual choice for a realistic face that fills the frame. This is a common opinion and was not tested here.

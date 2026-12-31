@@ -4,7 +4,7 @@
 
 This guide has two parts. **The method** fits any figure, in any period or costume. **The recipe** is the way this project carries it out in Blender 5.2. When the recipe has no part for your scene, keep the method and find another part.
 
-**Where this stands.** The people this project can build are not realistic. The owner judged them on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses and no skin folds. The newer recipe below makes better stand-ins, and no more than that. The rat and the fish hold up at the distances rendered here.
+**Where this stands.** The people this project can build are not realistic. The owner judged them on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses and no skin folds. The newer recipe below makes better stand-ins, and no more than that. Einar, one old man from Blender Studio, is the exception. The rat and the fish hold up at the distances rendered here.
 
 **The rules**
 
@@ -18,7 +18,7 @@ This guide has two parts. **The method** fits any figure, in any period or costu
 
 Each rule names the ideas in the [Concepts library](../README.md) that explain it.
 
-1. **Choose the base by its worst close view.** Render it bare, at the size you need, beside the best reference you have. If skin folds, uneven colour or wear in the cloth are missing, change the base. Finishing cannot add them. This project spent two rounds on a weak base before it learned that.
+1. **Choose the base by its worst close view.** Render it bare, at the size you need, beside the best reference you have. If skin folds, uneven colour or wear in the cloth are missing, change the base. Finishing cannot add them. [This pair](index.html#base) shows why. [Base model](../index.html#concept=base). This project spent two rounds on a weak base before it learned that.
 2. **Decide the size.** Work out how tall the head will be in the picture, in step 1 below. It tells you which details can be seen at all. [Camera](../index.html#concept=camera), [hierarchy](../index.html#concept=hierarchy).
 3. **Fix the large shapes first.** Stance, clothes, hair, face, skin, then eyes. Good pores cannot rescue a stiff pose.
 4. **Fit finished parts.** A tailored garment made by someone else beats one you generate. Spend your time on how the parts meet.
@@ -64,7 +64,7 @@ If the figure is not good enough at its size, first ask whether the shot can cha
 | You need | Use | Known limits |
 | --- | --- | --- |
 | A realistic person of your own choice | **Nothing here does this yet.** Tell the user before you build. MetaHuman is the next base to test. [What is known about it](PEOPLE.md#metahuman). | Not tested. It needs Unreal Engine and a graphics card, and its files stay out of the repository. |
-| One old man, posable | [Einar](https://studio.blender.org/characters/einar/) by Blender Studio, CC BY 4.0. Load him with `cast.einar()`. | Reported to have real skin folds and worn cloth. No picture here yet. |
+| One old man, posable | [Einar](https://studio.blender.org/characters/einar/) by Blender Studio, CC BY 4.0. Load him with `cast.einar()`. | [Real skin folds and worn cloth](plates/einar-portrait.webp), and [a full figure](plates/einar-platform.webp). He fits few roles. Credit him beside every picture. |
 | A stand-in of any age, build or pose, or someone small in the background | MPFB with a recipe from step 4 | Not realistic at any size. The faults are listed in step 9. |
 | A rat or a fish | Step 7 | One fixed pose each |
 | Any other animal | [Search the listed sources](ANIMALS.md#where-to-look) | None has been shown to work here |
@@ -219,7 +219,7 @@ Then look at the whole picture at its final size. If the figure is the first thi
 
 State these five things with the picture.
 
-1. The model, its licence and the names from the `CREDIT` line. That line covers `wardrobe` only. For pack clothes marked CC BY, add the maker yourself. In `CAST` these are boots by punkduck and the top hat by Elvaerwyn.
+1. The model, its licence and the names from the `CREDIT` line. That line covers `wardrobe` only. For pack clothes marked CC BY, add the maker yourself. Einar’s line is `cast.EINAR_CREDIT`. In `CAST` these are boots by punkduck and the top hat by Elvaerwyn.
 2. The head’s share of the picture height.
 3. The height, sole level and skin count printed by the build.
 4. Each row of step 9 that still fails.

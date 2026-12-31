@@ -541,6 +541,17 @@
       related: ['fluorescence', 'emission', 'bloom']
     },
     {
+      id: 'base', title: 'Base model', group: 'living', aliases: 'starting model body mesh source asset realism realistic wax plastic doll skin folds wrinkles worn cloth',
+      need: 'Stop a character looking computer made',
+      cues: ['computer graphics', 'computer made', 'computer generated', 'skin looks like plastic', 'plastic skin', 'waxy skin', 'skin looks waxy', 'wax doll', 'wax figure', 'like a doll', 'like a mannequin', 'shop dummy', 'skin folds', 'skin wrinkles', 'clothes look like plastic', 'cloth looks like plastic', 'unrealistic skin', 'base mesh', 'base model', 'starting model'],
+      apply: 'Before finishing a model, render it bare and close beside a good reference in the same light. If it lacks folds, uneven colour or worn surfaces, look for another model.',
+      verify: 'In a plain close view, can you find folds, uneven colour and wear that are already part of the model?',
+      description: 'Light, shaders and hair can only show detail that the model or its textures hold. A weak start stays visible after every later step.',
+      prompt: 'Render the bare model beside a reference, with the same light, lens and size. List what the reference has and the model lacks. Do not add materials or hair until the choice of model is settled.',
+      check: 'Look at the forehead and the skin under the eyes, then at the collar. One face has deep furrows and one is even. One jacket is scuffed and one is smooth.',
+      related: ['figure', 'textures', 'lighting', 'scattering']
+    },
+    {
       id: 'figure', title: 'Human figure', group: 'living', aliases: 'person people character MPFB MakeHuman MetaHuman Rocketbox body rig pose crowd',
       need: 'Put a believable person in the scene',
       cues: ['human', 'person', 'people', 'woman', 'women', 'man', 'men', 'child', 'children', 'mannequin', 'passenger', 'bystander', 'pedestrian', 'uncanny', 'waxwork', 'crowd of', 'a crowd', 'the crowd', 'realistic person', 'realistic people', 'add people', 'group of people', 'human character', 'character model', 'digital human', 'portrait of a', 'standing figure', 'seated figure', 'lone figure', 'two figures', 'three figures'],
@@ -549,7 +560,7 @@
       description: 'The body you start from sets the limit. Finishing cannot add skin folds or worn cloth that it lacks. The distance to the camera decides which faults show.',
       prompt: 'Place one adult stand-in 4 m from the camera. Use a free MPFB body at 1.66 m with a relaxed standing pose, soles on the ground and clothes from the CC0 packs.',
       check: 'Compare the two framings. Look at the skin and the edge of the hair first, because those give a computer-made person away soonest.',
-      related: ['garment', 'hair', 'gaze', 'scattering', 'camera']
+      related: ['base', 'garment', 'hair', 'gaze', 'scattering', 'camera']
     },
     {
       id: 'garment', title: 'Clothing fit', group: 'living', aliases: 'clothes garment poke-through intersect hem collar body mask',
@@ -632,6 +643,7 @@
   }
   // Same order as the bench records: title, subject, labels and plates.
   const figures = {
+    base: ['Choose the base by its worst close view', 'Two old men, same light and camera', 'MakeHuman base, fully finished', 'Einar · Blender Studio, CC BY', 'base-standin', 'einar-portrait'],
     figure: ['Pick the body by distance', 'One CC0 figure', 'Head and shoulders', 'Full height', 'hair-strands', 'figure'],
     garment: ['Check clothes in the final pose', 'Skirt in a standing pose', 'As the pack dresses it', 'Covered skin hidden', 'pose-dressed', 'pose-checked'],
     hair: ['Turn a hair mesh into strands', 'The same hairstyle', 'Textured mesh', 'Strands', 'hair-shell', 'hair-strands'],

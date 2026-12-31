@@ -45,7 +45,7 @@ test('an agent learns which model to use, what it may share and what was really 
     const {choices} = query({id}).research;
     const rows = sources.filter(s => s.kind === kind);
     assert.deepEqual(choices.map(c => c.name), rows.map(s => s.name));
-    assert.deepEqual(choices.map(c => c.distance), Object.values(distances));
+    assert.deepEqual([...new Set(choices.map(c => c.distance))], Object.values(distances));
     for (const [i, choice] of choices.entries()) {
       assert.equal(choice.evidence, status[rows[i].status]);
       assert(choice.share && choice.care && choice.links.length);

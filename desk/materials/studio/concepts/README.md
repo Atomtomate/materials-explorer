@@ -53,10 +53,11 @@ On an optical detail query, follow `research.field` to the principal application
 
 ## People and animals
 
-[Six comparisons](figures/index.html) show how to choose a ready-made person or animal and finish it in Blender. The [guide](figures/README.md) starts with the size of the figure in the picture, then gives the tool, its licence, the settings and what was tried. Agents can follow the [step-by-step guide](figures/AGENT-GUIDE.md). The people are stand-ins and are not realistic.
+[Seven comparisons](figures/index.html) show how to choose a ready-made person or animal and finish it in Blender. The [guide](figures/README.md) starts with the size of the figure in the picture, then gives the tool, its licence, the settings and what was tried. Agents can follow the [step-by-step guide](figures/AGENT-GUIDE.md). The people are stand-ins and are not realistic.
 
 | Visible problem | Start here |
 | --- | --- |
+| [A character looks computer made](index.html#concept=base) | [Choose the base by its worst close view](figures/index.html#base) |
 | [The scene needs a believable person](index.html#concept=figure) | [Pick the body by distance](figures/index.html#figure) |
 | [Skin shows through a skirt or sleeve](index.html#concept=garment) | [Check clothes in the final pose](figures/index.html#garment) |
 | [Hair looks like a solid cap](index.html#concept=hair) | [Turn a hair mesh into strands](figures/index.html#hair) |
