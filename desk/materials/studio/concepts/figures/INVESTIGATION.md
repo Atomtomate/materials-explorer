@@ -13,7 +13,7 @@ Each entry carries one label for its evidence.
 | **Noted** | Someone in this project saw it and wrote it down. No picture was kept, so check it before you rely on it |
 | **Read** | It comes from a source and was not tried in this bench |
 
-Unless an entry says otherwise, renders used Cycles in Blender 5.2.6 on a processor, 64 samples and seed 173. [The settings file](plates/settings.json) has the details of each plate. Nobody outside the project was asked which pictures look real.
+Unless an entry says otherwise, renders used Cycles in Blender 5.2.6 on a processor, 64 samples and seed 173. [The settings file](plates/settings.json) has the details of each plate. The project owner judged the people on 31 December 2026. Nobody outside the project was asked.
 
 ## 1 · Do the MPFB people pass for real people?
 
@@ -29,6 +29,10 @@ The table uses a head height of 0.23 m and the lens and camera distance in [`run
 | [Portrait](plates/hair-strands.webp) | 43% | Smooth skin, an even face, a hard hairline and hair in thick locks. |
 
 **Decision.** Treat MPFB figures as stand-ins. An earlier version of the guide allowed a head of up to a third of the picture height. No picture supported that, so it was withdrawn.
+
+**A second round did not solve it.** It added individual faces, hair grown from the scalp, better stances, corrected skin colour, pores and two tailored garments. [The research notes](research/README.md#what-was-wrong-and-what-improved-it) record what each step improved. The project owner then judged the figures on 31 December 2026: unrealistic skin, cloth like plastic, questionable poses and no skin folds. MPFB was **rejected** as a base for realistic people. It holds no folds or worn cloth, and finishing could not add them.
+
+**Lesson.** Test the bare base in a close view first, and ask someone else to judge early. Both sessions that worked on these figures praised the second round before the owner saw it.
 
 **Still open.** No size between 9% and 43% has been rendered, and the faults have not been tested one at a time.
 
@@ -119,7 +123,7 @@ The scans show real people. Their page mentions informed consent for data collec
 | Four clothing items in the installed packs | Marked AGPL3 inside the file. [Their names](AGENT-GUIDE.md#4--write-the-recipe) are in the agent guide. | Number |
 | Image-to-3D tools | No good animal result was found | Read |
 
-MetaHuman is not on this list. It was neither tested nor rejected. [Its licence](PEOPLE.md#read-the-licence-first) needs reading first.
+MetaHuman is not on this list. It is the next base to test. [Its licence](PEOPLE.md#read-the-licence-first) needs reading first.
 
 ## Add an entry
 

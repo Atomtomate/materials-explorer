@@ -9,10 +9,10 @@
     figure: {
       title:'Pick the body by distance', note:'people', kind:'Same figure, two framings', beside:true,
       change:'Camera distance and lens.', held:'Body, clothes, hair, pose and light.',
-      result:'The MPFB figure does not look convincing yet. With the head at about 9% of the picture height, it can stand in for a person, but the pose and clothes look computer made. At 43%, the smooth skin and even face do too.',
+      result:'The MPFB figure is not realistic at either size. With the head at about 9% of the picture height, the pose and clothes look computer made. At 43%, the smooth skin and even face do too. Use it as a stand-in.',
       limit:'One adult figure in one light, and nothing between those two sizes. Nobody was asked which pictures look real, and there is no MetaHuman beside it.',
       next:'Build one MetaHuman, import it into Blender 5.2 and render it in this same light.',
-      how:['Decide how tall the face will be in the final image.', 'Start with MPFB for middle ground and groups.', 'Change to a MetaHuman only when a face fills much of the frame.'],
+      how:['Decide how tall the head will be in the final image.', 'Render the bare base at that size beside a good reference. If it has no skin folds or worn cloth, change the base before finishing it.', 'Use MPFB for stand-ins and small background figures only.'],
       also:{plate:'passengers', alt:'A woman in a pinstripe skirt suit, riding boots and top hat beside a bearded man in a dark suit and bowler hat, on a station platform at dusk.',
         caption:'The same method with older formal dress from MPFB’s own packs. His beard and short hair come from its hair pack. Top hat by Elvaerwyn, bowler by culturalibre and boots by punkduck, all CC BY.'},
       refs:['mpfb','metahuman','rocketbox','clothes']
@@ -75,7 +75,7 @@
       use:'The usual choice for a face that fills the frame. You design the person in Unreal 5.6 or newer, export it, and bring it into Blender with a free add-on.',
       care:'The export leaves out hair and clothes. Epic’s own texts disagree about use outside Unreal, so read the licence note first. Never commit the files.', refs:['metahuman','epicterms','mhblender','dna']},
     {kind:'people', distance:'middle', name:'MPFB 2 with CC0 packs', status:'rendered', ship:'Pictures and files',
-      use:'The project default. Free, runs without a window in Blender 5.2, and builds a dressed, posed adult in about 3 seconds.',
+      use:'For stand-ins and small background figures. Not realistic at any size. Free, runs without a window in Blender 5.2, and builds a dressed, posed adult in about 3 seconds.',
       care:'Finish the hair, eyes and clothes with this bench. The packs have formal suits, boots and hats, but no corset or flying goggles.', refs:['mpfb','packs','clothes','hairpack']},
     {kind:'people', distance:'crowd', name:'Microsoft Rocketbox', status:'tried', ship:'Files, with its notice',
       use:'115 ready-dressed people under the MIT licence. One was imported and rendered in Blender 5.2.',

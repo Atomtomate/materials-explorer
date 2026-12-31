@@ -4,7 +4,7 @@
 
 Other projects already provide most of what a scene needs for people and animals, so this study draws on their work. It names what to use, shows how to finish it in Blender 5.2 and records what was tried. The bench adds a few short scripts around existing tools.
 
-**The people do not look convincing yet.** Stiff poses, cloth without folds and smooth, even faces give them away. Use them as stand-ins while [the next round of tests](OUTLINE.md) looks for something better.
+**The people built here are not realistic.** The owner’s verdict on 31 December 2026 was unrealistic skin, cloth like plastic, questionable poses and no skin folds. Use them only as stand-ins or small in the background. MakeHuman’s body lacks the detail, so finishing it further will not help. The next step is [a better base](research/README.md#the-short-answer).
 
 ## What to use
 
@@ -55,7 +55,7 @@ This measures a dressed figure before you render it. It counts test rays that fi
 5. **Light from one main direction** and keep the far side darker.
 6. **Check the picture part by part**, starting with the feet. Fix the first thing that looks false, or change the shot.
 
-The [agent guide](AGENT-GUIDE.md) has the code for each step, and [the general method](AGENT-GUIDE.md#the-method) for scenes the recipes do not cover. The recipes in `CAST` are newer than the pictures of people below.
+The [agent guide](AGENT-GUIDE.md) has the code for each step, and [the general method](AGENT-GUIDE.md#the-method) for scenes the recipes do not cover. The recipes in `CAST` are newer than the pictures below. They make better stand-ins, not realistic people.
 
 ## Results
 
@@ -76,7 +76,7 @@ All eight figures were [measured](checks.json) before and after the clothing che
 
 ## What is still open
 
-- **Convincing people.** The people here still look computer made. The next round tests better skin detail, faces, poses, cloth and scanned models.
+- **Convincing people.** The people here still look computer made. Two rounds of finishing did not change that, because the base lacks folds, uneven colour and worn cloth. MetaHuman is the next base to test.
 - **Hands holding things.** No plate shows a hand gripping a tool, rail or strap. MPFB has finger bones, but each grip needs its own pose.
 - **Special costume.** MPFB’s packs cover [suits, long skirts, hats and boots](PEOPLE.md#more-clothes-and-hair). No corset, flying goggles or railway uniform was found in them. Model those, as the project already does for hardware.
 - **A furred animal that moves.** The rat holds up close but has one pose and no skeleton. A rigged CC0 horse with hair is [listed](ANIMALS.md#the-gap) and has not been opened.
